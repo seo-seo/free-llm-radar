@@ -1,0 +1,21 @@
+DATA LICENCE — layered
+
+1. Recent snapshots (data whose last verification is within 7 days)
+   Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   https://creativecommons.org/licenses/by/4.0/
+   You may share and adapt for any purpose, including commercial, with attribution
+   to "Free LLM Radar (free.viviai.com)".
+
+2. Full history (the complete time series, including retirements, revivals and
+   every recorded change) and the API
+   Not covered by CC BY. Separate written licence required.
+   Contact: the address on https://viviai.com
+
+Rationale: a single snapshot decays within days and is worth little to anyone.
+What has value is the record of change over time, which cannot be reproduced
+without waiting the same number of days. That part is licensed, not given away.
+
+Attribution format:
+  Source: Free LLM Radar, free.viviai.com (verified YYYY-MM-DD)
+
+No API keys are distributed by this project.

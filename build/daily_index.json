@@ -1,0 +1,6049 @@
+{
+ "generated": "2026-12-23",
+ "count": 52,
+ "days": [
+  {
+   "date": "2026-11-01",
+   "title": "免费羊毛日报 · 2026-11-01",
+   "entry_count": 28,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 按性价比排序",
+     "picks": [
+      {
+       "name": "OpenAI 订阅用户每月 API 赠额",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "本周最大"
+        }
+       ],
+       "body": "Pro 充多少返多少（100/200/500 档），Business 标准席位 $20、高级席位 $100，工作区上限 $500。",
+       "meta": "门槛：订阅生效 ≥ 7 天、需手动领取、当期不滚存；Plus / 免费 / Enterprise 等不含。"
+      },
+      {
+       "name": "GroqCloud 免费层",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免信用卡"
+        }
+       ],
+       "body": "30 RPM、200K TPD/模型，官方不训练、不留存，速度快，适合在线高频调用。",
+       "meta": "适合：海外实时任务、对隐私敏感的日常调用。"
+      },
+      {
+       "name": "Cloudflare Workers AI",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "每日刷新"
+        }
+       ],
+       "body": "每日 1 万 Neurons，小模型约可产出 98 万输出 token/天，按量日更。",
+       "meta": "适合：每日大批量、可容忍小模型的任务。"
+      },
+      {
+       "name": "智谱 GLM Batch API",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免费"
+        }
+       ],
+       "body": "200 在途并发，Batch API 免费且无并发限制，离线大批量吞吐最高。",
+       "meta": "适合：夜间跑批、不要求实时的海量处理。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "免密网关实测",
+     "sub": "curl 探测 · HTTP 200",
+     "picks": [],
+     "extra": [
+      "OpenCode Inference",
+      "Kilo AI 公共网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "当日 28 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "增长视角",
+      "安全视角",
+      "SEO 视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "待核实：商汤 SenseNova Token Plan 首月免费（每 5 小时 1500 次）目前仅聚合器单一来源，下次运行将以商汤官方公告二次确认，未确认前不正式推荐。",
+      "已失效：GitHub Models 于 2026-07-30 退役，不再提供 API；Cerebras 免卡免费层也已结束，现需绑卡领 $5、30 天有效。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 15871
+  },
+  {
+   "date": "2026-11-02",
+   "title": "免费羊毛日报 · 2026-11-02",
+   "entry_count": 30,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 按性价比排序",
+     "picks": [
+      {
+       "name": "讯飞星火 Spark-X2.6 免费额度",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        }
+       ],
+       "body": "讯飞星辰 MaaS 模型广场零门槛领 10 亿 token，293B-A30B MoE、1M 上下文、国产算力，代码与智能体能力一流。",
+       "meta": "门槛：自领取起有效期仅 31 天；领取弹窗底部有默认勾选项，建议逐项确认；免信用卡。"
+      },
+      {
+       "name": "GroqCloud 免费层",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免信用卡"
+        }
+       ],
+       "body": "30 RPM、200K TPD/模型，官方不训练、不留存，速度快，适合在线高频调用。",
+       "meta": "适合：海外实时任务、对隐私敏感的日常调用。"
+      },
+      {
+       "name": "Cloudflare Workers AI",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "每日刷新"
+        }
+       ],
+       "body": "每日 1 万 Neurons，小模型约可产出 98 万输出 token/天，按量日更。",
+       "meta": "适合：每日大批量、可容忍小模型的任务。"
+      },
+      {
+       "name": "商汤 SenseNova 免费公测",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "今日转正"
+        }
+       ],
+       "body": "Free 档 0 元/月，每模型每 5 小时 1500 次，含 6.8 Flash Lite 与 U1 Fast 原生多模态，最多 20 个项目。",
+       "meta": "核实：已获官方新闻+FAQ+token-plan 页面三源确认，付费档未上线，政策以实时页面为准。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "免密网关实测",
+     "sub": "连续 2 日 HTTP 200 · 免费清单无变化",
+     "picks": [],
+     "extra": [
+      "OpenCode Inference",
+      "Kilo AI 公共网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 30 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "增长视角",
+      "安全视角",
+      "SEO 视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "今日转正：商汤 SenseNova 免费公测已获官方新闻+FAQ+token-plan 页面三源确认，从待核实升级为有效；当前待核实队列已清零。",
+      "已失效：GitHub Models 于 2026-07-30 退役，不再提供 API；Cerebras 免卡免费层也已结束，现需绑卡领 $5、30 天有效。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 15969
+  },
+  {
+   "date": "2026-11-03",
+   "title": "免费羊毛日报 · 2026-11-03",
+   "entry_count": 35,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 按性价比排序",
+     "picks": [
+      {
+       "name": "Thinking Machines Inkling 免费",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        }
+       ],
+       "body": "开源权重多模态 MoE，975B 总参/41B 激活，1M 上下文、262K 输出，文本/图像/音频，面向推理、编码与 agent。",
+       "meta": "门槛：经 Kilo 匿名网关、mayTrain=true；同系列还有轻量 Inkling Small（276B/12B）。"
+      },
+      {
+       "name": "Pulse Alpha Free 多模态推理",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        }
+       ],
+       "body": "闭源隐形推理模型，文本+图像输入、工具调用，1M 上下文、131K 输出，推理支持 low/high/max。",
+       "meta": "门槛：经 OpenCode 网关会话限流，闭源数据政策依网关，敏感数据慎用。"
+      },
+      {
+       "name": "小米 MiMo 注册体验金",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "实名即得"
+        }
+       ],
+       "body": "新用户注册并实名认证后送 ¥10 体验金，可抵扣 API 调用，优先扣赠金；邀请有礼前 30 次双方各 ¥10。",
+       "meta": "门槛：需实名，赠金 40 天有效；限大陆注册账号享邀请奖励。"
+      },
+      {
+       "name": "GroqCloud 免费层",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免信用卡"
+        }
+       ],
+       "body": "30 RPM、200K TPD/模型，官方不训练、不留存，速度快，是隐私敏感在线调用的常青首选。",
+       "meta": "适合：海外实时任务、不方便被记录的日常调用。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "免密网关实测",
+     "sub": "连续 3 日 HTTP 200 · 免费清单今日扩容",
+     "picks": [],
+     "extra": [
+      "OpenCode Inference",
+      "Kilo AI 公共网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 35 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "增长视角",
+      "安全视角",
+      "SEO 视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "今日变化：网关免费模型经官方端点实测扩容——OpenCode 新增 Pulse Alpha（9 个），Kilo 新增 Inkling 双模型与 Gemma 4、移除 Ling（17 个）；当前无待核实项，免费模型全部 mayTrain。",
+      "已失效：GitHub Models 于 2026-07-30 退役，不再提供 API；Cerebras 免卡免费层也已结束，现需绑卡领 $5、30 天有效。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 16467
+  },
+  {
+   "date": "2026-11-04",
+   "title": "免费羊毛日报 · 2026-11-04",
+   "entry_count": 39,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 按性价比排序",
+     "picks": [
+      {
+       "name": "Inception Mercury 注册送 1 亿 token",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        }
+       ],
+       "body": "每个新 API key 送 1 亿 token，扩散式并行生成、速度快，当前 Mercury 3，支持可配置数据留存与合规控制。",
+       "meta": "门槛：免信用卡、一次性赠送；OpenAI 兼容，适合先做基准测试。"
+      },
+      {
+       "name": "Dahl Inference 注册送 1 亿 token",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        }
+       ],
+       "body": "注册送 1 亿 token（需手动从账户池分配到 key），模型含 MiniMax、DeepSeek、GLM、Qwen，走去中心化 GPU 网络。",
+       "meta": "门槛：一次性、条款允许随时终止，建议先小额验证再投入。"
+      },
+      {
+       "name": "Crouton Alpha 多模态推理",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        }
+       ],
+       "body": "闭源 stealth 模型，文本/图像/视频/PDF 输入、工具调用，1M 上下文，推理 6 档，两个网关同时可免费用。",
+       "meta": "门槛：mayTrain=true、闭源身份不明，敏感数据慎用。"
+      },
+      {
+       "name": "GroqCloud 免费层",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免信用卡"
+        }
+       ],
+       "body": "30 RPM、200K TPD/模型，官方不训练、不留存，速度快，是隐私敏感在线调用的常青首选。",
+       "meta": "适合：海外实时任务、不方便被记录的日常调用。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "免密网关实测",
+     "sub": "连续 4 日 HTTP 200 · 有增有减，Crouton 双网上线",
+     "picks": [],
+     "extra": [
+      "OpenCode Inference",
+      "Kilo AI 公共网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 39 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "增长视角",
+      "安全视角",
+      "SEO 视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "今日变化：Kilo 移除昨日刚上的 Inkling 双模型与 Gemma 4（免费\"一日游\"，已标记失效），Crouton Alpha 在两个网关同时上线；IteraCompute 免费口径为单源、可信度中，待官网核实。免费模型全部 mayTrain。",
+      "已失效（4 条）：GitHub Models 2026-07-30 退役；Inkling、Inkling Small、Gemma 4 于 2026-11-04 被 Kilo 移除；Cerebras 免卡层已结束，现需绑卡领 $5、30 天有效。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 16724
+  },
+  {
+   "date": "2026-11-05",
+   "title": "免费羊毛日报 · 2026-11-05",
+   "entry_count": 40,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 按性价比排序",
+     "picks": [
+      {
+       "name": "七牛云 Conatus 每日 1 亿 token",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        }
+       ],
+       "body": "实名认证后每日 1 亿 token（充值>100 元提至 10 亿），1M 上下文、128K 输出，文本/图像，OpenAI 兼容，适合高额度压测。",
+       "meta": "门槛：需实名、每日 0 点重置不结转，活动 11-30 结束即停；融合模型底层未公开，不做严格基准。"
+      },
+      {
+       "name": "Inception Mercury 注册送 1 亿 token",
+       "tags": [],
+       "body": "每个新 key 送 1 亿 token，扩散式并行生成、当前 Mercury 3，支持可配置数据留存与合规控制，OpenAI 兼容。",
+       "meta": "门槛：免信用卡、一次性赠送，适合先做基准测试与非敏感任务。"
+      },
+      {
+       "name": "GroqCloud 免费层",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免信用卡"
+        }
+       ],
+       "body": "30 RPM、200K TPD/模型，官方不训练、不留存、速度快，是隐私敏感在线调用的常青首选。",
+       "meta": "适合：海外实时任务、不方便被记录的日常调用。"
+      },
+      {
+       "name": "SiliconFlow 硅基流动免费池",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "永久免费"
+        }
+       ],
+       "body": "永久免费小模型池，1000 RPM、40K TPM/模型，国产在线高频任务的硬通货，免费与付费模型分开选择。",
+       "meta": "适合：批量、高频、非敏感的在线调用与脚本任务。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "免密网关实测",
+     "sub": "连续 5 日 HTTP 200 · 免费清单零变化，趋于稳定",
+     "picks": [],
+     "extra": [
+      "OpenCode Inference",
+      "Kilo AI 公共网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 40 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "增长视角",
+      "成本视角",
+      "SEO 视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "今日变化：两网关免费清单零变化（OpenCode 80/10、Kilo 379/11，全部 mayTrain）；新增七牛云 Conatus（三源核实、可信度高）；IteraCompute 免费口径仍为单源、可信度中，待官网核实。产品内免费（混元 Hy4 至 11-15）不纳入 API 数据源。",
+      "已失效（4 条）：GitHub Models 2026-07-30 退役；Inkling、Inkling Small、Gemma 4 于 2026-11-04 被 Kilo 移除；Cerebras 免卡层已结束，现需绑卡领 $5、30 天有效。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 16775
+  },
+  {
+   "date": "2026-11-06",
+   "title": "免费羊毛日报 · 2026-11-06",
+   "entry_count": 42,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 按性价比与时效排序",
+     "picks": [
+      {
+       "name": "超算互联网 SCNet 新客 1000 万 token",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        }
+       ],
+       "body": "国家超算平台 MaaS，新注册用户免费领 1000 万 token（GLM-5.3-Flash，30 天有效），OpenAI 兼容，支持 Qwen/DeepSeek/GLM 等模型。",
+       "meta": "门槛：一次性、11-10 截止、老用户无持续额度；建议这两天就注册领取。"
+      },
+      {
+       "name": "移动云 MoMA 新用户体验包",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        }
+       ],
+       "body": "中国移动 MoMA 平台，据聚合源称新用户注册送 9000 万 token（9 款模型各独立额度），接入 300+ 模型、OpenAI 兼容。",
+       "meta": "门槛：额度口径仅单源、以官方控制台为准，领到后请核对实际到账。"
+      },
+      {
+       "name": "七牛云 Conatus 每日 1 亿 token",
+       "tags": [],
+       "body": "实名认证后每日 1 亿 token（充值>100 元提至 10 亿），1M 上下文、128K 输出，OpenAI 兼容，适合高额度压测。",
+       "meta": "门槛：每日清零不结转、活动结束即停，融合模型底层未公开。"
+      },
+      {
+       "name": "GroqCloud 免费层",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免信用卡"
+        }
+       ],
+       "body": "30 RPM、200K TPD/模型，官方不训练、不留存、速度快，是隐私敏感在线调用的常青首选。",
+       "meta": "适合：海外实时任务、不方便被记录的日常调用。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "免密网关实测",
+     "sub": "连续 6 日 HTTP 200 · 免费清单连续 2 日零变化",
+     "picks": [],
+     "extra": [
+      "OpenCode Inference",
+      "Kilo AI 公共网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 42 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "增长视角",
+      "安全视角",
+      "SEO 视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "待核实：移动云 MoMA 的 9000 万额度仅聚合单源、官方页面为 JS 渲染未直接证实；蚂蚁百灵 Ling Studio 每日 50 万与 Ling-3.2-flash 限免（至 11-19）口径来自不同单源，均待第二来源核实，暂不入库。两网关免费清单连续 2 日零变化。",
+      "已失效（4 条）：GitHub Models 2026-07-30 退役；Inkling、Inkling Small、Gemma 4 于 2026-11-04 被 Kilo 移除；Cerebras 免卡层已结束，现需绑卡领 $5、30 天有效。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 16923
+  },
+  {
+   "date": "2026-11-07",
+   "title": "免费羊毛日报 · 2026-11-07",
+   "entry_count": 45,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 三个新模型 + 常青零留存",
+     "picks": [
+      {
+       "name": "Inkling 2 Small Free 多模态推理",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        }
+       ],
+       "body": "Thinking Machines 第二代 Inkling Small（闭源），文本+图像输入，1M 上下文、131K 输出，推理 6 档（none→max）、支持工具调用。",
+       "meta": "注意：第一代 Inkling Small 已失效，此为第二代；限时免费，数据政策未公开。"
+      },
+      {
+       "name": "Iceman Free 闭源推理",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        }
+       ],
+       "body": "Stealth 闭源模型、官方标注限时免费，纯文本，262K 上下文、131K 输出，支持工具调用与推理，适合尝鲜新推理模型。",
+       "meta": "注意：闭源、数据政策未公开，可能随时下架，敏感数据勿发。"
+      },
+      {
+       "name": "Liquid LFM-3 1.7B Free",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        }
+       ],
+       "body": "LiquidAI 紧凑 1.7B 模型，256K 上下文，为 agent/工具调用/结构化输出后训练，先推理后回答，经 Kilo 网关免费。",
+       "meta": "注意：mayTrain=true（prompt 与输出可能被留存），隐私数据走零留存层。"
+      },
+      {
+       "name": "GroqCloud 免费层",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免信用卡"
+        }
+       ],
+       "body": "30 RPM、200K TPD/模型，官方不训练、不留存、速度快，是隐私敏感在线调用的常青首选。",
+       "meta": "适合：海外实时任务、不方便被记录的日常调用。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "免密网关实测",
+     "sub": "连续 7 日 HTTP 200 · 免费清单今日有增有减",
+     "picks": [],
+     "extra": [
+      "OpenCode Inference",
+      "Kilo AI 公共网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 45 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "增长视角",
+      "安全视角",
+      "SEO 视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "待核实：移动云 MoMA 9000 万额度、蚂蚁百灵每日 50 万/限免（至 11-19）仍为单源、官方页面 JS 渲染未证实，维持待核实、暂不入库。外部聚合站（iGetoken 停在 11-04、Tools321 停在 11-05）今日无新云厂商福利，增量均来自网关一手实测。",
+      "已失效（5 条）：Pulse Alpha 今日在 OpenCode 被移除、Kilo 亦无入口（11-03 上线、在架 4 天）；GitHub Models 2026-07-30 退役；Inkling、Inkling Small、Gemma 4 于 11-04 被 Kilo 移除；Cerebras 免卡层已结束，现需绑卡领 $5、30 天有效。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17463
+  },
+  {
+   "date": "2026-11-08",
+   "title": "免费羊毛日报 · 2026-11-08",
+   "entry_count": 46,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 官方大厂福利 + 常青免费层",
+     "picks": [
+      {
+       "name": "火山引擎方舟 Ark 协作奖励计划",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "官方确认"
+        }
+       ],
+       "body": "字节跳动火山引擎官方平台，协作奖励计划二期：免费每日领取、单模型最高 500 万 token、每日重置；另有标准免费额度（每模型 50 万）。OpenAI 兼容，免绑卡。",
+       "meta": "门槛：注册需手机实名、创建 API Key；数据留存政策官方未公开，敏感数据先看条款。"
+      },
+      {
+       "name": "GroqCloud 免费层",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免信用卡"
+        }
+       ],
+       "body": "30 RPM、200K TPD/模型，官方不训练、不留存、速度快，是隐私敏感在线调用的常青首选。",
+       "meta": "适合：海外实时任务、不方便被记录的日常调用。"
+      },
+      {
+       "name": "SiliconFlow 硅基流动 免费模型池",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "永久免费"
+        }
+       ],
+       "body": "永久免费小模型，每模型 1000 RPM、40K TPM，国内直连、OpenAI 兼容，适合批量高频的日常任务。",
+       "meta": "适合：批量脚本、高并发小模型调用，长期稳定的硬通货。"
+      },
+      {
+       "name": "七牛云 Conatus 每日 1 亿 token",
+       "tags": [],
+       "body": "实名认证后每日 1 亿 token（充值>100 元提至 10 亿），1M 上下文、128K 输出，OpenAI 兼容，适合高额度压测。",
+       "meta": "门槛：每日清零不结转、活动结束即停，融合模型底层未公开。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "免密网关实测",
+     "sub": "连续 8 日 HTTP 200 · 免费清单今日零变化",
+     "picks": [],
+     "extra": [
+      "OpenCode Inference",
+      "Kilo AI 公共网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 46 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "增长视角",
+      "安全视角",
+      "SEO 视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "待核实（暂不入库）：MonkeyCode（官网今日抓取失败）、百川 1000 万注册赠送、书生·浦语/端砚、Verdent、云知声、魔搭等具体额度仅见聚合站、官方首页未直接证实，维持待核实，待第二来源或官方控制台确认。个人中转站（公益导航类）因主体与稳定性风险不纳入。",
+      "已失效（5 条）：Pulse Alpha（11-07 下架、在架 4 天）；GitHub Models 2026-07-30 退役；Inkling、Inkling Small、Gemma 4 于 11-04 被 Kilo 移除；Cerebras 免卡层已结束，现需绑卡领 $5、30 天有效。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17534
+  },
+  {
+   "date": "2026-11-09",
+   "title": "免费羊毛日报 · 2026-11-09",
+   "entry_count": 47,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 官方新平台 + 新上架免费模型",
+     "picks": [
+      {
+       "name": "腾讯云 TokenHub 大模型平台",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "官方确认"
+        }
+       ],
+       "body": "腾讯云官方平台，整合混元及第三方模型。新用户零门槛，每个模型各 100 万 token 免费体验包（Hy4、Kimi、MiniMax、MiMo、DeepSeek、GLM 等多模型可分别领）。",
+       "meta": "门槛：注册需手机实名、免绑卡；聚合站称有效期 1 年、领取截止 12-31，以控制台为准。"
+      },
+      {
+       "name": "LongCat 2.5 Free（美团）",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日上架"
+        }
+       ],
+       "body": "美团多模态推理模型，长周期编码与 agent 任务、视觉理解，1M 上下文、256K 输出，支持工具与推理切换，OpenCode 免费调用。",
+       "meta": "注意：闭源、数据留存口径未公开，敏感数据先看条款；今日刚上架，稳定性待观察。"
+      },
+      {
+       "name": "火山引擎方舟 Ark 协作奖励",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "每日免费"
+        }
+       ],
+       "body": "字节官方，协作奖励计划二期：免费每日领取、单模型最高 500 万 token、每日重置，另有标准免费每模型 50 万，可长期每日领。",
+       "meta": "适合：需要每日稳定大额额度、愿意每天到后台领取的用户。"
+      },
+      {
+       "name": "GroqCloud 免费层",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免信用卡"
+        }
+       ],
+       "body": "30 RPM、200K TPD/模型，官方不训练、不留存、速度快，隐私敏感在线调用的常青首选。",
+       "meta": "适合：海外实时任务、不方便被记录的日常调用。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "免密网关实测",
+     "sub": "连续 9 日 HTTP 200 · 今日有增有减",
+     "picks": [],
+     "extra": [
+      "OpenCode Inference",
+      "Kilo AI 公共网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 47 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "增长视角",
+      "安全视角",
+      "成本视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "待核实（暂不入库）：MonkeyCode（官网仍抓取失败）、Verdent（首页未直接显示免费口径）、BazaarLink、百川、书生、魔搭、云知声等具体额度仅见聚合站、官方首页未证实，维持待核实。个人中转站因主体与稳定性风险不纳入。",
+      "已失效（5 条）：Pulse Alpha（在架 4 天）；GitHub Models 2026-07-30 退役；Inkling、Inkling Small、Gemma 4 于 11-04 被移除；Cerebras 免卡层已结束，现需绑卡领 $5、30 天有效。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17072
+  },
+  {
+   "date": "2026-11-10",
+   "title": "免费羊毛日报 · 2026-11-10",
+   "entry_count": 47,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 新上架免费模型",
+     "picks": [
+      {
+       "name": "MiniMax M3.1 Flash Free",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "开源"
+        }
+       ],
+       "body": "前沿多模态编码模型，支持文本、图像、视频输入，1M 上下文、512K 输出，可调思考深度（5 档），工具+推理，OpenCode 免费调用。",
+       "meta": "亮点：open_weights=true 可自托管，免费路由仅 OpenCode 有；视频输入能力在免费模型里少见。"
+      },
+      {
+       "name": "Inkling 2 Small（Kilo 新增）",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日跨网关"
+        }
+       ],
+       "body": "Thinking Machines 第二代多模态推理，文本+图像、1M 上下文、131K 输出，推理 6 档。OpenCode 早有，今日 Kilo 也上架，现两网关都可领。",
+       "meta": "注意：Kilo 路由 mayTrain=true，敏感数据优先走 OpenCode 并核对条款。"
+      },
+      {
+       "name": "腾讯云 TokenHub",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "官方确认"
+        }
+       ],
+       "body": "腾讯官方平台，新用户每个模型各 100 万 token 免费体验包（Hy4、Kimi、MiniMax、MiMo、DeepSeek、GLM 等多模型可分别领），免绑卡。",
+       "meta": "门槛：手机实名；聚合站称有效期 1 年、领取截止 12-31，以控制台为准。"
+      },
+      {
+       "name": "GroqCloud 免费层",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免信用卡"
+        }
+       ],
+       "body": "30 RPM、200K TPD/模型，官方不训练、不留存、速度快，隐私敏感在线调用的常青首选。",
+       "meta": "适合：海外实时任务、不方便被记录的日常调用。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "免密网关实测",
+     "sub": "连续 10 日 HTTP 200 · 数量不变、内部替换",
+     "picks": [],
+     "extra": [
+      "OpenCode Inference",
+      "Kilo AI 公共网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 47 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "增长视角",
+      "安全视角",
+      "成本视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "待核实（暂不入库）：AMD/Fireworks 开发者额度（官网首页未证实、AMD 链接失效）、ZCode、SCNet 双11新共创计划（官网首页未直接显示 1 亿词元口径）、MonkeyCode、Verdent、BazaarLink 等，维持待核实。",
+      "已失效（6 条）：Crouton Alpha（今日两网关移除，在架 6 天）；Pulse Alpha（在架 4 天）；Inkling、Inkling Small、Gemma 4（11-04 移除）；GitHub Models 2026-07-30 退役；Cerebras 免卡层结束需绑卡。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 16814
+  },
+  {
+   "date": "2026-11-11",
+   "title": "免费羊毛日报 · 2026-11-11",
+   "entry_count": 48,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "百度 ERNIE 5.5 Flash Preview",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        }
+       ],
+       "body": "文心家族最新基础模型，编码、agent、知识工作、深度研究全面提升，280B 参数；纯文本、1M 上下文、921K 输出，Kilo 免费调用。",
+       "meta": "注意：免费仅 Kilo 有，mayTrain=true；preview 预览版口径可能调整，非敏感任务优先。"
+      },
+      {
+       "name": "MiniMax M3.1 Flash Free",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "开源"
+        }
+       ],
+       "body": "前沿多模态编码模型，文本/图像/视频输入、1M 上下文、512K 输出，开源可自托管，OpenCode 免费。",
+       "meta": "适合：需要视频理解、又想保留自托管退路的多模态任务。"
+      },
+      {
+       "name": "腾讯云 TokenHub",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "官方确认"
+        }
+       ],
+       "body": "腾讯官方平台，新用户每个模型各 100 万 token 免费体验包，多模型可分别领，免绑卡。",
+       "meta": "门槛：手机实名；以控制台为准。"
+      },
+      {
+       "name": "GroqCloud 免费层",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免信用卡"
+        }
+       ],
+       "body": "30 RPM、200K TPD/模型，官方不训练、不留存、速度快，隐私敏感在线调用的常青首选。",
+       "meta": "适合：不方便被记录的实时任务。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "免密网关实测",
+     "sub": "连续 11 日 HTTP 200",
+     "picks": [],
+     "extra": [
+      "OpenCode Inference",
+      "Kilo AI 公共网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 48 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "增长视角",
+      "安全视角",
+      "成本视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "待核实（暂不入库）：腾讯 EdgeOne Makers（项目官方确认，但 50 万 token 口径首页未证实、详情页失效）、AMD/Fireworks、ZCode、SCNet 共创计划、天翼云、Loomy、讯飞星辰等，维持待核实。",
+      "已失效（6 条）：Crouton Alpha、Pulse Alpha、Inkling、Inkling Small、Gemma 4、GitHub Models；Cerebras 免卡层结束需绑卡。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 15886
+  },
+  {
+   "date": "2026-11-12",
+   "title": "免费羊毛日报 · 2026-11-12",
+   "entry_count": 50,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "OVHcloud AI Endpoints",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日转正"
+        }
+       ],
+       "body": "欧洲大厂 OVH 官方模型目录明确「免费试用所有模型」，匿名档免注册、免 API Key 直接调用，覆盖 Qwen3.8、Mistral-Small、Llama-3.3 等约 8 款开源模型。",
+       "meta": "注意：匿名档约 2 次/分钟、注册后额度更高；具体限流以官方文档为准，敏感数据勿发。"
+      },
+      {
+       "name": "腾讯 EdgeOne Makers",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日转正"
+        }
+       ],
+       "body": "官方 Makers 平台确认免费模型配额，AI 网关 ai-gateway.edgeone.link 内置 DeepSeek、MiniMax、混元，免绑卡，平台内无需自带 Key。",
+       "meta": "注意：额度数字官方页面未直接列（聚合站称 50 万、首页另称发布活动最高 1M），以控制台为准。"
+      },
+      {
+       "name": "百度 ERNIE 5.5 Flash Preview",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "280B"
+        }
+       ],
+       "body": "文心家族最新基础模型，280B 参数、纯文本、1M 上下文、921K 输出，Kilo 免费调用，非敏感离线重任务性价比高。",
+       "meta": "门槛：mayTrain=true，preview 口径可能调整。"
+      },
+      {
+       "name": "GroqCloud 免费层",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免信用卡"
+        }
+       ],
+       "body": "30 RPM、200K TPD/模型，官方不训练、不留存、速度快，隐私敏感在线调用的常青首选。",
+       "meta": "适合：不方便被记录的实时任务。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "免密网关实测",
+     "sub": "连续 12 日 HTTP 200",
+     "picks": [],
+     "extra": [
+      "OpenCode Inference",
+      "Kilo AI 公共网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 50 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "增长视角",
+      "安全视角",
+      "成本视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "待核实（暂不入库）：AMD AI 开发者计划（中国站确认项目存在、额度为 JS 动态未证实，主站 502）、LG EXAONE（平台真实、免费口径未证实）、Verdent、BazaarLink、Agnes、MonkeyCode、ZCode、SCNet 共创计划、天翼云、TeleAgent 等，多为聚合站单源，维持待核实。",
+      "已失效（6 条）：Crouton Alpha、Pulse Alpha、Inkling、Inkling Small、Gemma 4、GitHub Models；Cerebras 免卡层结束需绑卡。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 16405
+  },
+  {
+   "date": "2026-11-13",
+   "title": "免费羊毛日报 · 2026-11-13",
+   "entry_count": 52,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "BlockRun 免密网关",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        }
+       ],
+       "body": "免密、无 wallet，/models 列 120 个模型；免费子集可直接调用（实测 nemotron-3.5-lightning 免费返回 200），OpenAI 兼容。",
+       "meta": "注意：免费容量共享、高峰期常 429；付费模型返回 402 并走 x402（Base 链 USDC 按调用付费），勿误连付费模型。"
+      },
+      {
+       "name": "蚂蚁百灵 Ant Ling",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        }
+       ],
+       "body": "蚂蚁官方，Ling-3.2-flash 为 1M 上下文原生多模态，OpenAI/Anthropic 双兼容；每日 50 万 token 免费、02:00 前发放。",
+       "meta": "门槛：创建 Token 需先绑定支付宝账号（实名门槛），当日额度不结转，非免密渠道。"
+      },
+      {
+       "name": "OVHcloud AI Endpoints",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "完全匿名"
+        }
+       ],
+       "body": "真实 API 端点 oai.endpoints.kepler.ai.cloud.ovh.net，无需任何鉴权，gpt-oss-120b、Qwen3.8、Llama-3.3-70B、Mistral 均实测可用。",
+       "meta": "注意：匿名档约 2 次/分钟，适合低频手动与测试，敏感数据勿发。"
+      },
+      {
+       "name": "百度 ERNIE 5.5 Flash（Kilo 免费）",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "280B"
+        }
+       ],
+       "body": "文心家族最新基础模型，Kilo 网关免费调用，中文非敏感任务性价比高，免注册即可跑通。",
+       "meta": "门槛：mayTrain=true，禁止发送敏感数据。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "免密网关实测",
+     "sub": "连续 13 日 HTTP 200 · 免费清单零变化",
+     "picks": [],
+     "extra": [
+      "OpenCode Inference",
+      "Kilo AI 公共网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 52 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "增长视角",
+      "安全视角",
+      "成本视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "待核实（暂不入库）：llm7.io、FreeInference、AnyAPI、Inferbase、Zro 等新候选均需注册（部分需手机/邮箱验证），免费口径多来自聚合站单源；在未完成官方二次核实与注册验证前维持待核实，不盲目入库。",
+      "已失效（6 条）：GitHub Models、Pulse Alpha、Crouton Alpha、Inkling 初代、Gemma 4 等；Cerebras 免卡层已结束、需绑卡。智谱实测新用户强制手机+滑块，标注已更正。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 16538
+  },
+  {
+   "date": "2026-11-14",
+   "title": "免费羊毛日报 · 2026-11-14",
+   "entry_count": 54,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "Pollinations 经典免密文本",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        }
+       ],
+       "body": "无需注册、无需 key，直接 GET text.pollinations.ai/{URL编码的问题}，实测 200 返回结果；匿名模型 openai-fast（GPT-OSS 20B Reasoning，OVH 托管）。",
+       "meta": "注意：限速极严，每 45 秒只能 1 次，超限返回 402；OpenAI 兼容端点已转付费、新 gen 端点需认证；仅适合极低频测试/演示，不适合生产。"
+      },
+      {
+       "name": "七牛云 Conatus Free",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "实名每日 1 亿"
+        }
+       ],
+       "body": "实名认证用户每日免费 1 亿 token（0 点重置、当日不结转），模型 ID qiniu/conatus-free，OpenAI 兼容，覆盖 DeepSeek、Kimi、Claude、Gemini 等 50+ 模型。",
+       "meta": "注意：需实名，活动 11-30 到期；新用户另有 600 万 token 首次体验赠送。"
+      },
+      {
+       "name": "OVHcloud AI Endpoints",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "完全匿名"
+        }
+       ],
+       "body": "真实 API 端点 oai.endpoints.kepler.ai.cloud.ovh.net，无需任何鉴权，gpt-oss-120b、Qwen3.8、Llama-3.3-70B、Mistral 均实测可用。",
+       "meta": "注意：匿名档约 2 次/分钟，适合低频手动与测试，敏感数据勿发。"
+      },
+      {
+       "name": "智谱 AutoClaw 双 11",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "明天截止"
+        }
+       ],
+       "body": "11/9–11/15 登录即领，国内版 5000 万 token、海外版 1 亿，每账号限一次，自动到账、不绑卡不订阅。",
+       "meta": "注意：到点清零，明天 11-15 是最后一天，需在桌面 Agent 内登录领取。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "17 个唯一网关全部存活 · 无新增失效",
+     "picks": [],
+     "extra": [
+      "免密 / 公共网关",
+      "带 key 网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 54 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "安全视角",
+      "增长视角",
+      "成本视角",
+      "网赚视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "硬门槛、暂不录入：NVIDIA build.nvidia.com（强制手机验证、约 40 RPM、无每日 token 上限）、阿里云国际版 dashscope-intl（每模型 100 万 token/90 天、需实名）、ModelScope 魔搭（2000 请求/天、需实名）。当前无接码/实名资源，无法实测，按规则不录入未核实条目。",
+      "今日剔除候选：Nous Portal（inference-api.nousresearch.com，OAuth 订阅制、非免费）、Chutes（llm.chutes.ai，19 个模型全部付费，无 zero-priced 路由）。",
+      "存量失效（11 条）：今日无新增失效；GitHub Models、Mistral 免费层、商汤、腾讯、讯飞等历史失效条目维持状态，死链不留存。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17608
+  },
+  {
+   "date": "2026-11-15",
+   "title": "免费羊毛日报 · 2026-11-15",
+   "entry_count": 54,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "七牛云 Conatus Free",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "实名每日 1 亿"
+        }
+       ],
+       "body": "实名认证用户每日免费 1 亿 token（0 点重置、当日不结转），模型 ID qiniu/conatus-free，OpenAI 兼容，覆盖 DeepSeek、Kimi、Claude、Gemini 等 50+ 模型。",
+       "meta": "注意：需实名，活动 11-30 到期；新用户另有 600 万 token 首次体验赠送。"
+      },
+      {
+       "name": "OVHcloud AI Endpoints",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "完全匿名"
+        }
+       ],
+       "body": "真实 API 端点 oai.endpoints.kepler.ai.cloud.ovh.net，无需任何鉴权，gpt-oss-120b、Qwen3.8、Llama-3.3-70B、Mistral 均实测可用。",
+       "meta": "注意：匿名档约 2 次/分钟，适合低频手动与测试，敏感数据勿发。"
+      },
+      {
+       "name": "Pollinations 经典免密文本",
+       "tags": [],
+       "body": "无需注册，直接 GET text.pollinations.ai/{URL编码的问题}，实测 200；匿名模型 openai-fast（GPT-OSS 20B Reasoning，OVH 托管）。",
+       "meta": "注意：每 45 秒仅 1 次、超限返回 402，仅适合极低频测试/演示，不适合生产。"
+      },
+      {
+       "name": "智谱 AutoClaw 双 11",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今天截止"
+        }
+       ],
+       "body": "11/9–11/15 登录即领，国内版 5000 万 token、海外版 1 亿，每账号限一次，自动到账、不绑卡不订阅。",
+       "meta": "注意：今天 11-15 是最后一天，需在桌面 Agent 内登录领取，到点清零。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "17 个唯一网关全部存活 · 无新增失效",
+     "picks": [],
+     "extra": [
+      "免密 / 公共网关",
+      "带 key 网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 54 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "安全视角",
+      "增长视角",
+      "成本视角",
+      "网赚视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "需注册、待资源到位后实测：CLōD（100 req/天、无卡）、AnyAPI（10 万 token/天）、Zro（零留存、deepseek-v4.1-flash）、OpenTyphoon（泰语 200 RPM）、LG K-EXAONE 2.5（750B、免费无结束日期）、FreeInference（哈佛，邮箱注册）。当前接管通道超时、无住宅/接码资源，注册未完成，不录入未实测条目。",
+      "硬门槛历史候选：NVIDIA build.nvidia.com（强制手机）、阿里云国际版 dashscope-intl、ModelScope 魔搭（均需实名），资源到位后才能实测。",
+      "存量失效（11 条）：今日无新增失效；GitHub Models、Mistral 免费层、商汤、腾讯、讯飞等历史失效条目维持状态，死链不留存。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17703
+  },
+  {
+   "date": "2026-11-16",
+   "title": "免费羊毛日报 · 2026-11-16",
+   "entry_count": 55,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "free-ai 匿名免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "今日新增·免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "无审查"
+        }
+       ],
+       "body": "OpenAI 兼容 base https://api.keyaifreeapi.com/v1，api_key 填任意字符串即可；模型 free-ai 约 9B、少拒绝微调，三门面同一后端。",
+       "meta": "限额：1 次/秒、2 并发、每日 1 万次或 1000 万 token（UTC 0 点重置），32k 上下文；运营方不透明、无 SLA，敏感数据勿发。"
+      },
+      {
+       "name": "七牛云 Conatus Free",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "实名每日 1 亿"
+        }
+       ],
+       "body": "实名认证每日免费 1 亿 token（0 点重置、不结转），qiniu/conatus-free，OpenAI 兼容，覆盖 DeepSeek、Kimi、Claude、Gemini 等 50+ 模型。",
+       "meta": "注意：需实名，活动 11-30 到期；新用户另享 600 万 token 首次体验。"
+      },
+      {
+       "name": "OVHcloud AI Endpoints",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "完全匿名"
+        }
+       ],
+       "body": "真实端点 oai.endpoints.kepler.ai.cloud.ovh.net，无需鉴权，gpt-oss-120b、Qwen3.8、Llama-3.3-70B、Mistral 实测可用。",
+       "meta": "注意：匿名档约 2 次/分钟，适合低频手动与测试，敏感数据勿发。"
+      },
+      {
+       "name": "Pollinations 经典免密",
+       "tags": [],
+       "body": "直接 GET text.pollinations.ai/{URL编码问题}，实测 200；匿名模型 openai-fast（GPT-OSS 20B）。",
+       "meta": "注意：每 45 秒仅 1 次、超限 402，仅适合冒烟/演示，不适合生产。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "17 个唯一网关全部存活 · 无新增失效",
+     "picks": [],
+     "extra": [
+      "免密 / 公共网关",
+      "带 key 网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 55 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "安全视角",
+      "增长视角",
+      "成本视角",
+      "网赚视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "需注册、待资源到位后实测：CLōD、AnyAPI、Zro、OpenTyphoon、LG K-EXAONE、FreeInference、BazaarLink（台湾，需注册 key）。当前无住宅/接码资源、接管通道超时，未实测不录入。",
+      "EdgeOne 已改判：外部调用需 key（注册 Makers、平台部署自动注入），新用户限时 50 万 token，条目仍有效但归类为注册免费层。",
+      "到期提醒：IteraCompute 免费促销 11-24 结束；七牛 Conatus、SCNet 客户端活动 11-30 截止；腾讯 TokenHub 免费试用至 12-31。存量失效 11 条今日无新增。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17483
+  },
+  {
+   "date": "2026-11-17",
+   "title": "免费羊毛日报 · 2026-11-17",
+   "entry_count": 55,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "free-ai 匿名免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "无审查"
+        }
+       ],
+       "body": "OpenAI 兼容 base https://api.keyaifreeapi.com/v1，api_key 填任意字符串；三门面同一后端，今日 health 仍 200。",
+       "meta": "限额：1 次/秒、2 并发、每日 1 万次或 1000 万 token，32k 上下文；运营方不透明、无 SLA，敏感数据勿发。"
+      },
+      {
+       "name": "七牛云 Conatus Free",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "实名每日 1 亿"
+        }
+       ],
+       "body": "实名认证每日免费 1 亿 token（0 点重置、不结转），OpenAI 兼容，覆盖 DeepSeek、Kimi、Claude、Gemini 等 50+ 模型。",
+       "meta": "注意：需实名，活动 11-30 到期；新用户另享 600 万 token 首次体验。"
+      },
+      {
+       "name": "IteraCompute 促销",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "每月 30M"
+        }
+       ],
+       "body": "自托管 Qwen3.8 27B，每账号每月最多 3000 万 token、160K TPM，无需信用卡（邮箱或 Google 登录）。",
+       "meta": "注意：太平洋时间 11-24 0 点结束，想长期用应尽快注册占额度，到期后口径可能转付费。"
+      },
+      {
+       "name": "OVHcloud AI Endpoints",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "完全匿名"
+        }
+       ],
+       "body": "真实端点 oai.endpoints.kepler.ai.cloud.ovh.net，无需鉴权，gpt-oss-120b、Qwen3.8、Llama-3.3-70B、Mistral 实测可用。",
+       "meta": "注意：匿名档约 2 次/分钟，适合低频手动与测试，敏感数据勿发。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "17 个唯一网关全部存活 · 无新增失效",
+     "picks": [],
+     "extra": [
+      "免密 / 公共网关",
+      "带 key 网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 55 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "安全视角",
+      "增长视角",
+      "成本视角",
+      "网赚视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "Mirage 已证伪：本地 127.0.0.1 会话复用工具、非公共网关，作者自述灰色、仅 2 star、代码 8 月底停更，不录入、不建议运行。",
+      "需注册、待资源到位后实测：CLōD、AnyAPI、Zro、OpenTyphoon、LG K-EXAONE、FreeInference、BazaarLink、dreamprompting。当前无住宅/接码资源，未实测不录入。",
+      "到期提醒：IteraCompute 11-24（剩 7 天）；七牛 Conatus、SCNet 11-30；腾讯 TokenHub 至 12-31。存量失效 11 条今日无新增。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17199
+  },
+  {
+   "date": "2026-11-18",
+   "title": "免费羊毛日报 · 2026-11-18",
+   "entry_count": 56,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "JarvisClaw 匿名免密网关",
+       "tags": [
+        {
+         "cls": "new",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "无 key"
+        }
+       ],
+       "body": "base https://api.jarvisclaw.ai/v1，免费层只接受不带 Authorization 头的 auto/free 请求；用原生 HTTP 调用，OpenAI SDK 会强制带 key 而被 401。",
+       "meta": "限额：按 IP 限流、具体 RPM 官方未公开；auto/free 路由到共享池开源模型（实测命中 nemotron-3.5-bolt），第三方 30 天 uptime 100%，敏感数据勿发。"
+      },
+      {
+       "name": "free-ai 匿名免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "无审查"
+        }
+       ],
+       "body": "base https://api.keyaifreeapi.com/v1，api_key 填任意字符串；今日实测英/日/西/波斯四门面同一后端、推理 200。",
+       "meta": "限额：1 次/秒、2 并发、每日 1 万次或 1000 万 token，32k 上下文；运营方不透明、无 SLA，敏感数据勿发。"
+      },
+      {
+       "name": "七牛云 Conatus Free",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "实名每日 1 亿"
+        }
+       ],
+       "body": "实名认证每日免费 1 亿 token（0 点重置、不结转），OpenAI 兼容，覆盖 DeepSeek、Kimi、Claude、Gemini 等 50+ 模型。",
+       "meta": "注意：需实名，活动 11-30 到期；新用户另享 600 万 token 首次体验。"
+      },
+      {
+       "name": "IteraCompute 促销",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "每月 30M"
+        }
+       ],
+       "body": "自托管 Qwen3.8 27B，每账号每月最多 3000 万 token、160K TPM，无需信用卡（邮箱或 Google 登录）。",
+       "meta": "注意：太平洋时间 11-24 0 点结束，想长期用应尽快注册占额度，到期后口径可能转付费。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "17 个唯一网关全部存活 · 无新增失效",
+     "picks": [],
+     "extra": [
+      "免密 / 公共网关",
+      "带 key 网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 56 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "安全视角",
+      "增长视角",
+      "成本视角",
+      "网赚视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "需注册、待资源到位后实测：Enrai、CLōD、AnyAPI、Zro、OpenTyphoon、LG K-EXAONE、FreeInference、BazaarLink、dreamprompting。当前无住宅/接码资源，未实测不录入。",
+      "到期提醒：IteraCompute 11-24（剩 6 天）；七牛 Conatus、SCNet 11-30；腾讯 TokenHub 至 12-31。存量失效 11 条今日无新增。",
+      "本地工具不录入：Mirage、Token-Free Gateway 等读取本地浏览器会话，可能违反 ToS 导致封号，仅作自动化路线观察。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17409
+  },
+  {
+   "date": "2026-11-19",
+   "title": "免费羊毛日报 · 2026-11-19",
+   "entry_count": 57,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "LLM7 匿名免密网关",
+       "tags": [
+        {
+         "cls": "new",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "无卡无手机"
+        }
+       ],
+       "body": "base https://api.llm7.io/v1，api_key 填字面量 unused，用 model=fast 或 default 路由到免费开源模型（实测 mistral-Nemo）。",
+       "meta": "限额：匿名 30 RPM；gpt-oss:20b、gemma-3-27b 可匿名，付费旗舰匿名 401、需邮箱 token，敏感数据勿发。"
+      },
+      {
+       "name": "free-ai 匿名免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "无审查·六门面"
+        }
+       ],
+       "body": "base https://api.keyaifreeapi.com/v1，api_key 任意字符串；今日实测六门面同一后端、推理 200。",
+       "meta": "限额：1 次/秒、2 并发、每日 1 万次或 1000 万 token，32k 上下文；运营方不透明、无 SLA，敏感数据勿发。"
+      },
+      {
+       "name": "七牛云 Conatus Free",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "实名每日 1 亿"
+        }
+       ],
+       "body": "实名认证每日免费 1 亿 token（0 点重置、不结转），OpenAI 兼容，覆盖 DeepSeek、Kimi、Claude、Gemini 等 50+ 模型。",
+       "meta": "注意：需实名，活动 11-30 到期；正确模型路径为 /v1/models（根路径 404 属正常）。"
+      },
+      {
+       "name": "IteraCompute 促销",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "每月 30M"
+        }
+       ],
+       "body": "自托管 Qwen3.8 27B，每账号每月最多 3000 万 token、160K TPM，无需信用卡（邮箱或 Google 登录）。",
+       "meta": "注意：太平洋时间 11-24 0 点结束，想长期用应尽快注册占额度，到期后口径可能转付费。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "17 个唯一网关全部存活 · 无新增失效",
+     "picks": [],
+     "extra": [
+      "免密 / 公共网关",
+      "带 key 网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 57 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "运维视角",
+      "产品视角",
+      "增长视角",
+      "安全视角",
+      "成本视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "需注册、待资源到位后实测：Enrai、CLōD、AnyAPI、Zro、OpenTyphoon、LG K-EXAONE、FreeInference、BazaarLink、dreamprompting。当前无住宅/接码资源，未实测不录入。",
+      "到期提醒：IteraCompute 11-24（剩 5 天）；七牛 Conatus、SCNet 11-30；腾讯 TokenHub 至 12-31。存量失效 11 条今日无新增。",
+      "网页聊天/本地工具不录入：LibreClaude、AIFreeForever 无独立 API；Mirage 等本地会话复用工具可能违反 ToS 导致封号，仅作自动化路线观察。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17426
+  },
+  {
+   "date": "2026-11-20",
+   "title": "免费羊毛日报 · 2026-11-20",
+   "entry_count": 58,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "Ramp Router 托管网关",
+       "tags": [
+        {
+         "cls": "new",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "无卡无手机"
+        }
+       ],
+       "body": "端点 https://api.router.com/v1，注册拿 key 即可；无匿名通道（无 key 实测 401）。路由层到 2026 年底免费、无加价，新账户一次性赠 $26 model credits。",
+       "meta": "能力：兼容 OpenAI/Anthropic、有序 fallback（1–15 模型）、每 key 消费上限、ZDR；官方多源、credibility 高、tos 低，2027 后口径待官方。"
+      },
+      {
+       "name": "free-ai 匿名免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "无审查·六门面"
+        }
+       ],
+       "body": "base https://api.keyaifreeapi.com/v1，api_key 任意字符串；今日实测六门面同一后端、长超时重试后推理 200。",
+       "meta": "限额：1 次/秒、2 并发、每日 1 万次或 1000 万 token，32k 上下文；运营方不透明、无 SLA，敏感数据勿发。"
+      },
+      {
+       "name": "七牛云 Conatus Free",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "实名每日 1 亿"
+        }
+       ],
+       "body": "实名认证每日免费 1 亿 token（0 点重置、不结转），OpenAI 兼容，覆盖 DeepSeek、Kimi、Claude、Gemini 等 50+ 模型。",
+       "meta": "注意：需实名，活动 11-30 到期；正确模型路径为 /v1/models（根路径 404 属正常）。"
+      },
+      {
+       "name": "IteraCompute 促销",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "每月 30M"
+        }
+       ],
+       "body": "自托管 Qwen3.8 27B，每账号每月最多 3000 万 token、160K TPM，无需信用卡（邮箱或 Google 登录）。",
+       "meta": "注意：太平洋时间 11-24 0 点结束，想长期用应尽快注册占额度，到期后口径可能转付费。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "8 个免密 host + free-ai 六门面全部存活 · 无新增失效",
+     "picks": [],
+     "extra": [
+      "免密 / 公共网关",
+      "注册 / 带 key 网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 58 条结构",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "成本视角",
+      "安全视角",
+      "SEO 视角",
+      "网赚视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "需注册/实名、待资源到位后实测（不录入）：百川（¥80≈1000 万 token/3 月）、千帆（17 模型各 100 万/3 月）、AMD Token Lab，以及 Enrai、CLōD、AnyAPI、Zro、OpenTyphoon、FreeInference 等；当前无住宅/接码资源，未实测不录入。",
+      "到期提醒：IteraCompute 11-24（剩 4 天）；七牛 Conatus、SCNet 11-30（剩 10 天）；腾讯 TokenHub 至 12-31。存量失效 11 条今日无新增。Ollama 云免费计划 11-09 已终止（本地自跑仍免费）。",
+      "环境限制：api.openai.com 从当前云出口 TCP443 超时、数据中心代理也被拦，需住宅代理；OpenAI 条目不改状态。Mirage 等本地会话复用工具可能违反 ToS，仅作自动化路线观察。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 18087
+  },
+  {
+   "date": "2026-11-21",
+   "title": "免费羊毛日报 · 2026-11-21",
+   "entry_count": 58,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "free-ai 匿名免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "无审查·六门面"
+        }
+       ],
+       "body": "base https://api.keyaifreeapi.com/v1，api_key 任意字符串；今日六门面同一后端、curl 实测 200。",
+       "meta": "限额：1 次/秒、2 并发、每日 1 万次或 1000 万 token，32k 上下文；运营方不透明、无 SLA，敏感数据勿发。"
+      },
+      {
+       "name": "Ramp Router 托管网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "无卡无手机"
+        }
+       ],
+       "body": "端点 https://api.router.com/v1，注册拿 key；路由层到 2026 年底免费、无加价，新账户一次性赠 $26 model credits。",
+       "meta": "能力：兼容 OpenAI/Anthropic、有序 fallback、每 key 消费上限、ZDR；官方多源、tos 低，记得设消费上限。"
+      },
+      {
+       "name": "七牛云 Conatus Free",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "实名每日 1 亿"
+        }
+       ],
+       "body": "实名认证每日免费 1 亿 token（0 点重置、不结转），OpenAI 兼容，覆盖 DeepSeek、Kimi、Claude、Gemini 等 50+ 模型。",
+       "meta": "注意：需实名，活动 11-30 到期；正确模型路径 /v1/models（根路径 404 正常）。"
+      },
+      {
+       "name": "IteraCompute 促销",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "每月 30M"
+        }
+       ],
+       "body": "自托管 Qwen3.8 27B，每账号每月最多 3000 万 token、160K TPM，无需信用卡（邮箱或 Google 登录）。",
+       "meta": "注意：太平洋时间 11-24 0 点结束，想长期用应尽快注册占额度，到期口径可能转付费。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "8 免密 host + free-ai 六门面全部存活 · 无新增失效",
+     "picks": [],
+     "extra": [
+      "免密 / 公共网关",
+      "注册 / 带 key 网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 58 条结构（条目数与昨日相同）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "运维视角",
+      "产品视角",
+      "安全视角",
+      "SEO 视角",
+      "成本视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "观察 / 待注册（暂不录入）：ContextX 上游待恢复；BazaarLink（推理 401 需注册）、百川、千帆、AMD Token Lab、Enrai、AnyAPI、Zro 等需实名/手机或注册，资源到位前不自动操作。",
+      "到期提醒：IteraCompute 11-24（剩 3 天）；七牛 Conatus、SCNet 11-30（剩 9 天）；腾讯 TokenHub 至 12-31。存量失效 11 条今日无新增。",
+      "环境限制：OpenAI 直连与代理均 000，需住宅代理；OpenAI 条目不改状态。本地会话复用类工具可能违反 ToS，仅作自动化路线观察。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17162
+  },
+  {
+   "date": "2026-11-22",
+   "title": "免费羊毛日报 · 2026-11-22",
+   "entry_count": 58,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "OVHcloud AI Endpoints",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key·新端点"
+        },
+        {
+         "cls": "hot",
+         "text": "官方不存数据"
+        }
+       ],
+       "body": "新 base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1，匿名不发 Authorization；当日 models（33 模型）/推理 gpt-oss-20b 实测 200。",
+       "meta": "限额：匿名 2 请求/分钟（按 IP、按模型，官方），认证后 400 RPM；公开目录 catalog.endpoints.ai.ovh.net 免 key。旧入口已 301，务必用新地址。"
+      },
+      {
+       "name": "free-ai 匿名免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "无审查·八门面"
+        }
+       ],
+       "body": "base https://api.keyaifreeapi.com/v1，api_key 任意字符串；八门面同一后端、当日全部 models/推理 200。",
+       "meta": "限额：1 次/秒、2 并发、每日 1 万次或 1000 万 token，32k 上下文；运营方不透明、无 SLA，敏感数据勿发。"
+      },
+      {
+       "name": "Ramp Router 托管网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "无卡无手机"
+        }
+       ],
+       "body": "端点 https://api.router.com/v1，注册拿 key；路由层到 2026 年底免费、无加价，新账户一次性赠 $26 model credits。",
+       "meta": "能力：兼容 OpenAI/Anthropic、有序 fallback、每 key 消费上限、ZDR；官方多源、tos 低，记得设消费上限。"
+      },
+      {
+       "name": "IteraCompute 促销",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "每月 30M"
+        }
+       ],
+       "body": "自托管 Qwen3.8 27B，每账号每月最多 3000 万 token、160K TPM，无需信用卡（邮箱或 Google 登录）。",
+       "meta": "注意：太平洋时间 11-24 0 点结束，想长期用应尽快注册占额度，到期口径可能转付费。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "全部存活 · 无新增失效（直连 IPv4 复核）",
+     "picks": [],
+     "extra": [
+      "免密 / 公共网关",
+      "注册 / 带 key 网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 58 条结构（条目数与昨日相同）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "运维视角",
+      "安全视角",
+      "产品视角",
+      "SEO 视角",
+      "成本视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "观察 / 待注册（暂不录入）：ContextX 上游仍超时待恢复；BazaarLink（推理 401 需注册）、百川、千帆、AMD Token Lab、Enrai、AnyAPI、Zro 等需实名/手机或注册，资源到位前不自动操作。",
+      "到期提醒：IteraCompute 11-24（剩 2 天）；七牛 Conatus、SCNet 11-30（剩 8 天）；腾讯 TokenHub 至 12-31。存量失效 11 条今日无新增。",
+      "环境限制：当前所有出口（默认代理、Webshare）定位北京，Google/OpenAI 均不可达，需住宅代理；相关条目不改状态。本地会话复用类工具可能违反 ToS，仅作自动化路线观察。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17637
+  },
+  {
+   "date": "2026-11-23",
+   "title": "免费羊毛日报 · 2026-11-23",
+   "entry_count": 59,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "VLM Run 匿名视觉网关",
+       "tags": [
+        {
+         "cls": "new",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "免 key·alpha 免费"
+        }
+       ],
+       "body": "base https://gateway.vlm.run/openai，省略 Authorization 或发 Bearer vlmrun；当日匿名 models（30 模型）与两种鉴权推理实测 200。",
+       "meta": "限额：匿名 10/min · 30/hr · 100/day 按客户端 IP（NAT/代理共享桶），认证后 240/min · 10000/hr；含 dots.mocr、paddleocr、GLM-OCR、SAM3.1 等，付费模型无授权 403。"
+      },
+      {
+       "name": "OVHcloud AI Endpoints",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key·新端点"
+        },
+        {
+         "cls": "hot",
+         "text": "官方不存数据"
+        }
+       ],
+       "body": "新 base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1，匿名不发 Authorization；当日 models（33 模型）/推理 gpt-oss-20b 实测 200。",
+       "meta": "限额：匿名 2 请求/分钟（按 IP、按模型，官方），认证后 400 RPM；公开目录 catalog.endpoints.ai.ovh.net 免 key。"
+      },
+      {
+       "name": "free-ai 匿名免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "无审查·八门面"
+        }
+       ],
+       "body": "base https://api.keyaifreeapi.com/v1，api_key 任意字符串；八门面同一后端、当日全部 models/推理 200。",
+       "meta": "限额：1 次/秒、2 并发、每日 1 万次或 1000 万 token，32k 上下文；运营方不透明、无 SLA，敏感数据勿发。"
+      },
+      {
+       "name": "IteraCompute 促销",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "每月 30M"
+        }
+       ],
+       "body": "自托管 Qwen3.8 27B，每账号每月最多 3000 万 token、无需信用卡（邮箱或 Google 登录）。",
+       "meta": "注意：明日到期，想长期用应尽快注册占额度；到期后是否保留常驻免费档待观察，运营主体未披露、无 SLA。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "全部存活 · 无新增失效（直连 IPv4 + 代理交叉复核）",
+     "picks": [],
+     "extra": [
+      "免密 / 公共网关",
+      "注册 / 带 key 网关"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 59 条结构（较昨日 +1）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "安全视角",
+      "运维视角",
+      "增长 / 网赚视角",
+      "成本视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "观察 / 待注册（暂不录入）：ContextX 上游仍超时待恢复；BazaarLink（推理 401 需注册）、百川、千帆、AMD Token Lab、Enrai、AnyAPI、Zro 等需实名/手机或注册，资源到位前不自动操作。",
+      "到期提醒：IteraCompute 11-24（剩 1 天）；七牛 Conatus、SCNet 11-30（剩 7 天）；腾讯 TokenHub 至 12-31；Inception Mercury 12-28 停服。存量失效 11 条今日无新增。",
+      "环境限制：当前出口定位北京，Google/OpenAI 直连不可达，VLM Run 需走代理；相关条目不改状态。本地会话复用类工具可能违反 ToS，仅作自动化路线观察。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17901
+  },
+  {
+   "date": "2026-11-24",
+   "title": "免费羊毛日报 · 2026-11-24",
+   "entry_count": 59,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "VLM Run 匿名视觉网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key·alpha 免费"
+        }
+       ],
+       "body": "base https://gateway.vlm.run/openai，省略 Authorization 或发 Bearer vlmrun；当日经代理 models（30 模型）与推理实测 200。",
+       "meta": "限额：匿名 10/min · 30/hr · 100/day 按客户端 IP；含 dots.mocr、paddleocr、GLM-OCR、SAM3.1 等，证件票据类敏感 OCR 严禁发送。"
+      },
+      {
+       "name": "OVHcloud AI Endpoints",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "官方不存数据"
+        }
+       ],
+       "body": "base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1，匿名不发 Authorization；当日 models（33 模型）/推理 200 实测。",
+       "meta": "限额：匿名 2 请求/分钟（按 IP、按模型，官方），认证后 400 RPM；公开目录 catalog.endpoints.ai.ovh.net 免 key。"
+      },
+      {
+       "name": "free-ai 匿名免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "无审查·八门面"
+        }
+       ],
+       "body": "base https://api.keyaifreeapi.com/v1，api_key 任意字符串；八门面同一后端、当日全部 models/推理 200。",
+       "meta": "限额：1 次/秒、2 并发、每日 1 万次或 1000 万 token；运营方不透明、无 SLA，敏感数据勿发。"
+      },
+      {
+       "name": "LLM7 匿名网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "dead",
+         "text": "目录误标已澄清"
+        }
+       ],
+       "body": "base https://api.llm7.io/v1，匿名填 unused 或不发 Authorization；当日 models（91）/codestral 推理实测 200。",
+       "meta": "限额：官方 TERMS 匿名 50 万 token/天（滚动 24h）、10 RPM；第三方目录标「No Longer Free」与实测不符，以真实调用为准。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "在架全部存活 · 多出口交叉复核（直连 IPv4 + 代理）",
+     "picks": [],
+     "extra": [
+      "免密 / 公共网关",
+      "异常口径（均非宕机，不改状态）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 59 条结构（条目数不变，1 条转失效）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "安全视角",
+      "运维视角",
+      "增长 / 网赚视角",
+      "成本视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "今日新增失效：IteraCompute 每月 30M 免费促销 2026-11-24 结束（fm-261104-039），仅截止前净充值用户保留 Auto、Qwen3.8-27B 退役；累计失效 12 条。",
+      "观察 / 待注册（暂不录入）：ContextX 上游仍超时；BazaarLink、百川、千帆、AMD Token Lab、Enrai 等需实名/手机或注册，资源到位前不自动操作；GainWorkers/TaskFlow 继续观察。",
+      "到期提醒：七牛 Conatus、SCNet 11-30（剩 6 天）；Inception Mercury 12-28 停服；腾讯 TokenHub 至 12-31（有效期 1 年）。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17519
+  },
+  {
+   "date": "2026-11-25",
+   "title": "免费羊毛日报 · 2026-11-25",
+   "entry_count": 59,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "VLM Run 匿名视觉网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key·alpha 免费"
+        }
+       ],
+       "body": "base https://gateway.vlm.run/openai，省略 Authorization；当日经代理 models（30 模型）与自托管模型推理实测 200。",
+       "meta": "限额：匿名 10/min · 30/hr · 100/day 按 IP。注意仅 20 个自托管模型（provider 空）免费，外部 provider 模型无 billing 返回 401；敏感 OCR 严禁发送。"
+      },
+      {
+       "name": "OVHcloud AI Endpoints",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "官方不存数据"
+        }
+       ],
+       "body": "base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1，匿名不发 Authorization；当日 models（33 模型）200，冷却后推理 200。",
+       "meta": "限额：匿名仅 2 请求/分钟（按 IP、按模型，官方），连续请求易 429、退避冷却即恢复；认证后 400 RPM。"
+      },
+      {
+       "name": "free-ai 匿名免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "无审查·八门面"
+        }
+       ],
+       "body": "base https://api.keyaifreeapi.com/v1，api_key 任意字符串；八门面同一后端、当日全部 models/推理 200。",
+       "meta": "限额：1 次/秒、2 并发、每日 1 万次或 1000 万 token；运营方不透明、无 SLA，敏感数据勿发。"
+      },
+      {
+       "name": "LLM7 匿名网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "dead",
+         "text": "目录 91→84"
+        }
+       ],
+       "body": "base https://api.llm7.io/v1，匿名填 unused 或不发 Authorization；当日 models（84）/codestral 推理实测 200。",
+       "meta": "限额：官方 TERMS 匿名 50 万 token/天（滚动 24h）、10 RPM；目录缩减但核心编码模型仍在，状态保持有效。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "在架全部存活 · 多出口交叉复核（直连 IPv4 + Webshare）",
+     "picks": [],
+     "extra": [
+      "免密 / 公共网关",
+      "异常口径（均非宕机，不改状态）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 59 条结构（条目数与分类均不变）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "安全视角",
+      "运维视角",
+      "增长 / 网赚视角",
+      "成本视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "今日无新增失效：累计失效维持 12 条；昨日转失效的 IteraCompute 无 key 仍 401，新用户无免费档。",
+      "观察 / 待注册（暂不录入）：ContextX 上游仍超时；LibreClaude 需注册且停更、仅观察；BazaarLink、百川、千帆、AMD Token Lab、Enrai 等需实名/手机或注册，资源到位前不自动操作；GainWorkers 继续观察。",
+      "到期提醒：七牛 Conatus、SCNet 11-30（剩 5 天）；Inception Mercury 12-28 停服；腾讯 TokenHub 至 12-31。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17548
+  },
+  {
+   "date": "2026-11-26",
+   "title": "免费羊毛日报 · 2026-11-26",
+   "entry_count": 59,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "VLM Run 匿名视觉网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key·alpha 免费"
+        }
+       ],
+       "body": "base https://gateway.vlm.run/openai，省略 Authorization；当日经代理 models（31 模型）与自托管模型推理实测 200。",
+       "meta": "限额：匿名 10/min · 30/hr · 100/day 按 IP。仅自托管模型免费，外部 provider 模型无 billing 返回 401；敏感 OCR 严禁发送。"
+      },
+      {
+       "name": "OVHcloud AI Endpoints",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "官方不存数据"
+        }
+       ],
+       "body": "base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1，匿名不发 Authorization；当日直连 models（33 模型）与推理 200。",
+       "meta": "限额：匿名仅 2 请求/分钟（按 IP、按模型，官方），连续请求易 429、退避冷却即恢复；认证后 400 RPM。"
+      },
+      {
+       "name": "free-ai 匿名免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "无审查·八门面"
+        }
+       ],
+       "body": "base https://api.keyaifreeapi.com/v1，api_key 任意字符串；当日直连 models/推理 200。",
+       "meta": "限额：1 次/秒、2 并发、每日 1 万次或 1000 万 token；运营方不透明、无 SLA，敏感数据勿发。"
+      },
+      {
+       "name": "LLM7 匿名网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "dead",
+         "text": "目录 84→85"
+        }
+       ],
+       "body": "base https://api.llm7.io/v1，匿名填 unused 或不发 Authorization；当日 models（85）/codestral 推理实测 200。",
+       "meta": "限额：官方 TERMS 匿名 50 万 token/天（滚动 24h）、10 RPM；目录小幅扩容，核心编码模型稳定，状态保持有效。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "在架全部存活 · 双出口交叉复核（直连 IPv4 + Webshare）",
+     "picks": [],
+     "extra": [
+      "免密 / 公共网关",
+      "异常口径（均非宕机，不改状态）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 59 条结构（条目数与分类均不变）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品视角",
+      "运维视角",
+      "安全视角",
+      "增长 / 网赚视角",
+      "成本视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "今日无新增失效：累计失效维持 12 条；IteraCompute 无 key 仍 401，新用户无免费档。",
+      "观察 / 待注册（暂不录入）：ContextX 上游仍超时；LibreClaude 需注册且停更、仅观察；BazaarLink、百川、千帆、AMD Token Lab、Enrai 等需实名/手机或注册，资源到位前不自动操作；Microtaches、GainWorkers 继续观察。",
+      "到期提醒：七牛 Conatus、SCNet 11-30（剩 4 天）；Inception Mercury 12-28 停服；腾讯 TokenHub 至 12-31。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17338
+  },
+  {
+   "date": "2026-11-27",
+   "title": "免费羊毛日报 · 2026-11-27",
+   "entry_count": 59,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "VLM Run 匿名视觉网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key·alpha 免费"
+        }
+       ],
+       "body": "base https://gateway.vlm.run/openai，省略 Authorization；当日经代理 models（31 持平）与自托管模型手动推理实测 200。",
+       "meta": "限额：匿名 10/min · 30/hr · 100/day 按 IP。仅自托管模型免费，外部 provider 模型 401；批量探测偶发 000、手动可恢复，敏感 OCR 严禁发送。"
+      },
+      {
+       "name": "OVHcloud AI Endpoints",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "官方不存数据"
+        }
+       ],
+       "body": "base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1，匿名不发 Authorization；当日直连 models（33 持平）200。",
+       "meta": "限额：匿名仅 2 请求/分钟（按 IP、按模型，官方），批量易 429、退避冷却即恢复；认证后 400 RPM。"
+      },
+      {
+       "name": "free-ai 匿名免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "无审查·八门面"
+        }
+       ],
+       "body": "base https://api.keyaifreeapi.com/v1，api_key 任意字符串；当日直连 models/推理 200。",
+       "meta": "限额：1 次/秒、2 并发、每日 1 万次或 1000 万 token；运营方不透明、无 SLA，敏感数据勿发。"
+      },
+      {
+       "name": "LLM7 匿名网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "dead",
+         "text": "目录 85→84"
+        }
+       ],
+       "body": "base https://api.llm7.io/v1，匿名填 unused 或不发 Authorization；当日 models（84）/codestral 推理实测 200。",
+       "meta": "限额：官方 TERMS 匿名 50 万 token/天（滚动 24h）、10 RPM；目录小幅缩减，核心编码模型稳定，状态保持有效。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "在架全部存活 · 双出口交叉复核（直连 IPv4 + Webshare）",
+     "picks": [],
+     "extra": [
+      "免密 / 公共网关",
+      "异常口径（均非宕机，不改状态）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 59 条结构（条目数与分类均不变）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "安全 / 产品视角",
+      "运维视角",
+      "安全视角",
+      "增长 / 网赚视角",
+      "成本视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "今日无新增失效：累计失效维持 12 条；IteraCompute 无 key 仍 401，新用户无免费档。",
+      "观察 / 待注册（暂不录入）：ContextX 上游仍超时；LibreClaude 需注册且停更；BazaarLink、百川、千帆、AMD Token Lab、Enrai、CLōD、Requesty、Synap 等需实名/手机/注册，资源到位前不自动操作；Microtaches、MicroTask、QuickBuck 继续观察。",
+      "到期提醒：七牛 Conatus、SCNet 11-30（剩 3 天）；OpenAI v1/prompts 11-30 关停；Inception Mercury 12-28 停服；腾讯 TokenHub 至 12-31。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17343
+  },
+  {
+   "date": "2026-11-28",
+   "title": "免费羊毛日报 · 2026-11-28",
+   "entry_count": 59,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "OVHcloud AI Endpoints",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "官方不存数据"
+        }
+       ],
+       "body": "base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1，匿名不发 Authorization；当日直连 models（33 持平）与推理均 200。",
+       "meta": "限额：匿名仅 2 请求/分钟（按 IP、按模型，官方），批量易 429、退避冷却即恢复；认证后 400 RPM。"
+      },
+      {
+       "name": "VLM Run 匿名视觉网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key·alpha 免费"
+        }
+       ],
+       "body": "base https://gateway.vlm.run/openai，省略 Authorization；当日经代理 models（31 持平）与推理实测 200。",
+       "meta": "限额：匿名 10/min · 30/hr · 100/day 按 IP。仅自托管模型免费，外部 provider 模型 401；昨日批量 000 抖动已恢复，敏感 OCR 严禁发送。"
+      },
+      {
+       "name": "LLM7 匿名网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "目录 84→85"
+        }
+       ],
+       "body": "base https://api.llm7.io/v1，匿名填 unused 或不发 Authorization；当日 models（85）/codestral 推理实测 200。",
+       "meta": "限额：官方 TERMS 匿名 50 万 token/天（滚动 24h）、10 RPM；核心编码模型稳定，状态保持有效。"
+      },
+      {
+       "name": "free-ai 匿名免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "无审查·八门面"
+        }
+       ],
+       "body": "base https://api.keyaifreeapi.com/v1，api_key 任意字符串；当日直连 models/推理 200。",
+       "meta": "限额：1 次/秒、2 并发、每日 1 万次或 1000 万 token；运营方不透明、无 SLA，敏感数据勿发。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "在架全部存活 · 双出口交叉复核（直连 IPv4 + Webshare）",
+     "picks": [],
+     "extra": [
+      "免密 / 公共网关",
+      "异常口径（均非宕机，不改状态）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 59 条结构（条目数与分类均不变）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology",
+     "picks": [],
+     "extra": [
+      "产品 / 运维视角",
+      "安全 / 供应链视角",
+      "增长 / 网赚视角",
+      "SEO / GEO 视角",
+      "成本视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "今日无新增失效：累计失效维持 12 条；IteraCompute 无 key 仍 401，新用户无免费档。",
+      "观察 / 待注册（暂不录入）：ContextX 上游仍超时；LibreClaude 需注册且停更；Aion Labs、JoinGonka、LiveKit、Grokified、BazaarLink、百川、千帆、CLōD、Requesty、Synap 等需实名/手机/注册，资源到位前不自动操作；Microtaches、MicroTask、QuickBuck、Funngro 继续观察。",
+      "到期提醒：七牛 Conatus、SCNet 及 OpenAI v1/prompts 均 11-30（剩 2 天）；Inception Mercury 12-28 停服；腾讯 TokenHub 至 12-31。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 17296
+  },
+  {
+   "date": "2026-11-29",
+   "title": "免费羊毛日报 · 2026-11-29",
+   "entry_count": 59,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "OVHcloud AI Endpoints",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "官方不存数据"
+        }
+       ],
+       "body": "base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1，匿名不发 Authorization；当日直连 models（33 持平）与推理均 200。",
+       "meta": "限额：匿名仅 2 请求/分钟（按 IP、按模型，官方），批量易 429、退避冷却即恢复；经代理批量 429 属出口口径，直连为准。"
+      },
+      {
+       "name": "LLM7 匿名网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "代理对照 200"
+        }
+       ],
+       "body": "base https://api.llm7.io/v1，匿名填 unused 或不发 Authorization；当日 models（85 持平）、codestral 推理 200，经 Webshare 代理对照 1.3s 返回 200。",
+       "meta": "限额：官方 TERMS 匿名 50 万 token/天（滚动 24h）、10 RPM；核心编码模型稳定，状态保持有效。"
+      },
+      {
+       "name": "BlockRun 免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "123 模型"
+        }
+       ],
+       "body": "base https://blockrun.ai/api/v1，免费子集无需 key；当日 models（123 持平）与推理实测 200。",
+       "meta": "限额：单模型高峰 429 可切换其余免费模型；付费走 x402 + USDC，勿误连付费模型，免费容量仅适合测试。"
+      },
+      {
+       "name": "free-ai 匿名免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "无审查·八门面"
+        }
+       ],
+       "body": "base https://api.keyaifreeapi.com/v1，api_key 任意字符串；当日直连 models/推理 200。",
+       "meta": "限额：1 次/秒、2 并发、每日 1 万次或 1000 万 token；运营方不透明、无 SLA，敏感数据勿发。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "双出口交叉复核（直连 IPv4 + Webshare）",
+     "picks": [],
+     "extra": [
+      "在架存活（目录全 200）",
+      "异常口径（均非宕机，不改有效状态）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 59 条结构（条目数与分类均不变）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology（INS-176~180）",
+     "picks": [],
+     "extra": [
+      "产品 / 可靠性视角",
+      "增长 / 内容视角",
+      "SEO / GEO 视角",
+      "安全 / 供应链视角",
+      "成本 / 网赚视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "明日（11-30）到期重点：OpenAI 关闭 Agent Builder、Evals 仪表板/API、v1/prompts（ChatKit 保留），多源一致、剩 1 天；依赖 prompt 对象/eval 的链路需提前迁移到自有代码或 Promptfoo。",
+      "七牛 Conatus 口径冲突：活动规则页与模型详情页均标 12-31 结束，双 11 营销页与广场卡片仍标 11-30；暂不判失效，明日实测是否仍可调用后再定。SCNet 账户仍无额度、维持挂起。",
+      "今日无新增失效：累计失效维持 12 条；IteraCompute 无 key 仍 401，新用户无免费档。",
+      "待注册账号渠道（暂不录入正式源）：Braintrust（每月 $10 循环）、Plugsky（永久免费别名、试用 11 月退役）、Hyperbolic（$1 回归）；既有 ContextX、Aion Labs、JoinGonka、ZenMux、Requesty、Synap 等需实名/手机/注册，资源到位前不自动操作。",
+      "网赚本地平台雷达：越南 Small Jobs（灵活用工）、MFast（金融分销 CPA）；墨西哥 BountyCore（问卷+微任务，PayPal/SPEI）；SproutGigs（原 Picoworkers，全球轻任务、加密提现）；阿语区 Premise（实地任务/问卷）。单源新平台先观察不导流。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 18247
+  },
+  {
+   "date": "2026-11-30",
+   "title": "免费羊毛日报 · 2026-11-30",
+   "entry_count": 59,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "OVHcloud AI Endpoints",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "官方不存数据"
+        }
+       ],
+       "body": "base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1，匿名不发 Authorization；当日直连 models（33 持平）与推理均 200。",
+       "meta": "限额：匿名仅 2 请求/分钟（按 IP、按模型，官方），批量易 429、退避冷却即恢复；经代理批量 429 属出口口径，直连为准。"
+      },
+      {
+       "name": "LLM7 匿名网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "87 模型（+2）"
+        }
+       ],
+       "body": "base https://api.llm7.io/v1，匿名填 unused 或不发 Authorization；当日 models 85→87、codestral 推理 200。",
+       "meta": "限额：官方 TERMS 匿名 50 万 token/天（滚动 24h）、10 RPM；核心编码模型稳定，状态保持有效。"
+      },
+      {
+       "name": "BlockRun 免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "123 模型"
+        }
+       ],
+       "body": "base https://blockrun.ai/api/v1，免费子集无需 key；当日 models（123 持平）与推理实测 200。",
+       "meta": "限额：单模型高峰 429 可切换其余免费模型；付费走 x402 + USDC，勿误连付费模型，免费容量仅适合测试。"
+      },
+      {
+       "name": "free-ai 匿名免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "无审查·八门面"
+        }
+       ],
+       "body": "base https://api.keyaifreeapi.com/v1，api_key 任意字符串；当日直连 models/推理 200。",
+       "meta": "限额：1 次/秒、2 并发、每日 1 万次或 1000 万 token；运营方不透明、无 SLA，敏感数据勿发。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "双出口交叉复核（直连 IPv4 + Webshare）",
+     "picks": [],
+     "extra": [
+      "在架存活（目录全 200）",
+      "异常口径（均非宕机，不改有效状态）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 59 条结构（条目数与分类均不变）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology（INS-194~198）",
+     "picks": [],
+     "extra": [
+      "产品 / 可靠性视角",
+      "增长 / 内容视角",
+      "SEO / GEO 视角",
+      "安全 / 供应链视角",
+      "成本 / 网赚视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "今日（11-30）到期：OpenAI 关闭 Agent Builder、Evals 仪表板/API、v1/prompts（ChatKit、Agents SDK、Responses API 保留），多源一致；依赖 prompt 对象/eval 的链路需迁入自有代码或 Promptfoo，托管工作流今日后无法导出。",
+      "七牛 Conatus 口径冲突（今晚 23:59 观察点）：主站规则页/营销页/阿里云第三方标 11-30 23:59，SSR 源站/模型平台页/广场部分卡片仍标 12-31；qiniu/conatus-free 仍在 92 目录、available，无有效 key 不推理裁决，明日（12-1）复测端点/目录硬裁决。SCNet 账户仍无额度、维持挂起。",
+      "今日无新增失效：累计失效维持 12 条；IteraCompute 无 key 仍 401，新用户无免费档。",
+      "新厂商与待注册渠道（暂不录入正式源）：Inferen（官方 1M token/月免卡、未实测）；EveryInfra/Fikra/CoralBricks 需账号单源；既有 Braintrust、Plugsky、Hyperbolic、ContextX、ZenMux、Requesty、Synap 等需实名/手机/注册，资源到位前不自动操作。",
+      "网赚本地平台雷达：韩国 앱테크（오베이/헤이폴）、印尼（JAKPAT/MAGER，DANA 提现）、俄语区（МойОпрос，Telegram）；叠加此前越南、墨西哥、SproutGigs、阿语区 Premise。单源新平台先观察不导流。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 18417
+  },
+  {
+   "date": "2026-12-01",
+   "title": "免费羊毛日报 · 2026-12-01",
+   "entry_count": 59,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "VLM Run 匿名视觉网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "推理连续 2 天 200"
+        }
+       ],
+       "body": "base https://gateway.vlm.run/openai，经代理匿名省略 Authorization；当日 models（31 持平）与推理均 200（vllm 后端）。",
+       "meta": "限额：匿名 10/min·30/hr·100/day（按客户端 IP），仅 20 个自托管模型免费、外部 provider 模型 401；视觉/OCR 能力强，敏感 OCR 勿发。"
+      },
+      {
+       "name": "LLM7 匿名网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "87 模型"
+        }
+       ],
+       "body": "base https://api.llm7.io/v1，匿名填 unused 或不发 Authorization；当日 models（87 持平）、codestral 推理 200。",
+       "meta": "限额：官方 TERMS 匿名 50 万 token/天（滚动 24h）、10 RPM；路由别名不可用时换真实模型 id，核心编码模型稳定。"
+      },
+      {
+       "name": "Pollinations 免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "带 referrer 匿名"
+        }
+       ],
+       "body": "base https://text.pollinations.ai/openai，请求带 referrer 参数即匿名 200（user_tier=anonymous）。",
+       "meta": "限额：纯 GET 易撞共享默认 key，加 referrer 绕开；匿名收紧信号已出现，保持有效并持续观察，适合低频测试。"
+      },
+      {
+       "name": "free-ai 匿名免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "无审查·八门面"
+        }
+       ],
+       "body": "base https://api.keyaifreeapi.com/v1，api_key 任意字符串；当日直连 models/推理 200。",
+       "meta": "限额：1 次/秒、2 并发、每日 1 万次或 1000 万 token；运营方不透明、无 SLA，敏感数据勿发。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "双出口交叉复核（直连 IPv4 + Webshare）",
+     "picks": [],
+     "extra": [
+      "在架存活（目录全 200）",
+      "异常口径（均非宕机，不改有效状态）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 59 条结构（条目数与分类均不变）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology（INS-199~203）",
+     "picks": [],
+     "extra": [
+      "产品 / 可靠性视角",
+      "增长 / 内容视角",
+      "SEO / GEO 视角",
+      "安全 / 供应链视角",
+      "成本 / 网赚视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "七牛 Conatus 反转裁决（保持有效）：官方规则页、SSR 源站、模型广场、模型详情页口径全部统一为 2026-12-31 23:59 结束、活动进行中；页面残留“11.30”经核为 SVG path 数字巧合、非日期。实测 models 200（92→93，+1）、conatus-free 仍 available，假 key 401 Invalid API key（非停服提示）。12-31 为下一观察点。",
+      "Grexlabs 二次聚合（不录入）：models 200（304 个、21 个 :free），真实推理 503 且错误体枚举 llm7/kepler/cfworker/blockrun/pollinations/vlmrun/freeai 等已知上游；简单请求本地伪回复（route=local、prompt_tokens=0）。多一层数据记录、可靠性差，列安全观察。",
+      "今日无新增失效：累计失效维持 12 条；IteraCompute 无 key 仍 401，新用户无免费档。SCNet 账户仍无额度、维持挂起。",
+      "新厂商与待注册渠道（暂不录入正式源）：Inferen（官方 1M token/月免卡、仍单源无第三方背书）；EveryInfra/Fikra/CoralBricks 需账号单源；既有 Braintrust、Plugsky、Hyperbolic、ContextX、ZenMux、Requesty、Synap 等需实名/手机/注册，资源到位前不自动操作。",
+      "网赚本地平台雷达：日本ポイ活（マクロミル/Powl/moppy）、泰国（YouGov/AttaPoll/Toluna + Pantip/Lemon8）、土耳其（国际问卷，PayPal 停服）；叠加此前韩国、印尼、俄语、越南、墨西哥、SproutGigs、阿语区。单源新平台先观察不导流。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 19007
+  },
+  {
+   "date": "2026-12-02",
+   "title": "免费羊毛日报 · 2026-12-02",
+   "entry_count": 59,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "VLM Run 匿名视觉网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "33 模型（+2）"
+        }
+       ],
+       "body": "base https://gateway.vlm.run/openai，经代理匿名省略 Authorization；当日 models 31→33、推理 200（连续第 3 天，vllm 后端）。",
+       "meta": "限额：匿名 10/min·30/hr·100/day（按客户端 IP），仅自托管模型免费、外部 provider 模型 401；视觉/OCR 强，敏感 OCR 勿发。"
+      },
+      {
+       "name": "LLM7 匿名网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "87 模型"
+        }
+       ],
+       "body": "base https://api.llm7.io/v1，匿名填 unused 或不发 Authorization；当日 models（87 持平）、codestral 推理 200。",
+       "meta": "限额：官方 TERMS 匿名 50 万 token/天（滚动 24h）、10 RPM；路由别名不可用换真实模型 id，核心编码模型稳定。"
+      },
+      {
+       "name": "OVHcloud AI Endpoints",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "直连推理恢复"
+        }
+       ],
+       "body": "base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1，匿名不发 Authorization；当日直连 models（33 持平）与推理均 200。",
+       "meta": "限额：匿名仅 2 请求/分钟（按 IP、按模型，官方），批量易 429、退避冷却即恢复；官方不存数据，代理 429 属出口口径、直连为准。"
+      },
+      {
+       "name": "Pollinations 免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "带 referrer 匿名"
+        }
+       ],
+       "body": "base https://text.pollinations.ai/openai，请求带 referrer 参数即匿名 200（user_tier=anonymous）。",
+       "meta": "限额：纯 GET 易撞共享默认 key，加 referrer 绕开；匿名收紧信号已出现，保持有效并持续观察，适合低频测试。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "双出口交叉复核（直连 IPv4 + Webshare）",
+     "picks": [],
+     "extra": [
+      "在架存活（目录全 200）",
+      "异常口径（均非宕机，不改有效状态）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 59 条结构（条目数与分类均不变）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology（INS-204~208）",
+     "picks": [],
+     "extra": [
+      "产品 / 可靠性视角",
+      "增长 / 内容视角",
+      "SEO / GEO 视角",
+      "安全 / 供应链视角",
+      "成本 / 网赚视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "free-ai 入口收敛（保持有效）：/v1/models 由多模型收敛为单一 free-ai 模型、推理仍 200；related_apis 暴露 freeserp/freenews/semalt/indexjump 等 SEO 引流生态，标「入口收敛、可用」非失效，敏感数据仍勿发。",
+      "七牛 Conatus（保持有效，12-31 观察点）：models 93→94（+1）、conatus-free 仍 available（context 100 万）；规则页维持 2026-12-31 23:59，页面“11.30”为 SVG path 巧合。无有效 key 不做真实推理。",
+      "二次聚合/聚合器（不录入）：pusula（插件形态、枚举已知上游）、9routerx（295★ 自托管 Go 网关、394 providers）、pascLLM（1★ BYOK 清单）；Kiosapi/MegaNova 单源进观察池。",
+      "今日无新增失效：累计失效维持 12 条；IteraCompute 无 key 仍 401，新用户无免费档。SCNet 账户仍无额度、维持挂起。",
+      "网赚本地平台雷达：印度（UPI）、巴西（Pix）、日本、泰国、德国（PayPal）、法国（银行），土耳其 PayPal 停服；叠加此前韩、印尼、俄、越南、墨西哥、SproutGigs、阿语区。单源新平台先观察不导流。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 18377
+  },
+  {
+   "date": "2026-12-03",
+   "title": "免费羊毛日报 · 2026-12-03",
+   "entry_count": 60,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行",
+     "picks": [
+      {
+       "name": "OrcaRouter 免键免费模型（今日新增）",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "注册免费"
+        },
+        {
+         "cls": "free",
+         "text": "免信用卡"
+        }
+       ],
+       "body": "base https://api.orcarouter.ai/v1，无 key GET /v1/models 返回 200、217 个模型，含 deepseek-v4.1-flash-free、tencent/hy3-free、tencent/hy4-preview-free、z-ai/glm-5.3-flash-free；无 key 推理 401，需注册领 key。",
+       "meta": "限额：官方 Hacker 层永久免费（200+ 模型、10 个 API Key、0% token 加价、无需信用卡）；V4.1 Flash Free 官方口径「1 token = 0 日元（有速率限制）」。免费模型的 RPM/RPD/TPM 官方未公开，日本市场由 FlashLabs（东京）独家提供。"
+      },
+      {
+       "name": "VLM Run 匿名视觉网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "33 模型 · 连续 4 天 200"
+        }
+       ],
+       "body": "base https://gateway.vlm.run/openai，经代理匿名省略 Authorization；当日 models 33 持平、推理 200（连续第 4 天，vllm 后端）。",
+       "meta": "限额：匿名 10/min·30/hr·100/day（按客户端 IP），仅自托管模型免费、外部 provider 模型 401；视觉/OCR 强，敏感 OCR 勿发。"
+      },
+      {
+       "name": "LLM7 匿名网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "87→90 模型"
+        }
+       ],
+       "body": "base https://api.llm7.io/v1，匿名填 unused 或不发 Authorization；当日 models 90（+3）、codestral 推理 200。",
+       "meta": "限额：官方 TERMS 匿名 50 万 token/天（滚动 24h）、10 RPM；目录里挂着的 claude/grok 类 id 多为别名路由，核心仍用开源模型真实 id。"
+      },
+      {
+       "name": "Kilo 公共网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免 key"
+        },
+        {
+         "cls": "hot",
+         "text": "465 模型（+4）"
+        }
+       ],
+       "body": "base https://api.kilo.ai/api/gateway/models，匿名即可列目录，含 kilo-auto/free 与 *-free 路由；当日直连与代理均 200。",
+       "meta": "限额：免费路由约 200 请求/小时/IP（第三方实测、官方未单列）；注意：目录 627KB，轻量解析脚本可能单次计数为 0，属解析异常非目录清空。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "双出口交叉复核（直连 IPv4 + Webshare）",
+     "picks": [],
+     "extra": [
+      "在架存活（直连 6 OK / 代理 7 OK）",
+      "异常口径（均非宕机，不改有效状态）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "数据分布",
+     "sub": "累计 60 条结构（新增 1 条注册免费层）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology（INS-209~213）",
+     "picks": [],
+     "extra": [
+      "产品 / 可靠性视角",
+      "安全 / 供应链视角",
+      "安全 / 反诈视角",
+      "SEO / GEO 视角",
+      "成本 / 网赚视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "首次录入（保持有效）：OrcaRouter（日本 FlashLabs，Continuum AI 推理网关）Hacker 层永久免费、无需信用卡、零 token 加价；免费模型速率额度与数据训练口径均未公开，按官方限额使用、勿发敏感数据。",
+      "永久排除（红旗）：stellarator.site（incidere/vloop-free-openai-mcp）——首调 200 但 content 为空（1-shot canary），二次起要求 x402 USDC / Solana SOL 充值，绑定 SPL 代币 VLOOP；不是免费通道，禁止外发任何数据。",
+      "注册层观察（不注册）：UnoRouter（306 模型 / 121 个 :free，无 key 推理 401，1:2 充值变现=中转站高风险）、Token Harbor（$0 Free 免卡、7 天滚动、提示词可能留存，官方额度未公开、单源）、ACLIDE（€20/月共享额度、口径模糊）。",
+      "七牛 Conatus（保持有效，12-31 观察点）：models 94 持平、conatus-free 仍 available（context 100 万、max_tokens 128000）；规则页维持 2026-12-31 23:59。无有效 key 不做真实推理。",
+      "今日无新增失效：累计失效维持 12 条；IteraCompute 无 key 仍 401、新用户无免费档，SCNet 账户仍无额度、维持挂起。",
+      "网赚本地平台雷达（今日新增四地）：日本（モッピー/ハピタス/マクロミル）、韩国（OK캐쉬백/패널나우/리멤버）、越南（Toluna VN/VinaResearch/TGM Panel）、泰国（PointDee→PromptPay）；叠加此前印/巴/德/法/土/印尼/俄/墨西哥/阿语区。单源新平台先观察不导流。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 19749
+  },
+  {
+   "date": "2026-12-04",
+   "title": "免费羊毛日报 · 2026-12-04",
+   "entry_count": 65,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 按门槛排序",
+     "picks": [
+      {
+       "name": "Runcrate：有 GitHub 老号就能白嫖",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "免信用卡"
+        }
+       ],
+       "body": "base https://api.runcrate.ai/v1，无 key GET /v1/models 返回 200、116 个模型；免费的是 5 个开源模型：DeepSeek-V4.1-Flash、GLM-5.3、GLM-5.3-Flash、gpt-oss-120B、Qwen3.8-Flash，context 均约 100 万。",
+       "meta": "门槛：GitHub 登录（账号需满 30 天，太新要等）+ 建 key；用 Google 登录则必须验证一张卡。额度按周计、每周一重置，具体 token 数官方未公开（面板显示剩余）；额度为 workspace 级、所有 key 与成员共享，超限只排队不扣费。"
+      },
+      {
+       "name": "AxForge：EU 自营、300 万/30 天",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "卡验证不扣费"
+        }
+       ],
+       "body": "base https://api.axforge.ai/v1，4 个模型：qwen3.8-27b（262K）、qwen3.8-flash-next（500K）、glm-5.3-flash（500K）、mimo-v2.6-flash（262K）；数据中心在瑞典斯德哥尔摩，非中转站。",
+       "meta": "门槛：完成卡验证（不扣费）后每 30 天 300 万 serverless tokens；预付卡不可、每张卡 12 个月内只能解锁一次。免费层 120 次/分钟/键、1 并发，忙时 429 排队；官方标为 launch offer，额度与价格可双向调整。"
+      },
+      {
+       "name": "Gonka Broker：有真实手机号就能领月额度",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "免信用卡"
+        }
+       ],
+       "body": "base https://proxy.gonkabroker.com/v1，无 key /v1/models 返回 200、4 个模型：zai-org/GLM-5.3-Flash（400K）、MiniMaxAI/MiniMax-M2.7（204.8K）、DeepSeek V4 Flash、bge-m3；OpenAI 与 Anthropic 双协议，可直接喂 Claude Code / Cursor。",
+       "meta": "门槛：邮箱注册 + SMS 手机验证（拒收 VoIP 与固话，每号只给一份）→ 每自然月至少 100 万 token，月初重置、不累积、未用清零；仅用免费额度时速率上限更低，官方保留按账户调整免费档的权利。属 DePIN 网络托管网关，节点在境外。"
+      },
+      {
+       "name": "nabh.cloud / IBM watsonx：小而稳的两张底牌",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "额度极小但可按月领"
+        }
+       ],
+       "body": "nabh.cloud：https://api.nabh.cloud/v1，印度自营预付市场（1 credit=₹1），注册即到账 50 credits、每月 1 日再补 50，免卡；免费层只能调 gpt-oss-20b，限 5 RPM / 500 RPD / 1 Key，官方明示不用于训练。IBM watsonx.ai Free Toolbox：免费档每月 30 万 tokens + 20 CUH + 100 份文档抽取，Granite 4.1 / Llama 4 / Mistral Large / gpt-oss-120b 可调，但走 REST、非 OpenAI 原生兼容（可用 LiteLLM 的 watsonx provider）。",
+       "meta": "注意：nabh 额度约合 0.6 美元/月，只适合冒烟测试；IBM 需注册 IBM Cloud、仅限试用/原型，生产要转 Essentials。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "双出口交叉复核（直连 IPv4 + Webshare）",
+     "picks": [],
+     "extra": [
+      "在架存活（直连 7 OK / 代理 7 OK）",
+      "限流与口径（主机均存活）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "65 条的去重口径",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology（INS-214~218）",
+     "picks": [],
+     "extra": [
+      "产品 / 运营视角",
+      "增长视角",
+      "SEO / GEO 视角",
+      "安全视角",
+      "成本 / 网赚视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "首次录入（5 条，全部注册免费层）：Runcrate（GitHub 满 30 天、周额度）、AxForge（卡验证、300 万/30 天、EU 自营）、Gonka Broker（手机验证、月 ≥100 万 token）、nabh.cloud（印度 UPI、₹50/月、不用于训练）、IBM watsonx Free Toolbox（30 万 token/月 + 20 CUH + 100 文档）。",
+      "永久排除（延续 12-03 裁决）：stellarator.site（vloop-free-openai-mcp）——首调 200 但 content 为空，二次起要求 x402 USDC / Solana SOL 充值并绑定 SPL 代币 VLOOP，属加密付费漏斗；不连接钱包、不发送任何数据。",
+      "供应链警示（不部署）：cheaper-inference/OmniRoute——2026-02 建库、10 个月 92,183 star，宣称 394 providers / 1,539 模型，实际是自托管聚合路由、需自带各家凭据，不是免密端点；star 曲线与项目体量不匹配，列 watch-14，禁填任何 provider 凭据。",
+      "观察不录入（单源 / 端点不可达）：Perch AI（仅目录 3 模型、api.perch.ai 与 api.perchai.com 均 000，watch-12）、LLMTR 土耳其网关（零余额可调免费 chat、充值加 8% 毛利，api.llmtr.com 本次 000，watch-13）。",
+      "到期口径（12-04 视角）：七牛 Conatus 2026-12-31 23:59；Inception Mercury 12-28 停服；腾讯 TokenHub 至 12-31；OpenRouter Dots 3 Note 免费预览 12-31。四项均未到最后确认窗口，保持现状态。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 21394
+  },
+  {
+   "date": "2026-12-05",
+   "title": "免费羊毛日报 · 2026-12-05",
+   "entry_count": 67,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 看支付门再决定",
+     "picks": [
+      {
+       "name": "Infron：压 5 美元余额，换每天 1000 次",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "余额门槛不消耗"
+        }
+       ],
+       "body": "base https://llm.onerouter.pro/v1（OpenAI / Anthropic / OpenResponses 三协议）；无 key GET /v1/models 200、580 个模型，其中 5 个 :free：qwen/qwen3.8-27b:free、z-ai/glm-5.3:free、moonshotai/kimi-k3.1-pro:free、qwen/qwen4-35b-a3b-uncensored:free、fish-audio/s2.1-pro-free/text-to-audio。",
+       "meta": "规则：:free 模型按 $0.00/token 计费、请求从不扣余额；但账户余额需 ≥$5（仅反滥用、不被消耗），标准免费模型共享 1000 次/天、UTC 零点重置；限时促销（qwen3.8-max-preview:free）余额为正即可、5 RPM。无 key 推理 401，需注册建 key。"
+      },
+      {
+       "name": "Nous Portal：$0 计划，Stripe 零扣款验卡",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "3 个 :free · 413 模型"
+        }
+       ],
+       "body": "base https://inference-api.nousresearch.com/v1；无 key /v1/models 200、413 个模型；官方 Free 区当前 3 个：stepfun/step-3.7-flash:free、tencent/hy4-flash:free、upstage/solar-mini4:free（第三方目录另记 LongCat 2.5 Free、Qwen4 Max）。",
+       "meta": "门在哪：$0 计划只含 :free 模型、不含月度 credit；领 key 要在 $0 checkout 绑支付方式（扣 0 元）。匿名直连推理返回 402 x402（Solana、maxAmountRequired=0、payTo 链上地址）——不接钱包、不转任何数据，就必须走账号 key。per-model 限速未公开。"
+      },
+      {
+       "name": "LLM7：昨天不是挂了，是模型下架了",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "修复"
+        },
+        {
+         "cls": "hot",
+         "text": "匿名仍 200"
+        }
+       ],
+       "body": "92 个模型的目录里已无 codestral-latest，用它探测得到 400 model_unavailable；换成 gpt-oss:20b 后同一网关匿名推理 200。Bearer unused 仍可用，但只对仍标免费的模型放行：Qwen3.8-Flash、Inkling-Small、MiMo-V2.6-Flash 用 unused 均 401 invalid_api_key。",
+       "meta": "动作：健康检查脚本已把探测模型换成 gpt-oss:20b，并在注释里写明「模型级下架 ≠ 网关失效，探测模型随目录轮换」。"
+      },
+      {
+       "name": "Kilo：63 万字节的目录，20 秒下不完",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "修复"
+        },
+        {
+         "cls": "hot",
+         "text": "468 模型"
+        }
+       ],
+       "body": "目录已涨到 633,418 字节、完整下载 24.3 秒；脚本沿用 20 秒超时只能拿到 474KB 半截 JSON，解析失败就记成「0 个模型」。给 Kilo 单独放宽到 45 秒后稳定解析 468 个（昨日 467，+1）。",
+       "meta": "动作：脚本内单独覆盖超时并加注释；日报的模型计数一律标注解析口径，避免把超时写成「网关缩水」。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "双出口交叉复核（直连 IPv4 + Webshare）",
+     "picks": [],
+     "extra": [
+      "在架存活（直连 5 OK / 代理 5 OK）",
+      "限流与门槛（主机均存活）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "67 条的去重口径",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology（INS-219~223）",
+     "picks": [],
+     "extra": [
+      "产品 / 可靠性视角",
+      "合规 / 安全视角",
+      "SEO / GEO 视角",
+      "成本视角",
+      "增长 / 网赚视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与失效",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "今日首次录入（2 条，均为「支付形式门槛型」）：Infron（余额 ≥$5 不消耗、1000 次/天 UTC 重置、5 个 :free）与 Nous Portal（$0 计划 Stripe 零扣款、3–5 个 :free、匿名 402 x402）。两条都已实测端点与目录，注册层未实测额度。",
+      "条款变更（影响既有推荐）：OpenCode 服务条款 2026-11-25 生效版限定「仅限自用、不得为第三方牟利」，并禁止转售/再许可账号、API key、凭据。对外转发类玩法（zen-proxy、DSH 免密插件）由此明确越线，本站只做自用测试与信息整理。",
+      "观察池 +4（14→18）：OpenAI 订阅赠 API 额度（镜像单源、官方 404，watch-15）、TokenRouter（免卡 Free 计划 1000 次/月网关请求、需自备 provider key，watch-16）、AMD Radeon API（models 401 Login required，watch-17）、Felo API（直连与代理均超时/重置，watch-18）。",
+      "永久排除（延续）：stellarator.site（x402 USDC/SOL 充值漏斗）。今日新增判例：x402 的 maxAmountRequired 即使为 0，也必须接钱包握手——Nous 匿名路径同理，不接钱包、不发送任何数据。",
+      "到期口径（12-05 视角）：七牛 Conatus 2026-12-31 23:59（95 模型、available）；Inception Mercury 12-28 停服；腾讯 TokenHub 至 12-31（国际站每模型 100 万 token/90 天）；OpenRouter Dots 3 Note 免费预览 12-31。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 20843
+  },
+  {
+   "date": "2026-12-06",
+   "title": "免费羊毛日报 · 2026-12-06",
+   "entry_count": 70,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 三条都不要卡",
+     "picks": [
+      {
+       "name": "Requesty：200 次/天，13 个免费模型",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "免卡 · 只要邮箱"
+        }
+       ],
+       "body": "base https://router.requesty.ai/v1（OpenAI 兼容；EU 区 router.eu.requesty.ai/v1，另支持 Anthropic 协议）。官方 Free Models 文档列 13 个免费模型：nemotron-3-ultra-550b / super-120b / nano-30b / nano-omni-reasoning、gemma-4-31b-it、mistral/leanstral-1-5、muse-glimmer-30b、ling-3.1-flash 等。实测无 key GET /v1/models 200、799 个模型。",
+       "meta": "规则：新组织 200 次/天、20 RPM（付费组织 1000/60），跨全部免费模型合并计数、每日重置；免费模型不扣 token 费，付费流量按 provider 原价 + 5% 服务费。三种坑：目录页只显示 4 个零价模型 ≠ 官方 13 个名单（以文档为准）；200 次很容易在调试期打满；无 key 推理 401，必须建 key。"
+      },
+      {
+       "name": "Inferbase：$0 永久，5000 次/月",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "免卡 · 402 限额"
+        }
+       ],
+       "body": "base https://api.inferbase.ai/v1（Bearer inf_…）。官方定价页：$0 无期限、免卡、5000 次/月、每日 100 次托管推理 + $0.50 用量、托管 10 RPM（每 key 60 RPM）、单请求 ≤8192 输入 / 1024 输出 token。实测无 key models 200、155 个模型，推理 401。",
+       "meta": "规则：只覆盖单价 ≤$2.00/1M 输出的 chat / embedding / rerank；超限返回 402 并注明限额，每月 1 日 00:00 UTC 重置；贵模型与图像/语音/视频要买 $10 起 credit。BYOK 走自己的 provider key，只消耗月请求数、不加价。"
+      },
+      {
+       "name": "Vercel AI Gateway：每月 $5，6 个零价模型",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "Hobby 账户即可"
+        }
+       ],
+       "body": "base https://ai-gateway.vercel.sh/v1；官方文档明确 GET /v1/models 免鉴权，实测 200、531 个模型；零价模型 6 个：nvidia/nemotron-3.5-lightning-free、recursive/flint-v1.1、reflection/beam-contributor、scaledown/toolcall、stealth/glyph-cluster、stealth/tinsel-alpha。",
+       "meta": "规则：每队 $5/月 credit，首次请求起算；仅 Free Tier 子集模型、按模型更低限速、超限 429；一旦购买 credit 即转付费档，$5 月度赠额永久失效。想长期白嫖就别充值；无 key 推理 401「Missing Authorization header」。"
+      },
+      {
+       "name": "两个「真变化」：Kilo 缩水、Nous 名单只剩 1 个",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "核实"
+        },
+        {
+         "cls": "hot",
+         "text": "不是误判"
+        }
+       ],
+       "body": "Kilo 468→460（-8）：全量下载 624,958 字节、1.1 秒完成（CDN 已缓存，昨日 24.3 秒），解析 460 个——排除超时截断，是真下架。Nous 413→404、免费名单 3→1：仅剩 upstage/solar-mini-4-5:free（solar-mini4 更名升级），stepfun/step-3.7-flash:free 与 tencent/hy4-flash:free 已下架。",
+       "meta": "含义：免费名单是旋转门。昨天刚录的 3 个 :free，一天就只剩 1 个；Infron 的限时促销位 qwen3.8-max-preview:free 也已撤。数据源这轮给存量条目补了复查段，日报单列「名单变动」。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "双出口交叉复核（直连 IPv4 + Webshare）",
+     "picks": [],
+     "extra": [
+      "在架存活（直连 5 OK / 代理 5 OK）",
+      "限流与门槛（主机均存活）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "70 条的去重口径（独立池 42）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology（INS-224~228）",
+     "picks": [],
+     "extra": [
+      "产品 / 可靠性视角",
+      "合规 / 安全视角",
+      "SEO / GEO 视角",
+      "成本视角",
+      "增长 / 网赚视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "待核实与到期提醒",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "今日首次录入（3 条，全部零卡）：Requesty（200/天·20 RPM·13 免费模型）、Inferbase（5000/月 + 100 托管/日 + $0.50/日）、Vercel AI Gateway（$5/月·6 个零价模型）。三条均已实测 models 200 与推理 401，注册后额度未实测。",
+      "到期只剩 2 天：Hetzner Inference API 官方明说实验 2026-12-08 结束（匿名 models 401 unauthorized，需 Hetzner 账号 key；Qwen3.6-35B-A3B-FP8 / Qwen3.8-27B、4M 输入 token/min）。不建议现在为它注册。",
+      "名单变动（今日实证）：Kilo 468→460（全量 625KB 复核，真缩水）；Nous 413→404、免费 3→1（solar-mini4 更名为 solar-mini-4-5，stepfun 与 tencent hy4-flash 下架）；Infron 限时促销位 qwen3.8-max-preview:free 撤下。",
+      "观察池 18 条不变：OpenAI 订阅赠 API 额度仍单源（官方 404，watch-15）；TokenRouter 免费的是 1000 次/月网关请求、需 BYOK；AMD Radeon 需登录；Felo 大陆不可达。GitHub 新见 aifast-com/free-llm-api-tiers（数据集）、alphacode（内置免费 AI 但端点未公开）仅记线索、不录入。",
+      "永久排除（延续）：stellarator.site（x402 加密货币付费漏斗）。规则不变：x402 的 maxAmountRequired 即使为 0 也要钱包握手，一律不接。",
+      "到期口径（12-06 视角）：Hetzner 12-08；Inception Mercury 12-28 停服；七牛 Conatus 2026-12-31 23:59（95 模型、available，剩 25 天）；腾讯 TokenHub 12-31；OpenRouter Dots 3 Note 免费预览 12-31。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 21533
+  },
+  {
+   "date": "2026-12-07",
+   "title": "免费羊毛日报 · 2026-12-07",
+   "entry_count": 72,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 只推官方页能锚定的",
+     "picks": [
+      {
+       "name": "美团 LongCat：手机号就能开，双协议",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "无卡 · 每日 token"
+        }
+       ],
+       "body": "OpenAI 兼容 https://api.longcat.chat/openai/v1，Anthropic 兼容 https://api.longcat.chat/anthropic/v1，一个 key 两套协议都能用；模型 LongCat-2.0 / 2.5，上下文 1M，最大输出 128K（2.5 可到 256K）。大陆手机号注册，非大陆可切邮箱；免费使用不强实名。",
+       "meta": "额度口径要小心：官方更新日志写 2.0-Preview「初始额度 5,000,000 Tokens/天」、有效反馈可刷新（上限 1.2 亿/天）；美团技术博客写活动「注册认证即赠千万 token、老用户加赠五百万」；但官方 FAQ 没给统一数字。第三方实测账号默认 50 万/天、申请可提至 500 万/天，Flash-Lite 限时不计额度（单源）。以你账户「用量信息」页为准，本条 credibility 记「中」。"
+      },
+      {
+       "name": "Aion Labs：$0 档真实存在，但一天只有 2 万 token",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "验卡不扣款"
+        }
+       ],
+       "body": "base https://api.aionlabs.ai/v1，GET /v1/models 免鉴权（实测 200）；官方 Rate Limits 页把 Free 档写得极少见地细：15 RPM、20,000 TPM、20,000 tokens/天，模型 aion-2.0 / aion-3.0 / aion-3.5 等，128K 上下文。",
+       "meta": "门在哪：必须在 Billing 页用 Stripe 验卡激活（官方写 never charged，一张卡只能激活一个免费账号）；未验卡 API 返回 403 permission_error。2 万 token/天约等于 60 万/月，按单价折算只值 $0.6–1.8/月——不值得为它交出一张卡，推荐位排在零卡渠道之后。"
+      },
+      {
+       "name": "Infron 的免费名单又少一个",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "存量变动"
+        },
+        {
+         "cls": "hot",
+         "text": "5→4"
+        }
+       ],
+       "body": "models 580→575（-5），:free 从 5 个降到 4 个：qwen/qwen3.8-27b:free 已下架。仍在架：z-ai/glm-5.3:free、moonshotai/kimi-k3.1-pro:free、qwen/qwen4-35b-a3b-uncensored:free、fish-audio/s2.1-pro-free/text-to-audio。无 key 推理仍 401，余额 ≥$5 与 1000 次/天口径未变。",
+       "meta": "对照：OrcaRouter 215→216、免费 6 个未变；Nous 404 持平、免费仍只剩 1 个；七牛 95 持平、conatus-free 仍 available。三家的名单都在「只减不增」或冻结。"
+      },
+      {
+       "name": "Hetzner 明天就结束，别再为它注册",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "到期提醒"
+        },
+        {
+         "cls": "hot",
+         "text": "12-08"
+        }
+       ],
+       "body": "官方写明实验 2026-12-08 结束，匿名 /v1/models 实测 401 unauthorized，要 Hetzner 账号去 experiments 页领 key（Qwen3.6-35B-A3B-FP8 / Qwen3.8-27B、4M 输入 token/min、10 请求/min、官方称不存内容）。",
+       "meta": "动作：只剩 1 天，现在注册拿不到什么；把它当「明天从日历消失的条目」处理。其余到期：Inception 12-28、七牛/腾讯 TokenHub/OpenRouter Dots 3 Note 12-31。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "双出口交叉复核（直连 IPv4 + Webshare）",
+     "picks": [],
+     "extra": [
+      "在架存活（直连 6 OK / 代理 6 OK）",
+      "限流与门槛（主机均存活）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "72 条的去重口径（独立池 44）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology（INS-229~233）",
+     "picks": [],
+     "extra": [
+      "产品 / 可靠性视角",
+      "合规 / 安全视角",
+      "SEO / GEO 视角",
+      "成本视角",
+      "增长 / 网赚视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "打假与到期提醒",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "今日首次录入（2 条，均有官方页 + 实测端点）：美团 LongCat（双协议、手机号、每日 token 额度；官方数字未统一 → 标「未公开」并以账户页为准）与 Aion Labs（$0 档 15 RPM / 20k TPM / 20k token 每天、验卡激活、models 免鉴权 200）。",
+      "打假 1｜Hyperbolic：目录站写「手机验证即可用、送 $1、60 RPM」；官方 FAQ/changelog 明确 Free Tier 个人账号不能调推理（403 inference_requires_pro），须一次性充 ≥$5 升 Pro，手机验证的 $1 也只能升级后用。匿名 models 401。不录入、不建议注册。",
+      "打假 2｜Aion「no card」是错的：官方 Rate Limits 页写明必须 Stripe 验卡激活（never charged、一卡一免费账号），未验卡 403。录入时已把 credit_card_required 改为「是」，并在 note 里写明目录口径错误。",
+      "打假 3｜Freelane 永久排除：README 用 irm https://aimitlab.tech/go | iex 安装，脚本解码后含 Invoke-HiddenCommand（服务端运行时下发命令）；/v1/models 返回 claude-fable-5.2、claude-opus-5.5 等虚构 id，真实推理固定回「❌ API error」。判据：管道执行 + 假目录 + 无真实推理。",
+      "到期只剩 1 天：Hetzner Inference API 2026-12-08 结束（匿名 401，需账号 key；不建议现在注册）。其余：Inception Mercury 12-28；七牛 Conatus 12-31 23:59（95 模型、available）；腾讯 TokenHub 12-31；OpenRouter Dots 3 Note 12-31。",
+      "观察池 18 条不变：OpenAI 订阅赠 API 额度仍单源（官方 404，watch-15）；TokenRouter 免费的是网关请求数、需 BYOK；AMD Radeon 需登录；Felo 大陆不可达。新增聚合信源 ClawLabsAI/free-ai-models（308★ 每日 live 清单）与 awesome-freellm-apis（6,522★），只作交叉源、不录入。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 22419
+  },
+  {
+   "date": "2026-12-08",
+   "title": "免费羊毛日报 · 2026-12-08",
+   "entry_count": 73,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 只推官方页能锚定的",
+     "picks": [
+      {
+       "name": "Experiential Labs：$0 每天 100 万 token，但你要先拿到 key",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "YC 背景 · 需虚拟 key"
+        }
+       ],
+       "body": "base https://api.experientiallabs.ai/v1，官方称同时兼容 OpenAI / Anthropic / Gemini 三套协议，内置路由、failover、spend controls 与 zero data retention（后者从 Pro 起）。定价页 Free 档写得清楚：每日 100 万 token、10 RPM、250K TPM，共享 GPT-6 Luna / DeepSeek V4.1 Flash / Clef（老账号另有 Jev），标「No credits」；同页另注新账号 60 RPM / 1M TPM 覆盖「其他非核心模型」，两档别混算。",
+       "meta": "门在哪：和其他免费层不一样，它目录不匿名——无 key GET /v1/models 实测 401 invalid_key，必须先注册拿虚拟 key。验卡口径存疑：官方页只写「No credits」，第三方（aiblogly 12-04）说 Free 模型要 $1 验卡（临时冻结或计入余额），单源 → 本条 credit_card_required 记「未公开」、credibility「中」。额度换算约 $9/月，是零卡候选里最大的一档。"
+      },
+      {
+       "name": "Hetzner 今天是最后一天，而且没有「之后」",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日到期"
+        },
+        {
+         "cls": "free",
+         "text": "归档"
+        }
+       ],
+       "body": "官方实验页原文写「This Experiment will end on 8 December 2026」，同日上线的是按 token 计费的商业产品（GLM-5.3 / GLM 5.3 Flash / Kolibri 1 / BGE-M3）。12-01 官方博客已宣布转付费，免费实验与付费产品之间没有过渡、没有 trial，只能开 €1 上限的 token 试跑。",
+       "meta": "别做的事：为「最后一天免费」去注册——它要完整账单信息，部分账号还要验卡，换来的是一次性试验。今天起把它当「已归档条目」，替代路径看你已有的七牛 Conatus（12-31 前有效）与 OrcaRouter 免费 6 个。"
+      },
+      {
+       "name": "Infron 的免费名单反弹回 6 个",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "存量变动"
+        },
+        {
+         "cls": "hot",
+         "text": "4→6"
+        }
+       ],
+       "body": "models 575→584（+9），:free 从 4 个回到 6 个：qwen/qwen3.8-27b:free 重新上架，并新增 deepseek/deepseek-v4.1-flash-1017:free；其余仍是 glm-5.3:free、kimi-k3.1-pro:free、qwen4-35b-a3b-uncensored:free、fish-audio 的 TTS。无 key 推理仍 401，余额 ≥$5 反滥用门槛与 1000 次/天口径未变。",
+       "meta": "对照：这是本周第一次「免费名单增加」——此前 OrcaRouter 216→217 持平、Nous 404→410 但免费仍只剩 1 个、七牛 95 持平。说明免费名单是旋转门：下架不等于永久消失，回架才是要盯的信号。"
+      },
+      {
+       "name": "LLM7 双出口都 429，VLM Run 是慢不是死",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "健康检查"
+        },
+        {
+         "cls": "hot",
+         "text": "两个误判"
+        }
+       ],
+       "body": "LLM7（92 模型）今天直连和代理都 429，此前「直连 200 / 代理 429」的出口差异消失——按共享 IP 配额型处理，主机未失效。VLM Run 代理口径 models 33→36，推理 200 但耗时 26.46s，超过脚本 20s 超时被判 TIMEOUT；手动复测 qwen/qwen3.5-0.8b 正常，qwen/qwen3.5-4b 已下架（404 且错误体列出当前模型）。",
+       "meta": "方法：超时 ≠ 失效。凡是脚本判 TIMEOUT 的条目，必须单独复测一次并记录耗时，否则每天都会把「慢」写成「死」；反过来，429 也要分「出口差异」与「配额耗尽」两种，前者换出口可解，后者换出口无解。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "双出口交叉复核（直连 IPv4 + Webshare）",
+     "picks": [],
+     "extra": [
+      "在架存活（直连 5 OK / 代理 6 OK）",
+      "限流与门槛（主机均存活）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "73 条的去重口径（独立池 45）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感与建议",
+     "sub": "基于 Prompt Methodology（INS-234~238，另补登 12-07 的 INS-229~233）",
+     "picks": [],
+     "extra": [
+      "产品 / 可靠性视角",
+      "合规 / 安全视角",
+      "SEO / GEO 视角",
+      "成本视角",
+      "增长 / 网赚视角"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "打假与到期提醒",
+     "sub": "",
+     "picks": [],
+     "extra": [
+      "今日首次录入（1 条，有官方定价页 + 实测端点）：Experiential Labs Free（api.experientiallabs.ai/v1，$0 档 100 万 token/天、10 RPM / 250K TPM、三协议兼容、zero data retention 从 Pro 起；目录不匿名，无 key 401 invalid_key；$1 验卡仅第三方单源 → 标「未公开」）。",
+      "到期 1｜Hetzner 免费实验今日结束：官方实验页明写 12-08 结束，12-01 起已按 token 计费、无免费试用；匿名 models 401、docs/cloud/inference 404。归档，不建议为它注册（要账单信息、部分账号要验卡）。",
+      "打假｜Freelane 端点已自毁：aimitlab.tech 今日 443 Connection refused，仓库却仍在推送、星数从 48 涨到 76。12-07 的「远程脚本 + 虚构模型名 + 无真实推理」结论不变，新增「域名短命」证据；star 增速与可信度无关。",
+      "观察池 18→23（5 条新增，均不录入）：BazaarLink（中转站，Free 6 模型 + auto:free、无 credit 10 RPM / 60 加权单位/天、站点总 20 RPM、另有 IP guard；匿名 models 200/225 模型、匿名推理 401）；smusmunrik/free-ai-model-connector（闭源 exe）；ScaleDown（401 需 x-api-key、压缩专用、单源）；Fortytwo（域名 TLS 不可达、单",
+      "自动领取无新突破，但卡点更硬：BazaarLink 明写「账号限额 + IP guard」双轨，Pollinations 对浏览器请求启用人机校验（403）而服务端 curl 不受限。一个账号 + 一个出口 IP 已是设计上限；叠加「免费实验转付费无过渡」，2026 年的方向是收紧而非放开。账号农场、接码仍不投入。",
+      "其余到期：硅基流动 Xing4.1-Preview 限时免费 12-15（单源）；Inception Mercury 12-28；七牛 Conatus 12-31 23:59（95 模型、available）；腾讯 TokenHub 12-31（每模型 100 万 token、1 年）；OpenRouter Dots 3 Note 12-31。"
+     ]
+    }
+   ],
+   "picks_total": 4,
+   "bytes": 23494
+  },
+  {
+   "date": "2026-12-09",
+   "title": "免费羊毛日报 · 2026-12-09",
+   "entry_count": 74,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 只推官方页能锚定的",
+     "picks": [
+      {
+       "name": "AetherComputee 免费层",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "免卡"
+        }
+       ],
+       "body": "印度主体网关，OpenAI 兼容（官网称另有 Anthropic 风格 /v1/messages）。$0：每月 5000 万 token，但 ToS 原文写的是 “5M daily manual console claim window”——每天去 Dashboard 点一次领 500 万，漏一天不补。Google 登录即发 aether-sk-live-…，未见验卡与手机号。",
+       "meta": "限额：30 RPM、20–30 并发、200k 上下文、128k 输出 · 目录：无 key /v1/models 200，7 个模型（5 个在免费位） · 风险：模型名含 claude-opus-5.5、gpt-6.2-sol 但 owned_by 是本网关，上游授权未披露。"
+      },
+      {
+       "name": "七牛 Conatus 限时免费",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "剩 22 天"
+        },
+        {
+         "cls": "free",
+         "text": "目录稳定"
+        }
+       ],
+       "body": "官方规则页有效期 2026-12-31 23:59，qiniu/conatus-free 仍 available（context 1,000,000 / max_tokens 128,000），目录 95 个模型里 4 个免费。中文区目前最稳的一档长上下文免费位，实名后可用。",
+       "meta": "动作：本周内先跑通，别拖到 12-31 当天；到期前我们会给同协议替代。"
+      },
+      {
+       "name": "硅基流动 Xing4.1-Preview",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "剩 6 天"
+        }
+       ],
+       "body": "限时免费到 12-15，中文额度站 12-08 核实仍在架（部分模型 / 要实名 / 免费期后收费）。该到期日目前只有单源，官方活动页未取到，按「单源」处理。",
+       "meta": "建议：可试用，不要把它写进长期方案；到期后自动转付费。"
+      },
+      {
+       "name": "Kilo 公共网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "当日最大"
+        }
+       ],
+       "body": "免费目录 476 个模型（12-08 为 470，+6），双出口 models 200。仍是免密/准免密场景里模型覆盖面最广的一档，适合做「多模型顺手测」。",
+       "meta": "注意：目录 63 万字节，抓取要放宽超时；Auto Free 可能把 prompt 路由到会记录数据的上游。"
+      },
+      {
+       "name": "LLM7 匿名网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "已恢复"
+        }
+       ],
+       "body": "昨天直连与代理同时 429，今天两个出口都回到推理 200（92 模型，匿名 50 万 token/天）。这是「429 ≠ 死」的最好教材：退避一天即可，不必换出口、更不必换号。",
+       "meta": "建议：把它当「日配额型」样本写进教程，避免读者一遇 429 就判死。"
+      },
+      {
+       "name": "OpenCode Inference",
+       "tags": [],
+       "body": "目录 116（12-08 111，+5）仍在涨，但推理 429 已连续第 17 天（双出口同码）。主机活着、共享配额没松，适合当「备用而不是主力」。",
+       "meta": "口径：目录在涨 ≠ 你能调通；把它放第二梯队。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "直连 + 代理双出口 · 强制 IPv4 · 2026-12-09 22:47 CST",
+     "picks": [],
+     "extra": [
+      "直连（清空代理环境变量）",
+      "代理（Webshare 出口）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "74 条的类型构成 · 以及「免费占比」这个更该看的指标",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感",
+     "sub": "INS-239~243 · 已写入灵感登记册并跟踪落地",
+     "picks": [],
+     "extra": [
+      "SEO / 产品",
+      "增长",
+      "安全",
+      "成本 / 运营",
+      "网赚 / GEO"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "打假与到期提醒",
+     "sub": "今天没通过核实的、以及快到期该动手的",
+     "picks": [],
+     "extra": [
+      "Agnes AI 不可达：目录站称 3 个免费模型、512k 上下文、约 30 RPM，但 12-09 直连 agnes-ai.com 与 apihub.agnes-ai.com 均 25–30s 超时（000）→ 单源 + 端点不可达，只记观察池 watch-24。",
+      "Star 增速继续脱钩：freelane 76→176★（24h +100、0 fork），而它的端点 aimitlab.tech 12-08 起 443 拒连。24h 星数翻倍 + 0 fork 已设为自动红旗项；同形态新面孔 luqman-v1/9router-go（334★/24h）进 watch-25，先审代码。",
+      "低可信目录：dhaulagani/awesome-free-ai-apis（3★）badge 的 Last Check 停在 2026-10-24，首页挂 $149/月 featured placement → 目录即广告位，不作信源。",
+      "到期清单：硅基流动 Xing4.1-Preview 12-15（剩 6 天，单源）；Inception Mercury 12-28 停服；七牛 Conatus 12-31 23:59（剩 22 天）；腾讯 TokenHub / OpenRouter Dots 12-31；Hetzner 已于 12-08 归档（免费→付费无过渡）。",
+      "自动领取的现实边界：今天第一次遇到「额度要靠人工按钮领取」的渠道（AetherComputee 的 5M claim），加上 Pollinations 对浏览器请求做人机校验、BazaarLink 的 IP guard——2026 年的三道门是「注册关、每日人工触发关、出口 IP 关」。临时邮箱与接码只解第一道，账号农场在后两道性价比为负。"
+     ]
+    }
+   ],
+   "picks_total": 6,
+   "bytes": 21768
+  },
+  {
+   "date": "2026-12-10",
+   "title": "免费羊毛日报 · 2026-12-10",
+   "entry_count": 75,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "结论先行 · 只推官方页能锚定的",
+     "picks": [
+      {
+       "name": "MySpec 免费内测",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新增"
+        },
+        {
+         "cls": "free",
+         "text": "免卡"
+        }
+       ],
+       "body": "spec 驱动的 AI 架构师：把一句需求拆成 constitution / requirements / solution / tasks 四文件包，再交给编码代理实现，另提供本地 MCP 给 Claude Code、Cursor 挂载。内测期首页写 “OPEN BETA - UNLIMITED AI”，浏览器登录即用，不要信用卡。",
+       "meta": "要看清三条：①「无限」只在 GA 之前，GA 后 Free 档变成 20 projects / 100 spec files / 20 分享链接每月（首页原文 “PRICING KICKS IN AT GA”）；②页面倒计时数字未填充、没有明确截止日，ToS §12 又写明 Beta 可随时终止 → 按「随时会关」用；③Free 的具体 AI 额度未公开，只能自己在 Usage 面板看 Requests / tokens / sessions。"
+      },
+      {
+       "name": "七牛 Conatus 限时免费",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "剩 21 天"
+        },
+        {
+         "cls": "free",
+         "text": "目录稳定"
+        }
+       ],
+       "body": "官方规则页有效期 2026-12-31 23:59，qiniu/conatus-free 仍 available（context 1,000,000 / max_tokens 128,000），目录 95 个模型里 4 个免费。中文区长上下文最稳的一档，实名后可用。",
+       "meta": "动作：本周内先跑通，别拖到 12-31 当天；到期我们会给同协议替代。"
+      },
+      {
+       "name": "硅基流动 Xing4.1-Preview",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "剩 5 天"
+        }
+       ],
+       "body": "限时免费到 12-15，中文额度站每日核实仍在架（部分模型 / 要实名 / 免费期后收费）。该到期日仍只有单源，官方活动页未取到。",
+       "meta": "建议：可试用，不要写进长期方案；到期自动转付费。"
+      },
+      {
+       "name": "Kilo 公共网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "当日最大"
+        }
+       ],
+       "body": "免费目录 475 个模型（12-09 476，-1），双出口 models 200。仍是免密/准免密场景里覆盖面最广的一档，适合「多模型顺手测」。",
+       "meta": "注意：目录约 63 万字节，抓取要放宽超时；Auto Free 可能把 prompt 路由到会记录数据的上游。"
+      },
+      {
+       "name": "LLM7 匿名网关",
+       "tags": [],
+       "body": "今天 直连推理 200、代理 429（91 模型，匿名 50 万 token/天）。连着三天三种组合（双 429 → 双 200 → 直 200/代 429），说明 429 只看当日匿名池消耗，跟出口无关。",
+       "meta": "用法：遇到 429 先退避一天、隔日复核，别换号、别换出口。"
+      },
+      {
+       "name": "VLM Run 视觉网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "代理可用"
+        }
+       ],
+       "body": "经代理出口 models 36（持平）、推理 200；直连仍 SKIP。仅 20 个自托管模型免费，外部 provider 模型会 401。",
+       "meta": "注意：只适合图像/视觉任务，文本场景用它性价比低。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "直连 + 代理双出口 · 强制 IPv4 · 2026-12-10 22:47 CST",
+     "picks": [],
+     "extra": [
+      "直连（清空代理环境变量）",
+      "代理（Webshare 出口）"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "75 条的类型构成 · 以及「免费占比」这个更该看的指标",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感",
+     "sub": "INS-244~248 · 已写入灵感登记册并跟踪落地",
+     "picks": [],
+     "extra": [
+      "产品 / 内容",
+      "增长",
+      "SEO / GEO",
+      "安全",
+      "成本 / 网赚"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "打假与到期提醒",
+     "sub": "今天没通过核实的、以及快到期该动手的",
+     "picks": [],
+     "extra": [
+      "Pollinations 503 不是死：直连首轮推理 503，代理同时 200；随后直连间隔 6 秒连测 3 次全部 200 → 共享默认 key 瞬时拥塞。凡单次 503/429 都要复测再判，别当天就把它从教程里删掉。",
+      "中文额度站正向下架：toukenai.com/free-tokens 在架 81→66（-15）、每日可领 17→13（-4）（最近核实 12-10）；aitujian.cn 167 项持平。这是本月第一次「条目变少」而不是变多，说明平台在清理过期活动。",
+      "Star 与可信度继续脱钩：freelane 176→177★，而 aimitlab.tech 12-10 仍 443 拒连。新增两条边界：TheGitAI（免费 coding agent，但「可能需手机验证」、额度官方不公布）、UncensoredLabs（一次性 $0.10 额度）→ 本轮不录入，前者进观察池、后者按 ROI 归档。",
+      "到期清单：硅基流动 Xing4.1-Preview 12-15（剩 5 天，单源）；Inception Mercury 12-28 停服；七牛 Conatus 12-31 23:59（剩 21 天）；腾讯 TokenHub / OpenRouter Dots 3 12-31。Hetzner 已于 12-08 归档（免费转付费无过渡）。",
+      "自动领取的现实边界（延续）：2026 年的三道门是「注册关、每日人工触发关、出口 IP 关」。今天的 MySpec 属第一类里最轻的一档（浏览器登录即可、免卡），但它是内测品——额度随时归零，这属于第四类风险：产品周期风险，账号农场在这里毫无意义。"
+     ]
+    }
+   ],
+   "picks_total": 6,
+   "bytes": 22533
+  },
+  {
+   "date": "2026-12-11",
+   "title": "免费羊毛日报 · 2026-12-11",
+   "entry_count": 76,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "按「实拿价值 ÷ 门槛」排序",
+     "picks": [
+      {
+       "name": "FreePi 免费推理 API",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新录"
+        },
+        {
+         "cls": "dead",
+         "text": "训练你的会话"
+        }
+       ],
+       "body": "inference.freepi.ai/v1，OpenAI 兼容，当前只有 1 个模型 deepseek-v4.1-flash。GitHub/Google/Apple 登录、免卡，在 dashboard 领免费 key；不带 key 调 chat 返回 401「Missing bearer API key」。",
+       "meta": "额度：官方明写「由服务器设定、不写固定数值」，`/usage` 看当日百分比，80% 提示，超额转慢速备用车道，次日重置。代价：会话 trace 用于训练、可能共享或出售，接受后无退出选项；每账号仅 1 个并发会话；alpha、无 SLA。"
+      },
+      {
+       "name": "七牛 Conatus 免费位",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "在架"
+        },
+        {
+         "cls": "hot",
+         "text": "剩 20 天"
+        }
+       ],
+       "body": "api.qnaigc.com/v1，目录 95、免费 4（qiniu/conatus-free 上下文 100 万 / 输出上限 12.8 万）。",
+       "meta": "到期：2026-12-31 23:59，剩余 20 天；需实名，额度 1 亿 token/天（充值后 10 亿）。"
+      },
+      {
+       "name": "OrcaRouter orcarouter/free",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "已回架"
+        }
+       ],
+       "body": "昨天还在「免费位 6→5」，今天目录 211→212、免费位回到 6。其余 5 个：deepseek-v4-flash-free、deepseek-v4.1-flash-free、tencent/hy3-free、tencent/hy4-preview-free、z-ai/glm-5.3-flash-free。",
+       "meta": "提示：免密调用无 key 会 401；这类「摘一天又挂回」的开关，别据此判断政策转向。"
+      },
+      {
+       "name": "Infron 免费位（含音频）",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "已回架"
+        }
+       ],
+       "body": "目录 587 持平，:free 由 5 回到 6 —— 昨天消失的 fish-audio/s2.1-pro-free/text-to-audio 重新在架；其余为 qwen3.8-27b、glm-5.3、kimi-k3.1-pro、qwen4-35b-a3b-uncensored、deepseek-v4.1-flash-1017。",
+       "meta": "门槛：需 $5 余额，1000 次/天共享。"
+      },
+      {
+       "name": "LLM7 匿名网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "双出口 200"
+        }
+       ],
+       "body": "目录 89（−2），推理直连与代理均 200（昨日代理侧 429 已恢复）。",
+       "meta": "口径：匿名 50 万 token/天，Bearer unused 仅对免费模型放行；429 属「当日匿名池消耗」型，与出口无关。"
+      },
+      {
+       "name": "硅基流动 Xing4.1-Preview",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "4 天后到期"
+        }
+       ],
+       "body": "免费模型池仍可用，但预览版活动 2026-12-15 结束（单源：toukenai 额度站）。",
+       "meta": "动作：要试就跑完；到期后按官方模型页确认是否转常规免费池，不要把 demo 挂在预览模型上。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "2026-12-11 22:47–22:48，强制 IPv4，双出口",
+     "picks": [],
+     "extra": [
+      "0 真实失效。Kilo 469 是九站里唯一持续下行的目录（476 → 475 → 469，三日连降 11 个），但 models 200 说明主机与网关正常；真正要看的是它下架的免费位有没有回来。"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "76 条 · 有效 64 / 失效 12",
+     "picks": [],
+     "extra": [
+      "本月主线变了：12-10 是「目录 +10、免费位 −4」，12-11 是「目录 −12、免费位 +2」。两天合成一个窗口看，是两个几乎等量的反向操作 —— 所以本周报起改用「免费位 3 日稳定度」而不是单日净变动。"
+     ]
+    },
+    {
+     "no": "04",
+     "title": "今日灵感",
+     "sub": "基于 Prompt Methodology · 可直接进 backlog",
+     "picks": [],
+     "extra": [
+      "INS-249 · 产品",
+      "INS-250 · 增长",
+      "INS-251 · SEO",
+      "INS-252 · 安全",
+      "INS-253 · 成本"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "打假与到期提醒",
+     "sub": "先看这几条再看额度",
+     "picks": [],
+     "extra": [
+      "免费位不是「政策」而是「开关」：Orca 昨天消失、今天回归；Infron 的 fish-audio 音频位同样隔日回架。以后遇到单日消失，先记「待确认」，连续 3 日同向再写进结论。",
+      "存量纠错：Requesty 的「不训练」只对付费档成立：官方 ToS（2026-08-14 版）5.9 + 6.2(a) 明确免费档账号内容可用于训练，且有少数「Training Permitted Model」的免费模型其上游本就训练；日志默认开启、保留≤30 天。已把 data_training 改「是（仅免费档）」、ToS 风险 低→中。",
+      "FreePi 的免费是「以会话换额度」：官方同意页原文——「Ads and training on your sessions keep it free」，traces 可能共享或出售，接受后无退出选项；云端沙箱还会重建项目快照用于训练。只跑公开代码。",
+      "到期清单（12-11 视角）：硅基流动 Xing4.1-Preview 12-15（剩 4 天，单源）；Inception Mercury 12-28 停服；七牛 Conatus 12-31 23:59（剩 20 天）；腾讯 TokenHub 12-31；OpenRouter Dots 3 Note 12-31。",
+      "自动领取边界：FreePi 单账号只允许 1 个活跃会话、额度随账号年龄浮动、alpha 无 SLA；专用邮箱/接码/账号农场资源到位前，只做信息采集与教程整理，不执行自动注册或自动领取。"
+     ]
+    }
+   ],
+   "picks_total": 6,
+   "bytes": 19927
+  },
+  {
+   "date": "2026-12-12",
+   "title": "免费羊毛日报 · 2026-12-12",
+   "entry_count": 78,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "按「实拿价值 ÷ 门槛」排序",
+     "picks": [
+      {
+       "name": "雄安国际TOKEN服务平台（个人 Free 档）",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新录"
+        },
+        {
+         "cls": "dead",
+         "text": "禁当后端"
+        }
+       ],
+       "body": "中国移动 × 中国雄安集团联合运营，宣称 300+ 模型。0 元领 1 亿 Tokens（折算额度），端点 http://xatokenhub.com:30080/tokenplan/v1，实测无 key 返回 401「Apikey Extract check」——端点真实、需 key。",
+       "meta": "门槛：手机扫码 + 人脸实名，一次性、有效期 1 个月、到期清零；按模型系数扣减（DeepSeek-V4-Flash-0731 ≈0.6×、Kimi-K2.6 ≈15×）。红线：订购页明写仅限 Claude Code / OpenCode / OpenClaw 等 AI 工具交互，不可用于自动化脚本或应用后端，违规停号并追回额度。"
+      },
+      {
+       "name": "UCloud 星图 新客 25 元算力金",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新录"
+        },
+        {
+         "cls": "free",
+         "text": "双源核实"
+        }
+       ],
+       "body": "官方活动页原文：注册 + 实名即可领取，每人限领限兑一张；¥25 星力卡抵扣星图平台的模型调用费，可调 DeepSeek / 通义千问 / Kimi / 智谱 GLM / MiniMax / 豆包 等百款。",
+       "meta": "性质：一次性补贴、用完即止、未公示统一截止日、名额先到先得；券有独立有效期。它的用途是「试点几个模型」，不是长期跑量 —— 券尽后会自动转正常计费。"
+      },
+      {
+       "name": "七牛 Conatus 免费位",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "在架"
+        },
+        {
+         "cls": "hot",
+         "text": "剩 19 天"
+        }
+       ],
+       "body": "api.qnaigc.com/v1，目录 95、免费 4（qiniu/conatus-free 上下文 100 万 / 输出上限 12.8 万），今日与昨日完全持平。",
+       "meta": "到期：2026-12-31 23:59，剩余 19 天；需实名，额度 1 亿 token/天（单笔充值满 100 元提至 10 亿）。"
+      },
+      {
+       "name": "OpenRouter :free 免费位",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "+1 回升"
+        }
+       ],
+       "body": "目录 466（+2），:free 由 11 回到 12（含 openrouter/free 路由别名，真实免费模型 11 个）；prompt=0 口径 14 个持平。",
+       "meta": "提示：第三方中文站写「OpenRouter 11 个免费模型」——差的正是那个路由别名，统计时别把别名当模型。"
+      },
+      {
+       "name": "Infron 免费位（含音频）",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "回架第二日"
+        }
+       ],
+       "body": "目录 588（+1），:free 稳定在 6：qwen3.8-27b、glm-5.3、kimi-k3.1-pro、qwen4-35b-a3b-uncensored、deepseek-v4.1-flash-1017、fish-audio/s2.1-pro-free。",
+       "meta": "门槛：需 $5 余额，1000 次/天共享；昨日回归的音频位连续第二日在架。"
+      },
+      {
+       "name": "硅基流动 Xing4.1-Preview",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "3 天后到期"
+        }
+       ],
+       "body": "免费模型池仍可用，预览版活动 2026-12-15 结束（仍为单源：toukenai 额度站在架清单）。",
+       "meta": "动作：要试就跑完；到期后回官方模型页确认是否转常规免费池，别把 demo 挂在这个预览模型上。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康检查",
+     "sub": "2026-12-12 22:47–23:05，强制 IPv4，双出口",
+     "picks": [],
+     "extra": [
+      "口径纠正：VLM Run「401」不是失效，是打错了域。健康脚本探的是 api.vlm.run（平台 API，需 key），今日直连与代理都返回 401「Missing Authorization bearer token」；而官方文档标注的匿名网关 gateway.vlm.run/openai/models 经代理 200 / 35 个模型、/chat/completions 推理 200（qwen/qwen3.5-0.8b，2.5s），直连仍 000（地区不可达）。→ 探",
+      "0 真实失效。Kilo 465 是九站里唯一连续四日下行的目录（476 → 475 → 469 → 465，累计 −11），但 models 200 说明主机与网关正常；BlockRun 与 LLM7 今日出现「直连 200 / 代理 429」分裂 → 限流按出口 IP/共享池计。"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "78 条 · 有效 66 / 失效 12",
+     "picks": [],
+     "extra": [
+      "免费位「连续两日回升」，但趋势仍未确立：12-10 −4 → 12-11 +2 → 12-12 +1，两天同向、一天反向，按自定规则（连续 3 日同向）尚不成立，本报告只写「连续两日回升」。同期目录净 −3，两套开关继续各走各的。",
+      "观察池 28 → 32，新增四个「能被程序调用」的数据源：token-fbi.com/data.json（55 条）、ai-freebie-radar 的 activities.json（89 平台/115 项，含 GPU 算力金）、aiymao 的 /api/v1 与 MCP（1379 条 + 285 条坟场）、free-token-hunter（41 渠道 CLI，含 verify/discover）。今日两条新录都由前两者先发现。"
+     ]
+    },
+    {
+     "no": "04",
+     "title": "今日灵感",
+     "sub": "基于 Prompt Methodology · 可直接进 backlog",
+     "picks": [],
+     "extra": [
+      "INS-254 · 工程 / 运维",
+      "INS-255 · 产品 / 内容",
+      "INS-256 · SEO",
+      "INS-257 · 成本 / 网赚",
+      "INS-258 · 安全 / 供应链"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "打假与到期提醒",
+     "sub": "先看这几条再看额度",
+     "picks": [],
+     "extra": [
+      "401 有两种，别混：一种是「匿名层真关了」，一种是「探错了域」。判据是拿官方文档的 base URL 手测；VLM Run 今日属后者，api.vlm.run 401 而 gateway.vlm.run/openai 200/35。",
+      "雄安 1 亿 Tokens 的两个前提：①额度数值目前只有第三方数据集单源，官方 Free 档页面未公示，故只记「中」置信、只进「含低置信上限」；②订购页明写禁自动化脚本 / 应用后端，当站点日更的固定上游会违反条款。",
+      "免费位不是「政策」而是「开关」：Orca 212/6、Infron 588/6 回架后已稳定两日；OpenRouter :free 又 +1。单日消失先记「待确认」，连续 3 日同向才写结论。",
+      "到期清单（12-12 视角）：硅基流动 Xing4.1-Preview 12-15（剩 3 天，单源）；七牛 Conatus 12-31 23:59（剩 19 天）；Inception Mercury 12-28 停服；腾讯 TokenHub 12-31；OpenRouter Dots 3 Note 12-31。",
+      "15 语种平台存活抽查：403 不等于死。今日 15 个样本里 7 个是 403（Cloudflare 反爬，站点活着）、1 个是「000 + 美线代理 200」（地区限制）、1 个是「000 + DNS 仅 AAAA」（PTT，IPv6 单栈）、2 个是旧域名迁移（toloka.yandex.com → toloka.ai）。自动领取仍不执行：资源到位前只做采集与教程整理。"
+     ]
+    }
+   ],
+   "picks_total": 6,
+   "bytes": 21919
+  },
+  {
+   "date": "2026-12-13",
+   "title": "免费羊毛日报 · 2026-12-13",
+   "entry_count": 80,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "按「实拿价值 ÷ 门槛」排序",
+     "picks": [
+      {
+       "name": "魔搭 ModelScope API-Inference",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新录"
+        },
+        {
+         "cls": "free",
+         "text": "国内直连"
+        }
+       ],
+       "body": "阿里云自营算力的一手免费层，api-inference.modelscope.cn/v1 OpenAI 兼容。今天实测目录 匿名 200 / 42 个模型（DeepSeek-V4.1-Flash-1017、MiniMax-M3、Kimi-K3.1-Pro、LongCat-Flash-Lite）。",
+       "meta": "门槛：绑阿里云账号 + 实名认证（这条第三方大多漏写）。额度：官方现页为「按平台压力动态限流」，超额可用魔粒兑换（0.5/1/2 魔粒每次）。"
+      },
+      {
+       "name": "JigsawStack Free 层",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新录"
+        },
+        {
+         "cls": "dead",
+         "text": "不是聊天网关"
+        }
+       ],
+       "body": "官方定价页写得极清楚：1M tokens/月、全模型可用、1 项目 1 成员、日志只留 2 天、免卡。适合做 OCR / 结构化抽取这类低频高价值任务，别拿来替代对话后端。",
+       "meta": "两个坑：推理耗时也计 token（1ms = 1 token），OCR 长耗时调用会把字面额度吃掉；Free 档要求在站点页脚挂官方 badge；超额是「暂停到周期结束」，不会自动转付费。"
+      },
+      {
+       "name": "七牛云 Conatus 1024 免费模型季",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "剩 18 天"
+        }
+       ],
+       "body": "目录 95、免费位 4（qiniu/conatus-free、z-ai/glm-4.5-air-free、nemotron-3-ultra-550b-a55b0-free、kimi-k3-free），实名后每日 1 亿 token，充值满 100 元提至每日 10 亿。",
+       "meta": "截止 2026-12-31 23:59；每日 0 点重置、不结转。"
+      },
+      {
+       "name": "OpenRouter 免费池",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "12 个零价位"
+        }
+       ],
+       "body": "目录 466 持平，:free 后缀 11 个 + 路由别名 openrouter/free 1 个 = 12 持平；pricing.prompt=0 仍是 14 个。",
+       "meta": "昨天日报写过「:free 11→12」，今天核实结论是别名一直在册——昨天的「-1」是数法差异，不是下架。"
+      },
+      {
+       "name": "Infron / OrcaRouter（免密目录型）",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免费位 6 + 6"
+        }
+       ],
+       "body": "Infron 目录 588 持平、:free 6（含 fish-audio/s2.1-pro-free 音频位，需 $5 余额门槛）；OrcaRouter 目录 213（+1）、免费位 6 持平（deepseek-v4-flash/free、tencent/hy3-free、glm-5.3-flash-free）。",
+       "meta": "两家都是「目录大、免费位小」，免费占比才是可用性，别拿目录数当福利数。"
+      },
+      {
+       "name": "硅基流动 Xing4.1-Preview",
+       "tags": [
+        {
+         "cls": "dead",
+         "text": "剩 2 天"
+        }
+       ],
+       "body": "Xing4.1-Preview（285B、17B 激活、1M 上下文）免费调用至 12-15，12-16–12-20 转 2 折。想试长上下文是最后窗口。",
+       "meta": "到期口径单源（toukenai），以官方控制台为准。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康：双出口，0 真实失效",
+     "sub": "直连 7 OK / 1 RATE / 1 SKIP；代理 6 OK / 2 RATE / 1 TIMEOUT",
+     "picks": [],
+     "extra": [
+      "VLM Run 不是死了，是探针超时。脚本 20s 内没等到推理响应 → 记 TIMEOUT；人工经同一代理复测 3/3 全 200（1.47s / 2.51s / 2.32s）。规则：TIMEOUT 一律再打 2~3 次，仍不通才记 FAIL。直连仍 000（地区不可达），这条不变。",
+      "双出口分裂第 2 天。昨日 BlockRun / LLM7 是「直连 200、代理 429」，今日 OVH 同型。说明限流按出口 IP 计数——同一时刻两侧结论不可互相印证，只能各自记账；别用「另一条出口通了」去推翻一侧的 429。"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "80 条 / 有效 68 / 失效 12",
+     "picks": [],
+     "extra": [
+      "免费位「连续两日回升」今日中断。12-10 −4 → 12-11 +2 → 12-12 +1 → 12-13 ±0。按自定「连续 3 日同向」规则，回升趋势不成立；今天只写「持平」，不写「继续回升」。",
+      "观察池 32→36，四类分工。openrouter-uptime（15 分钟轮询 ~1,150 端点，补上下架历史）｜verified-ai-free-tiers（每数字带来源+核验日期，免鉴权 MCP）｜free-llm-api-tiers（not stated 不猜、拒收共享 key/批量注册）｜keyless-llm（中文自托管，README 专章「只在免鉴权场景有意义」）。"
+     ]
+    },
+    {
+     "no": "04",
+     "title": "今日灵感",
+     "sub": "INS-259~263，已登记进灵感册",
+     "picks": [],
+     "extra": [
+      "工程 / 运维",
+      "安全 / 供应链",
+      "内容 / SEO",
+      "成本 / 网赚",
+      "增长 / 产品"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "判据、打假与到期",
+     "sub": "今天真正改的是判据",
+     "picks": [],
+     "extra": [
+      "403 ≠ 活着（今日反例）。yimresearch.com 昨日 403 被记「反爬存活」，今日跟 302 落到 hugedomains.com/domain_profile.cfm?d=yimresearch.com（域名停放待售）→ 平台已弃站。凡 403/302 都要跟一次 -L，落地到 HugeDomains / Sedo / GoDaddy 停放页即判死。",
+      "301 ≠ 失效。Comologia（→ comologia.com）、BountyCore（→ www.bountycore.com）都只是规范化，跟一次即 200。PTT 000 是 IPv6 单栈、EZMoney 000 是 DNS 无解析（代理也 502）——三种 000 分开记，禁止合并成「失效」。",
+      "旧口径会被无限复制。ModelScope「2000 次/天、单模型 500」在 Cherry Studio 文档 / freeairouter / token-fbi 完全一致，而官方页已撤；token-fbi 还写「无需实名」与官方「须实名」冲突。→ 第三方一致性 ≠ 官方现行口径，额度数值必须回官方现页取原文。",
+      "到期清单（12-13 视角）。硅基 Xing4.1-Preview 12-15（剩 2 天）；七牛 Conatus 12-31（剩 18 天）；Inception Mercury 12-28 停服；腾讯 TokenHub / OpenRouter Dots 12-31。",
+      "今日排除。Morph（api.morphllm.com，旧免费额度已停文档化、转非零定价，freellmpool 全路由 disabled）；Ollama Cloud（需账号、无公开免费额度口径）；zcode2api（反向代理智谱额度，灰色）。仍只作线索：XuexGao/free-llm-router、YangmaoSwitch/catalog、manthan-run。"
+     ]
+    }
+   ],
+   "picks_total": 6,
+   "bytes": 20784
+  },
+  {
+   "date": "2026-12-14",
+   "title": "免费羊毛日报 · 2026-12-14",
+   "entry_count": 81,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "按「实拿价值 ÷ 门槛」排序",
+     "picks": [
+      {
+       "name": "Prior Labs TabPFN-4 Free",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新录"
+        },
+        {
+         "cls": "dead",
+         "text": "token 不是字"
+        }
+       ],
+       "body": "官方文档写得最像样的一份：每日 500 万 / 每月 500 万「计算 token」（新户前 14 天月 2000 万），预测与 Thinking 共用预算，超预算直接 429 不降速、70% 发预警邮件。能力是表格数据的分类与回归预测，走 SDK / REST / MCP。",
+       "meta": "门槛：官方未提绑卡（第三方称仅邮箱）、本轮未注册。端点实测 api.priorlabs.ai/health 200。关键坑：这里的 token 是算力单位，不能和聊天模型的字数比，也不进我们的文本总量。"
+      },
+      {
+       "name": "VLM Run 匿名视觉网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "脚本首次自判 OK"
+        }
+       ],
+       "body": "今天代理下 models 200/35 + 推理 200，健康脚本自己就判了 OK——昨天那次 TIMEOUT 由此确认是探测抖动。20 个自托管模型匿名免费，仅按 IP 限速（10/min · 30/hr · 100/day）。",
+       "meta": "直连仍 SKIP（地区不可达）；api.vlm.run 与 gateway.vlm.run 是两套域，探针只认后者。"
+      },
+      {
+       "name": "七牛云 Conatus 1024 免费模型季",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "剩 17 天"
+        }
+       ],
+       "body": "目录 97（+2）、免费位 4 持平（qiniu/conatus-free、z-ai/glm-4.5-air-free、nemotron-3-ultra-550b-a55b0-free、kimi-k3-free）。活动页今日实测 status=active、endAt=2026-12-31T23:59:59+08:00。",
+       "meta": "实名后每日 1 亿 token、充值满 100 元提至每日 10 亿；每日 0 点重置、不结转。"
+      },
+      {
+       "name": "OpenRouter 免费池",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "13 + 别名 1"
+        }
+       ],
+       "body": "目录 469（+3），:free 后缀 13（+2），其中含 2 个 ~ 前缀的 latest 别名（~recursive/flint-latest:free、~z-ai/glm-latest:free），路由别名 openrouter/free 仍在册；prompt=0 且 completion=0 共 16（+2）。",
+       "meta": "今日新面孔里 scaledown/toolcall:free 与 token-fbi 的「ScaleDown 5 款任务型模型 12 月全月免费」对得上——这是本轮唯一一次「目录变动 + 第三方条目」互证。"
+      },
+      {
+       "name": "Infron / OrcaRouter",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "目录 619 / 218"
+        }
+       ],
+       "body": "Infron 619（+31，单日最大增量）、:free 6 持平（含 fish-audio/s2.1-pro-free 音频位，需 $5 余额门槛）；OrcaRouter 218（+5）、免费位 6 持平。",
+       "meta": "目录涨 31 而免费位一个没多——目录规模不等于福利规模，这条今天又验证了一次。"
+      },
+      {
+       "name": "硅基流动 Xing4.1-Preview",
+       "tags": [
+        {
+         "cls": "dead",
+         "text": "最后 1 天"
+        }
+       ],
+       "body": "toukenai 今日（2026-12-14）仍标「限时免费 / 要实名 / 免费期后收费」。按公开到期口径，12-15 是最后一日，12-16–12-20 转 2 折。",
+       "meta": "到期口径单源（toukenai）；api.siliconflow.cn/v1/models 无 key 仍 401，明日终裁。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康：双出口，0 真实失效",
+     "sub": "直连 5 OK / 3 RATE / 1 SKIP；代理 5 OK / 4 RATE / 0 FAIL",
+     "picks": [],
+     "extra": [
+      "429 今天换了含义，别当成「服务变差」。昨天 OVH 直连 200 / 代 429、BlockRun 双 200；今天 OVH 与 BlockRun 双出口全 429、LLM7 反过来「直 200 / 代 429」。四家在同一天换了形态，说明它计的是出口 IP 的匿名配额——同一个 429 在不同日期不可横向比「稳定率」。",
+      "VLM Run 结案：昨天那次不是死，是抖。今天代理下 models 200/35 + 推理 200，脚本自己判 OK，无需人工复测。方法论上这条已从「待验证」转为「已确认」：20s 超时是探测参数，不是服务状态。"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "81 条 / 有效 69 / 失效 12",
+     "picks": [],
+     "extra": [
+      "免费位回升恢复，但仍只算单日。12-10 −4 → 12-11 +2 → 12-12 +1 → 12-13 ±0 → 12-14 +2。按自定「连续 3 日同向」规则，不写「趋势确立」；今天只记「+2」。",
+      "观察池 36→40，四类「工具型」互补。free-llm-atlas（19 provider 每日 06:00 UTC 探针，带 requires_card 字段）｜freellmwatch（本地额度看板，按 00:00 UTC / Pacific / 滚动 7 天 / IP 小时桶 分桶）｜promptspend（188 模型，价格带来源与时间戳）｜Freetoken-Router（族归一 + 三层路由 + 错误率优先于速度 + 对外监听强制 token）。"
+     ]
+    },
+    {
+     "no": "04",
+     "title": "今日灵感",
+     "sub": "INS-264~268，已登记进灵感册",
+     "picks": [],
+     "extra": [
+      "产品 / 运营",
+      "运维",
+      "数据 / 成本",
+      "内容 / SEO",
+      "增长 / 覆盖"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "判据、打假与到期",
+     "sub": "今天改的不是结论，是「读法」",
+     "picks": [],
+     "extra": [
+      "同一个 429，三天三种含义。12-12 BlockRun/LLM7「直 200 / 代 429」→ 12-13 OVH 同型 → 12-14 OVH/BlockRun 双 429、LLM7 反向。同码不同义：先问「按出口 IP 的匿名配额」还是「全局冷却」，再决定要不要写「服务退化」。",
+      "探测参数不够 ≠ 站点坏了。Requesty 目录 ≥60s：首发 TLS 证书错（router.requesty.ai）、50s 只收 1,036,035 字节（半截 JSON）、100s 才收全 1,206,443 字节 200。→ 证书错误应重试，截断应加超时，两者都不该记 FAIL。",
+      "条款页「变 JS 壳」是个新风险。魔搭 modelscope.ai/docs/model-service/API-Inference/limits 从「可静态取正文」变为 5,033 字节 的壳（<title> 之后全是脚本）。条款还在，但静态抓取拿不到了——这类页必须换渲染或换路径，否则我们自己的「取证链」会断。",
+      "token 不一定等于字（今天首次定价）。TabPFN 的 token 是算力单位，JigsawStack 把服务端耗时折算成 token（1ms = 1 token），雄安按模型系数折算。→ 加总前先问单位，五类分开记；本月度总量因此保持不变（3.479 / 4.453 / 5.453 亿）。",
+      "15 语种三条新证据。① 旧域 toloka.yandex.com 000 + 新域 toloka.ai 403 = 域名迁移，不是死亡；② Opinion Box 直连连续第 2 日 200 → 昨天的 000 更像瞬时故障，「地区限制」标签降级为「出口相关」；③ Yimresearch 连续第 2 日落 Hugedomains 停放页，正式改判弃站，替入 pantip.com（200）。",
+      "到期清单（12-14 视角）。硅基 Xing4.1-Preview 12-15（最后 1 天）；七牛 Conatus 12-31（剩 17 天）；Inception Mercury 12-28 停服；腾讯 TokenHub / OpenRouter Dots 12-31。"
+     ]
+    }
+   ],
+   "picks_total": 6,
+   "bytes": 21552
+  },
+  {
+   "date": "2026-12-15",
+   "title": "免费羊毛日报 · 2026-12-15",
+   "entry_count": 82,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "按「实拿价值 ÷ 门槛」排序",
+     "picks": [
+      {
+       "name": "面壁 ModelBest · MiniCPM-V 4.7",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新录"
+        },
+        {
+         "cls": "free",
+         "text": "0 积分"
+        }
+       ],
+       "body": "MiniCPM-V-4.7-1B 与 -35B-A3B 限时免费，输入输出都不扣积分；图片/视频用 base64 传入，256K 上下文、深度思考、函数调用、上下文缓存，接口 OpenAI 兼容（国内站另兼容 Anthropic 格式）。",
+       "meta": "门槛：国内站要中国大陆手机号（邮箱注册也需绑手机）；国际站支持邮箱 / Google / GitHub，不要手机号。截止日未公开；官方价格页本轮 403（WAF）读不到，额度口径来自两条独立第三方，credibility 记「中」。"
+      },
+      {
+       "name": "七牛云 Conatus 免费模型季",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "剩 16 天"
+        }
+       ],
+       "body": "目录 97 持平、免费位 4 持平（qiniu/conatus-free、z-ai/glm-4.5-air-free、nemotron-3-ultra-550b-a55b0-free、kimi-k3-free）。活动页今日仍 status=active、endAt=2026-12-31T23:59:59+08:00。",
+       "meta": "实名后每日 1 亿 token、单笔满 100 元充值提至每日 10 亿；每日 0 点重置、不结转。"
+      },
+      {
+       "name": "BlockRun 免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "推理 200 恢复"
+        }
+       ],
+       "body": "目录 124 持平，推理直连今天回到 200——昨天是双出口 429。48 小时内「200→429→200」三次翻转，是「429 按出口 IP 配额」最干净的一例。",
+       "meta": "单模型高峰 429 时可切换其余免费模型，别死磕一个 id。"
+      },
+      {
+       "name": "OpenRouter 免费池",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "13 + 别名 1"
+        }
+       ],
+       "body": "目录 469 持平，:free 后缀 13 持平（含 ~recursive/flint-latest:free、~z-ai/glm-latest:free 两个 latest 别名），路由别名 openrouter/free 1 个，prompt=0 且 completion=0 共 16 持平。",
+       "meta": "免费位连续 2 日不动——这种「不动」本身是好事，比每天换面孔稳。"
+      },
+      {
+       "name": "OrcaRouter",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "目录 219 / 免费位 6"
+        }
+       ],
+       "body": "目录 219（+1）、免费位 6 持平（deepseek-v4-flash-free、deepseek-v4.1-flash-free、tencent/hy3-free、tencent/hy4-preview-free（新）、z-ai/glm-5.3-flash-free + orcarouter/free 别名）。",
+       "meta": "免键访问，但目录 219 里只有这 6 个免费位——免费占比仍是选型第一指标。"
+      },
+      {
+       "name": "硅基流动 Xing4.1-Preview",
+       "tags": [
+        {
+         "cls": "dead",
+         "text": "口径待明日裁决"
+        }
+       ],
+       "body": "官方定价页（519,480 字节）今天三列仍全标「免费」——这是本轮第一次拿到官方一手「仍免费」的证据；但「12-15 为最后一日、12-16 起 2 折」这条只有 toukenai 单源。",
+       "meta": "明日（12-16）若官方页仍标免费，则「12-15 截止」这条第三方口径降级为误传。这就是单源条目的正确用法：留一个可被明天推翻的日期。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康：直连 0 失效，代理整条挂了",
+     "sub": "直连 6 OK / 2 RATE / 1 SKIP；代理 9 FAIL（出口故障）",
+     "picks": [],
+     "extra": [
+      "出口没测就记网关，是这套日报最容易犯的错。今天 9/9 网关在代理侧 000，若直接写表，读者会以为「免费层集体死亡」。正确顺序：先打一次 example.com 探针判断出口 → 再谈站点；出口挂掉时整批标 EXIT_UNAVAILABLE，不计 FAIL。",
+      "VLM Run 本轮未复核（不是失效）。它只有代理可达，代理端点今天就挂了；状态沿用「有效（需代理）」，待代理恢复后复测。把「测不到」写成「失效」是昨天刚立的规矩，今天立刻用上。"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "82 条 / 有效 70 / 失效 12",
+     "picks": [],
+     "extra": [
+      "免费位本周首次净减：−2。12-10 −4 → 12-11 +2 → 12-12 +1 → 12-13 ±0 → 12-14 +2 → 12-15 −2。回升只维持一天，趋势仍不成立；这次的减来自 Infron 6→4（两个 :free 消失），而它同日目录只掉 1 —— 再次说明目录与免费位是两条不同的曲线。",
+      "观察池 40→44，四类工具型互补。llm-free-tier-observed（按官方重置时刻验证能否恢复，区分 429/overload，日英双语、CC BY 4.0）｜FreeStack（WAF 站点标 needs_review 不假验、整类剔除「仅免费试用」）｜FreeLLM-Hub（本地多 key 配额 + 熔断退避 + 成本台账）｜9router-pro（红旗样本：额度转售产品化 + OpenCode 指纹对齐）。"
+     ]
+    },
+    {
+     "no": "04",
+     "title": "今日灵感",
+     "sub": "INS-269~273，已登记进灵感册",
+     "picks": [],
+     "extra": [
+      "运维 · 必做",
+      "内容 / SEO",
+      "产品",
+      "安全 / 供应链",
+      "成本 / 网赚"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "判据、打假与到期",
+     "sub": "今天改的是「怎么读码」",
+     "picks": [],
+     "extra": [
+      "000 不是状态，是「这次没连上」。toloka.yandex.com（俄语旧域）第一次探测 20s 超时 0 字节（000），紧接着两次 503 —— 说明旧域仍可解析、源站主动 503。昨天据此写的「000 = DNS 无解析」需修正，但「域名已迁移到 toloka.ai」的结论不变。单次 000 不构成失效证据。",
+      "apex 与 www 必须分别测。bountycore.com 今日 503，而 www.bountycore.com 200。昨天只记「落地 www 200」，今天在 apex 上就会翻车。规则：记录最终 URL，且命中 50x 时先换主机名复测。",
+      "403 不全是反爬。面壁 platform.modelbest.ai（含 /console/docs/models、/pricing）全路径 403，返回 noindex + CSP default-src none 的拦截页 —— 这是 WAF 可见性问题；同域 API 侧 api.modelbest.cn/v1/models 回 401，反证端点真实存在。按约定不绕反爬，标「需浏览器」而非「失效」。",
+      "star 数已经不可信。Ebony-Vinyl/dsh-our-free-model 98,634★ / 2,852 fork / 345MB / 创建 2026-09-24；同日 giienew/9router-pro（141★）把「额度转售」做成产品，并宣称「OpenCode Free aligned」+ tool-call 指纹就地归一。这个生态的公开指标可以被批量制造。",
+      "第三方「没刷新」也是信号。今日 toukenai（66/12，页内 12-15）与 aitujian（168，页内 12-15）已刷新；free-llm.com（92/486，页内 Dec 14）与 freeinference.dev（399/50，页内 Updated 14 Dec）未刷新 → 交叉核验时必须写明「未刷新」，不能当成「无变化」。",
+      "到期清单（12-15 视角）。七牛 Conatus 12-31（剩 16 天，活动页 status=active）；硅基 Xing4.1-Preview 单源口径「12-15 最后一日」待明日裁决；Inception Mercury 12-28 停服；腾讯 TokenHub / OpenRouter Dots 12-31。"
+     ]
+    }
+   ],
+   "picks_total": 6,
+   "bytes": 22031
+  },
+  {
+   "date": "2026-12-16",
+   "title": "免费羊毛日报 · 2026-12-16",
+   "entry_count": 83,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "按「实拿价值 ÷ 门槛」，并标在架天数",
+     "picks": [
+      {
+       "name": "金山云星流 · 每模型 100 万 Tokens",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新录"
+        },
+        {
+         "cls": "free",
+         "text": "一次性"
+        }
+       ],
+       "body": "开通模型 API 服务后自动发放免费额度：每个文本模型、每个视觉理解模型 100 万 Tokens（视频/图片生成没有）。聚合 GLM-5.x / DeepSeek-V4 / Kimi-K3 / MiniMax-M3 / Qwen3.x / MiMo-V2.6 等。",
+       "meta": "最大坑不是额度，是余额：官方原文「账户欠费后，即使其他模型有免费额度也无法进行 API 调用」。另：有效期未公开（不按永久算）、是否实名官方页未写、base URL 需开通后看控制台。"
+      },
+      {
+       "name": "七牛云 Conatus",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "剩 15 天"
+        }
+       ],
+       "body": "目录 97、免费位 4 均持平；活动页今日仍 status=active、endAt=2026-12-31T23:59:59+08:00。这是本轮唯一一个把截止时间写在页面上的福利。",
+       "meta": "实名后每日 1 亿 token，单笔满 100 元充值提至每日 10 亿；每日 0 点重置、不结转。"
+      },
+      {
+       "name": "BlockRun 免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "推理 200 第 2 日"
+        }
+       ],
+       "body": "目录 123（−1），推理直连连续第 2 日 200。12-13 起「200→429→200→429→200」的翻转已经出现 4 次，全部由出口 IP 配额解释，与站点稳定性无关。",
+       "meta": "建议在代码里做「换模型重试」而不是「等 60 秒重试」——它是按模型分容量，不是按账号。"
+      },
+      {
+       "name": "OpenRouter 免费池",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "13 + 别名 1"
+        }
+       ],
+       "body": "目录 473（+4），:free 后缀 13 持平（含 2 个 ~latest 别名），零价 17（+1）。目录在涨、免费位不动，是这套体系里最健康的形态。",
+       "meta": "零价 ≠ 免费位：prompt=0 且 completion=0 的 17 个里有 4 个不在 :free 名录内，按「名录」还是「价格」筛，结果不同，写教程时要说清。"
+      },
+      {
+       "name": "Kilo 公共网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "469（+5）"
+        }
+       ],
+       "body": "目录 469、:free 9、零价 19。今天它演了一次「假死」：45 秒探测首探 503（91 字节），4 秒后复测 200（638,021 字节）。",
+       "meta": "记住：503 也是一次就判不得死。免费模型全部 mayTrainOnYourPrompts=true，禁发敏感数据。"
+      },
+      {
+       "name": "Infron / Nous / Vercel / Inferbase",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "目录在涨"
+        }
+       ],
+       "body": "Infron 624（+6）但免费位 4→3（fish-audio 的 -free 消失）；Nous 413（+1）/1；Vercel 542（+3）/2；Inferbase 155（+2）。",
+       "meta": "这四家共同的形态是「目录涨、免费位不动或降」——说明新增的多是付费模型，不是羊毛。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康：直连 0 失效，代理连续第 2 天缺席",
+     "sub": "直连 6 OK / 2 RATE / 1 SKIP；代理端点级失效（症状变了，结论没变）",
+     "picks": [],
+     "extra": [
+      "「000 要复测」这条昨天只写了一半。今天 Kilo 首探 503（30 字节级的 91 字节错误页）、4 秒后 200（638KB）——50x 与 000 一样，一次不足以判死。已把规则改成「首探失败 → 立即复测 2 次，任一次 OK 记 FLAP」，FLAP 单独计数、不并入 FAIL。",
+      "VLM Run 第 2 天未复核，不是失效。它只有代理可达，而代理端点自 12-15 起失效；状态沿用「有效（需代理）」并标「待代理恢复后复测」。这是我们自己定的规矩：测不到就写测不到，不写死。"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "83 条 / 有效 71 / 失效 12",
+     "picks": [],
+     "extra": [
+      "免费位连续第 2 日净减：−4（昨天 −2）。12-10 −4 → 12-11 +2 → 12-12 +1 → 12-13 ±0 → 12-14 +2 → 12-15 −2 → 12-16 −4。两天同向，按我们自己的规矩才算「趋势勉强成立」，但仍只看 2 天，不下结论。减的构成很集中：Orca −3（含一日游）+ Infron −1。",
+      "观察池 46 个，今天新增的两个都在「方法论」层。stillfree 给「引文级核实」的模板（每条限额引官方原句 + 复检原句是否还在页）｜awesome-freellm-apis（6,793★ / 1,085 fork）是「聚合站 + GitHub 一键脚本」同源分发样本，与 freellm.net 同源 → 只读 README，不跑它的一键安装。"
+     ]
+    },
+    {
+     "no": "04",
+     "title": "今日灵感",
+     "sub": "INS-274~278，已登记进灵感册",
+     "picks": [],
+     "extra": [
+      "运维",
+      "产品 / 内容",
+      "SEO / 增长",
+      "安全 / 供应链",
+      "成本 / 网赚"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "判据、打假与到期",
+     "sub": "今天改的是「怎么算在架」",
+     "picks": [],
+     "extra": [
+      "上架 1 天的免费位，不该被写成「最值得领」。Orca tencent/hy4-preview-free 昨天新录、今天消失，同批 deepseek-v4-flash-free、tencent/hy3-free 也一起下架，免费位 6→3。规则：在架 ≤3 天的免费位标「试用期」，教程步骤要写「随时可能消失」。",
+      "到期裁决：硅基 Xing4.1-Preview 免费期结束。官方定价页今日已标 ¥0.30 输入 / ¥1.20 输出（约 2 折），证实 12-15 那条单源预报；toukenai 也同步把在架 66→63（−3）、每日可领 12→11。→ 单源 + 可被明天推翻的日期，是这轮最值得复用的写法。",
+      "慢站不是死站：要用字节数判。Opinion Box 在 -m 20 下超时，但已收到 194,746 字节，随后独立请求 200 / 19.99s。抓取结果必须记 size_download，否则「慢」会被写成「000」。",
+      "DNS 属性会过期。PTT 连续两天记「000 / IPv6 单栈」，今天 getent hosts 同时返回 AAAA 与 IPv4 199.96.59.19，IPv4 直连得 503 → 不是单栈问题，是源站拒绝。可达性结论要跟 DNS 记录一起重跑。",
+      "第三方刷新：3 家刷了，1 家没刷。toukenai 63/11（页内 12-16）、aitujian 168 持平（页内标 12-16）、freeinference.dev 已刷到 Updated 15 Dec 2026；free-llm.com 仍停在 Dec 14。「未刷新」不等于「无变化」。",
+      "到期清单（12-16 视角）。七牛 Conatus 12-31（剩 15 天，status=active）；Inception Mercury 12-28 停服；腾讯 TokenHub / OpenRouter Dots 12-31；天翼 AI 开放平台 Xing4.1 券已于 12-15 23:59 关闭（token-fbi 今日正式移入 retired，多源一致）。"
+     ]
+    }
+   ],
+   "picks_total": 6,
+   "bytes": 21381
+  },
+  {
+   "date": "2026-12-17",
+   "title": "免费羊毛日报 · 2026-12-17",
+   "entry_count": 84,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "按「实拿价值 ÷ 门槛」，并标在架天数",
+     "picks": [
+      {
+       "name": "哔哩哔哩 Index-Translate 翻译 API",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日新录"
+        },
+        {
+         "cls": "free",
+         "text": "免 Key"
+        }
+       ],
+       "body": "官方仓库 Apache-2.0、2,321★，README 明示 Free Online API：免注册、免 Key、免卡，OpenAI 兼容，默认 Index-Translate-35B-A3B（另有 2B/9B），覆盖 150 种语言，支持图片翻译与 Responses API。",
+       "meta": "实测：/v1/models 200（11.5KB），对话 200 且返回「Hello, world.」。限额、免费期限、数据政策官方均未公开——共享公共服务，敏感原文与隐私图片不要发。"
+      },
+      {
+       "name": "七牛云 Conatus",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "剩 14 天"
+        }
+       ],
+       "body": "目录 97、免费位 4 均持平；活动页今日仍 status=active、endAt=2026-12-31T23:59:59+08:00，仍是唯一一个把截止时间写在页面上的福利。",
+       "meta": "实名后每日 1 亿 token，每日 0 点重置、不结转；到期后是否延期官方未表态，不建议为它改长期架构。"
+      },
+      {
+       "name": "BlockRun 免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "推理 200 第 3 日"
+        }
+       ],
+       "body": "目录 123 持平，推理直连连续第 3 日 200。过去一周「200→429→200」的翻转全部由出口 IP 配额解释，与站点是否稳定无关。",
+       "meta": "代码里做「换模型重试」而不是「干等重试」——它按模型分容量，不按账号。"
+      },
+      {
+       "name": "Kilo 公共网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": ":free 10（+1）"
+        }
+       ],
+       "body": "目录 469 持平，:free 后缀 10（+1）、零价 21（+2），今日首探即 200（636KB）。新增免费位含 scaledown/toolcall、recursive/flint 等。",
+       "meta": "免费模型默认 mayTrainOnYourPrompts=true，禁发敏感数据；零价 21 与 :free 10 两个口径仍不相等。"
+      },
+      {
+       "name": "OpenRouter 免费池",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "13 + 别名 1"
+        }
+       ],
+       "body": "目录 472（−1），:free 13 持平（含 2 个 ~ 别名）、零价 17 持平。免费位连续多日稳定，是这套体系里最可预期的部分。",
+       "meta": "Requesty 那边零价仍是同样 4 个模型，其中 3 个接口字段写着可用于训练——两家口径可互相印证。"
+      },
+      {
+       "name": "Orca / Nous / Vercel / Inferbase",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免费位持平"
+        }
+       ],
+       "body": "Orca 216 / 3 同持平；Nous 412（−1）/1；Vercel 546（+4）/2；Inferbase 155 持平。目录增减都没有动到免费位。",
+       "meta": "共同形态仍是「目录变动、免费位不动」——新增的多是付费模型，羊毛份额保持存量。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康：直连 0 失效，代理连续第 3 天缺席",
+     "sub": "直连 5 OK / 2 RATE / 1 FLAP / 1 SKIP；代理仍端点级失效",
+     "picks": [],
+     "extra": [
+      "FLAP 今天第二次救场。free-ai 首探 503，按规则 5 秒后复测 200、再隔 8 秒仍 200（2,071 字节）→ 抖动而非下线，FLAP 单独计数、不并入 FAIL。复测规则连续第 2 日得到实证，已经固化进每日流程。",
+      "VLM Run 第 3 天未复核，仍不是失效。它只有代理可达，而代理端点连续 3 日失效；状态沿用「有效（需代理）」并标「待代理恢复后复测」。测不到就写测不到，不写死。"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "84 条 / 有效 72 / 失效 12",
+     "picks": [],
+     "extra": [
+      "免费位「换名不换量」：今天最重要的监控教训。Infron 目录 624→611（−13），但 3 个 :free 计数没少，只是 id 全部换成新名字（qwen3.8-27b:free、qwen4-35b-a3b-uncensored:free、deepseek-v4.1-flash-1017:free）。已新增 ROTATE（轮换）事件类型：计数与 id 集合 diff 双轨，避免把改名误报成下架。",
+      "观察池 48 个，今天新增两个都在「信源/商业化」层。lifejx/free-llm-api-list（每 8 小时巡检、14/101 可用，可作交叉核验）｜Radarbg（留邮箱发 100 次试用 key、x402 计费、支持 USDC）——需邮箱不属免密，只作商业化样本。"
+     ]
+    },
+    {
+     "no": "04",
+     "title": "今日灵感",
+     "sub": "INS-279~283，已登记进灵感册",
+     "picks": [],
+     "extra": [
+      "产品 / 内容",
+      "SEO / 增长",
+      "安全 / 供应链",
+      "运维 / 数据",
+      "成本"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "判据、打假与到期",
+     "sub": "今天改的是「怎么区分改名和下架」",
+     "picks": [],
+     "extra": [
+      "91 字节的 503 是边缘统一错误页。PTT 与 モッピー 今日同为 91 字节 503，跨站点同尺寸说明是前置/边缘统一应答；归因先看字节数，再看是源站还是边缘问题。",
+      "反爬 403 也会带完整大页面。Dealabs / mydealz 的 403 分别有 346KB / 350KB 正文，字节数大不等于放行，状态码优先；这类站点只做存活标注，不绕反爬。",
+      "硅基 Xing4.1 付费价连续第 2 日稳定。定价页今日仍为 ¥0.30 输入 / ¥1.20 输出，免费期结束裁决收口；toukenai 在架 63→62（−1）、每日可领 11 持平。",
+      "第三方刷新：4 家刷了，1 家仍停。token-fbi 已刷 12-17（items 57、watchlist 70）、toukenai 核实 12-17、aitujian 168 项标 12-17、freeinference 已刷 Updated 17 Dec（425 models / 50 providers）；free-llm.com 仍停 Dec 14（连续第 3 日）。",
+      "到期清单（12-17 视角）。七牛 Conatus 12-31（剩 14 天，active）；Inception Mercury 12-28 停服；腾讯 TokenHub / OpenRouter Dots 12-31；天翼 Xing4.1 券已关闭、硅基 Xing4.1 免费期已结束，均不再占免费额度。"
+     ]
+    }
+   ],
+   "picks_total": 6,
+   "bytes": 20015
+  },
+  {
+   "date": "2026-12-18",
+   "title": "免费羊毛日报 · 2026-12-18",
+   "entry_count": 84,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "按「实拿价值 ÷ 门槛」，并标在架天数",
+     "picks": [
+      {
+       "name": "哔哩哔哩 Index-Translate 翻译 API",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "次日复测 200"
+        },
+        {
+         "cls": "free",
+         "text": "免 Key"
+        }
+       ],
+       "body": "上线第二天：/v1/models 200（11.5KB，与建库日同尺寸），对话 200（0.94s）返回正确译文「The weather is nice today.」，指纹 vllm-0.23.0-tp2。",
+       "meta": "限额、免费期限、数据政策官方仍未公开——共享公共服务继续按「非生产、非敏感」使用，不因为一天 200 就承诺永久。"
+      },
+      {
+       "name": "七牛云 Conatus",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "剩 13 天"
+        }
+       ],
+       "body": "目录 97、免费位 4 均持平；活动页今日仍 status=active、endAt=2026-12-31T23:59:59+08:00。",
+       "meta": "每日 1 亿 token、0 点重置不结转；到期是否延期官方未表态，长期架构不要绑在它上面。"
+      },
+      {
+       "name": "BlockRun 免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "推理 200 第 4 日"
+        }
+       ],
+       "body": "目录 124（+1），推理直连连续第 4 日 200，是本周健康走势最稳的免密网关。",
+       "meta": "代码里继续做「换模型重试」——容量按模型分，不按账号分。"
+      },
+      {
+       "name": "LLM7 免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "推理 200 恢复"
+        }
+       ],
+       "body": "目录 90（−2），推理从昨日 429 翻回 200。出口 IP 配额型 429 的翻转规律再次验证：主机一直活着。",
+       "meta": "匿名每日 50 万 token，Bearer unused 只对免费模型放行。"
+      },
+      {
+       "name": "Kilo 公共网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "471（+2）"
+        }
+       ],
+       "body": "首探 503、复测两次均 200（631KB），:free 10 个、零价 21 个均持平；目录净增 2。",
+       "meta": "免费模型默认 mayTrainOnYourPrompts=true，禁发敏感数据；今日免费位 id 没有再轮换。"
+      },
+      {
+       "name": "OpenRouter / Orca / Nous / Vercel / Inferbase",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免费位全持平"
+        }
+       ],
+       "body": "OpenRouter 472 / 13 / 17 同；Orca 216 / 3 同；Nous 415（+3）/1；Vercel 549（+3）/2；Inferbase 155。",
+       "meta": "目录单日 +18、免费位 0 变化——新增的还是付费模型，羊毛份额保持存量。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康：直连 0 真实失效，代理连续第 4 天缺席",
+     "sub": "健康脚本 6 OK / 1 RATE / 1 FLAP / 1 SKIP；另 3 个目录 FLAP",
+     "picks": [],
+     "extra": [
+      "FLAP 今天迎来单日大考。四个首探失败（Kilo 503、infron/inferbase 000、Vercel 503）等待 10 秒复测全部 200 → 0 误杀。000 与 50x 同口径处理，FLAP 单独计数、不并入 FAIL；下一步把自动复测固化进探测脚本。",
+      "VLM Run 第 4 天未复核，仍不是失效。它只有代理可达，代理端点连续 4 日失效；状态沿用「有效（需代理）」并标「待代理恢复后复测」。测不到就写测不到。"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "84 条 / 有效 72 / 失效 12（分布与昨日相同）",
+     "picks": [],
+     "extra": [
+      "目录涨、免费位不涨：两条曲线继续背离。目录单日净 +18（大目录全部反弹），免费位净变动 0。评估福利价值只看免费位曲线；目录规模只作生态参考，不代表可白拿的量变多。",
+      "观察池 48 个，今天出现一个「消失信号」。watch-48 的 GitHub 仓库建仓第 4 天 404（站点仍在），已留痕不删条目；新面孔 APIClaw 是 flat-rate 付费网关，50 次免卡试用但需注册 key，归付费样本不进数据源。"
+     ]
+    },
+    {
+     "no": "04",
+     "title": "今日灵感",
+     "sub": "INS-284~288，已登记进灵感册",
+     "picks": [],
+     "extra": [
+      "运维 / 数据",
+      "产品 / 内容",
+      "安全 / 供应链",
+      "SEO / 增长",
+      "成本 / 网赚"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "判据、打假与到期",
+     "sub": "今天的关键词是「消失」与「心跳」",
+     "picks": [],
+     "extra": [
+      "91 字节的 503 边缘页继续扩散。PTT 连续第 3 日、モッピー第 2 日、BountyCore 今日 apex 与 www 双双 503（第 4 日），全部 91 字节；跨站点同尺寸先看字节数再归因。",
+      "第三方心跳：5 家刷新，1 家滞后。toukenai 核实 12-18（在架 62、每日类 12 ＋1）、aitujian 标 12-18（169 ＋1）、free-llm 停 3 日后已刷 Dec 18、freeinference 426 ＋1/50、ai-freebie-radar 同步 12-18；token-fbi 仍停 12-17（滞后 1 日，计数不变）。",
+      "硅基 Xing4.1 付费价连续第 3 日稳定。定价页 301 跳转 www 后仍为 ¥0.30 / ¥1.20，免费期结束裁决继续收口；无 key 调 /v1/models 仍 401。",
+      "watch-48 仓库 404：0★ 项目的短命样本。建仓 4 天即删除或转私，站点 radarbg.com 仍可解析；默认不安装不采信，观察池条目保留并标注 404 日期。",
+      "到期清单（12-18 视角）。七牛 Conatus 12-31（剩 13 天，active）；Inception Mercury 12-28 停服；腾讯 TokenHub / OpenRouter Dots 12-31；硅基 Xing4.1 免费期已结束，不占免费额度；EZMoney 无 DNS 连续第 7 日。"
+     ]
+    }
+   ],
+   "picks_total": 6,
+   "bytes": 19162
+  },
+  {
+   "date": "2026-12-19",
+   "title": "免费羊毛日报 · 2026-12-19",
+   "entry_count": 84,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "按「实拿价值 ÷ 门槛」，并标在架天数",
+     "picks": [
+      {
+       "name": "哔哩哔哩 Index-Translate",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "第三日 200"
+        },
+        {
+         "cls": "free",
+         "text": "免 Key"
+        }
+       ],
+       "body": "/v1/models 200（11.5KB 同尺寸，10 个模型：Translate 2B/9B/35B、Nailong、Homura、Echo 语音各档）；正确模型 id 推理 200，指纹更新为 vllm-0.30.0（建库日 0.23.0）。",
+       "meta": "限额、免费期限、数据政策仍未公开——继续按「非生产、非敏感」使用；误用模型名会返 400，接入时以 /v1/models 的 id 为准。"
+      },
+      {
+       "name": "七牛云 Conatus",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "剩 12 天"
+        }
+       ],
+       "body": "目录 97、免费位 4 均持平；活动页 status=active、endAt=2026-12-31T23:59:59+08:00。",
+       "meta": "每日 1 亿 token、0 点重置不结转；是否延期官方未表态，长期架构不要绑在它上面。"
+      },
+      {
+       "name": "BlockRun 免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "推理 200 第 5 日"
+        }
+       ],
+       "body": "目录 124 持平，推理直连连续第 5 日 200，继续是健康走势最稳的免密网关。",
+       "meta": "代码里保留「换模型重试」——容量按模型分，不按账号分。"
+      },
+      {
+       "name": "Infron 新增免费位",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "去审查标签"
+        }
+       ],
+       "body": "目录 622（+17），免费位 3→4：新增 z-ai/glm-5.3-flash-abliterated:free，原 3 个 id 不变。",
+       "meta": "abliterated 指移除了拒答对齐，输出内容与合规风险都更高——产品侧默认折叠、显著标注，不当作常规福利推荐。"
+      },
+      {
+       "name": "OpenRouter 免费池",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "479 / 14 / 18"
+        }
+       ],
+       "body": "目录 479（+7），:free 13→14、零价 17→18：新增 google/gemma-4-26b-a4b-it:free。",
+       "meta": "小尺寸 Gemma 适合轻量任务；Kilo 同型目录今日 477（+6）、:free 10 持平。"
+      },
+      {
+       "name": "Orca / Nous / Vercel / Requesty / Inferbase",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免费位持平"
+        }
+       ],
+       "body": "Orca 216 / 3 同；Nous 421（+6）/1；Vercel 553（+4）/2；Requesty 831（+3）/零价 4（3 个训练标记不变）；Inferbase 154（−1）。",
+       "meta": "目录普涨、免费位基本不动——新增的主要还是付费模型，羊毛份额靠存量。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康：直连 0 真实失效，代理连续第 5 天缺席",
+     "sub": "健康脚本 6 OK / 1 RATE / 1 FLAP / 1 SKIP",
+     "picks": [],
+     "extra": [
+      "两个 FLAP 全部复测救回，0 误杀。Kilo 与 free-ai 首探均为 91 字节 503 边缘页，等待 10 秒复测均 200；FLAP 单独计数、不并入 FAIL，自动复测继续按纪律执行。",
+      "freeserp 免 key 搜索实测可用。从 free-ai 响应内嵌线索发现：freeserp.ai/api.php?index=web&q=... 返 200，10 条结果、约 4.2 秒，另有 sites/news 索引；可替代付费 SERP 用于渠道发现，零现金投入。"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "84 条 / 有效 72 / 失效 12（分布与昨日相同）",
+     "picks": [],
+     "extra": [
+      "目录大涨、免费位小幅跟涨。目录单日净 +35，免费位净 +2——连续多日背离后首次同向，但两个新增一个带去审查标签、一个是小尺寸模型，评估福利仍以免费位 id 与标签为准。",
+      "观察池 48→50。watch-49 family-bucket（0★ 中文额度册，只作线索）、watch-50 awesome-free-llm-apis（251★ CC0，注册层候选池）；watch-48 仓库 404 进入第 2 日，条目保留留痕。"
+     ]
+    },
+    {
+     "no": "04",
+     "title": "今日灵感",
+     "sub": "INS-289~293，已登记进灵感册",
+     "picks": [],
+     "extra": [
+      "运维 / 数据",
+      "产品 / 内容",
+      "安全 / 供应链",
+      "SEO / 增长",
+      "成本 / 网赚"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "判据、打假与到期",
+     "sub": "今天的关键词是「语义切分」与「心跳收缩」",
+     "picks": [],
+     "extra": [
+      "91 字节 503 边缘页还在扩散。PTT 第 4 日、BountyCore 第 5 日、Opinion Box 今日新加入（昨日 200）、俄语 toloka 同；モッピー、Yimresearch 今日 000；跨站点同尺寸先看字节数再归因。",
+      "第三方心跳：4 家刷新，2 家滞后。token-fbi 已追上 12-19（watchlist 70→71）、toukenai 64（+2）/daily 13（+1）、aitujian 170（+1）；freeinference 停 12-15（滞后 4 日）且 413 models（−13）、ai-freebie-radar 停 12-18；free-llm.com 今日 403 反爬。",
+      "状态分歧留痕，不改裁决。family-bucket 称讯飞 X2.6 10 亿额度 12-19 在架，与我方 11-14「失效」冲突；无账号资源前不注册、不改状态，待资源到位复核。",
+      "到期清单（12-19 视角）。七牛 Conatus 12-31（剩 12 天，active）；Inception Mercury 12-28 停服（剩 9 天）；腾讯 TokenHub / OpenRouter Dots 12-31；硅基 Xing4.1 付费价 ¥0.30/¥1.20 连续第 4 日；EZMoney 无 DNS 第 8 日。"
+     ]
+    }
+   ],
+   "picks_total": 6,
+   "bytes": 19120
+  },
+  {
+   "date": "2026-12-20",
+   "title": "免费羊毛日报 · 2026-12-20",
+   "entry_count": 84,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "免费位零增长，存量稳定池优先",
+     "picks": [
+      {
+       "name": "哔哩哔哩 Index-Translate",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "第四日 200"
+        },
+        {
+         "cls": "free",
+         "text": "免 Key"
+        }
+       ],
+       "body": "/v1/models 200（11.5KB 同尺寸，11 个模型：Translate 2B/9B/35B、Nailong、Homura、Echo 语音各档）；Index-2B 推理 200（817B），指纹 vllm-0.30.0-a283ecfa 与昨日相同。",
+       "meta": "昨日叙事所写「10 个」系计数笔误，同尺寸证明内容未变，今日更正为 11；限额、免费期限、数据政策仍未公开，继续非生产、非敏感。"
+      },
+      {
+       "name": "七牛云 Conatus",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "剩 11 天"
+        }
+       ],
+       "body": "目录 97、免费位 4 均持平；活动页 status=active、endAt=2026-12-31T23:59:59+08:00。",
+       "meta": "每日 1 亿 token、0 点重置不结转；是否延期官方未表态，长期架构不要绑在它上面。"
+      },
+      {
+       "name": "BlockRun 免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "推理 200 第 6 日"
+        }
+       ],
+       "body": "目录 124 持平，推理直连连续第 6 日 200，继续是健康走势最稳的免密网关。",
+       "meta": "代码里保留「换模型重试」——容量按模型分，不按账号分。"
+      },
+      {
+       "name": "ducklocal（新观察 watch-51）",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "duck.ai 本地网关"
+        }
+       ],
+       "body": "2★ MIT 新仓，把 DuckDuckGo AI Chat（duck.ai）匿名免费聊天包装成 OpenAI/Anthropic 双兼容端点；单依赖 parse5、43 测试、绑 127.0.0.1，进程内解反滥用挑战约 10–30ms。",
+       "meta": "非独立上游不录入数据源；README 明确不轮换账号、不绕限，日预算 UTC 午夜重置——只作工程借鉴与事实样本。"
+      },
+      {
+       "name": "OpenRouter 免费池",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "479 / 14 / 18 持平"
+        }
+       ],
+       "body": "目录 479、:free 14、零价 18 全部持平；昨日新增的 gemma-4-26b 在架稳定。",
+       "meta": "Kilo 同型目录今日 474（−3）、:free 10 持平；免费位 id 集合无 diff。"
+      },
+      {
+       "name": "Orca / Nous / Infron / Requesty / Inferbase",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免费位持平"
+        }
+       ],
+       "body": "Orca 216 / 3 同；Infron 622 / :free 4（含 abliterated 去审查位）；Nous 421 / 1；Requesty 831 / 零价 4（3 个训练标记不变）；Inferbase 154。",
+       "meta": "免费位零增长的一天，羊毛份额继续靠存量。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康：直连 0 真实失效，代理连续第 6 天缺席",
+     "sub": "健康脚本 6 OK / 1 RATE / 1 FLAP / 1 SKIP",
+     "picks": [],
+     "extra": [
+      "边缘页恢复两例，FLAP 纪律验证。阿语 BountyCore 503/91B 五天后今日 200（271KB）；葡语 Opinion Box 昨日 503 今日 200（217KB）。91 字节统一错误页按瞬时边缘故障留痕、复测+同尺寸对照，不判死、不删条目。",
+      "free-ai 今日第三次探针才通。models 首探 503、10 秒复测仍 503、再隔 8 秒二次复测 200（2,071 字节单模型为正常形态），推理全程 200——继续记 FLAP，不并入 FAIL。"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "84 条 / 有效 72 / 失效 12（分布与昨日相同）",
+     "picks": [],
+     "extra": [
+      "生态收缩信号比增长更值得盯。freeinference 模型数 426→413→394（累计 −32）、providers 52 持平；Kilo 474（−3）、Vercel 549（−4）；免费位零增长——福利页将加「生态收缩」提示，引导优先领取长期稳定池。",
+      "观察池 50→51。watch-51 ducklocal（duck.ai 本地双兼容网关，进程内反挑战）；DSmodel 空仓（0★ 无 license、size 0）红旗排除；watch-48 仓库 404 进入第 3 日，条目保留留痕。"
+     ]
+    },
+    {
+     "no": "04",
+     "title": "今日灵感",
+     "sub": "INS-294~298，已登记进灵感册",
+     "picks": [],
+     "extra": [
+      "运维 / 数据",
+      "安全 / 自动化",
+      "产品 / 内容",
+      "SEO / 增长",
+      "成本 / 网赚"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "判据、打假与到期",
+     "sub": "今天的关键词是「收缩」与「恢复」",
+     "picks": [],
+     "extra": [
+      "第三方心跳：全部刷新，数量分化。token-fbi 12-20（57/28/71 同）；toukenai 64（13/6/45 同）；aitujian 170（26/144 同）；free-llm.com 200 恢复；freeinference 394（−19）；ai-freebie-radar 131（+7）待双源核实。",
+      "仍在异常的小语种样本。PTT 503/91B 第 5 日；モッピー 403；俄语 toloka 000；Yimresearch 503/98B；EZMoney 无 DNS 第 9 日；200 档：smzdm、Comologia、Bhashini、Pantip、couponim。",
+      "状态分歧留痕，不改裁决。family-bucket 称讯飞 X2.6 10 亿额度在架，与我方 11-14「失效」冲突；无账号资源前不注册、不改状态，待资源到位复核。",
+      "到期清单（12-20 视角）。七牛 Conatus 12-31（剩 11 天，active）；Inception Mercury 12-28 停服（剩 8 天）；腾讯 TokenHub / OpenRouter Dots 12-31；硅基 Xing4.1 付费价 ¥0.30/¥1.20 稳定；EZMoney 无 DNS 第 9 日。"
+     ]
+    }
+   ],
+   "picks_total": 6,
+   "bytes": 19006
+  },
+  {
+   "date": "2026-12-21",
+   "title": "免费羊毛日报 · 2026-12-21",
+   "entry_count": 84,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "免费位零增长，存量稳定池优先",
+     "picks": [
+      {
+       "name": "七牛云 Conatus",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "剩 10 天"
+        },
+        {
+         "cls": "free",
+         "text": "目录 +1"
+        }
+       ],
+       "body": "目录 98（+1）、免费位 4 持平（glm-4.5-air-free、nemotron-3-ultra-550b-a55b0-free、kimi-k3-free、conatus-free）；活动页 status=active，endAt=2026-12-31T23:59:59+08:00。剩 10 天，是当前在册最紧的一个。",
+       "meta": "每日 1 亿 token、0 点重置不结转；官方是否延期仍未表态。十天之内要么用完，要么别再往里迁业务。"
+      },
+      {
+       "name": "BlockRun 免密网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "推理 200 第 7 日"
+        }
+       ],
+       "body": "目录 124 持平，推理直连连续第 7 日 200，是当前健康走势最稳的免密网关。",
+       "meta": "同期 OVH 33/200 第 5 日、LLM7 92（+1）/200 第 4 日、Pollinations 双 200——三个「配额型 429」站点近一周都在正向翻转。"
+      },
+      {
+       "name": "OpenRouter 免费池",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "482 / 14 / 18"
+        }
+       ],
+       "body": "目录 482（+3）、:free 14、零价 18，三个数全部持平，是唯一还在稳步长目录的老站。",
+       "meta": "Kilo 473（−1）、:free 10 持平；两家 :free 集合今日无 diff。"
+      },
+      {
+       "name": "Vercel AI Gateway",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "FLAP 救回 549"
+        }
+       ],
+       "body": "首探 503/91B、十二秒复测仍 503/91B、再隔一会儿第三次 200 / 659,907B，实际目录 549、免费位 2 均持平。",
+       "meta": "这是今天两个反向样本之一：同一形态（503→503→200）昨天出现在 free-ai 身上，今天换 Vercel。判据不能只看「有没有 503」。"
+      },
+      {
+       "name": "Nous / Infron / Orca / Requesty / Inferbase",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免费位持平"
+        }
+       ],
+       "body": "Nous 424（+3）——首探只回 51 条（见下方打假）；Infron 620（−2）/:free 4；Orca 216；Requesty 829（−2）/顶层零价 4；Inferbase 154。",
+       "meta": "Requesty 那 4 个零价里有 3 个 data_used_for_training=true，只有 google/gemma-4-31b-it 是 false——要用就别放私有数据。"
+      },
+      {
+       "name": "新进观察：nejib1/Free-LLM（watch-52）",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "1,406★ 标杆"
+        },
+        {
+         "cls": "free",
+         "text": "JSON feed + Skill"
+        }
+       ],
+       "body": "83 家免费 provider、490+ 免费模型、自称每日核验、MIT；已经同时产出 JSON feed 与 Agent Skill，还带一个单端点故障转移路由（面向 Claude Code / Codex / Cursor）。",
+       "meta": "这条是给「把数据源做成开源 + 技能包」那个方向看的：路走通了，首发位被人占了。能抄走的是「有什么」，抄不走的是「什么时候验的、什么时候死的」。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康：一个真 FAIL，代理第 7 天仍挂",
+     "sub": "直连 6 OK / 1 RATE / 1 FAIL / 1 SKIP",
+     "picks": [],
+     "extra": [
+      "free-ai 判「故障待观察」，但今天不改 status。首探 503（91B）→ 12 秒复测 503 → 再 10 秒三测 503 → 再隔 45 秒四测仍 503，且推理通道同样 503。四个探针跨约两分钟、尺寸完全一致，形态已不像边缘抖动。但按「不判死」纪律，本轮只留痕；下轮若仍 503 再议降级。",
+      "Vercel 是同一形态的反向结局。503→503→200，第三次拿到 659,907 字节的完整目录（549 条、免费位 2）。今天把 FLAP 判据钉成两栏：单通道 503 可复测救回；双通道同向且多次同尺寸 → 倾向真故障。"
+     ]
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "84 条 / 有效 72 / 失效 12（分布与昨日相同）",
+     "picks": [],
+     "extra": [
+      "目录端今日净 +2，但免费位连续第二天 0 增长。七牛 +1、Nous +3、OpenRouter +3 抵掉 Kilo −1、Infron −2、Requesty −2；四家 :free 集合（Kilo 10、Infron 4、OpenRouter 14、七牛 4）今日全部无 diff。目录会长，免费位不长——这是要写进福利页提示的结构性事实。",
+      "观察池 51 → 53。watch-52 nejib1/Free-LLM（1,406★/200 fork/MIT，JSON feed + Agent Skill + 路由）；watch-53 yanstd888/awesome-free-ai（67★，7 天建起，每条给 limits + catch + source）。红旗排除 Geyfon/live-free-llm-apis（0★、无 license、5KB、无描述）。"
+     ]
+    },
+    {
+     "no": "04",
+     "title": "今日灵感",
+     "sub": "INS-299~303，已登记进灵感册",
+     "picks": [],
+     "extra": [
+      "方法论 / 运维",
+      "数据 / 工程",
+      "可靠性",
+      "产品 / 开源（待拍板）",
+      "成本 / 网赚"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "判据、打假与到期",
+     "sub": "今天的关键词是「谁在拦我」",
+     "picks": [],
+     "extra": [
+      "打假：Nous 的 51 条是假信号。首探 11 秒只返 51 条、响应里没有任何 has_more / next 分页标记、字节数 56,766B；40 秒超时复测得 424 条 / 615,843B。若按 51 记账，今天会凭空多出 370 条「下架」。判据：条数跌 > 20% 时，字节数必须同比例跌才算真跌。",
+      "第三方心跳：六源今日全部追上 12-21。token-fbi 58（+1）/retired 28/watchlist 71；ai-freebie-radar 134（+3）（09:30+08:00 同步）；toukenai、aitujian 170、free-llm.com 页内均 12-21；freeinference 391（−3）、providers 52，累计 426→391 = −35。这是近一周最好的一次同步状态。",
+      "15 语种：五个 503 里四个同尺寸。PTT 91B（第 6 日）、couponim 98B（昨日 200）、モッピー 91B（昨日 403）、BountyCore 91B（昨日刚恢复 200）、toloka 91B。另有 403：Slickdeals 5,186B、뽐뿌 571B、Dealabs 346,438B、mydealz 350,381B（后两个字节量大 = 页面已返回、被 WAF 判 403）。000：ezmoney 无 DNS 第 10 日。200 五个：sm",
+      "到期清单（12-21 视角）。七牛 Conatus 12-31（剩 10 天，active）；Inception Mercury 12-28 停服（剩 7 天）；腾讯 TokenHub / OpenRouter Dots 12-31；硅基 Xing4.1 免费期已结束（付费价 ¥0.30 / ¥1.20 每 M）；Hetzner 12-08 已归档、天翼 Xing4.1 券 12-15 已关闭。",
+      "状态分歧留痕，不改裁决。聚合源称讯飞 X2.6 在架，与我方 11-14「失效」冲突；无账号资源前不注册、不改状态。雄安 1 亿 token、UCloud 25 元券、面壁 MiniCPM-V 等仍标「单源/未公开」。"
+     ]
+    }
+   ],
+   "picks_total": 6,
+   "bytes": 21220
+  },
+  {
+   "date": "2026-12-22",
+   "title": "免费羊毛日报 · 2026-12-22",
+   "entry_count": 84,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "免费位重启增长，存量优先",
+     "picks": [
+      {
+       "name": "七牛云 Conatus",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "剩 9 天"
+        },
+        {
+         "cls": "free",
+         "text": "免费位 4"
+        }
+       ],
+       "body": "目录 98 持平、免费位 4 持平（glm-4.5-air-free、nemotron-3-ultra-550b-a55b0-free、kimi-k3-free、conatus-free）；活动页 200 / 54,545B，status=active，endAt=2026-12-31。只剩 9 天，在册最紧。",
+       "meta": "每日 1 亿 token、0 点重置不结转；官方是否延期仍未表态。九天之内要么用完，要么别再新迁业务进来。"
+      },
+      {
+       "name": "哔哩哔哩 Index-Translate",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "免密 11 模型"
+        },
+        {
+         "cls": "hot",
+         "text": "第 9 次复测"
+        }
+       ],
+       "body": "/v1/models 200 / 11,557B / 11 个 id，与 12-20 完全一致；推理 POST 200（773B，Index-Translate-2B 正常回「Hello! It looks like」）；首页 200 / 292,683B。不用 key、不用注册，150 语种翻译专用。",
+       "meta": "限额 / 免费期限 / 数据政策仍是三项未公开，所以只能当工具用、不能当基础设施。译音、译字两族都在（S2TT / S2ST 各 2B、9B）。"
+      },
+      {
+       "name": "OpenRouter 免费池",
+       "tags": [
+        {
+         "cls": "free",
+         "text": ":free 15（+1）"
+        },
+        {
+         "cls": "free",
+         "text": "零价 19"
+        }
+       ],
+       "body": "目录 489（+7）、:free 15（+1）、零价 19（+1），三项同向上涨。新增的免费位是 particle-ai/particle-1:free。",
+       "meta": "同日 z-ai/glm-5.3:free、~z-ai/glm-latest:free、google/gemma-4-26b-a4b-it:free 已在 14 个基数里，今天没有掉。"
+      },
+      {
+       "name": "Kilo 公共网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "481（+8）"
+        },
+        {
+         "cls": "warn",
+         "text": "但几乎全是 OR 镜像"
+        }
+       ],
+       "body": "目录 481（+8）、:free 11（+1）、脚本零价口径 21（+1），首探 200、644,847B / 0.88s。",
+       "meta": "但今天量出了它的底：12 个免费位里 11 个与 OpenRouter 重合（Jaccard 0.688），今日新增的 :free 与 OR 是同一个 particle-ai/particle-1:free。当备用端点可以，当独立供给会被上游一起带走。"
+      },
+      {
+       "name": "OVH / LLM7 / Pollinations",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "三个正向翻转"
+        }
+       ],
+       "body": "OVH 33，推理首探 500 → 8 秒后复测 200（284B「pong」）= FLAP，连续第 6 日可用；LLM7 92 持平、推理 200 第 5 日；Pollinations 双 200。",
+       "meta": "这三个都是「配额型 429」站点，近一周在正向翻转。OVH 今天还多教了一课：5xx 也要复测，500 和 429 一样可能是一秒钟的事。"
+      },
+      {
+       "name": "Nous / Requesty / Vercel / Orca / Infron",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "目录普涨"
+        }
+       ],
+       "body": "Nous 429（+5）/:free 1（upstage/solar-mini-4-5:free）；Requesty 840（+11）/顶层零价 4；Vercel 566（+17）/免费位 2；Orca 217（+1）/免费位 2；Infron 591（−29）/:free 4。",
+       "meta": "Infron 那 −29 已用 45 秒复测验过：两次都是 591、字节都是 1,000,630B，是真收缩不是截断。Requesty 那 4 个零价里仍有 3 个 data_used_for_training=true。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康",
+     "sub": "6 OK / 1 RATE / 1 FAIL / 1 SKIP，真实失效 0",
+     "picks": [
+      {
+       "name": "free-ai",
+       "tags": [
+        {
+         "cls": "dead",
+         "text": "连续第 2 日异常"
+        },
+        {
+         "cls": "warn",
+         "text": "降级候选"
+        }
+       ],
+       "body": "首探 models 200 但只返 1 个模型，紧接着第二次、第三次、第四次全部 403，正文是 Cloudflare 的 Just a moment… 挑战页（5,244 / 5,246 / 5,245 字节，三次几乎同大小）；推理通道 503。备用门面 api.free-ai.cc、free-ai.cc/api/v1 同为 403。",
+       "meta": "昨天是四次 503 的 Envoy 页，今天是 CF 挑战页——两天两种拦法，说明对面在升级防护、不是站点挂了。按纪律不改 status，但已列降级候选：裸 curl 已不可达，需要浏览器态复核一次（下轮做）。"
+      },
+      {
+       "name": "OpenCode",
+       "tags": [
+        {
+         "cls": "warn",
+         "text": "推理 429 第 30 天"
+        }
+       ],
+       "body": "目录 146（+2），仍在长；推理 429 连续第 30 天。",
+       "meta": "一个月的 429 已经不能用「配额被占」解释了，更可能是匿名层对公共出口的长期封顶。目录能读、模型能看，但实际调用别指望它。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "84 条不变，结构稳定",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感",
+     "sub": "INS-304~308，已登记进灵感册",
+     "picks": [],
+     "extra": [
+      "方法论 / 运维",
+      "数据 / 供应链",
+      "产品 / 增长（待拍板）",
+      "营销 / 变现",
+      "元规则 / 信源"
+     ]
+    },
+    {
+     "no": "05",
+     "title": "判据、打假与到期",
+     "sub": "今天的关键词是「读正文」",
+     "picks": [],
+     "extra": [
+      "自我打假：昨天的标题是错的。把 91B / 98B 抓下来读正文：upstream connect error or disconnect/reset before headers. + reset reason: connection timeout（91B）/ remote connection failure（98B）。三组同日反证：希伯来 couponim 98B/503 → 200 / 533,684B；阿语 BountyCore 91B/503 → 同分钟复测 2",
+      "量级修正：品类头部是 15,661★，不是 1,406★。mnfst/awesome-free-llm-apis（15,661★ / 2,013 fork / CC0 / README 35KB / 2026-03-21 建 / 12-22 仍在推送），定位「Permanent Free LLM APIs (API Keys)」。它明确不做的三件事——免密网关、时效验证、失效史——正是我们唯一可差异化的窄口。",
+      "第三方心跳：今天两源轮空。token-fbi 未更新（仍 12-21 / items 58 / retired 28 / watchlist 71）；ai-freebie-radar 未更新（仍 12-21T09:30 / data 134）；toukenai、aitujian（170 项）页内已标 12-22；freeinference 392（+1）/ 52 providers，累计 426→392 = −34；free-llm.com 体积 689,627→521,41",
+      "15 语种：昨天那五个 503 里两个已经活过来。couponim 533,684B / 200、BountyCore 270,837B / 200；PTT 91B 第 7 日、toloka 91B 仍在（同为 Envoy 页）。403 五个：Slickdeals 5,183 / モッピー 199（昨日 91B/503 → 今日 403，形态变了） / 뽐뿌 571 / Dealabs 346,434 / mydealz 350,373。000：ezmoney 无 DNS 第",
+      "到期清单（12-22 视角）。七牛 Conatus 12-31（剩 9 天，active）；Inception Mercury 12-28 停服（剩 6 天）；腾讯 TokenHub / OpenRouter Dots 3 Note 12-31；硅基 Xing4.1 免费期已结束（付费 ¥0.30 / ¥1.20 每 M）；Hetzner 12-08 已归档、天翼 Xing4.1 券 12-15 已关闭。"
+     ]
+    }
+   ],
+   "picks_total": 8,
+   "bytes": 21118
+  }
+ ]
+}

@@ -1,0 +1,3780 @@
+{
+  "generated": "2026-12-22",
+  "entry_count": 84,
+  "type_counts": {
+    "免密网关": 31,
+    "福利活动": 17,
+    "注册免费层": 34,
+    "聚合项目": 2
+  },
+  "language_counts": {
+    "多语言": 48,
+    "简中": 13,
+    "英语": 22,
+    "日语": 1
+  },
+  "free_mode_counts": {
+    "速率受限": 54,
+    "一次性赠送": 11,
+    "限时": 10,
+    "永久免费层": 9
+  },
+  "status_counts": {
+    "有效": 72,
+    "失效": 12
+  },
+  "entries": [
+    {
+      "id": "fm-261217-084",
+      "name": "哔哩哔哩 Index-Translate 免费翻译 API · 免注册免 Key（35B-A3B，150 语种，OpenAI 兼容）",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球（哔哩哔哩官方公共服务；演示站 index-translate.bilibili.com）",
+      "url": "https://index-translate.bilibili.com/",
+      "upstream_endpoint": "https://index-translate.bilibili.com/v1/chat/completions（另支持 /v1/responses；/v1/models 实测 200 / 11,557 字节）",
+      "key_required": "否（实测不带 Authorization 头直接 200；官方 README 明示 Free Online API；本地桥接模式下 API Key 填任意字符串即可）",
+      "credit_card_required": "否",
+      "phone_required": "否（无需注册账号）",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-22 复查】目录 200 / 11,557 字节 / 11 个 id（与 12-20 一致），推理 200（773B，Index-Translate-2B 正常），首页 292,683 字节；限额/期限/数据政策仍三项未公开；昨日叙事记 10 系计数笔误，同尺寸证明内容未变）、Index-2B 推理 200（817B，指纹 vllm-0.30.0-a283ecfa）；限额/期限/数据政策仍未公开\n【12-19 复查】B站 Index-Translate 第三日：/v1/models 200（11557B 同尺寸，10 个模型）；正确模型 id 推理 200，指纹 vllm-0.30.0；限额/期限/数据政策仍未公开\n【12-18 复查】次日复测：/v1/models 200（11,557 字节，与建库日同尺寸），POST /v1/chat/completions 200（746 字节 / 0.94s）返回正确译文「The weather is nice today.」，system_fingerprint=vllm-0.23.0-tp2-ep-cb87e74d；限额/期限/数据政策三项仍未公开。【12-17 建库】官方 GitHub bilibili/Index-Translate（Apache-2.0，2,321★，2026-09-15 建仓，12-16 仍有推送）README 写明 Free Online API (Zero GPU Setup)，提供 OpenAI 兼容 Chat Completions、多模态图片翻译（image_url/base64）与 Responses 三种调用；官方称服务 2026-10-04 上线、覆盖 150 种语言，默认旗舰 Index-Translate-35B-A3B，另有 2B/9B 可选。实测：/v1/models 200（11,557 字节），POST /v1/chat/completions 200（733 字节 / 0.67s），返回正确译文「Hello, world.」，system_fingerprint=vllm-0.23.0。**速率限额、并发与免费期限官方均未公布**（README 无 rate/quota 条款，按「未公开」处理，不按永久免费承诺）。第三方 token-fbi 12-17 扫描同步收录（长期免费、无需注册/Key/绑卡）。注意：浏览器扩展因 CORS/WAF 需用官方自带本地桥接脚本 call_api.py --serve，不要使用第三方改写的代理。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开（官方 README 与站点未写数据保留/训练用途条款）",
+      "tos_risk": {
+        "level": "中",
+        "note": "官方厂商直营、仓库 Apache-2.0，但未公布 API 专用服务条款、数据政策与免费期限，存在随时调整限额或关闭的可能；免密公共服务请勿发送敏感原文、隐私图片或商业机密；批量调用/自动化虽未被明文禁止，但共享出口无 SLA，生产用途应自托管或等官方条款明确。"
+      },
+      "credibility": "高",
+      "supply_chain": "哔哩哔哩官方组织直营，后端为开源 vLLM 栈（指纹 vllm-0.23.0），非第三方聚合转售；模型权重在 Hugging Face/ModelScope 同名开放。接入只用官方仓库脚本与官方域名，第三方「加速/镜像」版本不采信。",
+      "first_found": "2026-12-17",
+      "status": "有效",
+      "sources": [
+        "https://github.com/bilibili/Index-Translate",
+        "https://index-translate.bilibili.com/",
+        "https://token-fbi.com/data.json"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261216-083",
+      "name": "金山云星流模型服务 · 开通即送每模型 100 万 Tokens（文本/视觉理解）",
+      "type": "福利活动",
+      "language": "简中",
+      "region": "中国",
+      "url": "https://docs.ksyun.com/documents/45801",
+      "upstream_endpoint": "未公开（官方文档只写「开通模型 API 服务」与「API Key 管理」，未在计费页给出 base URL；控制台 https://starflow.console.ksyun.com/ 200 / 4,059 字节）",
+      "key_required": "是（控制台创建 API Key；文档列有 SDK / 在线推理 / 批量推理 / 智能路由入口）",
+      "credit_card_required": "未公开（文档未提绑卡；但明写「账户欠费后即使有免费额度也无法调用」，需保证余额）",
+      "phone_required": "未公开（文档未写实名环节；按金山云账号常规需实名认证，待注册复核）",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-16 建库】一手来源=金山云官方《星流模型服务·产品计费/购买与计费》页（docs.ksyun.com/documents/45801，200 / 273,116 字节，页内「最近更新时间：2026-12-07 12:16:16」），原文：『用户在开通模型 API 服务后，平台会自动发放免费额度，每个文本模型及视觉理解模型额度为 100 万 Tokens，视频生成及图片生成模型暂不提供免费额度。在免费额度消耗完后，继续使用模型 API 服务将产生计费，需保证账户内有足够余额，账户欠费后，即使其他模型有免费额度也无法进行 API 调用。』『开通模型 API 调用服务不产生费用』『计费方式为按 Token 消耗量后付费』。二源=token-fbi 2026-12-16 扫描（status=观察区，记录「实名后开通模型 API 服务，每个文本/视觉理解模型自动发 100 万 Tokens、无截止日、聚合 GLM-5.x/DeepSeek-V4/Kimi-K3/MiniMax-M3/Qwen3.x/MiMo-V2.6/gpt-oss-120b 等」，并注明其转引蓝猫/羊毛Go）。官方页**未写免费额度有效期**（→「未公开」，不按永久计），**未写实名要求**、**未写 base URL**，三项均由第三方或需注册后确认，故 credibility 记「中」。官方页同时给出按量定价示例（deepseek-v4-flash 1M 上下文 3 元、qwen3.6-plus 输入<256K 2 元），说明免费额度用尽后是正常按量计费，无「无声转付费」暗坑，但需保持余额否则额度不可用。"
+      },
+      "free_mode": "一次性赠送",
+      "data_training": "未公开（官方计费页未写数据用途条款）",
+      "tos_risk": {
+        "level": "中",
+        "note": "条款侧未见禁止自动化的表述（未逐条核对服务协议）；但免费额度按「每个模型」发放且账户需有余额，多账号刷额度的做法会撞实名与余额门槛，属于典型灰色地带，不建议批量注册；企业内部使用前应自行核对金山云服务协议的数据用途与商用条款。"
+      },
+      "credibility": "中",
+      "supply_chain": "官方云厂商直营（金山云 Ksyun 星流模型服务），后台为自建 MaaS 聚合（GLM/DeepSeek/Qwen/Kimi/MiniMax/MiMo 等第三方模型经其网关转发），存在「二道网关」记录请求的问题，敏感数据勿走。",
+      "first_found": "2026-12-16",
+      "status": "有效",
+      "sources": [
+        "https://docs.ksyun.com/documents/45801",
+        "https://token-fbi.com/data.json",
+        "https://starflow.console.ksyun.com/"
+      ]
+    },
+    {
+      "id": "fm-261215-082",
+      "name": "面壁智能 ModelBest 开放平台 MiniCPM-V 4.7 限时免费（1B / 35B-A3B·256K 上下文）",
+      "type": "福利活动",
+      "language": "简中",
+      "region": "中国（国内站）/ 全球（国际站）",
+      "url": "https://platform.modelbest.ai/",
+      "upstream_endpoint": "https://api.modelbest.cn/v1（本项目 2026-12-15 实测 /v1/models 返回 401＝域名与端点存在、需 Key；platform.modelbest.ai 与 api.modelbest.ai 全路径 403（WAF 页面：noindex + CSP default-src none），本轮不绕反爬、未取到一手价格页）",
+      "key_required": "是（控制台创建 API Key 后调用；OpenAI 兼容，国内站另兼容 Anthropic 格式）",
+      "credit_card_required": "未公开（两条第三方均未提绑卡；国内站要手机号、国际站不要手机号）",
+      "phone_required": "是（国内站须中国大陆手机号登录，邮箱注册也要绑手机号）/ 否（国际站支持邮箱、Google、GitHub）",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-15 建库】官方平台域 `platform.modelbest.ai`（含 /console/docs/models 与 /pricing）本轮**全路径 403**，返回的是 noindex + `CSP default-src none` 的拦截页，按既定边界不绕反爬，因此**一手价格页未取到**。现有口径全部来自两条独立第三方：① token-fbi 2026-12-15 自动扫描记录「官方价格页 platform.modelbest.ai/console/docs/models 四款模型标 **Free for a limited time**、输入输出 0 积分」，模型为 MiniCPM-V-4.7-1B / MiniCPM-V-4.7-35B-A3B / MiniCPM-OCR-1.0 / MiniCPM-OCR-Jev；② aipromonow（发布于 2026-11-26，同日修订）原文「MiniCPM-V-4.7-1B 和 35B-A3B 现在限时免费，**输入和输出都不扣积分**」、支持图片/视频输入、256K 上下文、深度思考、函数调用、上下文缓存、OpenAI 兼容。**截止日两条来源都未给**（aipromonow 只写「限时免费期内有效，模型和价格变动前平台会提前一周发布公告」）→ 标「未公开」。第三方口径里的「四款模型」与「两款视觉模型」有出入：token-fbi 记 4 款（含 2 个 OCR 模型），aipromonow 只写 2 款视觉模型，**差异待官方页直读后裁决**。另注：面壁历史上 MiniCPM-V 4.6 也曾「免费 API 开放」（官网 200 但无价格条款），说明该平台**限时免费是常态玩法**，不是一次性事件。"
+      },
+      "free_mode": "限时",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "国内站走实名手机号 + 平台账号体系，条款未直读（WAF 拦截）；限时免费期结束后是否自动转按量计费、积分余额如何处理均未公开 → 建议只做试用量级任务，不当作长期后端。0 积分计费在活动结束时通常会切回原价，这类「无声转付费」是限时免费最常见的坑"
+      },
+      "credibility": "中",
+      "supply_chain": "面壁智能自家开放平台（一手域被 WAF 拦，未直读）+ token-fbi 2026-12-15 自动扫描 + aipromonow 2026-11-26 促销页，两条第三方口径在「两款视觉模型限时免费、0 积分」上一致；端点侧 `api.modelbest.cn` 401 佐证域名与 API 存在",
+      "first_found": "2026-12-15",
+      "status": "有效",
+      "sources": [
+        "https://platform.modelbest.ai/console/docs/models（403 WAF，未直读）",
+        "https://token-fbi.com/data.json（2026-12-15 条目）",
+        "https://www.aipromonow.com/promos/modelbest-minicpm-v-4-7-free-api（2026-11-26）",
+        "https://api.modelbest.cn/v1/models（本项目实测 401）"
+      ]
+    },
+    {
+      "id": "fm-261214-081",
+      "name": "Prior Labs TabPFN-4 API Free 档（表格基础模型·每日 500 万计算 token）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "全球",
+      "url": "https://priorlabs.ai/pricing",
+      "upstream_endpoint": "https://api.priorlabs.ai（官方 REST/MCP 后端；本项目 2026-12-14 实测 /health 直连 200，返回 {\"is_alive\":true}；platform.priorlabs.ai/api/v1/models 返回 404，说明目录不在平台域暴露）",
+      "key_required": "是（定价页「Get an API key」；本轮未注册，未实测鉴权）",
+      "credit_card_required": "未公开（官方定价页未提绑卡；第三方称仅邮箱注册）",
+      "phone_required": "未公开（官方未写明；第三方称仅邮箱注册）",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-15 复查】`api.priorlabs.ai/health` 200（`{\"is_alive\":true}`）；定价页 200 / 179,669 字节（与昨日**字节数完全一致**，说明未改版）。仍未注册、鉴权未实测。\n\n【12-14 建库】官方 metering 文档（docs.priorlabs.ai/api-reference/metering，2026-12-14 抓取）Usage pools 表原文：**Daily tokens 5,000,000（Midnight UTC 重置）**；**Monthly tokens 20,000,000 for the first 14 days on a new standard account, then 5,000,000（每月 1 日 UTC 零点重置）**；预测与 Thinking fit **共用同一日/月预算**，没有单独的 Thinking 计数池；估算成本超预算时返回 **HTTP 429**，响应指明命中哪个限制与何时重置；用量过 70% 会发预警邮件；另有按分钟/按小时的**上传 / fit / 预测**速率限制（官方未给具体数值，本轮标「未公开」）。**关键口径**：这里的「token」是**计算量单位，不是文本字数**（表格预测按算力折算），因此**不能并入我们的月度文本 token 总量**。定价页 Free 档原文：INCLUDED = Latest model TabPFN-4-Plus including Thinking mode、Free daily & monthly limits、Python SDK + REST API + MCP、Discord 社区支持；适用范围写「evaluation, research, and workflows that fit inside the free limits」。第三方（token-fbi 2026-12-14 新增条目）补充「单次计费最低 1 万 tokens、无截止日」，**该两条只作第三方线索、未在官方页取到原文**。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "一手官方免费层，额度与重置规则全部写在官方 metering 文档里（同类里少见的透明）；本轮**未逐条读 ToS 全文**，条款判断仅据定价页与 metering 文档。注意它是**表格数据预测**模型，不是聊天网关"
+      },
+      "credibility": "高",
+      "supply_chain": "Prior Labs 官方（定价页 + metering 文档同站两页口径一致）+ token-fbi 2026-12-14 同日条目（额度数字一致）+ 本项目 /health 端点实测 200",
+      "first_found": "2026-12-14",
+      "status": "有效",
+      "sources": [
+        "https://priorlabs.ai/pricing（官方定价页，2026-12-14 直连 200 / 179,669 字节：Free 档含 TabPFN-4-Plus + Thinking、免费日/月额度、SDK/REST/MCP、Get an API key）",
+        "https://docs.priorlabs.ai/api-reference/metering（官方计量文档，2026-12-14 直连 200 / 273,700 字节：Daily 5,000,000 / Monthly 前 14 天 20,000,000 后 5,000,000 / 429 口径 / 70% 预警 / 共享预算）",
+        "https://token-fbi.com/data.json（2026-12-14 新增条目：每日与每月各 500 万、新户前 14 天每月 2000 万、无截止日、邮箱注册；与官方数字一致）",
+        "本项目 2026-12-14 实测 https://api.priorlabs.ai/health 直连 200（{\"is_alive\":true,\"inference_optimizations\":[]}）"
+      ],
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "fm-261213-080",
+      "name": "JigsawStack Free 层（$0/月 · 100 万 tokens 全模型可用，需页脚挂官方徽章）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "全球",
+      "url": "https://jigsawstack.com/pricing",
+      "upstream_endpoint": "https://api.jigsawstack.com/v1（官方文档 base；能力偏向 OCR / 结构化输出 / 抓取等任务型端点，非通用 chat 网关；本轮未注册未实测鉴权）",
+      "key_required": "是（注册后取 API Key）",
+      "credit_card_required": "否",
+      "phone_required": "未公开（官方定价页未要求手机；通常仅邮箱注册）",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-14 复查】JigsawStack 定价页直连 200 / **91,317 字节**（与 12-13 完全同尺寸，页面未改）；1M tokens/月、1 项目 1 成员、日志 2 天、页脚 badge 义务均未变。\n【12-13 建库】官方定价页 Free 档原文：All models、**1M tokens free**、**2-day log retention**、Basic email & community support、**1 free project**、**1 team member**；计费口径为「1M tokens/月」含输入输出，超出后 $0.99/1M tokens（Pro 档 10M tokens 起）。**超额行为**：免费档达上限后「requests will be paused if you reach the usage limit before the cycle ends」（请求暂停到周期结束，不会自动转付费）。**页脚义务**：Free 档要求在站点页脚挂 JigsawStack badge。**计 token 的特殊规则**：推理耗时也计 token（1ms = 1 token，只算服务端处理时间），OCR 类调用会额外吃「处理时长 token」——长耗时任务会明显快于字面额度耗尽。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "一手官方定价页，免卡；两点义务需注意：① 免费档必须挂官方徽章；② 日志仅留 2 天（对需要回查调用记录的排障场景不友好）"
+      },
+      "credibility": "高",
+      "supply_chain": "JigsawStack 官方定价页（一手，2026-12-13 抓取正文）+ token-fbi 数据集同日条目（口径一致：1M/月、1 项目 1 成员、日志 2 天、页脚徽章）",
+      "first_found": "2026-12-13",
+      "status": "有效",
+      "sources": [
+        "https://jigsawstack.com/pricing（官方定价页：1M tokens free / 全模型 / 2-day log / 1 project / 1 member / 页脚 badge / 超额请求暂停）",
+        "https://token-fbi.com/data.json（2026-12-13 条目，与官方页口径一致）",
+        "本项目 2026-12-13 实测定价页 200（91,317 字节），正文含上述条款原文"
+      ],
+      "last_verified": "2026-12-14"
+    },
+    {
+      "id": "fm-261213-079",
+      "name": "魔搭 ModelScope API-Inference 免费推理（阿里云算力·2000 次/天为历史口径，现为动态限流）",
+      "type": "注册免费层",
+      "language": "简中",
+      "region": "中国大陆",
+      "url": "https://modelscope.cn/docs/model-service/API-Inference/intro",
+      "upstream_endpoint": "https://api-inference.modelscope.cn/v1（OpenAI 兼容 /chat/completions；/v1/models 匿名 200，2026-12-13 实测 42 个模型，含 DeepSeek-V4/V4.1-Flash、MiniMax-M3、Kimi-K3.1-Pro、LongCat-Flash-Lite）",
+      "key_required": "是（ModelScope 访问令牌；SDK 亦可用 SDK 令牌）",
+      "credit_card_required": "否",
+      "phone_required": "是（须绑定阿里云账号，且该云账号须完成实名认证后才可使用 API-Inference）",
+      "limits": {
+        "RPM": "",
+        "RPD": "2000（历史口径，官方现页已不公布固定值）",
+        "TPM": "",
+        "concurrent": "按平台负载动态限流（官方原则：保障单并发可用）",
+        "notes": "【12-22 复查】目录 43 持平；`modelscope.ai/.../limits` 连续第 2 日只回 **5,037 字节 JS 壳**（正文 0 命中「每日/限流/2000」）→ 条款页正文可见性持续不可用，静态取证链路仍未恢复。\n\n【12-14 复查】魔搭 ModelScope：`api-inference.modelscope.cn/v1/models` 直连 **200 / 42 个模型**（与 12-13 完全相同，头部为 DeepSeek-V4-Flash-0731、DeepSeek-V4-Pro、V4.1-Flash 等）。**取证方法变化**：官方 limits 页今天只回 **5,033 字节的 JS 壳**（正文不再在 HTML 里），静态抓取拿不到条款——该页此后须走 JS 渲染或改用文档站另一路径。**额度量化线索**：toukenai 目录写「魔搭社区每天送 **200 魔粒**」（单源第三方，未在官方页取到原文），按官方「轻量 0.5 / 主流 1 / 旗舰 2 魔粒每次」折算，日可用约 100–400 次调用——这是目前唯一能把「动态限流」量化成次数的口径，标注为单源、待官方确认。\n【12-13 建库】官方「API-Inference 使用限制」页（modelscope.ai 英文版，另可读中文站）原文要点：API-Inference 是**非商业、非营利**产品，免费提供开源模型推理；「不同模型允许的调用并发，会根据平台的压力进行动态的速率限制调整，原则上以保障开发者单并发正常使用为目标」；需**先绑定阿里云账号并完成实名认证**；超额可用**魔粒**兑换（轻量 ~0.5 / 主流 ~1 / 旗舰 ~2 魔粒每次）；官方明示「不要用于需要高并发与 SLA 保障的在线任务」。**额度口径注意**：第三方（Cherry Studio 文档、freeairouter、多家目录）普遍写「每日 2000 次、单模型 500 次」，而 2026-11-09 复核机构指出**官方页已不再写固定每日次数**——本条按官方现口径记「动态限流」，2000/天仅作历史参考，不得当作承诺值。官方另提示：新模型上架后旧模型会陆续从 API-Inference 下架。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "阿里云自营算力的一手免费层；官方明确「非商业、非营利」，不适合商用高并发，也不承诺 SLA。真正的门槛是阿里云账号 + 实名（个人信息成本高于普通注册）"
+      },
+      "credibility": "高",
+      "supply_chain": "阿里云 / 魔搭自营（官方文档 + 官方 Headlines + Cherry Studio 官方接入文档三源互证；额度口径为第三方历史值，已按官方现页降级表述）",
+      "first_found": "2026-12-13",
+      "status": "有效",
+      "sources": [
+        "https://www.modelscope.ai/docs/model-service/API-Inference/limits（官方使用限制页：免费、非商业、动态限流、须绑定阿里云账号并实名、魔粒兑换）",
+        "https://www.modelscope.cn/headlines/article/1409（官方 Headlines「魔搭平台免费资源list」，2026-10-20 更新：每日可免费调用，未给固定次数）",
+        "https://docs.cherryai.com.cn/pre-basic/providers/modelscope（Cherry Studio 官方接入文档：2000 次/天、UTC+8 00:00 重置、超额 429、base_url）",
+        "https://freeairouter.com/s/modelscope.cn（第三方风险页：2000/天、单模型 500、需绑定阿里云账号、可直连）",
+        "https://token-fbi.com/data.json（2026-12-13 条目，口径写「较优文本模型每天至少 200 次、无需实名」——与官方页「须实名」冲突，本条以官方页为准）",
+        "本项目 2026-12-13 实测 https://api-inference.modelscope.cn/v1/models 返回 200 / 42 个模型（直连可达）"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261212-078",
+      "name": "UCloud 星图 AstraFlow 新客 25 元算力金（注册+实名，每人限一张）",
+      "type": "福利活动",
+      "language": "简中",
+      "region": "中国大陆",
+      "url": "https://www.ucloud.cn/site/active/astraflow-credit",
+      "upstream_endpoint": "星图平台 OpenAI 兼容 API（活动页未公开 base URL 与模型清单，需登录控制台后取；本轮未注册）",
+      "key_required": "是（注册 UCloud 账号后创建 API Key，调用星图模型从算力金抵扣）",
+      "credit_card_required": "否",
+      "phone_required": "是（须完成实名认证）",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-12 建库】官方活动页原文：注册 + 实名即可领取，**每人限领限兑一张**，面额 **¥25 星力卡算力金**，用于抵扣星图平台模型调用费用；平台接入 DeepSeek、通义千问、Kimi、智谱 GLM、MiniMax、豆包、混元、文心一言、讯飞星火等百款模型。非长期免费层：一次性补贴、用完即止；活动页**未公示统一截止日期**，名额「先到先得」，领后须在账号券包核对卡券有效期。RPM/RPD 未公开。"
+      },
+      "free_mode": "一次性赠送",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "上市公司（UCloud，688158）官方新客促销，无绑卡；门槛是实名认证 + 新客户身份，风险主要在「券到期即止、超出后转正常计费」，宜设用量告警"
+      },
+      "credibility": "高",
+      "supply_chain": "UCloud 官方活动页（一手）；第三方日更雷达 ai-freebie-radar 于 2026-12-12 同步收录同一活动，两源一致",
+      "first_found": "2026-12-12",
+      "status": "有效",
+      "sources": [
+        "https://www.ucloud.cn/site/active/astraflow-credit",
+        "https://github.com/haiying-ai/ai-freebie-radar（data/activities.json，2026-12-12 01:30 UTC 快照，id 119）",
+        "本项目 2026-12-12 实测活动页 200 且正文含「注册 + 实名，即可领取，每人限领限兑一张」"
+      ],
+      "last_verified": "2026-12-12"
+    },
+    {
+      "id": "fm-261212-077",
+      "name": "雄安国际TOKEN服务平台（个人 Free 档 0 元领 1 亿 Tokens，300+ 模型聚合）",
+      "type": "福利活动",
+      "language": "简中",
+      "region": "中国大陆（雄安·中国移动 × 中国雄安集团；支持海外客户经国际通道调用）",
+      "url": "https://xatokenhub.com",
+      "upstream_endpoint": "http://xatokenhub.com:30080/tokenplan/v1（OpenAI 兼容，http 协议 + 30080 端口；模型名带供应商前缀如 ZHENZE/DeepSeek-V4-Flash-0731、CMSS/GLM-5.3-Flash）；实测无 Authorization 返回 401「Request denied by Apikey Extract check. No Bearer Authentication information found.」",
+      "key_required": "是（注册→实名→「模型订购」选个人版 Free 0 元/月下单→「API Key 管理」建 key；创建时 Tokens 数量须手填 100000000，留空等于把该 key 的额度上限设到极小）",
+      "credit_card_required": "否（官方流程未要求绑卡；实名走手机扫码人脸识别）",
+      "phone_required": "是（个人实名认证含手机扫码 + 人脸识别，且额度按账号实名身份发放）",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-12 建库】额度口径：个人新注册 0 元领 **1 亿 Tokens**（折算额度、对标 ¥100/月 Max 档），每账号仅一次、**有效期 1 个月**、到期清零不结转；企业档 0 元 10 亿（需对公打款验证，本条只写个人档）。实际扣减 = 基础 Tokens × 模型抵扣系数（官方示例 Kimi K3 系数 20；第三方实测 DeepSeek-V4-Flash-0731 约 0.6×、GLM-5.3-Flash 约 0.6×、GLM-5.1/5.2 约 3.5×、GLM-5.3 约 5×、Kimi-K2.6 约 15×）→ 选低系数模型实际可用量大 2~3 倍。目录侧：平台宣称 300+ 模型（DeepSeek、通义千问、智谱 GLM、Kimi、MiniMax、多模态），我方仅核实到端点存在（401）与落地页在线，**未能无 key 拉取 models 列表**，具体可用型号以订购页为准。RPM/RPD/并发官方页面未公开。"
+      },
+      "free_mode": "一次性赠送",
+      "data_training": "未公开（平台宣传「数据不出域、可用不可见、全程可审计」，但未见针对个人 Free 档的训练/保留条款原文）",
+      "tos_risk": {
+        "level": "中",
+        "note": "订购页写明**仅限在 Claude Code、OpenCode、OpenClaw 等兼容 AI 工具中交互使用，不可用于自动化脚本或应用后端**，违规可停号并追回额度 —— 这直接限制了把它当 API 后端跑批/做站点日更的用法；另含实名（手机扫码+人脸）与一次性额度到期清零条款"
+      },
+      "credibility": "中",
+      "supply_chain": "中国移动通信集团 + 中国雄安集团联合发布（2026-09-11 服贸会），属央企/国资背景官方平台，300+ 模型经统一网关聚合；本条额度数值目前只有第三方数据集单源（token-fbi 2026-12-08 复核），官方落地页对 Free 档未公开展示，故记「中」",
+      "first_found": "2026-12-12",
+      "status": "有效",
+      "sources": [
+        "https://xatokenhub.com",
+        "https://xatokenhub.com/estack/web/maas/landing",
+        "http://www.rmxiongan.com/n2/2026/1207/c383557-41772544.html（人民雄安网 2026-12-07：平台已推出免费投放、0 元体验等活动）",
+        "https://token-fbi.com/data.json（第三方数据集，2026-12-08 复核额度口径）",
+        "本项目 2026-12-12 实测 http://xatokenhub.com:30080/tokenplan/v1/models 返回 401 Apikey Extract"
+      ],
+      "last_verified": "2026-12-12"
+    },
+    {
+      "id": "fm-261211-076",
+      "name": "FreePi 免费推理 API（广告赞助·每日免费额度·单模型 deepseek-v4.1-flash）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "全球（未标注地区限制；GitHub / Google / Apple 登录）",
+      "url": "https://freepi.ai/",
+      "upstream_endpoint": "https://inference.freepi.ai/v1（OpenAI 兼容；官方 GET /v1/models 实测返回 1 个模型 deepseek-v4.1-flash、owned_by=freepi）；另有 CLI 后端 api.freepi.ai（OAuth + 广告展示）",
+      "key_required": "是（freepi.ai/dashboard/api 领取免费 key；实测无 key 调 /v1/chat/completions 返回 401「Missing bearer API key」）",
+      "credit_card_required": "否（首页与 docs 均明示 Free, no card）",
+      "phone_required": "否（登录方式仅 GitHub / Google / Apple）",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "1（每账号仅允许 1 个活跃 CLI 会话）",
+        "notes": "【12-11 实测】官方 docs「Models and limits」明确：每账号每日有免费额度，**额度大小由服务器设定、文档不写固定数值**，且账号年龄会影响额度；终��用 /usage 查看当日已用百分比与 token 数，用到 80% 会提示。超出免费额度后转「慢速备用车道」并提示稍后重试，额度次日重置。模型列表由服务端下发（CLI 启动时拉取），**API 侧现仅 1 个模型 deepseek-v4.1-flash**。计费/付费档另有 credits（/buy-credits），本轮不涉及。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "是（官方「Ads and privacy」明确：免费靠广告与「对会话训练」维持；prompts/代码/文件/模型输出被存为 traces 用于训练，且可能共享或出售给第三方；接受后除法律要求外无退出选项；云端沙箱还会据会话重建项目快照用于训练/测试）",
+      "tos_risk": {
+        "level": "高",
+        "note": "alpha 阶段、无 SLA 与可用性承诺；核心代价是「训练 + 可转售」且无退出选项，官方亦提示隐私擦除无法保证彻底 —— 不得投入私有代码、客户数据或任何凭据；隐私政策另称不提供自助删除，需邮件申请"
+      },
+      "credibility": "高",
+      "supply_chain": "官方自营网关（自称 pi coding agent 的 ad-supported 发行版）；推理端点 inference.freepi.ai 由 freepi 代付、模型 owned_by=freepi；第三方 magpie 插件（aqiu817/magpie-freepi-inference）独立记录了同一 base URL、key 流程与单模型目录",
+      "first_found": "2026-12-11",
+      "status": "有效",
+      "sources": [
+        "https://freepi.ai/docs/models-and-limits",
+        "https://freepi.ai/docs/ads-and-privacy",
+        "https://freepi.ai/terms",
+        "https://inference.freepi.ai/v1/models",
+        "https://github.com/aqiu817/magpie-freepi-inference"
+      ],
+      "last_verified": "2026-12-11"
+    },
+    {
+      "id": "fm-261210-075",
+      "name": "MySpec 免费内测（OPEN BETA 无限 AI，GA 后转 Free 20 项目 / 100 规格文件）",
+      "type": "福利活动",
+      "language": "英语",
+      "region": "全球（Web 应用 + 本地 MCP；未标注地区限制）",
+      "url": "https://myspec.dev/",
+      "upstream_endpoint": "Web 应用内代调（模型与上游未公开）；本地 MCP stdio 服务与远程 MCP 另需 API token",
+      "key_required": "否（浏览器登录即用；MCP 本地/远程服务需在 dashboard 生成 API token）",
+      "credit_card_required": "否（首页明示 START ON FREE - NO CREDIT CARD REQUIRED）",
+      "phone_required": "未公开（仅见浏览器登录，页面未提示手机验证）",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-10 实测】首页横幅「OPEN BETA - UNLIMITED AI」并挂「OPEN BETA CLOSES IN …」倒计时（实测数值未填充、**无明确截止日**），同时写「PRICING KICKS IN AT GA」→ 内测期无限 AI，正式发布（GA）后转套餐。GA 后 Free 档口径：20 projects / 100 spec files / 20 public share links 每月 / Markdown+Mermaid 编辑器 / ZIP 整包导出。docs（更新 2026-11-28）把组织额度分为 monthly / weekly / daily 三档，daily 标注 Pre-Release（UTC 零点重置），并提供 Requests / AI tokens / Sessions / Tokens by model 活动面板，**Free 档的具体 AI 额度数值未公开**。ToS 第 12 条：Beta Services 按 as-is 提供、可随时修改/暂停/终止，无 SLA。"
+      },
+      "free_mode": "限时",
+      "data_training": "否（隐私政策称不用用户内容训练/微调，并在可用时使用上游零保留模式）",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方明示内测免费、免卡；ToS 保留随时终止 Beta 与对「不合理负载」暂停账号的权利，未见禁止自动化或多账号条款；风险主要在额度随时归零而非合规"
+      },
+      "credibility": "中",
+      "supply_chain": "官方 myspec.dev 自有产品（Web + MCP，模型由平台代付、上游未公开）；第三方 awesome-free-ai-coding 探针登记 first_seen 2026-12-10、last_verified 2026-12-10",
+      "first_found": "2026-12-10",
+      "status": "有效",
+      "sources": [
+        "https://myspec.dev/",
+        "https://docs.myspec.dev/guides/usage-and-limits/",
+        "https://github.com/mvalentsev/awesome-free-ai-coding"
+      ],
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "fm-261209-074",
+      "name": "AetherComputee 免费层（$0 每月 5000 万 token，每日手动领 500 万，30 RPM）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "印度（ToS 引 IT Act 2000 第 79 条中介条款；全球可用）",
+      "url": "https://aethercomputee.com/",
+      "upstream_endpoint": "https://api.aethercomputee.com/v1（OpenAI 兼容；官网称另暴露 Anthropic 风格 /v1/messages）",
+      "key_required": "是（Google 登录即时发 aether-sk-live-… key）",
+      "credit_card_required": "否（官网 Start free / Instant Free Key，未见验卡步骤）",
+      "phone_required": "否（仅 Google 账号；未公开其他验证）",
+      "limits": {
+        "RPM": "30",
+        "RPD": "每日可在控制台手动领取 5,000,000 token 窗口（Dashboard「Claim Daily Allowance」）",
+        "TPM": "未公开",
+        "concurrent": "20–30",
+        "notes": "【12-09 实测】无 key GET /v1/models 200（目录匿名开放，7 个模型：glm-5.3-flash、deepseek-v4.1-flash、mimo-2.6-flash、gpt-6-luna、claude-fable-5.2、claude-opus-5.5、gpt-6.2-sol），未注册故未测推理。官网首页与 /pricing 同页：Free 50M tokens/月、200k 上下文、128k 最大输出、5 个多模态模型；ToS 第 3 条写明 Free Tier($0/mo)：50M tokens/月 capacity，经 5M daily manual console claim window 发放，30 RPM、20–30 并发；Builder $10/月 100M（15M/天自动重置、40 RPM）；Pro $20/月为每日 $2 额度 + 每周 $15 结转桶（宣称 $60/月额度值）。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "ToS 明确禁止「用自动化多账号轮换或撞库绕过限流」，并保留立即吊销 key 的权利；免费额度经每日手动 example 领取，属人为反自动化设计；模型名与前沿厂商同名但 owned_by 为本网关，商业使用与上游授权未说明，仅宜原型/测试"
+      },
+      "credibility": "中",
+      "supply_chain": "AetherComputee 自有网关 api.aethercomputee.com；目录 7 模型（官网称 5 个免费），模型名与 OpenAI/Anthropic 官方命名体系重合但 owned_by 指向本网关，转售或改名链路未披露；ToS 自述为技术中介（automated routing conduit）",
+      "first_found": "2026-12-09",
+      "status": "有效",
+      "sources": [
+        "https://aethercomputee.com/（官方首页：50M free tokens/mo、200k context、128k output、5 多模态模型、Instant Free Key）",
+        "https://aethercomputee.com/terms（官方 ToS：Free Tier 50M/月经 5M 日领窗口、30 RPM、20–30 并发、禁自动多账号轮换）",
+        "https://api.aethercomputee.com/v1/models（12-09 实测无 key 200、7 模型）",
+        "https://free-llm.com/provider/aethercomputee（目录站：50M/月、5M/天、30 RPM、20–30 并发、免卡，社区验证）"
+      ],
+      "last_verified": "2026-12-09"
+    },
+    {
+      "id": "fm-261208-073",
+      "name": "Experiential Labs Free 层（$0 每日 100 万 token，10 RPM / 250K TPM，需虚拟 key）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "美国（全球可用，YC 背景）",
+      "url": "https://www.experientiallabs.ai/",
+      "upstream_endpoint": "https://api.experientiallabs.ai/v1（OpenAI 兼容；官方另称 Anthropic / Gemini 兼容）",
+      "key_required": "是（需虚拟网关 key，Authorization: Bearer <key>）",
+      "credit_card_required": "未公开（第三方 aiblogly 12-04 称 Free 模型需 $1 验卡，官方定价页只写 No credits；单源存疑）",
+      "phone_required": "未公开",
+      "limits": {
+        "RPM": "10（Free 档，核心免费模型）；同页注明新账号另有 60 RPM 覆盖「其他模型」",
+        "RPD": "未公开（按 token 日限）",
+        "TPM": "250,000（Free）；同页注明新账号另有 1M TPM 覆盖「其他模型」",
+        "concurrent": "未公开",
+        "notes": "【12-22 复查】401（未注册，与历史一致）；只能注册后测。\n\n【12-14 复查】Experiential Labs 匿名 401（`invalid_key`），与昨日同；免费层需虚拟 key，未注册无法验证额度。\n【12-13 复查】Experiential Labs 匿名 401（`invalid_key`），与昨日同；免费层需虚拟 key，未注册无法验证额度。\n【12-12 复查】Experiential Labs：匿名仍 401。\n【12-11 复查】Experiential Labs：匿名 /v1/models 仍 **401**（需虚拟 key），目录不可匿名复核。 ｜ 【12-10 复查】无 key GET /v1/models 仍 401，目录不匿名；官方 Free 口径（$0、1M/天、10 RPM、250K TPM）未变。 【12-09 复查】无 key GET /v1/models 仍 **401 invalid_key**，目录不匿名；官方 Free 档口径未变（$0、1M/天、10 RPM、250K TPM）。\n【12-08 实测】无 key GET /v1/models 401 authentication_error invalid_key（必须虚拟 key，目录不匿名开放）；POST 同。官方定价页 Free $0/mo：每日 100 万 token，共享 GPT-6 Luna / DeepSeek V4.1 Flash / Clef（老账号另有 Jev），标注 No credits；速率 10 RPM、250K TPM、1M tokens/天，日切 00:00 UTC。同页表格另注新账号 60 RPM、1M TPM 仅覆盖「其他非核心模型」。Pro $20/月起为 10× 日额度并放开自带 provider key 与 Zero data retention。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开（官方仅 Pro 及以上档明示 zero data retention）",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方公开 $0 档与限额，属正常注册免费层；免费额度适合原型，商业用途按 Pro/Max 订阅；未见明示免费档可商用"
+      },
+      "credibility": "中",
+      "supply_chain": "Experiential Labs 官方网关（YC 背书，GitHub 21.7k stars 为其开源模型仓库）；自有控制台与计费；免费档验卡口径仅第三方一处，未在官方页确认",
+      "first_found": "2026-12-08",
+      "status": "有效",
+      "sources": [
+        "https://www.experientiallabs.ai/pricing（官方：Free $0、1M tokens/天、10 RPM、250K TPM、GPT-6 Luna/DeepSeek V4.1 Flash/Clef、No credits）",
+        "https://docs.experientiallabs.ai/（官方文档：OpenAI/Anthropic/Gemini 兼容、路由与 failover、zero data retention 内置）",
+        "https://api.experientiallabs.ai/v1/models（12-08 实测 401 invalid_key）",
+        "https://www.aiblogly.com/how-to-get-ai-api-keys-for-free（第三方 12-04：1M/天、$1 验卡说法，单源）"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261207-072",
+      "name": "Aion Labs Free Tier（$0 每日 2 万 token，需验卡不扣款）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "美国（全球可用）",
+      "url": "https://www.aionlabs.ai/",
+      "upstream_endpoint": "https://api.aionlabs.ai/v1（OpenAI 兼容，Bearer / Api-Key）",
+      "key_required": "是",
+      "credit_card_required": "是（Stripe 验卡激活免费档，官方明示 never charged；一张卡只能激活一个免费账号）",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "15（Free 档）",
+        "RPD": "未公开（按 token 日限）",
+        "TPM": "20,000（Free 档；与日限同值）",
+        "concurrent": "未公开",
+        "notes": "【12-07 实测】无 key GET /v1/models 200，目录可匿名读取；POST /v1/chat/completions 需 key。官方 Rate Limits 页：Free 档 15 RPM、20,000 TPM、20,000 tokens/天；未验卡前 API 返回 403 permission_error。官方 Pricing 页 $0「daily credit allowance」，未公开具体金额；第三方（tokengratis.id 转 awesome-free-llm-apis / freellm.net）记 20K tokens/天、4 个模型（aion-2.0 / aion-3.0 / aion-3.0-mini 等）。上下文 128K（aion-2.0）。注意：free-llm.com 将其标为「no card」，与官方「必须验卡」矛盾，以官方为准"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方公开 Free 档与限速；验卡仅为反滥用（官方称 never charged、一张卡一个免费账号），但会暴露支付方式与自动扣款面，属「零金额但有卡暴露」类型"
+      },
+      "credibility": "高",
+      "supply_chain": "Aion Labs 官方 API（api.aionlabs.ai），自有模型与计费；未见第三方依赖",
+      "first_found": "2026-12-07",
+      "status": "有效",
+      "sources": [
+        "https://www.aionlabs.ai/pricing（官方：$0 Free Tier、card verified to activate、never charged）",
+        "https://www.aionlabs.ai/docs/rate-limits/（官方：Free 15 RPM、20,000 TPM、20,000 tokens/天、403 未激活）",
+        "https://www.aionlabs.ai/docs/（官方：base https://api.aionlabs.ai/v1、GET /v1/models 免鉴权）",
+        "https://api.aionlabs.ai/v1/models（12-07 实测 200）",
+        "https://tokengratis.id/provider/aion-labs（第三方：20K token/天、4 模型，数据源 awesome-free-llm-apis/freellm.net）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261207-071",
+      "name": "美团 LongCat API 开放平台（手机号注册、每日免费 token 额度，OpenAI/Anthropic 双协议）",
+      "type": "注册免费层",
+      "language": "简中",
+      "region": "中国大陆（国际站支持邮箱注册）",
+      "url": "https://longcat.chat/platform",
+      "upstream_endpoint": "https://api.longcat.chat/openai/v1（OpenAI 兼容）；https://api.longcat.chat/anthropic/v1（Anthropic 兼容，/v1/messages）",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "是（大陆手机号；非大陆可用手机号或邮箱）",
+      "limits": {
+        "RPM": "未公开（官方仅说明按 key 限速、超限 429）",
+        "RPD": "每日 token 额度口径，非请求数",
+        "TPM": "未公开",
+        "concurrent": "未公开",
+        "notes": "【12-07 实测】无 key GET /openai/v1/models 与 /anthropic/v1/models 均 401 invalid_api_key（missing_api_key），需注册建 key。免费额度官方口径分散：更新日志写 LongCat-2.0-Preview「初始额度 5,000,000 Tokens/天」，有效反馈可刷新（每日最多 12,000 万）；美团技术博客称新模型活动「注册认证即赠千万 token、老用户加赠五百万」；第三方实测（long-cat.org、iFlow 社区、B 站截图）称账号默认 50 万 token/天、申请可提至 500 万/天，LongCat-Flash-Lite 限时不计额度（单源）。官方 FAQ 未披露每日免费额度数字，故本条按「未公开」处理。上下文 1M、最大输出 128K（官方文档），LongCat-2.5 最多输出 256K（FAQ）。失败请求（401/403/429/500）不计费；402=额度不足"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方开放平台，正常注册即用的免费额度/活动赠额；大陆充值或购买资源包前需实名，免费使用不强制实名（FAQ）；商业用途按其服务条款"
+      },
+      "credibility": "中（官方端点与文档高可信；每日免费额度数字官方未统一披露，按第三方实测记录并标注）",
+      "supply_chain": "美团 LongCat 官方平台（longcat.chat / api.longcat.chat），模型 MIT 开源；无第三方包依赖风险",
+      "first_found": "2026-12-07",
+      "status": "有效",
+      "sources": [
+        "https://longcat.chat/platform/docs/zh（官方：双端点、Bearer、模型 LongCat-2.0、429 口径）",
+        "https://longcat.chat/platform/docs/zh/change-log（官方：初始额度 5,000,000 Tokens/天、反馈刷新上限 12,000 万/天）",
+        "https://longcat.chat/platform/docs/zh/faq（官方：注册方式、免费不强实名、失败请求不计费、最大输出）",
+        "https://tech.meituan.com/rss.xml（官方技术博客：注册认证即赠千万 token、老用户加赠五百万，2026-12-03）",
+        "https://long-cat.org/models（第三方：默认 50 万/天、可申请提升至 500 万/天）",
+        "https://api.longcat.chat/openai/v1/models（12-07 实测 401，需 key）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261206-070",
+      "name": "Vercel AI Gateway 免费层（每队每月 $5 额度 + 6 个零价模型）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "美国（全球可访问；EU/US 区域端点需 Pro/Enterprise）",
+      "url": "https://vercel.com/ai-gateway",
+      "upstream_endpoint": "https://ai-gateway.vercel.sh/v1（OpenAI 兼容，Bearer Vercel API key / OIDC token）",
+      "key_required": "是",
+      "credit_card_required": "否（Vercel Hobby 免费账户即可；购 credit 才进付费档）",
+      "phone_required": "未公开",
+      "limits": {
+        "RPM": "未公开（按模型限速，低于付费档，超限 429）",
+        "RPD": "未公开（受每月 $5 额度约束，额度自首次请求起算）",
+        "TPM": "未公开",
+        "concurrent": "未公开",
+        "notes": "【12-22 复查】目录 566（+17，昨日 FLAP 救回后持续增长），免费位 2 持平（fish-audio/s3-pro-free、nvidia/nemotron-3.5-lightning-free）；免费位 2 持平\n【12-19 复查】Vercel 553（+4）/免费位 2 同\n【12-18 复查】Vercel 首探 503（91 字节边缘错误页）→ 复测 200（657,349 字节），判定 FLAP；目录 549（+3）/ 免费位 2 持平。【12-17 复查】Vercel 目录 546（+4）/ 免费位 2 持平（fish-audio/s3-pro-free、nvidia/nemotron-3.5-lightning-free）。【12-16 复查】Vercel 目录 542（+3）/ 免费位 2（fish-audio/s3-pro-free、nvidia/nemotron-3.5-lightning-free）。【12-15 复查】目录 **539（+4）**、id 含 `-free` 的免费位 **2 持平**（fish-audio/s3-pro-free、nvidia/nemotron-3.5-lightning-free）。\n\n【12-14 复查】Vercel 目录 **535**（+1）、免费位 **2** 持平（fish-audio/s3-pro-free、nvidia/nemotron-3.5-lightning-free）。\n【12-13 复查】Vercel 目录 **534**（+4）、免费位 **2** 持平（fish-audio/s3-pro-free、nvidia/nemotron-3.5-lightning-free）。第三方快照（freellmpool，2026-08-29 核对）记 poolside/laguna-s-2.1-free 为唯一启用零价路由，与现目录不符，属快照过期，不作冲突证据。\n【12-12 复查】Vercel AI Gateway：目录 **530**（-7）/ 零价位模型仍 **2**（fish-audio/s3-pro-free、nvidia/nemotron-3.5-lightning-free）。\n【12-11 复查】Vercel AI Gateway：models **537（+2）**，零价模型仍 2 个（fish-audio/s3-pro-free、nvidia/nemotron-3.5-lightning-free）。 ｜ 【12-10 复查】目录 **535**（12-09 532，+3）；免费位仅 2 个（fish-audio/s3-pro-free、nvidia/nemotron-3.5-lightning-free）。 【12-09 复查】目录 **532**（12-08 531，+1），每队 $5/月额度口径未变。\n【12-08 复查】models 200、531 个（持平）。 【12-07 复查】models 200、531 个（持平）；零价 6 模型未变；$5/月赠额、充值即转付费档的规则未变。 【12-06 实测】无 key GET /v1/models 200、531 个模型（官方文档明确该端点免鉴权）；无 key POST 推理 401「Missing Authorization header」。免费层每月 $5 credit + 仅 Free Tier 子集模型，零价模型 6 个：nvidia/nemotron-3.5-lightning-free、recursive/flint-v1.1、reflection/beam-contributor、scaledown/toolcall、stealth/glyph-cluster、stealth/tinsel-alpha。官方明示：一旦购买 credit 即转付费档、$5 月度赠额不再适用；token 零加价"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开（ZDR 路由需 Pro/Enterprise/已购 credit，免费档不含）",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方公开免费档额度与限速，属正常注册免费层；免费额度适合原型与演示，勿承载生产流量"
+      },
+      "credibility": "高",
+      "supply_chain": "Vercel 官方网关（零加价、provider 原价），BYOK 仅付费档；未见第三方包依赖；免费模型子集随官方调整",
+      "first_found": "2026-12-06",
+      "status": "有效",
+      "sources": [
+        "https://vercel.com/docs/ai-gateway/pricing（官方：每队 $5/月、Free Tier 子集、限速更低、429、购 credit 后赠额失效）",
+        "https://vercel.com/docs/ai-gateway/models-and-providers（官方：/v1/models 免鉴权、531 模型与定价字段）",
+        "https://ai-gateway.vercel.sh/v1/models（12-06 实测 200、6 个零价模型）",
+        "https://free-llm.com/guides/openrouter-alternatives（第三方：$5/月 credit、10 个免费模型、Account only，12-01 口径）"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261206-069",
+      "name": "Inferbase 免费计划（$0 永久：5000 次/月 + 每日 100 次托管推理与 $0.50 用量，免卡）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "美国（全球可访问）",
+      "url": "https://inferbase.ai/",
+      "upstream_endpoint": "https://api.inferbase.ai/v1（OpenAI 兼容，Bearer inf_…）",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "未公开",
+      "limits": {
+        "RPM": "60（每 API key）；托管推理 10（每组织）",
+        "RPD": "100 次托管推理/日（另受 5000 次/月总额约束，按组织、每月 1 日 00:00 UTC 重置）",
+        "TPM": "单请求上限 8,192 输入 / 1,024 输出 token（非 TPM 口径）",
+        "concurrent": "未公开",
+        "notes": "【12-22 复查】目录 154 持平；目录 155 持平。【12-17 复查】Inferbase 目录 155 持平。【12-16 复查】Inferbase 目录 155（+2）。【12-15 复查】目录 **153 持平**（1.6s 级响应），口径无变化。\n\n【12-14 复查】Inferbase 目录 **153** 持平，直连 200 / 1.6s。\n【12-13 复查】Inferbase 目录 **153** 持平，直连 200 / 1.4s（昨日瞬时 000 抖动未复现）。\n【12-12 复查】Inferbase：目录 **153** 持平；首次探测 000、1.8s 内复测 200（瞬时抖动，非失效）。\n【12-11 复查】Inferbase：models 153 持平。 ｜ 【12-10 复查】目录 **153** 持平，免费计划 5000 次/月口径未变。 【12-09 复查】目录 **153** 持平（12-08 153），免费计划 5000 次/月未变。\n【12-08 复查】models 200、153 个（155→-2）；免费计划口径未变。 【12-07 复查】models 200、155 个（持平）；5000 次/月 + 每日 100 次托管、$0.50/日、402 超限口径未变；无 key 推理 401。 【12-06 实测】无 key GET /v1/models 200、155 个模型；无 key POST 推理 401「Not authenticated. Provide an API key (Bearer inf_...)」。免费仅覆盖托管推理中单价 ≤$2.00/1M 输出 的 chat/embedding/rerank，每日 100 次 + $0.50 用量；超限返回 402 并注明限额，月重置；贵模型与图像/语音/视频需购 $10 起 credit。自有 provider key/云账号走 BYOK，只消耗月请求数、不加价"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开（官方定价页未声明；敏感数据按账户条款评估）",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方明示 $0 计划、免卡、限额与 402 行为，属正常注册免费层；免费档定位原型与低量使用"
+      },
+      "credibility": "高",
+      "supply_chain": "Inferbase 官方平台（路由/策略/护栏/日志），托管模型由自有 provider 账户提供；未见第三方包依赖；免费模型名单随官方调整",
+      "first_found": "2026-12-06",
+      "status": "有效",
+      "sources": [
+        "https://inferbase.ai/pricing（官方：$0 无期限、5000 次/月、100 次/日、$0.50/日、10 RPM、免卡、402 口径）",
+        "https://api.inferbase.ai/v1/models（12-06 实测 200、155 模型）",
+        "https://free-llm.com/guides/openrouter-alternatives（第三方：5000 次/月、$0.50/日、免卡，12-01 口径）"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261206-068",
+      "name": "Requesty 免费模型（新组织 200 次/天、13 个免费模型，免卡注册）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "美国 / 欧盟（EU 端点 router.eu.requesty.ai）",
+      "url": "https://requesty.ai/",
+      "upstream_endpoint": "https://router.requesty.ai/v1（OpenAI 兼容；EU 区 https://router.eu.requesty.ai/v1；Anthropic 兼容 /anthropic/v1/messages）",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "未公开",
+      "limits": {
+        "RPM": "20（新组织免费模型）；付费组织 60",
+        "RPD": "200（新组织）；付费组织 1000；跨全部免费模型合并计数、按组织计、每日重置",
+        "TPM": "未公开",
+        "concurrent": "未公开（另有 in-flight 限速按套餐分级）",
+        "notes": "【12-22 复查】目录 840（+11），顶层零价 4 持平（3 条 training=true，gemma-4-31b-it 为 false）；**3 个零价模型的 `data_used_for_training=true`**（前三个 nemotron），gemma 未标——免费可训练这条从「页面口径」变成「接口字段实证」。\n\n【12-14 复查】Requesty 目录 **795**（昨 809，**−14**）、零价模型 **4** 持平（nemotron-3.5-lightning-30b-a3b / nemotron-3-ultra-550b-a55b / nemotron-3-nano-omni-30b-a3b-reasoning / gemma-4-31b-it）。**本轮踩到两个探测坑**：① 第 1 次直连直接报 TLS「no alternative certificate subject name matches target host name 'router.requesty.ai'」（边缘节点证书异常）；② 第 2 次 50s 超时、只收 1,036,035 字节被截断；③ 第 3 次 100s 超时、47s 收全 1,206,443 字节 200。→ 该目录**必须给 ≥60s 超时**，且 TLS 证书错误要重试而不是判死。\n【12-13 复查】Requesty 目录 **809**（+3）、零价模型 **4** 持平（nemotron-3.5-lightning-30b-a3b / nemotron-3-ultra-550b-a55b / nemotron-3-nano-omni-30b-a3b-reasoning / gemma-4-31b-it）；与官方 docs「13 个免费」口径差继续并记。（目录 1.22MB，直连需 ~43s，20s 超时会截断）\n【12-12 复查】Requesty：目录 **806**（+2）；按「输入与输出单价均为 0」统计仅 **4 个**（nemotron-3.5-lightning-30b / nemotron-3-ultra-550b / nemotron-3-nano-omni-30b / gemma-4-31b-it）——与官方文档宣称的 13 个免费模型存在口径差，日报只引用「目录实测零价 4 个」。免费档可训练（ToS 5.9 / 6.2(a)）不变。\n【12-11 复查】Requesty：models 804 持平（目录 id 不带 `:free`）。**字段纠错**：官方 ToS（2026-08-14 版）新增 5.9「Training Permitted Models」与 6.2(a)——付费档永不训练，但**免费档账号内容可用于训练**，且少数被标注的免费模型其上游会训练；日志默认开启、保留≤30 天，可按 key 关闭或申请零保留。故 data_training 由「否」改为「是（仅免费档）」。 ｜ 【12-10 复查】目录 **804**（12-09 801，+3）；id 不带 `:free` 后缀，免费口径仍须按官方 13 个免费模型核（本轮未逐条重核）。 【12-09 复查】目录 **801**（12-08 799，+2）；模型 id 不带 `:free` 后缀，免费额度需按官方 13 个免费模型口径核。\n【12-08 复查】models 200、799 个（持平）；免费 13 模型与 200 次/天口径未变。 【12-07 复查】models 200、799 个（持平）；免费 13 模型名单与 200 次/天、20 RPM 口径未变；无 key 推理 401。 【12-06 实测】无 key GET /v1/models 200、799 个模型（含付费）；零价模型目录侧 4 个，官方 Free Models 文档列 13 个（含 nemotron-3-super-120b-a12b、poolside/laguna 两系），以官方文档为准；无 key POST 推理 401 Unauthorized。免费模型不扣 token 费；付费按 provider 原价 + 5% 服务费（BYOK 同样 5%）。新账号另含一次性起始赠额（官方 Quickstart 原文）。免费名单官方明示「暂时免费、变更提前在 changelog 公告」"
+      },
+      "free_mode": "速率受限",
+      "data_training": "是（仅免费档：官方 ToS 6.2(a) 允许对免费档账号内容训练；标为 Training Permitted Model 的少数免费模型其上游亦训练；付费档明确永不训练）",
+      "tos_risk": {
+        "level": "中",
+        "note": "官方公开免费档与限额（新组织 200 次/天、20 RPM），属正常注册免费层；但免费档内容可用于训练、日志默认开启（保留≤30 天），敏感数据须先按 key 关闭日志或申请组织级零保留；商业生产按付费档走 5% 服务费"
+      },
+      "credibility": "高",
+      "supply_chain": "Requesty 官方网关（600+ 模型），自有控制台与计费；未见第三方包依赖或投毒证据；免费名单随官方 changelog 调整",
+      "first_found": "2026-12-06",
+      "status": "有效",
+      "sources": [
+        "https://docs.requesty.ai/features/free-models.md（官方：13 个免费模型、200/20 新组织、1000/60 付费、每日重置）",
+        "https://docs.requesty.ai/quickstart（官方：端点、新账号含起始赠额、不训练声明）",
+        "https://router.requesty.ai/v1/models（12-06 实测 200、799 模型）",
+        "https://free-llm.com/provider/requesty（第三方：200/天、20 RPM、免卡，12-01 口径一致）"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261205-067",
+      "name": "Nous Portal 免费 :free 模型（$0 计划需 Stripe $0 验卡）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "美国（Nous Research 自营）",
+      "url": "https://portal.nousresearch.com/",
+      "upstream_endpoint": "https://inference-api.nousresearch.com/v1（OpenAI Chat Completions 兼容；匿名请求返回 402 x402 支付挑战）",
+      "key_required": "是",
+      "credit_card_required": "是",
+      "phone_required": "未公开",
+      "limits": {
+        "RPM": "未公开（官方称 free 模型按「标准限速」，per-model 限速未公布）",
+        "RPD": "未公开",
+        "TPM": "未公开（$0 计划仅含 free 模型、不含月度 credit）",
+        "concurrent": "未公开",
+        "notes": "【12-22 复查】目录 429（+5），:free 1（upstage/solar-mini-4-5:free）；匿名仍按 402 x402 计价挑战口径，本轮未再测。\n\n【12-14 复查】Nous Portal 目录 **413**（+1）、免费位 **1**（upstage/solar-mini-4-5:free）；匿名仍 402 x402。目录里出现 `deepseek/deepseek-v4.1-flash-1214`（12-14 当日版本），说明其收录节奏与上游发布同步。\n【12-13 复查】Nous Portal 目录 **412** 持平、免费位 **1**（upstage/solar-mini-4-5:free）；匿名仍 402 x402。\n【12-12 复查】Nous：目录 **412**（+3）/ 免费位仍 **1**（upstage/solar-mini-4-5:free）、匿名 402 x402 不变。\n【12-11 复查】Nous Portal：models **409（-5）**、`:free` 仍只有 1 个 `upstage/solar-mini-4-5:free`（0.24%），匿名仍 402 x402。 ｜ 【12-10 复查】目录 **414** 持平、`:free` 仍 **1 个**（upstage/solar-mini-4-5:free，0.24%）；匿名推理仍 402 x402。 【12-09 复查】目录 **414**（12-08 410，+4）；`:free` **仍仅 1 个**（upstage/solar-mini-4-5:free）；匿名推理仍 402 x402 → 免费占比 0.24%，为全库最低。\n【12-08 复查】models 200、410 个（404→410）；免费仍仅 upstage/solar-mini-4-5:free；匿名推理 402 x402。 【12-07 复查】models 200、404 个（持平）；免费名单仍仅 1 个 upstage/solar-mini-4-5:free；匿名推理 402 x402 未变，需账号 key。 【12-06 复查】models 200、404 个（12-05 为 413，净减 9）；免费名单由 3 个缩为 1 个：仅 upstage/solar-mini-4-5:free（solar-mini4 更名升级），stepfun/step-3.7-flash:free 与 tencent/hy4-flash:free 已下架；无 key 推理仍 402 x402。[12-05] 【2026-12-05首录】官方 Models 页 Free 区当前列 3 个：stepfun/step-3.7-flash:free、tencent/hy4-flash:free、upstage/solar-mini4:free；第三方目录另记 LongCat 2.5 Free、Qwen4 Max（名单会变）。$0 免费计划只含 :free 模型、无月度 credit；免费-llm 与 free-llms.ru 均记录领取 key 需在 $0 checkout 绑定支付方式（Stripe 零扣款），即卡门槛存在但不动钱。实测无 key GET /v1/models 200、413 模型；无 key POST 推理返回 402、x402Version=1、Solana 网络、maxAmountRequired=0、payTo 为链上地址 —— 即匿名只能走 x402 钱包握手，不接钱包就拿不到免费额度。per-model 限速官方未公开。"
+      },
+      "free_mode": "永久免费层",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "Nous Research 官方 Portal；免费档需 $0 Stripe 验卡（不扣款）。匿名 x402 路径涉及链上钱包，本项目不接钱包、不发送任何数据；免费模型仅原型用途"
+      },
+      "credibility": "高",
+      "supply_chain": "Nous Research 官方门户（Hermes 系列开源模型方），Portal 代理 344 模型/多 provider；支付 Stripe，链上 x402 为可选路径；未见投毒证据",
+      "first_found": "2026-12-05",
+      "status": "有效",
+      "sources": [
+        "https://portal.nousresearch.com/models（官方免费模型清单）",
+        "https://free-llm.com/provider/nous-portal（第三方：$0 计划需 Stripe $0 支付方式）",
+        "https://free-llms.ru/nous（第三方监测，2026-12-04 更新，2 个 :free、524K 上下文）",
+        "https://inferencehub.org/best/free-llm-apis（第三方对比，2026-12-05）",
+        "https://inference-api.nousresearch.com/v1/models（当日实测 200、413 模型）",
+        "https://inference-api.nousresearch.com/v1/chat/completions（当日实测 402 x402）"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261205-066",
+      "name": "Infron 免费模型（:free 后缀，需 $5 余额门槛，1000 次/天共享）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "美国（US 节点，全球可访问）",
+      "url": "https://infron.ai/",
+      "upstream_endpoint": "https://llm.onerouter.pro/v1（OpenAI / Anthropic / OpenResponses 三种协议兼容；balance 查询 https://api.onerouter.pro/v1/balance）",
+      "key_required": "是",
+      "credit_card_required": "是",
+      "phone_required": "未公开",
+      "limits": {
+        "RPM": "5（仅限时促销免费模型，如 qwen/qwen3.8-max-preview:free）；标准免费模型沿用账户默认限速，官方未公开具体数值",
+        "RPD": "1000（所有标准 :free 模型共享一个计数器，按账户计，00:00 UTC 重置）",
+        "TPM": "未公开（:free 按 $0.00/token 计费，不扣余额）",
+        "concurrent": "未公开",
+        "notes": "【12-22 复查】目录 591（−29），:free 4 持平；两次探测字节数一致（1,000,630）判真实收缩非截断；目录 605（−6）/ :free 3 持平（id 与昨日相同，未再轮换）。【12-17 复查】Infron 目录 611（−13）/ :free 3 持平但 id 已轮换（qwen3.8-27b:free、qwen4-35b-a3b-uncensored:free、deepseek-v4.1-flash-1017:free）。【12-16 复查】Infron 目录 624（+6）/ 免费位 4→3（fish-audio 的 -free 条目消失，余 3 个 :free）。【12-15 复查】目录 **618（−1）**、免费位 **4（−2）**：`:free` 3（qwen3.8-27b / qwen4-35b-a3b-uncensored / deepseek-v4.1-flash-1017）+ fish-audio 音频位 1——昨日 6 个，**两个免费位消失**，是本周首次免费位净减。\n\n【12-14 复查】Infron 目录 **619**（昨 588，**+31**，单日最大增量）、`:free` **6** 持平（含 fish-audio/s2.1-pro-free 音频位）；$5 余额门槛未变。\n【12-13 复查】Infron 目录 **588** 持平、`:free` **6** 持平（含 fish-audio/s2.1-pro-free 音频位）；$5 余额门槛未变。\n【12-12 复查】Infron：目录 **588**（+1）/ `:free` **6** 持平（含 fish-audio 音频位，回架第二日稳定）。\n【12-11 复查】Infron：models **587 持平**、`:free` **6（+1）** —— 12-10 消失的音频位 `fish-audio/s2.1-pro-free/text-to-audio` **已回归**。 ｜ 【12-10 复查】目录 **587** 持平；`:free` 由 6 减为 **5**（fish-audio 音频免费位消失），余 5 个未变（qwen/qwen3.8-27b、z-ai/glm-5.3、moonshotai/kimi-k3.1-pro、qwen/qwen4-35b-a3b-uncensored、deepseek/deepseek-v4.1-flash-1017）。 【12-09 复查】目录 **587**（12-08 584，+3）；`:free` **6 个持平**（qwen/qwen3.8-27b、z-ai/glm-5.3、moonshotai/kimi-k3.1-pro、qwen/qwen4-35b-a3b-uncensored、deepseek/deepseek-v4.1-flash-1017、fish-audio 音频）；无 key 仍 401。\n【12-08 复查】models 200、584 个（575→584）；:free 4→6（qwen/qwen3.8-27b:free 回架，新增 deepseek/deepseek-v4.1-flash-1017:free）；无 key 推理 401。 【12-07 复查】models 200、575 个（-5）；:free 由 5 个降至 4 个——qwen/qwen3.8-27b:free 已下架；仍在架：z-ai/glm-5.3:free、moonshotai/kimi-k3.1-pro:free、qwen/qwen4-35b-a3b-uncensored:free、fish-audio/s2.1-pro-free/text-to-audio；无 key 推理 401。余额 ≥$5 门槛与 1000 次/天口径未变。 【12-06 复查】models 200、580 个持平；:free 仍 5 个（qwen3.8-27b、glm-5.3、kimi-k3.1-pro、qwen4-35b-a3b-uncensored、fish-audio s2.1-pro）；限时促销 qwen3.8-max-preview:free 已下架；无 key 推理仍 401。[12-05] 【2026-12-05首录】官方 Free Models 文档：:free 后缀模型按 $0.00/token 计费，请求从不扣减余额；标准免费模型要求账户余额 ≥$5（仅作反滥用门槛，不被消耗），每天 1000 次共享、UTC 零点重置；限时促销免费模型（当前 qwen/qwen3.8-max-preview:free）只要余额为正即可用、5 请求/分钟。实测无 key GET /v1/models 200、580 个模型、其中 5 个 :free（qwen/qwen3.8-27b:free、z-ai/glm-5.3:free、moonshotai/kimi-k3.1-pro:free、qwen/qwen4-35b-a3b-uncensored:free、fish-audio/s2.1-pro-free/text-to-audio）；无 key POST 推理 401「No token provided」，需注册建 key。付费侧为 5% 统一手续费、不做模型加价，400+ 模型/100+ provider。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "商业聚合网关，官方公开免费档与反滥用规则；余额门槛属正常风控，非免费额度扣费。免费档仅适合原型/测试，敏感数据仍需按官方隐私条款评估"
+      },
+      "credibility": "高",
+      "supply_chain": "Infron 官方网关（US 主体），代理 400+ 模型/100+ provider；支付走官方控制台。无第三方包依赖，未见投毒证据；:free 名单随官方调整",
+      "first_found": "2026-12-05",
+      "status": "有效",
+      "sources": [
+        "https://infron.ai/docs/overview/free-models（官方：:free 计费、$5 余额门槛、1000 次/天、UTC 重置）",
+        "https://infron.ai/collections/free-models（官方免费模型合集页）",
+        "https://inferencehub.org/best/free-llm-apis（第三方对比，2026-12-03 口径一致）",
+        "https://llm.onerouter.pro/v1/models（当日实测 200、580 模型、5 个 :free）",
+        "https://llm.onerouter.pro/v1/chat/completions（当日实测无 key 401 No token provided）"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261204-065",
+      "name": "IBM watsonx.ai Free Toolbox（每月 30 万 tokens + 20 CUH + 100 份文档抽取）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "全球（区域数据中心）",
+      "url": "https://www.ibm.com/products/watsonx-ai",
+      "upstream_endpoint": "watsonx.ai REST（区域端点，如 https://us-south.ml.cloud.ibm.com；非 OpenAI 原生兼容，可经 LiteLLM watsonx provider 接入）",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "未公开",
+      "limits": {
+        "RPM": "未公开",
+        "RPD": "未公开",
+        "TPM": "300000/月（基础模型，含输入+输出）",
+        "concurrent": "未公开",
+        "notes": "【2026-12-04首录】IBM 官方定价页 Free「Toolbox playground」档：基础模型每月最多 30 万 tokens、机器学习工具每月 20 CUH、文本抽取每月 100 份文档；Essentials 起为按量付费。可调用 Granite 4.1 系列、Llama 4、Mistral Large、gpt-oss-120b 等（第三方模型按各自价格，免费额度是否覆盖需以账户页为准）。接 REST 推理接口或 LiteLLM watsonx provider，非 OpenAI 原生兼容，需在 harness 侧配 provider。额度按月重置，仅限试用/原型用途。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "IBM 官方公开免费档与额度，注册 IBM Cloud 即可；仅限试用/原型，生产需转 Essentials/Standard"
+      },
+      "credibility": "高",
+      "supply_chain": "IBM Cloud 官方平台（企业级主体），模型含 IBM Granite 与 Meta/Mistral/Google/DeepSeek 等第三方；无第三方包风险",
+      "first_found": "2026-12-04",
+      "status": "有效",
+      "sources": [
+        "https://www.ibm.com/products/watsonx-ai/pricing（IBM 官方定价页：Free Toolbox 300,000 tokens/月、20 CUH、100 文档）",
+        "https://token.pencilai.top/（中文额度站，2026-10-23 核验官方定价页）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261204-064",
+      "name": "nabh.cloud 印度预付 API 免费层（GPT-OSS-20B，每月 ₹50 额度）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "印度",
+      "url": "https://nabh.cloud/",
+      "upstream_endpoint": "https://api.nabh.cloud/v1",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "未公开",
+      "limits": {
+        "RPM": "5",
+        "RPD": "500",
+        "TPM": "未公开",
+        "concurrent": "未公开",
+        "notes": "【2026-12-04首录】印度自营预付 LLM API 市场（1 credit = ₹1），官网 pricing 原文「Get 50 Free Credits / Credits land instantly — no card needed」+「50 Credits on Signup + Every Month」，FAQ 称免费账户每月 1 日自动补 50 credits（注册赠 50 另计）。免费层可用 gpt-oss-20b，限 5 请求/分钟、500 请求/天、1 个 Key。官方明示 prompt/completion 不用于训练。以 INR 计价，免费层免卡，充值需 UPI/RuPay/印度卡/网银（无外汇、无需国际信用卡）。实测无 key GET /v1/models 返回 401（需 key、服务存活）。免费额度为金额口径（₹50/月，约合 0.6 美元），非 token 口径，不并入 token 总额。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "否（官方明示不用于训练）",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方明示免卡、每月自动补额度、不用于训练；但额度极小（₹50/月）、仅一个免费模型，适合验证而非承载业务"
+      },
+      "credibility": "中",
+      "supply_chain": "印度 HabileSoft 运营的自营 API 市场（含 App Store 官方客户端），非中转站；目录含第三方模型，免费层仅放行 GPT-OSS-20B",
+      "first_found": "2026-12-04",
+      "status": "有效",
+      "sources": [
+        "https://nabh.cloud/pricing（官方定价页：50 Free Credits、no card、UPI/RuPay/印度卡）",
+        "https://tools321.com/ai/ai-model-free-list/（中文额度站，2026-12-03 实测 /v1/models 401、5 RPM/500 RPD/1 Key）",
+        "https://nabh.cloud/docs（官方文档入口）",
+        "本项目 2026-12-04 实测：无key /v1/models 401（需key、服务存活）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261204-063",
+      "name": "Gonka Broker 免费月度额度（GLM-5.3-Flash / DeepSeek V4 Flash / MiniMax M2.7 / BGE-M3，手机验证）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "全球（Gonka 去中心化 GPU 网络）",
+      "url": "https://gonkabroker.com/",
+      "upstream_endpoint": "https://proxy.gonkabroker.com/v1",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "是",
+      "limits": {
+        "RPM": "未公开（免费层限速低于付费层）",
+        "RPD": "未公开",
+        "TPM": "1000000/自然月（至少，账户级、按模型浮动）",
+        "concurrent": "未公开",
+        "notes": "【2026-12-04首录】官方口径「Every account includes a free tier of at least 1M tokens of any model, renewed every calendar month. No credit card.」：每账户每自然月至少 100 万免费 tokens（共享、按模型浮动），月初自动续、不累积、未用清零；免费金额先于充值余额消耗。免费层绑定一个已验证手机号（SMS 验证，不接受 VoIP 与固话），每号一份；官方 FAQ 保留「if a free tier is available on your account」的调整权。仅用免费额度的请求走更低速率上限。OpenAI 与 Anthropic 两种协议兼容，可用 Claude Code/Cursor。实测无 key GET /v1/models 返回 200、4 个模型（zai-org/GLM-5.3-Flash 400K、MiniMaxAI/MiniMax-M2.7 204.8K、DeepSeek V4 Flash、BAAI/bge-m3）；无 key 推理 401（需 key）。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "属 DePIN（Gonka 去中心化 GPU 网络）的第三方托管网关，以 USD 计费但不需钱包；免费层依赖真实手机号、官方保留按账户调整权；节点分布在境外，中国大陆可达性与稳定性未验证"
+      },
+      "credibility": "中",
+      "supply_chain": "Gonka Broker 为独立第三方管理型网关（非 Gonka 协议官方运营），底层为 Gonka 网络 GPU 提供方；已收录于多个独立目录，但运营主体与节点稳定性未公开",
+      "first_found": "2026-12-04",
+      "status": "有效",
+      "sources": [
+        "https://docs.gonkabroker.com/（官方文档：Base URL proxy.gonkabroker.com/v1、Billing & Deposits 免费层规则）",
+        "https://free-llm.com/api/gonka-broker（第三方：月赠、手机验证、VoIP 拒绝、3 免费模型）",
+        "https://freellm.net/providers/gonka-broker（第三方：~1M tokens/month、4 模型、context 8K–400K）",
+        "https://lanmao.ai/o/gonka-broker-free-tier-1m-tokens/（第三方核验页，2026-11-24）",
+        "本项目 2026-12-04 实测：无key /v1/models 200（4模型）、无key 推理 401（需key）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261204-062",
+      "name": "AxForge 欧洲推理 API（Qwen3.8 27B / Qwen3.8 Flash Next / GLM-5.3-Flash / MiMo-V2.6-Flash，卡验证后 300 万/30天）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "欧洲（瑞典·斯德哥尔摩）",
+      "url": "https://axforge.ai/",
+      "upstream_endpoint": "https://api.axforge.ai/v1",
+      "key_required": "是",
+      "credit_card_required": "是",
+      "phone_required": "未公开",
+      "limits": {
+        "RPM": "120（每键，按调用类型分别计）",
+        "RPD": "未公开",
+        "TPM": "3000000/30天（serverless tokens，账户级共享）",
+        "concurrent": "1",
+        "notes": "【2026-12-04首录】官方原文「Every new account includes 3M free serverless tokens every 30 days, after a card check (nothing charged)」：完成卡验证（不扣费）后每 30 天 300 万 serverless tokens，账户级共享；免费层 120 次/分钟/键、1 并发、忙时排队可能 429；网页搜索仅付费档。免费可用 4 个模型：qwen3.8-27b（262K）、qwen3.8-flash-next（500K）、glm-5.3-flash（500K）、mimo-v2.6-flash（262K）。卡门槛细节：预付卡不可解锁、每张卡 12 个月内仅能解锁一次。官方标注为 launch pricing，无预设到期日、价格可双向调整。实测无 key GET /v1/models 返回 401（需 key、服务存活）。"
+      },
+      "free_mode": "限时",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方明示卡只做验证不扣费、免费额度账户级共享；但为 launch offer，官方保留调整权；绑卡本身有支付信息暴露面，需用可控虚拟卡并关闭自动扣款"
+      },
+      "credibility": "中",
+      "supply_chain": "AxForge 自营欧洲（斯德哥尔摩）推理平台，非中转网关；模型为 Qwen/GLM/MiMo 官方开源权重；无第三方包依赖",
+      "first_found": "2026-12-04",
+      "status": "有效",
+      "sources": [
+        "https://dev.axforge.ai/docs/quickstart/（官方文档：API 地址 api.axforge.ai/v1、模型清单）",
+        "https://axforge.ai/（官网：3M free serverless tokens every 30 days, after a card check）",
+        "https://free-llm.com/free-api（第三方目录：Card required、120 calls/min、1 concurrent）",
+        "https://tools321.com/ai/ai-model-free-list/（中文额度站：卡验证细节、预付卡不可、每卡12个月一次）",
+        "https://lanmao.ai/o/axforge-free-3m-serverless-tokens-monthly/（第三方核验页）",
+        "本项目 2026-12-04 实测：无key /v1/models 401（需 key、服务存活）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261204-061",
+      "name": "Runcrate 免费推理层（DeepSeek V4.1 Flash / GLM-5.3 / GLM-5.3 Flash / gpt-oss-120B / Qwen3.8 Flash，GitHub 免卡）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "全球（美国）",
+      "url": "https://runcrate.ai/",
+      "upstream_endpoint": "https://api.runcrate.ai/v1",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "未公开",
+        "RPD": "未公开（按周额度，每周一重置，额度数值未公开）",
+        "TPM": "未公开",
+        "concurrent": "未公开",
+        "notes": "【2026-12-04首录】官方 free 页明示：5 个开源模型（DeepSeek V4.1 Flash、GLM 5.3、GLM 5.3 Flash、gpt-oss 120B、Qwen3.8 Flash）对 GitHub 登录用户免费，无需信用卡；GitHub 账号需满 30 天，额度按周计算、每周一重置，用尽后请求排队等重置。Google 注册需验证一张卡才能用免费模型（卡验证不开自动充值）。每请求按 prompt+缓存+回复全额计入额度。免费额度是 workspace 级、所有 key 与成员共享。实测无 key GET /v1/models 返回 200、116 个模型（含上述 5 个免费模型，context 1,048,576，另有 DeepSeek-V4.1-Flash-1017 版本）；因免费层需 GitHub 授权取 key，属注册免费层而非免密。额度具体 token 数官方未公布（dashboard 内显示剩余），标未公开。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方文档与 FAQ 公开免费规则、无需信用卡；免费额度按周重置、超限排队不自动扣费；商业使用需自行核对模型权重许可（DeepSeek/GLM/Qwen/gpt-oss 各自条款不同）"
+      },
+      "credibility": "中",
+      "supply_chain": "Runcrate 官方自营推理平台（创始人 Nirupam Bhowmick，与同名 GPU 云共账户），非中转站；模型权重来自 DeepSeek/Z.ai/OpenAI/Alibaba 官方开源发布，无第三方 npm/pip 中间层",
+      "first_found": "2026-12-04",
+      "status": "有效",
+      "sources": [
+        "https://runcrate.ai/inference/free（官方免费页：5 模型、GitHub 免卡、周额度周一重置）",
+        "https://www.runcrate.ai/docs/getting-started/quickstart（官方快速开始：GitHub 免卡/Google 需卡、免费层说明）",
+        "https://www.runcrate.ai/docs/faq/general（官方 FAQ：free tier 口径）",
+        "https://inferencehub.org/providers/runcrate（第三方：GitHub 账号满30天、周额度）",
+        "https://runtimewire.com/article/runcrate-free-inference-coding-agents-open-models（媒体报道，2026-11-14）",
+        "本项目 2026-12-04 实测：无key /v1/models 200（116模型，含5个免费模型）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261203-060",
+      "name": "OrcaRouter 免键免费模型（DeepSeek V4.1 Flash Free / 腾讯 HY Free / GLM-5.3 Flash Free）",
+      "type": "注册免费层",
+      "language": "日语",
+      "region": "日本·全球",
+      "url": "https://orcarouter.ai/",
+      "upstream_endpoint": "https://api.orcarouter.ai/v1",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "未公开",
+      "limits": {
+        "RPM": "未公开",
+        "RPD": "未公开",
+        "TPM": "未公开",
+        "concurrent": "未公开",
+        "notes": "【12-22 复查】目录 217（+1），免费位 2 持平；新增 `tencent/hy4-preview-free`、`deepseek/deepseek-v4.1-flash-free` 仍在。\n\n【12-14 复查】OrcaRouter 目录 **218**（昨 213，+5）、免费位 **6** 持平（orcarouter/free、deepseek-v4-flash-free、deepseek-v4.1-flash-free、tencent/hy3-free、tencent/hy4-preview-free、glm-5.3-flash-free）。\n【12-13 复查】OrcaRouter 目录 **213**（+1）、免费位 **6** 持平（orcarouter/free、deepseek-v4-flash-free、deepseek-v4.1-flash-free、tencent/hy3-free、tencent/hy4-preview-free、glm-5.3-flash-free）。\n【12-12 复查】Orca：目录 **212** / 免费位 **6** 持平（12-10 缩、12-11 回架，今日第二日稳定）。\n【12-11 复查】OrcaRouter：models **212（+1）**、免费位 **6（+1）** —— 12-10 消失的 `orcarouter/free` **当日已回归**；说明单日免费位变动可能是临时切换。 ｜ 【12-10 复查】目录 **211**（12-09 203，**+8 反弹**）；免费位首次由 6 减为 **5**（现存 deepseek/deepseek-v4-flash-free、deepseek/deepseek-v4.1-flash-free、tencent/hy3-free、tencent/hy4-preview-free、z-ai/glm-5.3-flash-free，`orcarouter/free` 已不在目录）。 【12-09 复查】目录 **203**（12-08 217，**-14 明显收缩**）；免费 6 个未变（orcarouter/free、deepseek v4-flash-free、deepseek v4.1-flash-free、tencent hy3-free、hy4-preview-free、glm-5.3-flash-free）；无 key 仍 401。\n【12-08 复查】无 key models 200、217 个（216→217）；免费 6 个名单未变；无 key 推理 401。 【12-07 复查】models 200、216 个（+1）；免费 6 个未变（orcarouter/free + deepseek v4/v4.1 flash free、tencent hy3/hy4-preview free、z-ai glm-5.3-flash-free）；无 key 推理 401。 【12-06 复查】无 key models 200、215 个持平；免费清单仍 6 个（orcarouter/free + deepseek v4-flash / v4.1-flash + tencent hy3/hy4-preview + glm-5.3-flash）；无 key 推理仍 401。[12-05] 【2026-12-04复查】无key GET models 200、217→216（-1，减少1个路由，仍含全部 *-free 免费路由）；无key推理仍401 Invalid API key，注册免费层口径不变，保持有效。\n【2026-12-03首录】实测无key GET /v1/models 返回200、217个模型（含 deepseek/deepseek-v4.1-flash-free、deepseek/deepseek-v4-flash-free、tencent/hy3-free、tencent/hy4-preview-free、z-ai/glm-5.3-flash-free 等 *-free 路由）；无key POST 推理返回401 Invalid API key，故属「注册后领key使用」而非免密。官方定价页 FAQ：Hacker 层「永久免费、200+模型、OpenAI兼容、自动故障转移、10个API Key、0% token加价、カードも不要（无需信用卡）」，付费部分为零加价 pass-through（按上游厂商原价计费）。日本市场由 FlashLabs（东京千代田）独占提供，底层为 Continuum AI 的推理网关。免费模型的具体 RPM/RPD/TPM 官方页面未公布，标未公开；PR 稿称免费版「1トークンあたり0円（レート制限あり）」。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方免费层条款与定价页公开、零加价 pass-through、明确无需信用卡；但免费模型的速率额度与数据训练口径未公开，按官方限额使用、勿发敏感数据"
+      },
+      "credibility": "中",
+      "supply_chain": "日本 FlashLabs 运营（企业主体公开、PR TIMES 官方发布稿），上游为 Continuum AI 推理网关，聚合 DeepSeek/腾讯/智谱等厂商官方 API；无第三方包依赖风险，属正常商业网关（靠 Team/Enterprise 订阅与可选功能收费，非靠 token 加价）",
+      "first_found": "2026-12-03",
+      "status": "有效",
+      "sources": [
+        "https://prtimes.jp/main/html/rd/p/000000117.000138449.html（FlashLabs 官方新闻稿，2026-10-18，DeepSeek V4.1 Flash Free 1token=0円、カード不要）",
+        "https://orcarouter.ai/ja/pricing（官方定价页 FAQ：Hacker 层永久免费、无需信用卡、200+模型）",
+        "本项目 2026-12-03 实测：无key /v1/models 200（217模型）、无key 推理 401（需key）",
+        "https://free-llm.com/free-api（第三方目录收录其免费模型口径）"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261123-059",
+      "language": "多语言",
+      "region": "全球",
+      "name": "VLM Run 匿名视觉网关（alpha 免费·31 模型，视觉/OCR/多模态）",
+      "type": "免密网关",
+      "url": "https://www.vlm.run/gateway",
+      "upstream_endpoint": "https://gateway.vlm.run/openai",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "10（匿名）",
+        "RPD": "100（匿名）",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-22 复查】SKIP（无 PROXY_URL，需代理）连续第 8 日未复核；另 github 目标见 403 变体，均非成功隧道，非 407），状态沿用「有效（需代理）」，待代理恢复后复测\n【12-19 复查】代理第 5 日失效未复核，状态沿用「有效（需代理）」，待代理恢复后复测\n【12-18 复查】VLM Run 连续第 4 日未复核：代理出口探针今日再返「HTTP 404 from proxy after CONNECT」（12-15 404、12-16 000、12-17 404、12-18 404，均非 407），状态沿用「有效（需代理）」，待代理恢复后复测，不记失效。【12-17 复查】VLM Run 连续第 3 日未复核：代理出口探针今日再返「HTTP 404 from proxy after CONNECT」（12-15 404、12-16 000、12-17 404，均非 407），状态沿用「有效（需代理）」，待代理恢复后复测，不记失效。【12-16 复查】VLM Run 仍未复核：代理出口自 12-15 起端点级失效（今日 CONNECT 探针 000），只有代理可达 → 状态沿用「有效（需代理）」，标「待代理恢复后复测」，不记失效。【12-15 复查】**本轮未复核**：代理出口故障（CONNECT 404，无凭据也 404＝端点侧失效），脚本只能 SKIP；直连仍不可达。状态沿用「有效（需代理）」，待代理恢复后复测。\n\n【12-14 复查】VLM Run 首次双出口对齐：**代理 models 200/35、推理 200**（脚本直接判 OK，无需人工复测）；直连仍 SKIP（未给 PROXY_URL）。→ 12-13 的 TIMEOUT 确认是探测抖动，不是服务状态变化。\n【12-13 复查·口径纠错】① 本仓库健康脚本探的一直是 **gateway.vlm.run/openai**（脚本源码第 238/241 行），**12-12 备忘写的「脚本探 api.vlm.run、应改 gateway 域」是错误归因**——api 域的 401 来自上轮人工手测，不是脚本；② 今日脚本直连 SKIP、代理报 TIMEOUT（models 200/35，推理 curl 000/20s 超时），但人工经代理复测推理 **3/3 全 200（1.5–2.5s）** → 单次 20s 超时属瞬时抖动，不足以判死；③ 直连仍 000（地区不可达）。结论：网关存活，探伤需「同域 + 复测 2~3 次」。\n【12-12 复查】VLM Run：**探测域纠正**——api.vlm.run/v1/models 现**直连与代理均 401**（Missing Authorization bearer token），但真实网关 gateway.vlm.run/openai/models 经代理 **200 / 35 个**、推理 gateway.vlm.run/openai/chat/completions **200**（2.5s），直连仍 000。阈值口径 10/min·30/hr·100/day 按 IP 不变；日后探测须打 gateway 域，别再拿 api 域判死。\n【12-11 复查】VLM Run：仅代理侧可见，models 200 / **35**（12-10 36），推理 200；直连仍 SKIP。 ｜ 【12-10 复查】代理出口 models **36** 持平、推理 200（直连仍 SKIP，需代理）。 【12-09 复查】代理出口 models **36**（持平）、推理 200 且本轮无明显超时（不再触发 20s 截断）。\n【12-08 复查】代理 models 200、36 个（33→36）；推理 200 但耗时 26s（超脚本 20s 超时被判 TIMEOUT，复测 qwen/qwen3.5-0.8b 正常返回）；qwen/qwen3.5-4b 已不在目录（404）。 【12-07 复查】代理出口 models 200、33 个；推理 200（连续第二日恢复）；直连仍因地区不可达跳过。 【2026-12-04复查】经Webshare代理 models 200（33持平）、推理200（连续第五天正常），保持有效。\n【2026-12-03复查】经Webshare代理 models 200（33持平）、推理200（连续第四天正常，vllm后端），保持有效。\n【2026-12-02复查】经Webshare代理 models 200（31→33，+2）、推理200（连续第三天正常，vllm后端），保持有效。\n【2026-12-01复查】经Webshare代理 models 200（31持平）、推理200（连续第二天正常，vllm后端），保持有效。\n【2026-11-30复查】经Webshare代理 models 200（31持平）、推理恢复200（1.37s、vllm后端），昨日推理降级今日恢复，保持有效。\n【2026-11-29复查】经Webshare代理 models 200（31持平），但推理端点两次40s超时（000）；同代理对照LLM7推理200、VLM自身models 200，确认是VLM侧推理服务当前不可用而非代理问题，目录可达故状态保持有效、推理降级观察，明日重点复测，仅自托管模型免费。\n【2026-11-28复查】经Webshare代理 models 200（31持平）、推理200；昨日批量000瞬时抖动已恢复，仅自托管模型免费。【2026-11-27复查】经Webshare代理models 200（31持平）；脚本批量推理000超时，手动单独推理qwen/qwen3.5-0.8b 200（5.4s、vllm后端），属批量瞬时抖动，仅自托管模型免费、外部provider模型401，状态有效。\n【2026-11-26复查·经Webshare】GET models 200，目录30→31（+1）；自托管模型匿名推理200，外部provider仍401。\n【2026-11-25复查·经Webshare】GET /openai/models 仍200（30模型持平）。匿名免费口径细化：30模型中20个自托管（provider字段为空，如qwen/qwen3.5-0.8b、各OCR/SAM/Florence等）匿名可真实推理200；外部provider模型（google-vertex/fireworks/openrouter/meta等10个，含Gemini Flash、Kimi K3、Muse-Glimmer）无billing返回401 model_not_entitled，需app.vlm.run组织绑卡。当日qwen3.5-0.8b实测200（vllm指纹）。\n2026-11-23 实测（经 Webshare 代理；直连与默认 volces 代理对该 GCP IP 443 超时）：匿名 GET /openai/models 200（30 模型），无 Authorization 与 Bearer vlmrun 两种方式 POST qwen/qwen3.5-0.8b 推理均真实返回 200（vllm 后端）。官方 Authentication 口径：匿名层省略 Authorization 或发 Bearer vlmrun，限流 10/min·30/hr·100/day，按客户端 IP；同一 NAT/代理共享匿名 IP 桶；认证层（app.vlm.run 领 key）240/min·10000/hr。alpha 期网关免费；标 (paid) 的模型无授权返回 403 model_not_entitled。模型覆盖开放权重视觉/OCR（dots.mocr、paddleocr、GLM-OCR、SAM3.1、Florence-2、RF-DETR、ViTPose 等）与多模态/文本 LLM（Gemini Flash、Kimi K3、MiniMax M3、Qwen3.8-27B、Muse-Glimmer 等），另有 MCP 入口 /mcp。官方文档未公开数据训练/保留口径，仅适合原型/测试，勿发敏感数据。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方明确提供匿名访问与 IP 限流的 alpha 免费网关，匿名无需 key/卡/手机；但运营主体与数据保留、是否用于训练口径未公开，且为 alpha 阶段、免费策略可随时变更。匿名层仅承载原型/测试/演示流量，敏感数据（尤其证件/票据 OCR）严禁发送；注册 key 与条款同意由账号本人完成。"
+      },
+      "credibility": "中",
+      "supply_chain": "官方一手网关 gateway.vlm.run（GCP 托管、vllm 后端），官方文档 docs.vlm.run 完整、本项目实测匿名 models/推理 200；未见第三方同名抢注或投毒证据，但运营主体信息有限、alpha 阶段，需持续观察证书/解析/限流口径。",
+      "first_found": "2026-11-23",
+      "status": "有效",
+      "sources": [
+        "https://docs.vlm.run/gateway/quickstart（官方，base URL gateway.vlm.run/openai）",
+        "https://docs.vlm.run/gateway/authentication（官方匿名口径：10/min·30/hr·100/day 按 IP）",
+        "https://www.vlm.run/blog/introducing-gateway（官方：alpha 免费、全端点支持匿名）",
+        "https://free-llm.com/（第三方目录：匿名 10/min·30/hr，注册送 credits）",
+        "本项目 2026-11-23 经代理匿名 models 与推理 200 实测"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261120-058",
+      "name": "Ramp Router 托管网关（免费路由+赠额）",
+      "type": "福利活动",
+      "language": "多语言",
+      "region": "全球（US-hosted）",
+      "url": "https://router.com",
+      "upstream_endpoint": "https://api.router.com/v1",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "无匿名通道：实测无key /v1/models 与 /chat/completions 均 401 invalid_api_key。路由层到2026年底免费、无加价（按上游token标价付费）；新账户一次性赠$26 model credits（不循环）。支持OpenAI Responses/Chat、Anthropic Messages，有序fallback(1-15模型)、每key消费上限、请求级观测；部分模型可选ZDR零数据保留"
+      },
+      "free_mode": "一次性赠送",
+      "data_training": "未公开（部分模型可选ZDR）",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方托管、合规口径明确；$26赠额一次性，路由免费仅限2026年底，2027后口径待官方公布"
+      },
+      "credibility": "高",
+      "supply_chain": "官方Ramp博客+router.com+Unite.AI+freeinferencing多源；实测无key 401",
+      "first_found": "2026-11-20",
+      "status": "有效",
+      "sources": [
+        "https://ramp.com/blog/best-llm-gateways",
+        "https://router.com/",
+        "https://www.unite.ai/fr/ramp-opens-router-com-model-gateway-with-free-routing-through-2026/",
+        "https://freeinferencing.com/provider/ramp_router/",
+        "https://api.router.com/v1/models（当日无key实测401）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261119-057",
+      "language": "多语言",
+      "region": "全球",
+      "name": "LLM7 匿名免密网关（default/fast 路由·unused 作 key，87 模型目录）",
+      "type": "免密网关",
+      "url": "https://docs.llm7.io",
+      "upstream_endpoint": "https://api.llm7.io/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "10（官方TERMS）/第三方标30",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-22 复查】models 92 持平，推理 200 连续第 5 日；推理 200 连续第 3 日\n【12-19 复查】LLM7 目录 89（−1）；推理 200 连续第 2 日\n【12-18 复查】LLM7 目录 90（−2）/ 推理 200（昨日 429 今日恢复，出口 IP 配额型翻转再次验证）。【12-17 复查】LLM7 目录 92（−3）/ 推理 429（出口 IP 配额型，主机存活）。【12-16 复查】LLM7 目录 95（+2）/ 推理 200。【12-15 复查】目录 **93（−1）**、推理直连 200（昨日直 200/代 429 的分裂今日不再可见，因代理出口故障）。\n\n【12-14 复查】LLM7 目录 **94**（昨 91，+3，连续两日回升）；推理**直连 200 / 代理 429**——昨日两侧皆 200，今日代理侧被限，属按出口 IP 的配额型分裂。\n【12-13 复查】LLM7 目录 **91**（+2）；推理**直连与代理均 200**（昨日代理 429，今日恢复）——日配额型波动，单日一致性不作稳定性结论。\n【12-12 复查】LLM7：models 200 / **89** 持平；推理**直连 200、代理 429**（12-11 双出口均 200、今日代理再 429）→ 单日双出口一致也不等于稳定，仍按「按当日匿名 token 池扣减」解释。\n【12-11 复查】LLM7：models 200 / **89**（-2），推理**双出口均 200**（12-10 代理 429 已恢复）→ 进一步支持「429 与当日匿名 token 池有关、与出口 IP 无关」。 ｜ 【12-10 复查】models **91**（12-09 92，-1）；**直连 200 / 代理 429**——对照 12-09 双出口 200、12-08 双出口 429，进一步确认 429 取决于当日匿名 token 池消耗，与出口无关。 【12-09 复查】models 92（持平）；**推理双出口均恢复 200**——12-08 直连与代理同时 429，次日自动恢复，佐证「429=当日配额耗尽、非主机失效」；匿名仍 50 万 token/天。\n【12-08 复查】models 200、92 个；推理直连与代理今日均 429（此前直连 200/代理 429 的出口差异消失）。 【12-07 复查】models 200、92 个；直连 gpt-oss:20b 匿名推理 200，代理出口 429（共享 IP 配额差异），与昨日一致。 【12-06 复查】models 200、92 个持平；直连 anonymous gpt-oss:20b 推理 200，代理出口同模型 429（共享 IP 配额），主机与免费层均正常。[12-05] 【2026-12-05复查】models 200（92持平）；**模型轮换**：codestral-latest 已从目录下架，推理 400 model_unavailable；改用 gpt-oss:20b 匿名推理 200（Bearer unused 仍有效）。同刻 Qwen3.8-Flash / Inkling-Small / MiMo-V2.6-Flash 用 unused 返回 401 invalid_api_key —— 说明 unused 仅对仍标免费的模型放行，付费模型不再接受占位 token。健康检查脚本已把探测模型从 codestral-latest 换成 gpt-oss:20b，避免把「模型下架」误判成「网关失效」。\n【2026-12-04复查】models 200（90→92，+2）、codestral-latest推理200，Bearer unused，保持有效。\n【2026-12-03复查】models 200（87→90，+3）、codestral-latest推理200，Bearer unused，保持有效。\n【2026-12-02复查】models 200（87持平）、codestral-latest推理200，Bearer unused，保持有效。\n【2026-12-01复查】models 200（87持平）、codestral-latest推理200，Bearer unused，保持有效。\n【2026-11-30复查】models 200（85→87，+2）、codestral-latest推理200，Bearer unused，保持有效。\n【2026-11-29复查】models 200（85持平）、推理200；匿名50万token/天，路由别名不可用换真实模型id；经Webshare代理对照推理200（1.3s）确认代理通道正常，保持有效。\n【2026-11-28复查】models 200（84→85，+1）、codestral-latest推理200，Bearer unused。【2026-11-27复查】直连models 200（85→84，-1）；codestral-latest推理200、Bearer unused，状态有效；匿名50万token/天，路由别名不可用换真实模型id。\n【2026-11-26复查】GET models 200，目录84→85（+1）；codestral-latest匿名推理200，Bearer unused口径不变。\n2026-11-23 复核：/v1/models 目录由 89 增至 91 模型，codestral-latest 匿名推理 200（配额已恢复）。2026-11-22 复核：/v1/models 目录由 83 增至 89 模型；虚拟路由名 default/fast 当日返回 model_unavailable(400)，改用真实模型 id codestral-latest 匿名推理 200（先遇 429 匿名 token 配额用尽、retry_after 289 秒，等待后恢复 200，印证按 IP 滚动配额机制真实生效）。官方 TERMS.md(2026-08-30)口径：匿名层 500,000 token/天（滚动24h，输入+输出合计）、1 请求/秒、10 请求/分、60 请求/小时；注册领免费 token 后升至 1,000,000 token/天、2 请求/秒、60 请求/分、250 请求/小时。匿名填字面量 unused 或不发 Authorization；付费旗舰匿名 401、需 dash.llm7.io 邮箱 token。第三方目录多写匿名 30 RPM，与官方 10 有差异，以官方为准。云出口为共享 IP，匿名配额可能被同出口占用，仅适合原型/测试，无 SLA。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "匿名免费层无需信用卡/手机，GDPR 口径、自 2026-05-10 起；但免费页未公开数据训练口径，且为独立小聚合商，免费配额与可用模型可随时变更。匿名层仅承载原型/测试/低频流量，敏感数据严禁发送；付费旗舰需注册 token，是否同意条款由账号本人决定"
+      },
+      "credibility": "中",
+      "supply_chain": "独立 API 聚合网关，官方文档 docs.llm7.io、控制台 dash.llm7.io；本项目真实匿名推理 200、付费旗舰 401 均符合官方与多个第三方目录（Antseed、free-llm.com、freellm.net、persiantoolbox、tokengratis）口径，未见投毒证据，但运营主体信息有限、需持续观察",
+      "first_found": "2026-11-19",
+      "status": "有效",
+      "sources": [
+        "https://docs.llm7.io/ai-tools/cursor（官方文档，端点 api.llm7.io/v1）",
+        "https://free-llm.com/provider/llm7-io（第三方目录，30 RPM 匿名/120 RPM token）",
+        "https://antseed.com/blog/llm-api-without-account/（第三方核实，unused 作 key、30 RPM）",
+        "https://llm.persiantoolbox.ir/guides/en/en-free-gpt-api-no-credit-card/（多来源交叉）",
+        "本项目 2026-11-19 真实匿名推理 200、付费旗舰 401 实测",
+        "https://lanmao.ai/ja/o/llm7-free-gateway/（引官方TERMS：匿名50万/注册100万 token每天）",
+        "本项目 2026-11-22 真实模型推理 200、429 配额恢复实测"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261118-056",
+      "language": "多语言",
+      "region": "全球",
+      "name": "JarvisClaw 匿名免密网关（auto/free 共享池·无 Authorization 头）",
+      "type": "免密网关",
+      "url": "https://jarvisclaw.ai/en/free-llm-api",
+      "upstream_endpoint": "https://api.jarvisclaw.ai/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "未公开",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-22 复查】models 401 / 推理 200（正常形态）；auto/free 推理 200\n【12-18 复查】JarvisClaw models 401（占位 key 必失败，属正常）/ auto·free 推理 200。【12-17 复查】JarvisClaw models 401（占位 key 必失败，属正常）/ auto·free 推理 200。【12-16 复查】JarvisClaw models 401（占位 key 必失败，属正常）/ auto·free 推理 200。【12-15 复查】models 401（正常）、`auto`/`free` 推理 200；口径无变化。\n\n【12-14 复查】JarvisClaw models 401（正常）/ auto·free 推理双出口 200。\n【12-13 复查】JarvisClaw models 401（正常）/ auto·free 推理双出口 200。\n【12-12 复查】JarvisClaw：匿名 models 401（正常口径）、auto/free 推理 200。\n【12-11 复查】JarvisClaw：匿名 models 401（正常）、auto/free 推理 200。 ｜ 【12-10 复查】models 401 属正常、auto/free 不带 Authorization 推理 200。 【2026-12-04复查】models 401正常、auto/free 无auth推理200，保持有效。\n【2026-12-03复查】models 401正常、auto/free 无auth推理200，保持有效。\n【2026-12-02复查】models 401正常、auto/free无auth推理200，保持有效。\n【2026-12-01复查】models 401正常、auto/free无auth推理200，保持有效。\n【2026-11-29复查】models 401（正常，model须auto/free）、不带Authorization推理200；占位key会401，保持有效。\n【2026-11-28复查】models 401属正常（不开放列表），auto/free无Authorization推理200。【2026-11-27复查】models 401正常（不开放），无Authorization且model字面auto/free推理200，状态有效；占位key会401。\n【2026-11-26复查】无Authorization、model=auto/free推理200；models匿名401为正常口径。\n2026-11-18 实测真实推理 200、完全匿名。免费层仅接受不带任何 Authorization 头的请求（model=auto/free）；若带占位 key 会被 401 Invalid token（new-api 后端）。/v1/models 不开放匿名（401），但 /v1/chat/completions 可直接推理，auto/free 路由到共享池开源权重模型，实测命中 nvidia/nemotron-3.5-bolt，响应中注明实际模型。按 IP 限流（以每分钟网关调用数计），官方未公布具体 RPM；共享池延迟会波动。支持 OpenAI Chat Completions 格式、SSE 流式与 CORS 跨域。付费模型返回 HTTP 402 并给出 USDC 报价（x402，Base/Solana 钱包）。无 SLA，需为 429/402 做降级。 【2026-11-21 澄清】model 必须是带斜杠的单一字符串 “auto/free”；若误填单独的 “auto” 会返回 402 付费要求、单独 “free” 返回 400，均非免费口径。当日 curl 用 auto/free 实测多次 200，命中 nemotron-3-super-120b/3.5-bolt 等。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "匿名免费、按 IP 限流，免费页未公开隐私/数据训练口径；运营主体信息有限，免费配额与共享池可随时调整，敏感数据严禁发送，仅适合原型/演示/CI 等不指定具体模型的低频场景"
+      },
+      "credibility": "中",
+      "supply_chain": "后端为 new-api 网关；官方另有 PyPI 包 langchain-jarvisclaw。第三方 Nitrograph 独立监控显示其 API 30 天 uptime 100%；本项目真实无 auth 推理 200、占位 key 401，均符合官方口径，未见投毒证据，但项目较新需持续观察",
+      "first_found": "2026-11-18",
+      "status": "有效",
+      "sources": [
+        "https://jarvisclaw.ai/en/free-llm-api（官方免费页，端点 api.jarvisclaw.ai/v1）",
+        "https://nitrograph.com/c/jarvisclaw.ai（第三方独立监控，30 天 uptime 100%）",
+        "https://pypi.org/project/langchain-jarvisclaw/（官方 LangChain 集成包）",
+        "本项目 2026-11-18 真实无 auth 推理 200、占位 key 401 实测"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261116-055",
+      "language": "多语言",
+      "region": "全球",
+      "name": "free-ai 匿名免密网关（无审查·多语言门面矩阵）",
+      "type": "免密网关",
+      "url": "https://keyaifreeapi.com",
+      "upstream_endpoint": "https://api.keyaifreeapi.com/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "60",
+        "RPD": "10000",
+        "TPM": "",
+        "concurrent": "2",
+        "notes": "【12-22 复查】首探 models 200 但仅返 1 个模型，二/三/四探 403 Cloudflare JS 挑战（Just a moment，5.2KB），推理 503 → 匿名 curl 已不可达，连续第 2 日异常，待浏览器态复核；推理 200\n【12-19 复查】free-ai models 首探 503、10s 复测 200（2071B 单模型 free-ai 为正常形态）记 FLAP；推理 200\n【12-18 复查】free-ai 本轮首探即 200、推理 200（昨日 503 FLAP 已恢复，运营方不透明结论不变）。【12-17 复查】free-ai 首探 503 → 5 秒后复测 200、再隔 8 秒二次复测仍 200（2,071 字节），判定 FLAP 抖动、status 保持有效——50x 复测规则连续第 2 日得到实证。【12-16 复查】free-ai models 1 / 推理 200。【12-15 复查】models 1 / 推理 200，与昨日一致；八门面同后端，运营方仍不透明。\n\n【12-14 复查】free-ai 目录 1 / 推理双出口 200；八门面同后端结构未变。\n【12-13 复查】free-ai 目录 1 / 推理双出口 200；八门面同后端结构未变。\n【12-12 复查】free-ai：models 200 / 1 个，推理 200。\n【12-11 复查】free-ai：models 200 / 1 个，推理 200。 ｜ 【12-10 复查】models 200、仍单一 free-ai 入口，推理 200（1 次/秒、日 1 万次口径未变）。 【2026-12-04复查】models 200 仍为单一 free-ai 入口、推理200；门面矩阵维持10个（未发现新增门面），保持有效。\n【2026-12-03复查】models 200仍为单一 free-ai 入口、推理200；新核实第9/第10门面 apiaifree.com、apillmfree.com 与主站同一后端（模型id均 free-ai、created 均 1794268800、related_apis 区块同构，仅 owned_by 域名不同，推理均200），门面矩阵扩至10个，保持有效。\n【2026-12-02复查】models 200但目录已由多模型收敛为单一 free-ai 模型入口（related_apis暴露freeserp/freenews/semalt等SEO引流生态），推理200（1次/秒、日1万次），保持有效、运营方引流性质更明显。\n【2026-12-01复查】models/推理200（1次/秒、日1万次），保持有效。\n【2026-11-29复查】models 200、推理200；八门面同后端，1次/秒、日1万次，运营方不透明，保持有效。\n【2026-11-28复查】主门面 models/推理均200（1持平，八门面同后端只探主站）。【2026-11-27复查】直连models/推理均200（1模型，八门面同后端只探主站），状态有效；1次/秒、日1万次，运营方不透明、敏感数据勿发。\n【2026-11-26复查】直连 models/推理均200（free-ai单模型）；批量探测瞬时抖动已由健康检查脚本重试吸收，1RPS、日1万次口径不变。\n2026-11-22 实测真实推理 200、完全匿名免 key（key 字段填任意字符串如 free，服务端不校验）。模型 free-ai：约 9B 参数开源权重聊天模型、做了少拒绝（uncensored）微调，仅文本、无图像/音频/embedding，英文质量最佳。按 IP 限流：1 次/秒、2 并发、每日 10000 次请求或 1000 万 token（UTC 0 点重置），上下文 32k、单次回答上限 16k；支持流式，429 带 Retry-After。同一后端共八个门面域名（均经 Cloudflare、health 指纹一致，2026-11-22 全部 models/推理 200）：英文 api.keyaifreeapi.com、日文 api.apisllmfree.com、西文 api.freeapisllm.com、波斯文 api.freeapillmkey.com、俄文 api.apikeyfreellm.com、api.llmapikeyfree.com，以及 11-22 新增西文 api.apifreekeyllm.com、德文 api.apillmfreekey.com；另有关联免费搜索 freeserp.ai。无 SLA/可用性保证，需为 429/503 做降级。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "站点主打无审查、运营主体不透明且采用多门面矩阵，隐私/数据训练口径未公开；无 SLA，免费配额可随时调整或停服，敏感数据严禁发送，仅适合原型/测试/低频"
+      },
+      "credibility": "中",
+      "supply_chain": "官方称自有 GPU 服务器、Cloudflare 前置；本项目对三个门面分别真实 GET /health、/v1/models 与 POST 推理均 200，确认同一后端，未见第三方依赖投毒，但运营方不透明需持续观察",
+      "first_found": "2026-11-16",
+      "status": "有效",
+      "sources": [
+        "https://keyaifreeapi.com（英文门面，端点 api.keyaifreeapi.com/v1，2026-11-11 更新）",
+        "https://apisllmfree.com（日文门面，api.apisllmfree.com/v1）",
+        "https://freeapisllm.com（西文门面，api.freeapisllm.com/v1）",
+        "本项目 2026-11-16 真实推理 200 实测",
+        "https://freeapillmkey.com（波斯文门面，api.freeapillmkey.com/v1）",
+        "https://apikeyfreellm.com（俄文门面，api.apikeyfreellm.com/v1）",
+        "https://llmapikeyfree.com（第六门面，api.llmapikeyfree.com/v1）",
+        "https://apifreekeyllm.com（第七门面·西文，api.apifreekeyllm.com/v1，2026-11-22 实测 models/推理 200）",
+        "https://apillmfreekey.com（第八门面·德文，api.apillmfreekey.com/v1，2026-11-22 实测 models/推理 200）"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261114-054",
+      "name": "Pollinations 经典免密文本接口（匿名限速）",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://pollinations.ai",
+      "upstream_endpoint": "https://text.pollinations.ai",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-22 复查】models 200 / 推理 200；加 referrer 匿名可用，口径无变化。\n\n【12-14 复查】Pollinations models 200（计数 0 属正常口径）/ 推理双出口 200；匿名 referrer 机制未变。\n【12-13 复查】Pollinations models 200（计数 0 属正常口径）/ 推理双出口 200；匿名 referrer 机制未变。\n【12-12 复查】Pollinations：models 200（模型计数 0 属正常）、推理**双出口均 200**（连续第二日）。\n【12-11 复查】Pollinations：models 200、推理**双出口均 200**；12-10 的 503 本轮未复现，已确认属共享默认 key 瞬时拥塞，非失效。 ｜ 【12-10 复查】直连首轮推理 **503**，代理 200，随后直连连测 3 次全部 200 → 判共享默认 key 瞬时拥塞，**不是失效**；目录 models 200。 【12-09 复查】text.pollinations.ai 匿名 200、推理 200，双出口 OK。\n【12-08 复查】/ping 200、openai 端点推理 200（双出口）；第三方实测称浏览器请求触发人机校验返回 403（服务端 curl 不受影响），网页端接入需注意。 【12-07 复查】models 200（目录无数值口径）、匿名推理 200；带 referrer 仍可用。 【2026-12-04复查】带referrer匿名推理200，保持有效。\n【2026-12-03复查】带referrer匿名推理200，保持有效。\n【2026-12-02复查】带referrer匿名推理200，保持有效。\n【2026-12-01复查】带referrer匿名推理200，保持有效。\n【2026-11-29复查】models 200、加referrer匿名推理200；纯GET易撞共享默认key，匿名收紧持续观察，保持有效。\n【2026-11-28复查】/ping 200、带referrer的/openai推理200；第三方目录出现「匿名访问将移除、需API key」政策信号，但实测匿名端点当前仍可用，持续观察。【2026-11-27复查】/ping 200，加referrer的/openai推理200（openai-fast），状态有效；纯GET易撞共享默认key。\n【2026-11-26复查】POST /openai 加referrer匿名推理200（user_tier=anonymous），口径不变。\n【2026-11-25复查·口径更新】匿名仍可用且有两条稳定路径：①POST /openai/chat/completions 无key真实200（user_tier=anonymous，模型gpt-oss-20b）；②GET /{prompt}?referrer=自定义标识 200。注意：不带referrer的纯GET会命中平台默认共享agent key，该key预算耗尽时返回budget提示（非本机故障），加referrer即绕开。结论：openai兼容端点匿名档当前可用，适合低频测试。\n【2026-11-14实测】匿名免密，GET text.pollinations.ai/{prompt}（URL编码）200返回POLL_OK；匿名模型openai-fast（GPT-OSS 20B Reasoning，OVH托管）；严格限速每45秒1次（402提示1 reply every 45 sec）；OpenAI兼容/v1/chat/completions已转付费(402)，gen.pollinations.ai/v1需认证(401)；适合极低频测试/演示，不适合生产"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "匿名聚合接口，免费层随时可能收紧，敏感数据勿发，勿作生产后端"
+      },
+      "credibility": "高",
+      "supply_chain": "官方GitHub文档 + 实测免密GET 200/402、models 200",
+      "first_found": "2026-11-14",
+      "status": "有效",
+      "sources": [
+        "https://pollinations.ai",
+        "https://text.pollinations.ai/（匿名GET当日200 POLL_OK）",
+        "https://raw.githubusercontent.com/pollinations/pollinations/HEAD/BRING_YOUR_OWN_MODEL.md"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261114-053",
+      "name": "Mastra Platform 部署 Starter agent（月度免费额度）",
+      "type": "注册免费层",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://projects.mastra.ai/",
+      "upstream_endpoint": "https://starter-agent-d898.server.mastra.cloud/api",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【2026-11-14实测】Mastra Platform 部署的 Starter agent，API 直连可达；POST /api/agents/agent/generate 200 返回 MASTRA_OK；agent 启用记忆，body 必须带 memory 对象 {thread,resource}，否则500；平台 pay-as-you-go 带月度免费额度，响应内 cost 为上游成本估值、免费额度内实付0；starter agent 系统指令约6k输入token"
+      },
+      "free_mode": "永久免费层",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "部署平台，免费额度与政策以官方 pricing 为准"
+      },
+      "credibility": "高",
+      "supply_chain": "真实key实测（platform.mastra.ai 管理API + 部署实例 generate 200）",
+      "first_found": "2026-11-14",
+      "status": "有效",
+      "sources": [
+        "https://projects.mastra.ai/",
+        "https://mastra.ai/reference/server/routes",
+        "https://starter-agent-d898.server.mastra.cloud/api/agents（真实key当日HTTP200）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261113-052",
+      "name": "蚂蚁百灵 Ant Ling 每日免费额度",
+      "type": "注册免费层",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://developer.ant-ling.com",
+      "upstream_endpoint": "https://api.ant-ling.com/v1",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "每日免费50万tokens（含输入输出），每日02:00前自动发放、当日不结转；Ling-3.2-flash为1M上下文原生多模态，另3.1/3.0；创建API Token需先绑定支付宝账号（实名门槛），OpenAI/Anthropic双兼容"
+      },
+      "free_mode": "永久免费层",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "需注册并绑定支付宝方可拿Token，免费额度每日重置、政策可调整"
+      },
+      "credibility": "高",
+      "supply_chain": "蚂蚁官方开发者文档（quickstart/faq/api-reference，中英文）",
+      "first_found": "2026-11-13",
+      "status": "有效",
+      "sources": [
+        "https://developer.ant-ling.com/zh-CN/docs/faq/",
+        "https://developer.ant-ling.com/en/docs/getting-started/quickstart/",
+        "https://developer.ant-ling.com/en/docs/api-reference/"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261113-051",
+      "name": "BlockRun 免密网关（免费子集）",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://blockrun.ai/free",
+      "upstream_endpoint": "https://blockrun.ai/api/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-22 复查】models 124 持平，推理 429（配额型）；推理 200 连续第 6 日\n【12-19 复查】BlockRun 124 持平；推理 200 连续第 5 日\n【12-18 复查】BlockRun 目录 124（+1）/ 推理 200 连续第 4 日。【12-17 复查】BlockRun 目录 123 持平 / 推理 200 连续第 3 日。【12-16 复查】BlockRun 目录 123（−1）/ 推理 200 连续第 2 日恢复。【12-15 复查】目录 **124 持平**、推理直连 **200 恢复**（昨日双出口 429）——48 小时内「200→429→200」第三次翻转，坐实按出口 IP 配额。\n\n【12-14 复查】BlockRun 目录 **124**（昨 125，−1）；推理**双出口均 429**（昨日两侧 200）→ 与 OVH 同样出现「昨日通、今日限」，属共享配额型波动，不宜按日判稳定性。\n【12-13 复查】BlockRun 目录 **125**（+1）；推理**直连与代理均 200**（昨日代理 429 已恢复）。\n【12-12 复查】BlockRun：models 200 / **124** 持平；推理**直连 200、代理 429**（双出口分裂）→ 进一步佐证「限流按出口 IP/共享池计」，代理出口更容易撞配额，不代表服务降级。\n【12-11 复查】BlockRun：models 200 / **124**（-1），推理由 12-10 的 200 转 **429**（单模型高峰限流，可切其他免费模型）。 ｜ 【12-10 复查】models **125**（12-09 127，-2）、匿名推理 200，双出口均 OK。 【12-09 复查】models 127（持平）、匿名推理 200，双出口均 OK。\n【12-08 复查】models 200、127 个（持平）；免费模型推理 200（双出口均通）。 【12-07 复查】models 200、127 个（持平）；直连匿名推理 200，代理同为 200，近三日最稳。 【2026-12-04复查】models 200（123→126，+3）；双出口推理均200，保持有效。\n【2026-12-03复查】models 200（123持平）；直连推理200（昨日为代理200/直连429，出口差异反转）、代理推理200，保持有效。\n【2026-12-02复查】models 200（123持平）；经代理推理200、直连429（出口差异），单模型高峰可切换，保持有效。\n【2026-12-01复查】models 200（123持平）；经代理推理200、直连429（出口差异），单模型高峰可切换，保持有效。\n【2026-11-29复查】models 200（123持平）、推理200；单模型高峰429可切换其余免费模型，保持有效。\n【2026-11-28复查】models 200（122→123，+1）、免费模型推理200；单模型高峰429可切其余billing_mode=free模型。【2026-11-27复查】直连models 200（122持平）；推理高峰429，可切换其余billing_mode=free模型，主机存活保持有效。\n【2026-11-26复查】GET models 200（122持平）；免费模型单模型高峰429，可在8个billing_mode=free模型间切换，主机存活。\n【2026-11-25复查】GET /api/v1/models 200，目录由127降至122（-5）。billing_mode=free的免费模型共8个（pricing input/output均0，其中nano-omni当前available=false）：nemotron-3-super-120b、nemotron-3.5-lightning、nemotron-3-ultra-550b、nemotron-3.5-bolt、muse-glimmer-30b、laguna-xs-2.1、minimax-m3.1-flash。当日muse-glimmer高峰429 FREE_MODEL_FAILED，换nemotron-3.5-lightning实测200，免费档整体可用、单模型容量耗尽可切换。\n免密、无wallet；/models目录由120扩到127个模型。免费子集容量共享、高峰常429 Free model capacity exhausted。2026-11-20核实：NVIDIA于11月退役全部免费Llama，由 nvidia/muse-glimmer-30b（131K上下文推理模型）接棒；nvidia/nemotron-3-ultra-550b、nemotron-3.5-lightning、nemotron-3.5-bolt 等免费OSS仍在；付费模型走x402(USDC,402)"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "免费容量共享且不稳定，付费依赖x402链上支付；独立网关，敏感数据勿发，勿作生产后端"
+      },
+      "credibility": "中",
+      "supply_chain": "官方/free页+实测/api/v1/models(127)与免费模型200/429/402",
+      "first_found": "2026-11-13",
+      "status": "有效",
+      "sources": [
+        "https://blockrun.ai/free",
+        "https://blockrun.ai/api/v1/models（当日curl 200，127模型）",
+        "https://blockrun.ai/api/v1/chat/completions（免费模型200/429，付费402 x402）"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261112-050",
+      "name": "腾讯 EdgeOne Makers 免费模型配额(AI网关)",
+      "type": "注册免费层",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://pages.edgeone.ai/zh",
+      "upstream_endpoint": "https://ai-gateway.edgeone.link",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "未公开",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "2026-11-16 实测更正：网关 https://ai-gateway.edgeone.link/v1 外部调用必须带有效 API key（无 key 返回 401 auth_missing、假 key 返回 401 auth_failed），无匿名免密通道；正确推理路径 /v1/chat/completions，该网关不开放 /v1/models（404）。官方口径：在 EdgeOne Makers 平台用模板部署项目时，平台自动注入环境变量 AI_GATEWAY_API_KEY 与 AI_GATEWAY_BASE_URL（默认 .../v1），用户无需自行申请第三方 key，但 key 本身必备；新用户限时赠送 50 万 Token、按账号所有项目共享。内置 @makers/deepseek-v4-flash、@makers/hy3 等，兼容 OpenAI 协议，需注册 Makers 账号、免绑卡，额度以控制台为准。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "免费配额可随时调整，具体额度以控制台为准，敏感数据慎用"
+      },
+      "credibility": "高",
+      "supply_chain": "官方文档（腾讯云 132759/132760、pages.edgeone.ai）确认自动注入 key 与 50 万 token；2026-11-16 真实 401 探测核实",
+      "first_found": "2026-11-12",
+      "status": "有效",
+      "sources": [
+        "https://cloud.tencent.com/document/product/1552/132759（官方概览：AI_GATEWAY_API_KEY 自动注入、新用户50万Token）",
+        "https://pages.edgeone.ai/（官方 baseURL ai-gateway.edgeone.link、OpenAI 兼容示例）",
+        "https://token-fbi.com（新账号50万Token口径）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261112-049",
+      "name": "OVHcloud AI Endpoints 免费模型(匿名档)",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "upstream_endpoint": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "2",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-22 复查】models 33 持平，推理首探 500 → 复测 200（FLAP），连续第 6 日可用；推理 200 连续第 4 日\n【12-19 复查】OVH 33 持平；推理 200 连续第 3 日\n【12-18 复查】OVH 目录 33 持平 / 推理 200（连续第 2 日）。【12-17 复查】OVH 目录 33 持平 / 推理 200（昨日 429，今日恢复，冷却型翻转再次验证）。【12-16 复查】OVH 目录 33 持平 / 推理 429（匿名 2RPM 冷却型）。【12-15 复查】目录 **33 持平**、推理直连 429；昨日双出口 429、今日直连仍 429——依据不足，状态保持 RATE_LIMIT 不升级。\n\n【12-14 复查】OVH 目录 **33** 持平；**直连推理回落 429、代理推理 429**（昨日直连 200 / 代理 429 的分裂已消失）→ 说明昨日那次直连 200 是瞬时放行，不是限流口径变化。\n【12-13 复查】OVH 目录 **33**；**直连推理 200**（连续 429 多日后首次直连成功）、**代理推理 429**——同一时刻双出口分裂，说明限流按出口 IP 计数而非全局。\n【12-12 复查】OVH：models 200 / 33 持平，推理 429（匿名 2 RPM/IP/模型，冷却约 1 分钟）。「零数据保留」仍只有第三方审计引用，官方原文未取到 → 维持「未公开」。\n【12-11 复查】OVH：models 200 / 33 持平，推理 429（匿名 2 RPM/IP/模型，冷却约 1 分钟）。第三方审计称官方为零数据保留，本轮未能取到官方原文 → 维持「未公开」。 ｜ 【12-10 复查】models 200、**33 持平**；匿名推理 429（双出口同），2 RPM 共享池常态，主机存活。 【2026-12-04复查】models 200（33持平）；直连推理200、代理推理429（同日出口差异）；60秒冷却后 models 200 但推理仍 429 一次，判为匿名2RPM共享池瞬时配额型，主机存活，保持有效。\n【2026-12-03复查】models 200（33持平）；双出口推理均429，冷却60秒后复测推理200（匿名2RPM共享池、瞬时配额型，非失效），保持有效。\n【2026-12-02复查】models 200（33持平）；直连推理200已恢复、经代理推理429（出口差异、瞬时冷却型，非失效），匿名2RPM，保持有效。\n【2026-12-01复查】models 200（33持平）；直连与代理推理此刻均429 API rate limit exceeded（共享IP冷却恢复型，非失效），匿名2RPM，保持有效。\n【2026-11-29复查】直连 models 200（33持平）、推理200；经Webshare代理批量推理429（共享IP冷却，与昨日同口径），匿名2RPM，保持有效。\n【2026-11-28复查】直连 models 200（33持平）、推理200（昨日429已恢复）；代理批量推理429为匿名2RPM瞬时、出口不同结论相反，冷却可恢复。【2026-11-27复查】直连models 200（33持平）；本次批量推理429（匿名2RPM/IP/模型，瞬时配额，冷却约1分钟可恢复，昨日直连200），主机存活保持有效；官方不存数据。\n【2026-11-26复查】直连 models 200（33持平）、推理gpt-oss-20b 200；匿名2RPM口径不变，Webshare代理出口因共享配额429（直连200），退避可恢复。\n【2026-11-25复查】GET /v1/models 200（33持平）。匿名2 RPM/IP/模型口径极低，短时间连续POST会触发429 API rate limit exceeded（直连与Webshare各自独立计数），冷却约1分钟后单次推理gpt-oss-20b恢复真实200。使用建议：保持每分钟≤2请求、失败退避重试，勿并发。\n2026-11-22 实测：旧统一入口 endpoints.ai.cloud.ovh.net 整体 301 重定向到官网目录（Kong 网关，旧入口废弃），运行时端点已迁移至 oai.endpoints.kepler.ai.cloud.ovh.net/v1。匿名档仍免注册免 key：官方模型页明确 Anonymous 2 请求/分钟（按 IP、按模型），认证后 400 RPM；公开目录 API catalog.endpoints.ai.ovh.net/rest/v1/models_v2 免 key。当日匿名 GET /v1/models 200（33 模型）、无 Authorization 推理 gpt-oss-20b 真实返回 200。官方 Getting Started 称不存储用户数据。覆盖 gpt-oss、Qwen3.5、Llama-3.3-70B、Mistral-Small、DeepSeek-V4.1-Flash 等。"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "匿名免密调用，数据政策未公开，敏感数据勿发"
+      },
+      "credibility": "高",
+      "supply_chain": "官方页面确认免费+聚合站第二来源，端点可达",
+      "first_found": "2026-11-12",
+      "status": "有效",
+      "sources": [
+        "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-catalog-api（官方文档，新端点与公开目录）",
+        "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/（官方目录，匿名 2 RPM/IP/模型、API URL）",
+        "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-getting-started（官方称不存储用户数据）",
+        "本项目 2026-11-22 新端点匿名 models/推理 200 实测"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261111-048",
+      "name": "百度 ERNIE 5.5 Flash Preview(Kilo免费)",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://api.kilo.ai/api/gateway",
+      "upstream_endpoint": "https://api.kilo.ai/api/gateway",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "百度文心ERNIE家族最新基础模型，编码/agent/知识工作/深度研究全面提升，总参数280B；纯文本text→text，1M上下文（1,024,000）、最大输出921,600；Kilo免费路由isFree、pricing=0，免费仅Kilo有（OpenCode无ernie）；网关匿名约200 req/hr/IP"
+      },
+      "free_mode": "速率受限",
+      "data_training": "是",
+      "tos_risk": {
+        "level": "中",
+        "note": "Kilo标注mayTrainOnYourPrompts=true，prompt可能被用于训练；preview预览版、口径可能调整，敏感数据慎用"
+      },
+      "credibility": "高",
+      "supply_chain": "Kilo网关当日curl HTTP200实测isFree、pricing=0、context_length=1024000",
+      "first_found": "2026-11-11",
+      "last_verified": "2026-12-07",
+      "status": "有效",
+      "sources": [
+        "https://api.kilo.ai/api/gateway/models（当日curl HTTP200，isFree实测12免费，ernie-5.5-flash-preview:free pricing=0）"
+      ]
+    },
+    {
+      "id": "fm-261109-047",
+      "name": "腾讯云 TokenHub 大模型服务平台",
+      "type": "注册免费层",
+      "language": "多语言",
+      "region": "中国",
+      "url": "https://cloud.tencent.com/product/tokenhub",
+      "upstream_endpoint": "见官方产品文档（腾讯云大模型API，OpenAI兼容）",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "是",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "腾讯云官方大模型平台，整合混元及第三方模型。官方产品页确认：新用户零门槛，每个模型各100万Tokens免费体验包（Hy4、Kimi K3.1、MiniMax-M3.1、MiMo、DeepSeek-V4.1、GLM-5.3等多模型，可分别领取）。聚合站称有效期1年、领取截止12-31（官方页面未明确，以控制台为准），注册需手机实名，免绑卡"
+      },
+      "free_mode": "一次性赠送",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "腾讯官方持牌云平台、服务条款明确，风险主要是免费体验包额度与领取规则可被官方调整；数据留存政策以官方条款为准"
+      },
+      "credibility": "高",
+      "supply_chain": "官方产品页确认（新用户每模型100万免费体验包），聚合站Token FBI同口径",
+      "first_found": "2026-11-09",
+      "last_verified": "2026-12-07",
+      "status": "有效",
+      "sources": [
+        "https://cloud.tencent.com/product/tokenhub（官方页面当日fetch确认）",
+        "https://token-fbi.com（聚合站同口径，第二来源）"
+      ]
+    },
+    {
+      "id": "fm-261108-046",
+      "name": "火山引擎方舟 Ark 协作奖励计划",
+      "type": "福利活动",
+      "language": "多语言",
+      "region": "中国",
+      "url": "https://www.volcengine.com/product/ark",
+      "upstream_endpoint": "https://ark.cn-beijing.volces.com/api/v3",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "是",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "字节跳动火山引擎官方平台。协作奖励计划二期：免费每日领取、单模型最高500万Tokens、每日重置；另有标准免费额度（Doubao-Seed等每模型50万Tokens，图像/语音/嵌入等亦有免费档）。OpenAI兼容，注册需手机实名，免绑卡"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "正规持牌云厂商、服务条款明确，风险主要是协作奖励额度可被官方调整；具体数据留存政策以官方条款为准"
+      },
+      "credibility": "高",
+      "supply_chain": "官方产品页确认（协作奖励计划二期），聚合站Token FBI同口径",
+      "first_found": "2026-11-08",
+      "last_verified": "2026-12-07",
+      "status": "有效",
+      "sources": [
+        "https://www.volcengine.com/product/ark（官方页面当日fetch确认）",
+        "https://token-fbi.com（聚合站同口径，第二来源）"
+      ]
+    },
+    {
+      "id": "fm-261107-045",
+      "name": "Liquid LFM-3 1.7B Free 推理模型",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://api.kilo.ai/api/gateway",
+      "upstream_endpoint": "https://api.kilo.ai/api/gateway",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "LiquidAI LFM3-1.7B（紧凑1.7B参数，256K/262144上下文、单请求最大输出8192，纯文本），为agent/工具调用/结构化输出后训练，先推理后回答；经Kilo网关isFree=true，mayTrainOnYourPrompts=true（prompt与输出可能被留存使用）；同ID另有付费版"
+      },
+      "free_mode": "速率受限",
+      "data_training": "是",
+      "tos_risk": {
+        "level": "中",
+        "note": "免费但prompt/输出可能被留存使用，隐私敏感数据勿发；额度依网关政策"
+      },
+      "credibility": "高",
+      "supply_chain": "Kilo网关isFree实测、pricing prompt/completion均为0",
+      "first_found": "2026-11-07",
+      "last_verified": "2026-12-07",
+      "status": "有效",
+      "sources": [
+        "https://api.kilo.ai/api/gateway/models（当日curl HTTP200，isFree字段实测）"
+      ]
+    },
+    {
+      "id": "fm-261107-044",
+      "name": "Inkling 2 Small Free 多模态推理(闭源)",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://opencode.ai/inference/v1",
+      "upstream_endpoint": "https://opencode.ai/inference/openai/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "Thinking Machines第二代Inkling Small（canonical thinkingmachines/inkling-2-small，闭源），文本+图像输入，1M上下文、131K输出，推理6档。渠道变化：Kilo于11-12移除该模型（:free路由），OpenCode仍免费可用（inkling-2-small-free），本条目经OpenCode维持有效"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "限时免费的闭源模型、额度可随时收回，数据政策依网关，敏感数据慎用"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关cost=0实测（input/output price均为0）",
+      "first_found": "2026-11-07",
+      "last_verified": "2026-12-07",
+      "status": "有效",
+      "sources": [
+        "https://opencode.ai/inference/v1/models（当日curl HTTP200，cost字段实测）"
+      ]
+    },
+    {
+      "id": "fm-261107-043",
+      "name": "Iceman Free 推理模型(闭源)",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://opencode.ai/inference/v1",
+      "upstream_endpoint": "https://opencode.ai/inference/openai/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "Stealth闭源模型（open_weights=false），官方标注限时免费；2026-11-06发布，纯文本输入输出，262K上下文、131K输出，支持工具调用与推理；经OpenCode网关会话限流，可能随时下架"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "限时免费的闭源stealth模型、额度可随时收回，数据政策依网关，敏感数据慎用"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关cost=0实测（input/output price均为0）",
+      "first_found": "2026-11-07",
+      "last_verified": "2026-12-07",
+      "status": "有效",
+      "sources": [
+        "https://opencode.ai/inference/v1/models（当日curl HTTP200，cost字段实测）"
+      ]
+    },
+    {
+      "id": "fm-261106-042",
+      "name": "中国移动 移动云 MoMA 新用户体验包",
+      "type": "福利活动",
+      "language": "简中",
+      "region": "中国大陆",
+      "url": "https://ecloud.10086.cn",
+      "upstream_endpoint": "https://ecloud.10086.cn/api",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "未公开",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "3000",
+        "concurrent": "",
+        "notes": "移动云MoMA（移动模型服务平台，2026-05-08发布）：据聚合源称新用户注册送9000万Tokens体验包（涵盖Ernie/X1/DeepSeek等9款模型、各模型独立额度）；原新用户2500万tokens活动（2025-12-31截止）已被MoMA取代；接入300+模型、OpenAI兼容。【9000万额度口径仅聚合单源、官方页面为JS渲染未直接核实，以官方控制台为准，标待核实】"
+      },
+      "free_mode": "一次性赠送",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "一次性体验包、额度口径待官方核实，平台政策可能调整；敏感数据慎用"
+      },
+      "credibility": "中",
+      "supply_chain": "官方平台域名确认+Tools321（额度单源）；iGetoken/TokenFBI为旧2500万口径，单源待核实",
+      "first_found": "2026-11-06",
+      "last_verified": "2026-12-07",
+      "status": "有效",
+      "sources": [
+        "https://ecloud.10086.cn",
+        "https://tools321.com/ai/ai-model-free-list/"
+      ]
+    },
+    {
+      "id": "fm-261106-041",
+      "name": "超算互联网 SCNet MaaS 新客免费量包",
+      "type": "福利活动",
+      "language": "简中",
+      "region": "中国大陆",
+      "url": "https://www.scnet.cn",
+      "upstream_endpoint": "https://api.scnet.cn/v1",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "未公开",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-09 复查】SCNet 新客量包仍为账户侧挂起状态，未获新额度（沿用 12-08 结论）。\n【2026-11-29复查】账户仍无额度、维持挂起；官网未恢复新客免费量包，继续待活动，状态不变。\n【2026-11-14实测·挂起】key 已保存，当前账户无额度，暂挂起待充值/活动，后续有活动再启用；OpenAI兼容、api.scnet.cn/v1。旧MaaS特惠已截止，官网推科学计算智能体共创计划，新户注册口径待核实"
+      },
+      "free_mode": "限时",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "限时活动、仅新注册账号、30天有效且到期失效，额度可随时调整；免费口径以官方控制台为准"
+      },
+      "credibility": "高",
+      "supply_chain": "官方平台 + 真实key（无额度挂起）",
+      "first_found": "2026-11-06",
+      "last_verified": "2026-12-09",
+      "status": "有效",
+      "sources": [
+        "https://www.scnet.cn",
+        "https://tools321.com/ai/ai-model-free-list/",
+        "https://token-fbi.com",
+        "https://igetoken.com"
+      ]
+    },
+    {
+      "id": "fm-261105-040",
+      "name": "七牛云 Conatus 限时免费模型",
+      "type": "福利活动",
+      "language": "简中",
+      "region": "中国大陆",
+      "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
+      "upstream_endpoint": "https://api.qnaigc.com/v1",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "是",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-22 复查】目录 98 持平，免费位 4 持平；活动 endAt 2026-12-31，剩 9 天；活动 endAt 2026-12-31，剩 10 天；活动页 endAt 2026-12-31，剩 11 天\n【12-19 复查】七牛 Conatus 97 同/免费位 4 同；活动 active，endAt 2026-12-31，剩 12 天\n【12-18 复查】七牛 Conatus 目录 97 持平 / 免费位 4 持平；活动页 status=active、endAt=2026-12-31T23:59:59+08:00，剩 13 天。【12-17 复查】七牛 Conatus 目录 97 持平 / 免费位 4 持平；活动页 status=active、endAt=2026-12-31T23:59:59+08:00，剩 14 天。【12-16 复查】七牛 Conatus 目录 97 持平 / 免费位 4 持平；活动页 status=active（出现 3 次）、endAt=2026-12-31T23:59:59+08:00，剩 15 天。【12-15 复查】目录 **97 持平**、免费位 **4 持平**（qiniu/conatus-free、z-ai/glm-4.5-air-free、nemotron-3-ultra-550b-a55b0-free、kimi-k3-free）；活动页 `status=active`、`endAt=2026-12-31T23:59:59+08:00`，**剩 16 天**。\n\n【12-14 复查】七牛 Conatus 目录 **97**（昨 95，+2）、免费位 **4** 持平（`qiniu/conatus-free`、`z-ai/glm-4.5-air-free`、`nvidia/nemotron-3-ultra-550b-a55b0-free`、`moonshotai/kimi-k3-free`）；活动页 status=**active**、endAt=**2026-12-31T23:59:59+08:00**，剩 **17 天**。\n【12-13 复查】七牛 Conatus 目录 **95** 持平、免费位 **4** 持平（`qiniu/conatus-free`、`z-ai/glm-4.5-air-free`、`nvidia/nemotron-3-ultra-550b-a55b0-free`、`moonshotai/kimi-k3-free`）；截止 **2026-12-31 23:59**，剩 **18 天**。\n【12-12 复查】七牛 Conatus：目录 **95** / 免费位 **4** 均持平；活动 2026-12-31 23:59 截止（剩 **19 天**）。\n【12-11 复查】七牛 Conatus：models 200 / **95 持平**，免费位 4（qiniu/conatus-free、z-ai/glm-4.5-air-free、nvidia/nemotron-3-ultra-550b-a55b-0-free、moonshotai/kimi-k3-free），距 12-31 23:59 到期剩 20 天。 ｜ 【12-10 复查】models 200、**95 持平**，`qiniu/conatus-free` 仍 available；免费 4 个未变；限时到期 **2026-12-31 23:59**（剩 21 天）。 【12-09 复查】models 200、**95 持平**，`qiniu/conatus-free` 仍 available（context 1,000,000 / max_tokens 128,000）；免费 4 个；规则页有效期仍 2026-12-31 23:59（剩 **22** 天）。\n【12-08 复查】models 200、95 个（持平）；qiniu/conatus-free service_status=available（1M 上下文 / 128K 输出）；目录免费 4 个；规则页有效期 2026-12-31 23:59（剩 23 天）。 【12-07 复查】models 200、95 个（持平）；qiniu/conatus-free 仍 service_status=available（context 1,000,000 / max_tokens 128,000）；免费名单 4 个含 z-ai/glm-4.5-air-free、kimi-k3-free 等；有效期口径 2026-12-31 23:59（剩 24 天）。 【12-06 复查】models 200、95 个持平；qiniu/conatus-free 仍 service_status=available（context 1,000,000 / max_tokens 128,000）；规则页有效期维持 2026-12-31 23:59，剩 25 天。[12-05] 【2026-12-04复查】实测 models 200（94→95，+1）、qiniu/conatus-free 仍 service_status=available、context_length 100万、max_tokens 128000；规则页口径维持2026-12-31 23:59，保持有效，12-31为下一观察点。\n【2026-12-03复查】实测 models 200（94持平）、qiniu/conatus-free 仍 service_status=available、context_length 100万、max_tokens 128000；规则页口径维持2026-12-31 23:59结束，保持有效，12-31为下一观察点。\n【2026-12-02复查】实测 models 200（93→94，+1）、qiniu/conatus-free 仍 service_status=available；规则页口径维持2026-12-31 23:59结束（页面残留“11.30”经核为SVG path数字巧合、非日期），保持有效，12-31为下一观察点。\n【2026-12-01复查·口径冲突裁决】官方规则页、SSR源站、模型广场、模型详情页口径已全部统一为2026-12-31 23:59结束（活动进行中），昨晚11-30系旧口径已被官方修正；实测 models 200（92→93，+1）、qiniu/conatus-free 仍 available，假key返回401 Invalid API key（非停服提示），保持有效，12-31为下一观察点。\n【2026-11-30复查·口径冲突持续】主站规则页(www.qiniu.com，含禁缓存重抓)与双11营销页、阿里云开发者社区均标11-30 23:59结束；但七牛SSR源站(www-2020-source-ssr)、模型平台页(/ai/agent)、模型广场(/ai/models)部分卡片仍标12-31/12月底，同一模型广场页自相矛盾。qiniu/conatus-free仍在92个模型目录、service_status=available；无有效key无法做真实推理裁决。今晚23:59为强信号观察点，明日(12-1)首件事复测端点与目录，以下架/停服为硬证据再裁决，状态暂保持有效。\n【2026-11-29复查·口径冲突】官方活动规则页(conatus-2026)与模型详情页均标注活动至2026-12-31 23:59结束，而双11营销页与模型广场卡片仍标11-30；两口径并存，暂不按11-30判失效，明日(11-30)实测是否仍可调用后再定，状态保持有效。\n1024程序员节活动（官方口径2026-10-24至11-30 23:59）：实名认证用户每日1亿Token，单笔>100元充值后提至每日10亿；每日00:00重置、不结转，同账号所有Key共享；模型ID qiniu/conatus-free，1M上下文、128K输出，文本/图像输入，支持工具调用/结构化/深度思考；额度用尽直接报错、不扣余额、不自动切换，活动结束即停不转付费；融合模型底层构成未公开，不适合严格基准"
+      },
+      "free_mode": "限时",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "限时活动、额度可随时收回且结束即停；需实名认证，融合模型底层未公开，敏感数据慎用"
+      },
+      "credibility": "高",
+      "supply_chain": "官方公告+iGetoken+TokenFBI三源交叉核实",
+      "first_found": "2026-11-05",
+      "last_verified": "2026-12-22",
+      "status": "有效",
+      "sources": [
+        "https://www.qiniu.com/ai/free-models/conatus-2026",
+        "https://igetoken.com/deals/2026-10-qiniu-conatus-free/",
+        "https://token-fbi.com/intel/0040fdzy/"
+      ]
+    },
+    {
+      "id": "fm-261104-039",
+      "name": "IteraCompute 每月3000万token免费",
+      "type": "注册免费层",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://iteracompute.com/free/",
+      "upstream_endpoint": "https://api.iteracompute.com/v1",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "160K",
+        "concurrent": "",
+        "notes": "限时促销已于太平洋时间2026-11-24 00:00(北京时间11-24 15:00)结束：仅促销结束前完成净充值(退款后仍为正)的用户保留其套餐月度Auto额度，之后充值无法解锁/升级；Qwen3.8-27B已退役；无key推理401 invalid_api_key，新用户无免费档。原30M/月、160K TPM口径作废"
+      },
+      "free_mode": "限时",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "免费促销已结束，未充值用户免费额度收回；平台仍运营但无新用户免费档，数据训练口径未公开"
+      },
+      "credibility": "中",
+      "supply_chain": "官方free页+api实测+第三方目录多源；促销结束口径以官方公告为准",
+      "first_found": "2026-11-04",
+      "last_verified": "2026-11-24",
+      "status": "失效",
+      "sources": [
+        "https://free-llm.com/",
+        "https://mastra.ai/models/providers/iteracompute",
+        "https://iteracompute.com/free/"
+      ]
+    },
+    {
+      "id": "fm-261104-038",
+      "name": "Inception Mercury 注册赠送1亿token",
+      "type": "注册免费层",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://www.inceptionlabs.ai/",
+      "upstream_endpoint": "https://api.inceptionlabs.ai/v1",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【2026-11-14失效】新用户已无法注册、不再提供免费API通道（SaaS方实测）；原政策：每个新API key送1亿token（2026-10-19从10M提升、限流同步10倍），一次性；扩散模型(dLLM)并行生成、Mercury 3，支持可配置数据留存与合规控制，OpenAI兼容"
+      },
+      "free_mode": "一次性赠送",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方提供可配置留存，企业合规控制较完善"
+      },
+      "credibility": "高",
+      "supply_chain": "官方models页+Mercury2/Mercury3博客 + 实测新用户无法注册",
+      "first_found": "2026-11-04",
+      "last_verified": "2026-11-14",
+      "status": "失效",
+      "sources": [
+        "https://www.inceptionlabs.ai/models",
+        "https://www.inceptionlabs.ai/blog/mercury-2-10x-free-tokens",
+        "https://www.inceptionlabs.ai/blog/introducing-mercury-3"
+      ]
+    },
+    {
+      "id": "fm-261104-037",
+      "name": "Dahl Inference 注册赠送1亿token",
+      "type": "注册免费层",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://inference.dahl.global/",
+      "upstream_endpoint": "https://inference.dahl.global/v1",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【2026-11-14实测】API直连可达、无需代理（浏览器注册页卡Turnstile不影响API）；key有效，在架3模型全部真实调用200返回DAHL_OK：MiniMaxAI/MiniMax-M2.7（思考内嵌content、reasoning_tokens=0）、deepseek-ai/DeepSeek-V4-Flash-0731、zai-org/GLM-5.3-Flash（后两者独立reasoning字段）；后端vLLM、owned_by=gonka。注册送1亿token进入账户池，需在网页/account手动分配到key，无公开额度API（/v1/credits等404）；一次性、无月度重置，条款允许随时终止；原记录含Qwen3.8，当前已下架"
+      },
+      "free_mode": "一次性赠送",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "促销额度可随时终止，去中心化网络，建议先小额验证"
+      },
+      "credibility": "高",
+      "supply_chain": "官方quickstart/authentication/tokens多文档 + 真实key实测（/v1/models与chat/completions均200）",
+      "first_found": "2026-11-04",
+      "last_verified": "2026-12-07",
+      "status": "有效",
+      "sources": [
+        "https://inference.dahl.global/docs/quickstart/",
+        "https://inference.dahl.global/docs/authentication/",
+        "https://inference.dahl.global/docs/tokens/",
+        "https://inference.dahl.global/v1/models（真实key当日HTTP200，3模型）"
+      ]
+    },
+    {
+      "id": "fm-261104-036",
+      "name": "Crouton Alpha 多模态推理(双网关)",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://opencode.ai/inference/v1",
+      "upstream_endpoint": "https://opencode.ai/inference/openai/v1 ; https://api.kilo.ai/api/gateway",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【11-10失效】两个网关当日同时移除Crouton Alpha免费入口（OpenCode crouton-alpha-free、Kilo stealth/crouton-alpha），实测两网关已无任何crouton模型；该模型11-04上架、11-10下架，在架6天。原口径：闭源stealth多模态推理、1M上下文、推理6档"
+      },
+      "free_mode": "速率受限",
+      "data_training": "是",
+      "tos_risk": {
+        "level": "中",
+        "note": "Kilo标注mayTrain=true（以此为准，社区有不训练说法）；闭源身份不明，敏感数据慎用"
+      },
+      "credibility": "高",
+      "supply_chain": "双网关实测+多媒体报道，OpenRouter 11-03收录",
+      "first_found": "2026-11-04",
+      "last_verified": "2026-11-11",
+      "status": "失效",
+      "sources": [
+        "https://opencode.ai/inference/v1/models（当日curl HTTP200，cost实测10免费）",
+        "https://api.kilo.ai/api/gateway/models（当日curl HTTP200，isFree实测11免费）",
+        "https://startupfortune.com/a-free-stealth-ai-model-called-crouton-alpha-just-matched-geminis-context-window/",
+        "https://openrouter.ai/stealth/crouton-alpha"
+      ]
+    },
+    {
+      "id": "fm-261103-035",
+      "name": "小米 MiMo 开放平台注册体验金",
+      "type": "福利活动",
+      "language": "简中",
+      "region": "中国大陆",
+      "url": "https://platform.xiaomimimo.com/",
+      "upstream_endpoint": "https://platform.xiaomimimo.com/",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "是",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-08 补充·单源】第三方（aigazz 12-08）称小米 MiMo 开放平台三款语音合成/音色模型限时免费，单账号 100 次/分、1000 万 token 限流；官方页未统一披露，按单源观察。 新用户注册并实名认证后送¥10体验金，限40天内使用；邀请有礼前30次绑定双方各得¥10（限大陆注册账号），优先扣赠金"
+      },
+      "free_mode": "一次性赠送",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方常规福利，需实名，赠金40天到期"
+      },
+      "credibility": "高",
+      "supply_chain": "官方FAQ+邀请页+更新日志多源",
+      "first_found": "2026-11-03",
+      "last_verified": "2026-12-08",
+      "status": "有效",
+      "sources": [
+        "https://platform.xiaomimimo.com/docs/zh-CN/faq",
+        "https://platform.xiaomimimo.com/docs/zh-CN/promotions/refer",
+        "https://mimo.mi.com/docs/zh-CN/updates/feature/platform"
+      ]
+    },
+    {
+      "id": "fm-261103-034",
+      "name": "Google Gemma 4 31B 免费",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://api.kilo.ai/api/gateway",
+      "upstream_endpoint": "https://api.kilo.ai/api/gateway",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "Kilo 免费清单已于 2026-11-04 移除该模型（上线仅1天），当前无免费入口；原参数：30.7B稠密多模态，256K上下文，文本/图像/视频输入，可配置推理、原生函数调用；经Kilo匿名网关，mayTrain=true"
+      },
+      "free_mode": "速率受限",
+      "data_training": "是",
+      "tos_risk": {
+        "level": "中",
+        "note": "mayTrainOnYourPrompts=true，隐私敏感者慎用"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关isFree=true实测",
+      "first_found": "2026-11-03",
+      "last_verified": "2026-11-11",
+      "status": "失效",
+      "sources": [
+        "https://api.kilo.ai/api/gateway/models（当日curl HTTP200，isFree实测17个）"
+      ]
+    },
+    {
+      "id": "fm-261103-033",
+      "name": "Thinking Machines Inkling Small 免费",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://api.kilo.ai/api/gateway",
+      "upstream_endpoint": "https://api.kilo.ai/api/gateway",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "Kilo 免费清单已于 2026-11-04 移除该模型（上线仅1天），当前无免费入口；原参数：开源权重多模态MoE，276B总参/12B激活，1M上下文、262K输出，文本/图像/音频；轻量高效，经Kilo匿名网关，mayTrain=true"
+      },
+      "free_mode": "速率受限",
+      "data_training": "是",
+      "tos_risk": {
+        "level": "中",
+        "note": "mayTrainOnYourPrompts=true，隐私敏感者慎用"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关isFree=true实测",
+      "first_found": "2026-11-03",
+      "last_verified": "2026-11-11",
+      "status": "失效",
+      "sources": [
+        "https://api.kilo.ai/api/gateway/models（当日curl HTTP200，isFree实测17个）"
+      ]
+    },
+    {
+      "id": "fm-261103-032",
+      "name": "Thinking Machines Inkling 免费",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://api.kilo.ai/api/gateway",
+      "upstream_endpoint": "https://api.kilo.ai/api/gateway",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "Kilo 免费清单已于 2026-11-04 移除该模型（上线仅1天），当前无免费入口；原参数：开源权重多模态MoE，975B总参/41B激活，1M上下文、262K输出，文本/图像/音频输入，面向推理/编码/agent；经Kilo匿名网关，mayTrain=true"
+      },
+      "free_mode": "速率受限",
+      "data_training": "是",
+      "tos_risk": {
+        "level": "中",
+        "note": "mayTrainOnYourPrompts=true，隐私敏感者慎用"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关isFree=true实测",
+      "first_found": "2026-11-03",
+      "last_verified": "2026-11-11",
+      "status": "失效",
+      "sources": [
+        "https://api.kilo.ai/api/gateway/models（当日curl HTTP200，isFree实测17个）"
+      ]
+    },
+    {
+      "id": "fm-261103-031",
+      "name": "Pulse Alpha Free 多模态推理(闭源)",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://opencode.ai/inference/v1",
+      "upstream_endpoint": "https://opencode.ai/inference/openai/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "闭源隐形推理模型，文本+图像、1M上下文；2026-11-07 OpenCode网关已将其移除（Kilo亦无此免费入口），当前无免费入口，标记失效"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "已下架，保留条目用于记录上下架历史"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关cost=0实测",
+      "first_found": "2026-11-03",
+      "last_verified": "2026-11-11",
+      "status": "失效",
+      "sources": [
+        "https://opencode.ai/inference/v1/models（当日curl HTTP200，cost字段实测）"
+      ]
+    },
+    {
+      "id": "fm-261102-030",
+      "name": "扣子 Coze 个人版注册积分",
+      "type": "福利活动",
+      "language": "简中",
+      "region": "中国大陆",
+      "url": "https://docs.coze.cn/coze_pro_credits",
+      "upstream_endpoint": "",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "个人免费版首次注册一次性赠送1500活动积分，有效期30天，可抵扣扣子任务、扣子编程、Token与插件调用"
+      },
+      "free_mode": "一次性赠送",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方积分规则，30天到期"
+      },
+      "credibility": "高",
+      "supply_chain": "扣子官方文档+火山引擎文档",
+      "first_found": "2026-11-02",
+      "last_verified": "2026-12-07",
+      "status": "有效",
+      "sources": [
+        "https://docs.coze.cn/guides_coze_points_activity_rules.md",
+        "https://www.volcengine.com/docs/84458/2173189?lang=zh"
+      ]
+    },
+    {
+      "id": "fm-261102-029",
+      "name": "讯飞星火 Spark-X2.6 免费额度",
+      "type": "福利活动",
+      "language": "简中",
+      "region": "中国大陆",
+      "url": "https://training.xfyun.cn/",
+      "upstream_endpoint": "https://maas.xfyun.cn/openapi/v1",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "10亿token",
+        "concurrent": "",
+        "notes": "【2026-11-14失效】key 认证通过（无401），但有效模型 spark-x2.5/x2.6 均返回 11200 无有效授权；SaaS 方评估其赠送额度（10亿token/31天）价值不足，决定剔除，不再开通授权。原活动：星辰MaaS零门槛领10亿token、31天有效、1M上下文，领取弹窗注意默认勾选项"
+      },
+      "free_mode": "限时",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "31天到期作废；注意默认勾选授权项，限时活动随时结束"
+      },
+      "credibility": "高",
+      "supply_chain": "讯飞官网+星火API + 真实key实测（11200，SaaS方决定剔除）",
+      "first_found": "2026-11-02",
+      "last_verified": "2026-11-14",
+      "status": "失效",
+      "sources": [
+        "https://training.xfyun.cn/",
+        "https://xinghuo.xfyun.cn/sparkapi?target=price&version=4.0",
+        "https://news.sohu.com/a/1094288363_122073250"
+      ]
+    },
+    {
+      "id": "fm-261101-028",
+      "name": "GitHub Models（已退役）",
+      "type": "注册免费层",
+      "language": "英语",
+      "region": "全球",
+      "url": "https://github.blog/changelog/",
+      "upstream_endpoint": "",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "2026-07-30正式退役，不再提供API访问"
+      },
+      "free_mode": "限时",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "已关闭，勿再推荐"
+      },
+      "credibility": "高",
+      "supply_chain": "官方退役公告",
+      "first_found": "2026-11-01",
+      "status": "失效",
+      "sources": [
+        "https://freellm.net/?ref=navs.site"
+      ],
+      "last_verified": "2026-11-11"
+    },
+    {
+      "id": "fm-261101-027",
+      "name": "freellm.net 免费模型目录(584+模型)",
+      "type": "聚合项目",
+      "language": "英语",
+      "region": "全球",
+      "url": "https://freellm.net/free-llm-api-keys",
+      "upstream_endpoint": "",
+      "key_required": "否",
+      "credit_card_required": "部分",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "31提供商584+免费模型，其中496免卡；目录性质，更新至2026-10-28"
+      },
+      "free_mode": "永久免费层",
+      "data_training": "依提供商",
+      "tos_risk": {
+        "level": "中",
+        "note": "目录站，落地前需到各提供商官方核实"
+      },
+      "credibility": "中",
+      "supply_chain": "目录聚合，非端点",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://freellm.net/free-llm-api-keys"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-026",
+      "name": "FreeLLMAPI 开源自托管路由器",
+      "type": "聚合项目",
+      "language": "英语",
+      "region": "全球",
+      "url": "https://freellmapi.co/about",
+      "upstream_endpoint": "自托管OpenAI兼容端点",
+      "key_required": "否(本地部署)",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "开源路由器，把Google/Groq/Cerebras/NVIDIA/Mistral等真实免费层聚合到单一端点，自托管"
+      },
+      "free_mode": "永久免费层",
+      "data_training": "否(本地)",
+      "tos_risk": {
+        "level": "低",
+        "note": "开源自托管，仍需遵守各上游免费层条款"
+      },
+      "credibility": "中",
+      "supply_chain": "开源项目，建议审计源码",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://freellmapi.co/about"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-025",
+      "name": "Cerebras $5 赠额(需绑卡)",
+      "type": "福利活动",
+      "language": "英语",
+      "region": "全球",
+      "url": "https://free-llm.com/free-api",
+      "upstream_endpoint": "https://api.cerebras.ai/v1",
+      "key_required": "是",
+      "credit_card_required": "是",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "2026年8月起免卡免费层结束；现需绑验证支付方式，给$5、30天有效，约1M TPD。2026-11-22 第三方目录（freellm.net 等）反映 Cerebras 免卡免费文本推理端点当前 paused（主机仍存活，无 key 403）；本条目为绑卡赠额口径，是否仍可领取以官方控制台为准。"
+      },
+      "free_mode": "限时",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "必须绑卡，额度30天过期"
+      },
+      "credibility": "高",
+      "supply_chain": "目录站+历史口径一致",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://free-llm.com/free-api"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-024",
+      "name": "腾讯 TokenHub 新人免费体验包",
+      "type": "福利活动",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://intl.cloud.tencent.com/zh/document/product/1300/80423",
+      "upstream_endpoint": "",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【2026-11-14失效】国际版流程繁琐，SaaS方决定直接剔除；原活动：语言模型各100万token、有效期1年、活动截至2026-12-31、每主账号一次"
+      },
+      "free_mode": "一次性赠送",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "腾讯云官方文档"
+      },
+      "credibility": "高",
+      "supply_chain": "官方文档 + SaaS方决定剔除",
+      "first_found": "2026-11-01",
+      "status": "失效",
+      "sources": [
+        "https://intl.cloud.tencent.com/zh/document/product/1300/80423"
+      ],
+      "last_verified": "2026-11-14"
+    },
+    {
+      "id": "fm-261101-023",
+      "name": "商汤 SenseNova Token Plan 免费公测",
+      "type": "福利活动",
+      "language": "简中",
+      "region": "中国大陆",
+      "url": "https://www.sensenova.cn/token-plan",
+      "upstream_endpoint": "",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【2026-11-14失效】注册/接入需邀请码，全网检索无公开邀请码（SaaS方实测+检索确认），按指示剔除；原公测Free档0元/月、每模型每5小时1500次，含SenseNova 6.8 Flash Lite与U1 Fast"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方公测免费，套餐可能调整，以Token Plan实时页面为准"
+      },
+      "credibility": "高",
+      "supply_chain": "官方FAQ/TokenPlan + 实测需邀请码且无公开来源",
+      "first_found": "2026-11-01",
+      "status": "失效",
+      "sources": [
+        "https://www.sensetime.com/hk/news/51170639",
+        "https://www.sensetime.com/cn/faq",
+        "https://www.sensenova.cn/token-plan"
+      ],
+      "last_verified": "2026-11-14"
+    },
+    {
+      "id": "fm-261101-022",
+      "name": "OpenAI 订阅用户每月API赠额(最高$500)",
+      "type": "福利活动",
+      "language": "英语",
+      "region": "全球",
+      "url": "https://help.openai.com/",
+      "upstream_endpoint": "https://api.openai.com/v1",
+      "key_required": "是",
+      "credit_card_required": "是(需付费订阅)",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "Pro充多少返多少(100/200/500)；Business标准席位$20/高级$100，工作区上限$500；订阅生效≥7天、需手动领取、不滚存；Plus/免费/Enterprise等不含"
+      },
+      "free_mode": "限时",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方帮助中心政策，按月发放、当期作废"
+      },
+      "credibility": "高",
+      "supply_chain": "官方活动，多源交叉核实",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://finance.sina.com.cn/roll/2026-10-29/doc-iniwwiey2826781.shtml.md",
+        " https://finance.sina.com.cn/tech/roll/2026-10-30/doc-iniwxzqi4831526.shtml"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-021",
+      "name": "OpenRouter 免费模型(:free)",
+      "type": "注册免费层",
+      "language": "多语言",
+      "region": "多地区",
+      "url": "https://openrouter.ai/models?max_price=0",
+      "upstream_endpoint": "https://openrouter.ai/api/v1",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "20",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-22 复查】目录 489（+7），:free 15（+1 particle-ai/particle-1:free），零价 19；:free 14 持平、零价 18 持平\n【12-19 复查】OpenRouter 479（+7）/:free 14（+1，新增 google/gemma-4-26b-a4b-it:free）/零价 18（+1）\n【12-18 复查】OpenRouter 目录 472 持平 / :free 13 持平（含 2 个 ~ 别名）/ 零价 17 持平。【12-17 复查】OpenRouter 目录 472（−1）/ :free 13 持平（含 2 个 ~ 别名）/ 零价 17 持平。【12-16 复查】OpenRouter 目录 473（+4）/ :free 13 持平（含 2 个 ~latest 别名）/ 零价 17（+1，新增 liquid/lfm-3-1.7b:free 类零价）。【12-15 复查】目录 **469 持平**、`:free` **13 持平**（含 2 个 `~` latest 别名）、别名 `openrouter/free` 1、零价（prompt=0 且 completion=0）**16 持平**——免费位连续 2 日不变。\n\n【12-14 复查】OpenRouter 目录 **469**（+3）；`:free` 后缀 **13**（昨 11，**+2**），其中含 2 个 `~` 前缀 latest 别名（`~recursive/flint-latest:free`、`~z-ai/glm-latest:free`）；路由别名 `openrouter/free` 仍在册；`prompt=0 且 completion=0` 共 **16**（昨 14，+2）。今日新面孔 `meta/muse-ember-1.1:free`、`scaledown/toolcall:free`——后者与 token-fbi「ScaleDown 5 款任务型模型 12 月全月免费」条目对得上，可作交叉印证。\n【12-13 复查】OpenRouter 目录 **466** 持平；`:free` 后缀 **11** + 路由别名 `openrouter/free` **1** = **12** 持平（别名仍在册，非下架）；pricing prompt=0 **14** 持平。\n【12-12 复查】OpenRouter：目录 **466**（+2）/ `:free` **12**（+1，新增后为 12 个含 `openrouter/free` 路由别名）/ prompt=0 口径 **14** 持平。\n【12-11 复查】OpenRouter 免费池：models **464（-10）**，`:free` **11 持平**（另有 `openrouter/free` 路由别名不单列）；prompt=0 口径 14 个（含非 :free 的零价条目）。 ｜ 【12-10 复查】目录 **474**（12-09 475，-1）、`:free` 由 13 减为 **11 个**（-2）→ 免费占比 2.3%。 【12-09 复查】目录 **475** 模型、`:free` **13 个**（meta/muse-ember-1.1、recursive/flint、scaledown/toolcall、liquid/lfm-3-1.7b、particle-ai/particle-1、nvidia/nemotron-3.5 系等）；免费占比 **2.7%**。\n【12-08 复查】OpenRouter 12-02 上架 recursive/flint-v1.1:free（262K 上下文、免费、单 provider Recursive，100% 可用率）；免费模型仍 50 次/天（累计充值 $10 后 1000 次/天）。 免费模型每日全局容量有限，需Key，部分mayTrain"
+      },
+      "free_mode": "速率受限",
+      "data_training": "依模型",
+      "tos_risk": {
+        "level": "中",
+        "note": "免费模型条款各异"
+      },
+      "credibility": "高",
+      "supply_chain": "官方聚合",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://openrouter.ai/models?max_price=0"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261101-020",
+      "name": "Mistral La Plateforme 免费层",
+      "type": "注册免费层",
+      "language": "多语言",
+      "region": "多地区",
+      "url": "https://mistral.ai/",
+      "upstream_endpoint": "https://api.mistral.ai/v1",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "SaaS方2026-11-14注册实测：免费层不提供API key、无法通过API调用（仅Le Chat网页/App可用），原免费API层口径作废；原记录：免费层默认参与训练，可在设置手动关闭"
+      },
+      "free_mode": "速率受限",
+      "data_training": "是(可关闭)",
+      "tos_risk": {
+        "level": "中",
+        "note": "可手动退出训练"
+      },
+      "credibility": "高",
+      "supply_chain": "官方直连",
+      "first_found": "2026-11-01",
+      "status": "失效",
+      "sources": [
+        "https://mistral.ai/"
+      ],
+      "last_verified": "2026-11-14"
+    },
+    {
+      "id": "fm-261101-019",
+      "name": "Google Gemini 开发者免费层",
+      "type": "注册免费层",
+      "language": "多语言",
+      "region": "多地区",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "upstream_endpoint": "https://generativelanguage.googleapis.com/v1beta",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "实测key有效、catalog 50模型；新用户不能用2.5系列(404，官方指向3.x)，当前用gemini-3.5-flash-lite/gemini-3.8-flash；真实generateContent 200成功；新模型带thoughtSignature，maxOutputTokens需≥约100否则content为空；3.8偶发503高需求；直连generativelanguage超时，必须走代理(认证header x-goog-api-key)"
+      },
+      "free_mode": "速率受限",
+      "data_training": "是",
+      "tos_risk": {
+        "level": "中",
+        "note": "免费层数据政策需注意"
+      },
+      "credibility": "高",
+      "supply_chain": "官方直连（需代理访问）",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://ai.google.dev/gemini-api/docs/pricing"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-018",
+      "name": "智谱 GLM 免费层/Batch",
+      "type": "注册免费层",
+      "language": "多语言",
+      "region": "多地区",
+      "url": "https://open.bigmodel.cn/",
+      "upstream_endpoint": "https://open.bigmodel.cn/api/paas/v4",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "是",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【2026-11-14实测】key 有效、直连无需代理，直接 Bearer 即可（无需自签JWT）；在架12模型：glm-4.5/4.5-air/4.6/4.7/5/5-turbo/5.1/5.2/5.3、5.3-flash/flashx/flashx-legal；glm-5.3-flash 真实调用200返回ZHIPU_OK（reasoning_tokens=85），非flash glm-4.5也能调；首次chat曾瞬时401重试即恢复。另：注册页新用户仅手机号+滑块，Batch API免费无并发限制"
+      },
+      "free_mode": "永久免费层",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方Batch免费政策"
+      },
+      "credibility": "高",
+      "supply_chain": "官方直连 + 真实key实测（models与chat均200）",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://open.bigmodel.cn/"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-017",
+      "name": "SiliconFlow 硅基流动 免费模型池",
+      "type": "注册免费层",
+      "language": "多语言",
+      "region": "多地区",
+      "url": "https://siliconflow.cn/",
+      "upstream_endpoint": "https://api.siliconflow.cn/v1",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "1000",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-22 复查】401（无 key，与历史一致）；Xing4.1-Preview 付费价 ¥0.30/¥1.20 连续第 4 日稳定\n【12-18 复查】硅基 api.siliconflow.cn/v1/models 无 key 401；定价页 301 跳转 www.siliconflow.cn/pricing（200/491,218 字节），Xing4.1-Preview 连续第 3 日稳定在 ¥0.30 输入 / ¥1.20 输出。【12-17 复查】硅基 api.siliconflow.cn/v1/models 无 key 401；定价页（491,000 字节）Xing4.1-Preview 连续第 2 日稳定在 ¥0.30 输入 / ¥1.20 输出，付费价未再变动，免费期结束裁决收口。【12-16 复查】硅基 api.siliconflow.cn/v1/models 无 key 401；另：官方定价页今日已把 Xing4.1-Preview 标为 ¥0.30 输入 / ¥1.20 输出（约 2 折），12-15 单源「12-15 为最后免费日」口径**验证成立**，免费期已结束。【12-15 复查】官方定价页（`siliconflow.cn/pricing`，200 / 519,480 字节）**Xing4.1-Preview 三列仍全标「免费」**——本条今日首次拿到**官方一手**「仍免费」证据，但公开到期口径（12-15 为最后一日）仍**单源 toukenai**。→ 明日（12-16）若仍标免费，则「12-15 截止」这条第三方口径需降级为误传。\n\n【12-14 复查】硅基流动 Xing4.1-Preview：toukenai 目录 12-14 仍标「限时免费 / 已核实 2026-12-14」，注「要实名、免费期后收费」；按公开到期口径 **12-15 为最后一日**，12-16–12-20 转 2 折（单源到期口径，明日需终裁）。`api.siliconflow.cn/v1/models` 无 key 仍 401。\n【12-13 复查】硅基流动 Xing4.1-Preview **免费期至 12-15（剩 2 天）**，12-16–12-20 转 2 折；toukenai 目录仍列同一截止日（单源到期口径）。\n【12-12 复查】SiliconFlow 硅基流动：目录正常；Xing4.1-Preview 限免 2026-12-15 截止（剩 **3 天**），仍为单源（toukenai 在架清单），未取到官方截止公告。\n40K TPM/模型，永久免费小模型池，国内在线吞吐高"
+      },
+      "free_mode": "永久免费层",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方免费模型标注"
+      },
+      "credibility": "高",
+      "supply_chain": "官方直连",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://siliconflow.cn/"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261101-016",
+      "name": "Cloudflare Workers AI 免费层",
+      "type": "注册免费层",
+      "language": "多语言",
+      "region": "多地区",
+      "url": "https://developers.cloudflare.com/workers-ai/",
+      "upstream_endpoint": "https://api.cloudflare.com/client/v4/ai",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "10000 Neurons/日",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "每日1万Neurons，小模型约98万输出token/天，总量最大"
+      },
+      "free_mode": "永久免费层",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方免费额度"
+      },
+      "credibility": "高",
+      "supply_chain": "官方直连",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://developers.cloudflare.com/workers-ai/"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-015",
+      "name": "GroqCloud 免费层",
+      "type": "注册免费层",
+      "language": "多语言",
+      "region": "多地区",
+      "url": "https://groq.com/groqcloud",
+      "upstream_endpoint": "https://api.groq.com/openai/v1",
+      "key_required": "是",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "30",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "200K TPD/模型，不训练不留存，免信用卡，海外在线首选"
+      },
+      "free_mode": "永久免费层",
+      "data_training": "否",
+      "tos_risk": {
+        "level": "低",
+        "note": "官方免费层条款明确"
+      },
+      "credibility": "高",
+      "supply_chain": "官方直连",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://groq.com/groqcloud"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-014",
+      "name": "Beam Free(经Kilo)",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://api.kilo.ai/api/gateway",
+      "upstream_endpoint": "https://api.kilo.ai/api/gateway",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "1M MoE，mayTrain=true；匿名约200req/hr/IP。上下架历史：11-10 Kilo下架、11-12重新上架回归"
+      },
+      "free_mode": "速率受限",
+      "data_training": "是",
+      "tos_risk": {
+        "level": "中",
+        "note": "mayTrainOnYourPrompts=true，隐私敏感者慎用"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关isFree=true实测",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://api.kilo.ai/api/gateway/models（当日curl HTTP200，isFree实测15个）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-013",
+      "name": "Nemotron 3.5 Super VL 免费",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://api.kilo.ai/api/gateway",
+      "upstream_endpoint": "https://api.kilo.ai/api/gateway",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "多模态MoE，12B/120B，mayTrain=true；匿名约200req/hr/IP"
+      },
+      "free_mode": "速率受限",
+      "data_training": "是",
+      "tos_risk": {
+        "level": "中",
+        "note": "mayTrainOnYourPrompts=true，隐私敏感者慎用"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关isFree=true实测",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://api.kilo.ai/api/gateway/models（当日curl HTTP200，isFree实测15个）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-012",
+      "name": "OpenRouter Free 聚合",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://api.kilo.ai/api/gateway",
+      "upstream_endpoint": "https://api.kilo.ai/api/gateway",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "经Kilo暴露的免费路由，mayTrain=true；匿名约200req/hr/IP"
+      },
+      "free_mode": "速率受限",
+      "data_training": "是",
+      "tos_risk": {
+        "level": "中",
+        "note": "mayTrainOnYourPrompts=true，隐私敏感者慎用"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关isFree=true实测",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://api.kilo.ai/api/gateway/models（当日curl HTTP200，isFree实测15个）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-011",
+      "name": "Kilo Auto Free 自动路由",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://api.kilo.ai/api/gateway",
+      "upstream_endpoint": "https://api.kilo.ai/api/gateway",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "256K，在免费模型间轮换，mayTrain=true；匿名约200req/hr/IP"
+      },
+      "free_mode": "速率受限",
+      "data_training": "是",
+      "tos_risk": {
+        "level": "中",
+        "note": "mayTrainOnYourPrompts=true，隐私敏感者慎用"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关isFree=true实测",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://api.kilo.ai/api/gateway/models（当日curl HTTP200，isFree实测15个）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-010",
+      "name": "Kilo AI 公共网关",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://api.kilo.ai/api/gateway",
+      "upstream_endpoint": "https://api.kilo.ai/api/gateway",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "200",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-22 复查】目录 481（+8），:free 11（+1 particle-ai/particle-1:free），零价 21；免费位 12 个中 11 个与 OpenRouter 重合；:free 10 持平、零价 20（脚本口径，昨日 21）；首探即 200 无 FLAP\n【12-19 复查】Kilo 目录 477（+6）；:free 10 持平、零价 21 持平；首探 503 复测 200 记 FLAP\n【12-18 复查】Kilo 首探 503 → 6 秒后复测 200、再隔 8 秒二次复测仍 200（均 631,462 字节），判定 FLAP；目录 471（+2）/ :free 10 持平 / 零价 21 持平。【12-17 复查】Kilo 目录 469 持平 / :free 10（+1）/ 零价 21（+2）；本轮首探即 200（636,418 字节 / 1.16s）。【12-16 复查】Kilo 目录 469（+5）；本轮 45s 探测第一次 503（91 字节）→ 4 秒后复测 200（638,021 字节），判定网关抖动而非下线，故 status 保持有效并记「50x 需复测」。【12-15 复查】目录 **464（−5）**（476→475→469→465→465→469→464），`:free` 9、零价（含别名）18；直连 200/63 万字节。\n\n【12-14 复查】Kilo 目录 **469**（昨 465，+4；476→475→469→465→465→469，止跌后回升）；同时 OpenRouter 今日也是 469，两站数字相同纯属巧合，勿混记。\n【12-13 复查】Kilo 目录 **465**（635,166 字节，四次日报持平：476→475→469→465→465，四日连降后首次止跌）；models 200 即存活口径不变。\n【12-12 复查】Kilo：models 200 / **465**（-4；12-09 476 → 475 → 469 → 465，四日连降 11）——九站里唯一连续四日下行的目录。\n【12-11 复查】Kilo：models 200 / **469**（12-09 476 → 12-10 475 → 今 469，三日连降 11）；第三方审计引官方 docs 记「免费模型 200 请求/小时/IP，匿名与登录同限」。 ｜ 【12-10 复查】公共目录 **475**（12-09 476，-1）；双出口 models 200，仍为最大免密目录（单文件约 63 万字节）。 【12-09 复查】公共目录 **476** 模型（12-08 470，+6）；双出口 models 200，持续增长，为本轮最大免费目录。\n【12-08 复查】models 200、470 个（+10，12-06 缩水后回升）；45s 超时仍够用。 【12-07 复查】models 200、460 个（与 12-06 持平，全量约 62.5 万字节、45s 超时口径）；未再缩水，昨日的 -8 已是新基线。 【12-06 复查】models 200、460 个（较 12-05 的 468 净减 8，非超时截断：全量 624,958 字节、1.1 秒下完已复核）；公共网关存活正常，免费子集缩水需按目录重算。[12-05] 【2026-12-04复查】经Webshare代理 models 200（465→467，+2）；直连同日亦 200、响应体 630,686 字节、JSON 解析 467 条（脚本 count_models 单次仍显示0，属解析异常非目录为空），以 467 为准，保持有效。\n【2026-12-03复查】经Webshare代理 models 200（461→465，+4）；北京出口直连本次亦返回200（627KB 全量目录，脚本计数因单次解析异常显示0、以代理口径为准），公共网关存活，保持有效。\n【2026-12-02复查】经Webshare代理 models 200（460→461，+1），公共网关存活；北京出口直连超时，以代理口径为准，保持有效。\n【2026-12-01复查】经Webshare代理 models 200（463→460，-3），公共网关存活；北京出口直连超时，以代理口径为准，保持有效。\n【2026-11-30复查】经Webshare代理 models 200（464→463，-1），公共网关存活；北京出口直连超时，以代理口径为准，保持有效。\n【2026-11-29复查】GET models 200（464持平）；公共网关 models 200 即存活，保持有效。\n【2026-11-28复查】公共网关直连 models 200（465→464，-1），主机存活。【2026-11-27复查】直连models 200（463→465，+2）；公共网关以models 200判定存活，无独立推理探测，状态有效。\n【2026-11-26复查】直连 GET models 200，目录467→463（-4，付费模型微调）；匿名约200 req/hr/IP口径不变，主机存活。\n匿名约200 req/hr/IP；总模型382→475（扩容94个付费模型），免费12→13：新增 reflection/beam-free（11-10下架后回归，1M上下文）与 nvidia/nemotron-3.5-lightning-free（与既有 :free 路由同模型、1M上下文，属别名）；移除 thinkingmachines/inkling-2-small:free（OpenCode仍可用）；13个免费模型全部 mayTrainOnYourPrompts=true"
+      },
+      "free_mode": "速率受限",
+      "data_training": "是",
+      "tos_risk": {
+        "level": "中",
+        "note": "免费模型明确警告prompt被上游记录，不适合敏感/生产数据"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关，端点实测可达",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://api.kilo.ai/api/gateway/models（当日curl HTTP200，isFree实测15个）"
+      ],
+      "last_verified": "2026-12-22"
+    },
+    {
+      "id": "fm-261101-009",
+      "name": "GLM 5.3 Flash Free(开源)",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://opencode.ai/inference/v1",
+      "upstream_endpoint": "https://opencode.ai/inference/openai/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "200K上下文，开源轻量；经OpenCode免密网关，会话限流"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "免密网关ToS灰色；deepseek-v4.1-flash-free标注零留存"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关模型，cost=0实测",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://opencode.ai/inference/v1/models（当日curl HTTP200，cost字段实测）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-008",
+      "name": "DeepSeek V4.1 Flash Free(开源)",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://opencode.ai/inference/v1",
+      "upstream_endpoint": "https://opencode.ai/inference/openai/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "200K上下文，官方零留存、不用于训练；经OpenCode免密网关，会话限流"
+      },
+      "free_mode": "速率受限",
+      "data_training": "否",
+      "tos_risk": {
+        "level": "中",
+        "note": "免密网关ToS灰色；deepseek-v4.1-flash-free标注零留存"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关模型，cost=0实测",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://opencode.ai/inference/v1/models（当日curl HTTP200，cost字段实测）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-007",
+      "name": "Nemotron 3.5 Lightning Free(开源)",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://opencode.ai/inference/v1",
+      "upstream_endpoint": "https://opencode.ai/inference/openai/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "262K上下文，开源快速推理；经OpenCode免密网关，会话限流"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "免密网关ToS灰色；deepseek-v4.1-flash-free标注零留存"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关模型，cost=0实测",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://opencode.ai/inference/v1/models（当日curl HTTP200，cost字段实测）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-006",
+      "name": "Nemotron 3.5 Super VL Free(开源)",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://opencode.ai/inference/v1",
+      "upstream_endpoint": "https://opencode.ai/inference/openai/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "1M上下文，多模态MoE，文/图/视频；经OpenCode免密网关，会话限流"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "免密网关ToS灰色；deepseek-v4.1-flash-free标注零留存"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关模型，cost=0实测",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://opencode.ai/inference/v1/models（当日curl HTTP200，cost字段实测）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-005",
+      "name": "MiMo v2.6 Flash Free(开源)",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://opencode.ai/inference/v1",
+      "upstream_endpoint": "https://opencode.ai/inference/openai/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "200K上下文，开源轻量；经OpenCode免密网关，会话限流"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "免密网关ToS灰色；deepseek-v4.1-flash-free标注零留存"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关模型，cost=0实测",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://opencode.ai/inference/v1/models（当日curl HTTP200，cost字段实测）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-004",
+      "name": "Flint 40B Free(开源)",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://opencode.ai/inference/v1",
+      "upstream_endpoint": "https://opencode.ai/inference/openai/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "262K上下文，本地编码代理MoE；经OpenCode免密网关，会话限流"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "免密网关ToS灰色；deepseek-v4.1-flash-free标注零留存"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关模型，cost=0实测",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://opencode.ai/inference/v1/models（当日curl HTTP200，cost字段实测）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-003",
+      "name": "Beam Free 稀疏MoE(开源)",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://opencode.ai/inference/v1",
+      "upstream_endpoint": "https://opencode.ai/inference/openai/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "1M上下文，23B激活，支持effort，开源权重；经OpenCode免密网关，会话限流"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "免密网关ToS灰色；deepseek-v4.1-flash-free标注零留存"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关模型，cost=0实测",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://opencode.ai/inference/v1/models（当日curl HTTP200，cost字段实测）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-002",
+      "name": "Big Pickle 推理模型(闭源)",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://opencode.ai/inference/v1",
+      "upstream_endpoint": "https://opencode.ai/inference/openai/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "200K上下文，推理/工具调用，闭源权重；经OpenCode免密网关，会话限流"
+      },
+      "free_mode": "速率受限",
+      "data_training": "未公开",
+      "tos_risk": {
+        "level": "中",
+        "note": "免密网关ToS灰色；deepseek-v4.1-flash-free标注零留存"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关模型，cost=0实测",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://opencode.ai/inference/v1/models（当日curl HTTP200，cost字段实测）"
+      ],
+      "last_verified": "2026-12-07"
+    },
+    {
+      "id": "fm-261101-001",
+      "name": "OpenCode Inference 免密网关",
+      "type": "免密网关",
+      "language": "多语言",
+      "region": "全球",
+      "url": "https://opencode.ai/inference/v1",
+      "upstream_endpoint": "https://opencode.ai/inference/openai/v1",
+      "key_required": "否",
+      "credit_card_required": "否",
+      "phone_required": "否",
+      "limits": {
+        "RPM": "",
+        "RPD": "",
+        "TPM": "",
+        "concurrent": "",
+        "notes": "【12-22 复查】models 146（+2），推理 429 连续第 30 天（RATE，配额型）；推理 429 连续第 28 天，共享 IP 配额型，主机存活\n【12-19 复查】OpenCode 137 模型（+5）；推理 429 连续第 27 天，共享 IP 配额型，主机存活\n【12-18 复查】OpenCode 目录 132 持平 / 推理 429 连续第 26 天（共享 IP 配额型，非站点失效）。【12-17 复查】OpenCode 目录 132（+2）/ 推理 429 连续第 25 天（共享 IP 配额型，非站点失效）。【12-16 复查】OpenCode 目录 130（+1）/ 推理 429 连续第 24 天（共享 IP 配额型，非站点失效）。【12-15 复查】目录 **129（+1）**、推理 429 **连续第 23 天**；代理出口今日故障（CONNECT 404），本侧只完成直连。\n\n【12-14 复查】models 200 / 目录 **128**（昨 120，+8，连续两日回升）；推理 **429 连续第 22 天**（直连与代理同）；ToS 2026-11-25 限自用条款仍在。\n【12-13 复查】models 200 / 目录 **120**（昨 118，+2）；推理 **429 连续第 21 天**（直连与代理同）；ToS 2026-11-25 限自用条款仍在。\n【12-12 复查】OpenCode：models 200 / **118**（+1），推理 **429 连续第 20 天**（直连与代理同）——第 20 天，已不能再用「临时拥塞」解释，按「共享池按 IP 配额 + 匿名层收紧」常态处理。\n【12-11 复查】OpenCode：models 200 / 117 个（持平），推理**429 连续第 19 天**（直连与代理同）——仍是「共享池按 IP 配额」形态，非失效。 ｜ 【12-10 复查】models 200/**117**（12-09 116，+1）；推理仍 **429**，连续第 **18** 天，直连与代理双出口同码 → 共享配额未松。 【12-09 复查】models 200/**116**（12-08 111，+5）；推理仍 **429**，连续第 **17** 天，直连与代理双出口同码 → 主机存活、共享配额未松。\n【12-08 复查】models 200、111 个（持平）；推理直连+代理均 429（连续第 16 天）。 【12-07 复查】models 200、111 个（+1）；匿名推理连续第 15 天 429（直连/代理一致），主机存活、属共享 IP 配额。ToS 仍限自用，禁转发/转售凭据。 【12-06 复查】models 200、110 个（与 12-05 持平）；匿名推理仍 429（FreeUsageLimitError，连续第 14 天）；ToS 2026-11-25 版仍限「仅自用、不得代表第三方」。[12-05] 【2026-12-05复查】GET models 200（108→110，+2，需浏览器UA）；推理连续第十三天 429 FreeUsageLimitError，主机存活、匿名共享 IP 配额长期被占，保持有效。**新增 ToS 核查**：官方服务条款 2026-11-25 生效版明确「仅可为自己的内部使用、不得代表或为任何第三方利益使用」，并禁止转售/再许可服务、账号、API key、凭据；据此，把免密额度包装成对外转发服务（含各类 zen-proxy / DSH 插件形态）属违规高风险，本站只做自用测试、不对外提供转发。\n【2026-12-04复查】GET models 200（108持平，需浏览器UA）；推理连续第十二天429 FreeUsageLimitError，主机存活、匿名共享IP配额长期被占，保持有效。\n【2026-12-03复查】GET models 200（108持平，需浏览器UA）；推理连续第十一天429 FreeUsageLimitError，主机存活、匿名共享IP配额被占，保持有效。\n【2026-12-02复查】GET models 200（109→108，-1，需浏览器UA）；推理连续第十天429 FreeUsageLimitError，主机存活、匿名共享IP配额被占，保持有效。\n【2026-12-01复查】GET models 200（110→109，-1，需浏览器UA）；推理连续第九天429 FreeUsageLimitError，主机存活、匿名共享IP配额被占，保持有效。\n【2026-11-30复查】GET models 200（110持平，需浏览器UA）；推理连续第八天429 FreeUsageLimitError，主机存活、匿名共享IP配额被占，保持有效。\n【2026-11-29复查】GET models 200（110持平，需浏览器UA）；推理连续第七天429 FreeUsageLimitError，主机存活、匿名共享IP配额被占，指纹机制见下段，保持有效。\n【2026-11-28复查】GET models 200（110持平，需浏览器UA）；推理连续第六天429 FreeUsageLimitError，主机存活、匿名共享IP配额被占，指纹机制见下段。【2026-11-27复查】GET models 200（108→110，需浏览器UA）；推理连续第五天429 FreeUsageLimitError。新核实：免费层有TLS/HTTP栈指纹（Bun请求200、Node同秒同会话429）+agent framing（CLI专属preamble/manifest、x-opencode-client/project身份头）+session/project对（约30分钟轮换）校验，短时间快速模型跳变会被整体403；普通curl浏览器UA无法复刻，第三方（zen-proxy等）靠伪装CLI特征访问、属ToS灰色且易随特征更新失效，主机存活保持有效。\n【2026-11-26复查】GET models 200（108持平，需浏览器UA）；推理连续第四天429 FreeUsageLimitError（共享IP配额被占，主机存活，保持有效）。\nBearer public + 客户端指纹 + 会话限流；总模型85个不变、免费仍12个cost=0、免费清单零变化（无新增无移除）；官方条款对部分地区限制"
+      },
+      "free_mode": "速率受限",
+      "data_training": "依模型而定",
+      "tos_risk": {
+        "level": "中",
+        "note": "免密指纹调用处于 ToS 灰色地带；官方 2026-11-25 版条款限定「仅限自用、不得为第三方牟利、不得转售凭据」，对外转发服务明确越线；敏感数据勿发"
+      },
+      "credibility": "高",
+      "supply_chain": "官方网关，端点实测可达",
+      "first_found": "2026-11-01",
+      "status": "有效",
+      "sources": [
+        "https://opencode.ai/inference/v1/models（当日curl HTTP200，cost字段实测）"
+      ],
+      "last_verified": "2026-12-22"
+    }
+  ],
+  "watchlist": [
+    {
+      "ref": "watch-01",
+      "full_name": "cheaper-inference/OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "stars": 88904,
+      "license": "MIT",
+      "language": "TypeScript",
+      "role": "免费层聚合网关，375 provider、150+ 免费，配额感知自动降级，池去重+双向审计",
+      "lead_use": "免费池口径与新 provider 前置线索；对标其 FREE_TIERS 方法论",
+      "added": "2026-11-19"
+    },
+    {
+      "ref": "watch-02",
+      "full_name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "stars": 71910,
+      "license": "AGPL-3.0",
+      "language": "Python",
+      "role": "12 harness × 61 provider 路由，1.3B 免费 token/月，明确跟随 provider TOS",
+      "lead_use": "合规口径与下线规则；新 provider 线索",
+      "added": "2026-11-19"
+    },
+    {
+      "ref": "watch-03",
+      "full_name": "router-for-me/CLIProxyAPI",
+      "url": "https://github.com/router-for-me/CLIProxyAPI",
+      "stars": 59022,
+      "license": "MIT",
+      "language": "Go",
+      "role": "把 Antigravity/Codex/Claude Code/Grok 等免费 IDE 订阅包成统一 API",
+      "lead_use": "逆向订阅池化线索；订阅转 API 机制观察",
+      "added": "2026-11-19"
+    },
+    {
+      "ref": "watch-04",
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "stars": 99616,
+      "license": "MIT",
+      "language": "JavaScript",
+      "role": "DSH 插件，免登录免 key、宣称不限量，模型清单随上游刷新",
+      "lead_use": "DSH 免费模型清单与在架变化前置信号",
+      "added": "2026-11-19"
+    },
+    {
+      "ref": "watch-05",
+      "full_name": "yanstd888/9routerx",
+      "url": "https://github.com/yanstd888/9routerx",
+      "stars": 372,
+      "license": "NOASSERTION",
+      "language": "Go",
+      "role": "9Router 系单二进制路由，155 provider、245 免费模型、24 keyless",
+      "lead_use": "keyless 模型清单与新免密通道线索",
+      "added": "2026-11-19"
+    },
+    {
+      "ref": "watch-06",
+      "full_name": "0xzr/freellmpool",
+      "url": "https://github.com/0xzr/freellmpool",
+      "stars": 166,
+      "license": "MIT",
+      "language": "Python",
+      "role": "免密聚合 CLI/本地代理：**23 provider、178 条启用 chat 路由、443 条收录模型**（2026-12-13 复核 README 与 providers.toml）；keyless start 需启用中的免鉴权路由",
+      "lead_use": "providers.toml 是「免费额度 + rpd + enabled 标记」的结构化清单，可直接比对我们的 RPM/RPD 字段；注意其 enabled=false 多为「未被 canary 证实」而非已死",
+      "added": "2026-11-19"
+    },
+    {
+      "ref": "watch-07",
+      "full_name": "Fanatic911/LibreClaude",
+      "url": "https://github.com/Fanatic911/LibreClaude",
+      "stars": 1,
+      "license": "见仓库",
+      "language": "HTML/CSS/JS",
+      "role": "包装上游免费层的网页聊天，REST /api/v1 需注册拿lc_个人key（无key 401），非匿名网关",
+      "lead_use": "仅观察不录入：1★0fork、2026-07-12停更4个月、仓库提交node_modules、无SLA与隐私口径；官网“无限制免费/开源”为营销话术，首页GitHub链接为占位#",
+      "added": "2026-11-25"
+    },
+    {
+      "ref": "watch-08",
+      "full_name": "UnoRouter（uno-router）",
+      "url": "https://unorouter.com/",
+      "stars": null,
+      "license": "商业服务",
+      "language": "多语言",
+      "role": "中转站型聚合网关：api.unorouter.com/v1 目录306模型、其中121个 :free 路由；无key models 200、推理 401（需注册key）；定价为 1:2 充值（$20/月得$40额度）",
+      "lead_use": "「免费模型排队制 + 2倍额度」同类变现模式采样；因聚合前沿闭源模型（claude-opus/grok）且额度远超官方价，按中转站高风险处理，仅观察不录入、不注册",
+      "added": "2026-12-03"
+    },
+    {
+      "ref": "watch-09",
+      "full_name": "Token Harbor",
+      "url": "https://tokenharbor.com/",
+      "stars": null,
+      "license": "商业服务",
+      "language": "英语",
+      "role": "统一 OpenAI/Anthropic 兼容网关，$0 Free 计划免卡、7天滚动额度、免费模型需在面板启用（当前 MiMo V2.6 Flash、DeepSeek V4.1 Flash、TH-Rudder）",
+      "lead_use": "「免费模型需手动启用 + 提示词可能留存用于诊断」的条款样本；官方页未公开额度数字，单源，进观察池待第二来源",
+      "added": "2026-12-03"
+    },
+    {
+      "ref": "watch-10",
+      "full_name": "ACLIDE",
+      "url": "https://free-llm.com/free-api",
+      "stars": null,
+      "license": "商业服务",
+      "language": "英语",
+      "role": "目录口径：qwen/qwen3.8-max:free，€20/月共享内部额度、免卡",
+      "lead_use": "单源且额度口径模糊（共享内部额度非公开配额），仅记录线索，不追注册",
+      "added": "2026-12-03"
+    },
+    {
+      "ref": "watch-11",
+      "full_name": "stellarator.site（incidere/vloop-free-openai-mcp）",
+      "url": "https://github.com/incidere/vloop-free-openai-mcp",
+      "stars": 0,
+      "license": "未声明",
+      "language": "Python",
+      "role": "红旗样本：自称 keyless OpenAI 兼容网关（stellarator.site/v1），实为加密货币付费漏斗——首调返回空 content 的 1-shot canary，第二次起要求 x402 USDC 或 Solana SOL 充值换 token，绑定 SPL 代币 VLOOP 与「500 研究竞赛」拉新",
+      "lead_use": "识别「免密引流→加密钱包付费」骗局范式：空回复+固定 canary、错误体夹带钱包地址与折扣话术、无真实模型内容；列入永久排除名单，禁止向该域发送任何数据",
+      "added": "2026-12-03"
+    },
+    {
+      "ref": "watch-12",
+      "full_name": "Perch AI",
+      "url": "https://tokengratis.id/",
+      "stars": null,
+      "license": "商业服务",
+      "language": "英语",
+      "role": "目录口径仅「3 model」，无任何额度/门槛/端点信息；api.perch.ai 与 api.perchai.com 实测 000 不可达",
+      "lead_use": "单源且端点不可达，仅留线索，不注册、不推送用户",
+      "added": "2026-12-04"
+    },
+    {
+      "ref": "watch-13",
+      "full_name": "LLMTR（土耳其网关）",
+      "url": "https://llmtr.com/",
+      "stars": null,
+      "license": "商业服务",
+      "language": "英语/土耳其语",
+      "role": "free-llm.com 口径：免费 chat 模型可在零余额新账户调用，付费预付、充值加收 8% 毛利；keyless /v1/models 列出 $0 模型",
+      "lead_use": "单源、未实测端点（api.llmtr.com 本次 000），先观察；8% 充值毛利属典型中转站变现模型",
+      "added": "2026-12-04"
+    },
+    {
+      "ref": "watch-14",
+      "full_name": "cheaper-inference/OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "stars": 92183,
+      "license": "MIT",
+      "language": "TypeScript",
+      "role": "自托管聚合路由（宣称 394 providers / 1,539 模型 / 140+ 免费档），需自带各家账号凭据，非免密端点；2026-02 建库、10 个月冲到 9.2 万 star，star 曲线与项目体量不匹配（存在刷星/买星嫌疑）",
+      "lead_use": "只作目录参考，不部署、不填任何 provider 凭据；若要用先本地审计其 provider 转发与凭据落盘逻辑（供应链风险）",
+      "added": "2026-12-04"
+    },
+    {
+      "ref": "watch-15",
+      "full_name": "OpenAI API credits for ChatGPT subscribers",
+      "url": "https://help.openai.com/en/articles/api-credits-for-chatgpt-subscribers",
+      "stars": null,
+      "license": null,
+      "language": null,
+      "role": "Pro/Business 订阅赠送 API 额度（Pro $100/$200/$500 档对应同额月度 API credits，Business 按席位 $20/$100、封顶 $500，免 API 付款方式、按账单周期清零）",
+      "lead_use": "若官方确认，是「订阅即得 API 额度」的新一类福利；当前仅见镜像站转载、官方 guess URL 404，单源未核实，暂不录入",
+      "added": "2026-12-05"
+    },
+    {
+      "ref": "watch-16",
+      "full_name": "TokenRouter (tokenrouter.io)",
+      "url": "https://www.tokenrouter.io/pricing/",
+      "stars": null,
+      "license": null,
+      "language": null,
+      "role": "BYOK 型网关：Free 计划免卡、1 席、2 个接入 provider、1000 次/月网关请求",
+      "lead_use": "免费的是「网关请求数」不是模型 token；需自备各 provider key，属工具而非免费额度，不计入免费模型池",
+      "added": "2026-12-05"
+    },
+    {
+      "ref": "watch-17",
+      "full_name": "AMD Radeon API (developer.amd.com.cn)",
+      "url": "https://developer.amd.com.cn/radeon/api/v1",
+      "stars": null,
+      "license": null,
+      "language": null,
+      "role": "AMD 中国开发者 Radeon 推理 API，目录含 Clef、DeepSeek-V4-Flash 等免费条目",
+      "lead_use": "无 key GET models 返回 401 Login required，需实名/企业账号；免费额度与条款未公开，暂列观察",
+      "added": "2026-12-05"
+    },
+    {
+      "ref": "watch-18",
+      "full_name": "Felo API (openapi.felo.ai)",
+      "url": "https://openapi.felo.ai/api/v1",
+      "stars": null,
+      "license": null,
+      "language": null,
+      "role": "日本 Felo 搜索型 AI 的开放 API，目录记 ernie-5.5-flash-preview:free",
+      "lead_use": "直连与 Webshare 代理均超时/重置，中国大陆不可达；端点与免费口径均未实测，留线索",
+      "added": "2026-12-05"
+    },
+    {
+      "ref": "watch-19",
+      "full_name": "BazaarLink（bazaarlink.ai）",
+      "url": "https://bazaarlink.ai/free",
+      "stars": null,
+      "license": "专有（SaaS 中转站）",
+      "language": "繁中/英/俄等多语",
+      "role": "中转站型转售网关：Free 档 6 个免费模型 + auto:free，免卡注册；无 credit 10 RPM/60 加权单位/天，有 credit 20 RPM/120，站点总 20 RPM，并发 2，另有 IP guard",
+      "lead_use": "「IP guard + 加权单位」限额口径样本；免费层对标。不上架原因：属中转站转售、上游授权不透明，目录含 abliterated/非审查模型",
+      "added": "2026-12-08"
+    },
+    {
+      "ref": "watch-20",
+      "full_name": "smusmunrik/free-ai-model-connector",
+      "url": "https://github.com/smusmunrik/free-ai-model-connector",
+      "stars": 0,
+      "license": "Proprietary（源码闭源，仅发预编译 exe）",
+      "language": "Python/Windows",
+      "role": "声称聚合 20 家免费 provider 的本地网关（127.0.0.1:8787），仅以 FreeAIHub-Setup.exe 分发，多 key 本地 DPAPI 存储",
+      "lead_use": "供应链红旗样本：闭源 + 仅 exe 分发 + 声称 0 元聚合 20 provider；不安装、不录入，仅作判红案例",
+      "added": "2026-12-08"
+    },
+    {
+      "ref": "watch-21",
+      "full_name": "ScaleDown（api.scaledown.ai）",
+      "url": "https://scaledown.ai/",
+      "stars": null,
+      "license": "商业 SaaS",
+      "language": "英语",
+      "role": "上下文压缩/摘要专用 API；单源称四款专用模型免费、无需绑卡",
+      "lead_use": "实测 /v1/models 401（需 x-api-key）；属专用模型非通用 chat，单源未核实 → 观察",
+      "added": "2026-12-08"
+    },
+    {
+      "ref": "watch-22",
+      "full_name": "Fortytwo（fortytwo.ai）",
+      "url": "https://fortytwo.ai/",
+      "stars": null,
+      "license": "未知",
+      "language": "英语",
+      "role": "单源称零余额可调 DeepSeek V4.1 Flash 1017，10 次/分、250 次/小时",
+      "lead_use": "fortytwo.ai 与 api.fortytwo.ai 12-08 实测 TLS unrecognized name（域名/证书不可达），待域名恢复再核 → 观察",
+      "added": "2026-12-08"
+    },
+    {
+      "ref": "watch-23",
+      "full_name": "Hetzner Inference API（免费实验已结束）",
+      "url": "https://docs.hetzner.com/general/company-and-policy/experiments/inference/",
+      "stars": null,
+      "license": "商业",
+      "language": "德语/英语",
+      "role": "免费实验 2026-08 起、2026-12-08 结束（已归档，12-09 复核仍无免费试用）；12-01 已转为按 token 计费的商业产品（GLM-5.3 / GLM 5.3 Flash / Kolibri 1 / BGE-M3），无免费试用",
+      "lead_use": "到期归档样本：免费实验→付费无过渡；匿名 401、docs 404，不再列为免费渠道",
+      "added": "2026-12-08"
+    },
+    {
+      "ref": "watch-24",
+      "full_name": "Agnes AI（apihub.agnes-ai.com）",
+      "url": "https://agnes-ai.com",
+      "stars": null,
+      "license": "未公开",
+      "language": "多语言站点",
+      "role": "自称免费多模态平台（文本/图像/视频），目录站称 3 个免费模型、512k 上下文、约 30 RPM（视频 2 RPM）、免卡；单源",
+      "lead_use": "12-09 实测 agnes-ai.com 与 apihub.agnes-ai.com 直连均 25–30s 超时（000），未取到官方免费口径；先记线索，待可达后复核端点与额度",
+      "added": "2026-12-09"
+    },
+    {
+      "ref": "watch-25",
+      "full_name": "luqman-v1/9router-go",
+      "url": "https://github.com/luqman-v1/9router-go",
+      "stars": 343,
+      "license": "未确认",
+      "language": "Go",
+      "role": "9Router 系 Go 单二进制代理网关，宣称 32K RPS、40+ provider 路由（12-09 新建仓即 334★）",
+      "lead_use": "9Router 生态 fork 观察；星数增速与 freelane 同属「24h 内暴涨」样本，需代码指纹与依赖审计后再判定",
+      "added": "2026-12-09"
+    },
+    {
+      "ref": "watch-26",
+      "full_name": "mvalentsev/awesome-free-ai-coding",
+      "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "stars": 325,
+      "license": "见仓库 LICENSE",
+      "language": "Python / Markdown",
+      "role": "免费 LLM API 与编程代理目录：127 live offers、122 免卡、151 免费模型、85 OpenAI 兼容；每个 offer 每周两次真实探针，registry.yaml 记 quotas/data_use/border/probe 字段，配 blocklist.yaml、dismissed.yaml、watchlist.yaml 与 history.jsonl",
+      "lead_use": "第三方探针信源与「免费位变化」基线；其 registry 的 quotas/border 可直接复用进本数据源 schema 核验",
+      "added": "2026-12-10"
+    },
+    {
+      "ref": "watch-27",
+      "full_name": "zzhhub6/awesome-verified-free-ai",
+      "url": "https://github.com/zzhhub6/awesome-verified-free-ai",
+      "stars": 2,
+      "license": "未标注",
+      "language": "未标注",
+      "role": "宣称「301 个免费 AI 计划、免卡 LLM API、编程 IDE、学生额度」的严格核验目录（新建仓库）",
+      "lead_use": "仅作线索；星数与提交历史过低、无探针证据链，不作信源",
+      "added": "2026-12-10"
+    },
+    {
+      "ref": "watch-28",
+      "full_name": "pacocartones/free-llm-api-hub",
+      "url": "https://github.com/pacocartones/free-llm-api-hub",
+      "stars": 163,
+      "license": "MIT",
+      "language": "JSON / Python（生成式目录）",
+      "role": "持续核验的免费 LLM/AI 模型 API 数据集：95 providers（2026-12-11 复核），字段含 rate_limits / free_limits / field_checks / verified / last_verified / data_policy / multi_account_forbidden / limit_circumvention_forbidden / openai_base_url；配 /api/v1/no-card.json（37 条免卡切片）与 verify.yml 流水线",
+      "lead_use": "可直接当外部审计字段源：本轮据其 data_policy 发现 Requesty「免费档可训练」与我方原记「否」冲突，回原文核实后纠错；后续用 no-card 切片交叉我方「免卡」标记",
+      "added": "2026-12-11"
+    },
+    {
+      "ref": "watch-29",
+      "full_name": "hope0719/token-fbi",
+      "url": "https://github.com/hope0719/token-fbi",
+      "stars": 142,
+      "license": "MIT",
+      "language": "TypeScript / JSON 数据集",
+      "role": "Token 情报局：55 条（2026-12-10 更新）免费 LLM/AI 额度条目，字段含 free_type（长期免费/免费层/注册赠送/限时活动/每日赠送）、validity、gates、last_verified、importer；开放 https://token-fbi.com/data.json，另有免卡专题页与 token 价值计算器",
+      "lead_use": "可直接拉 data.json 做多语种额度对照；本轮由它发现「雄安国际TOKEN服务平台 个人 0 元 1 亿 Tokens」与「七牛 1024 免费模型季」两处我方未录口径",
+      "added": "2026-12-12"
+    },
+    {
+      "ref": "watch-30",
+      "full_name": "haiying-ai/ai-freebie-radar",
+      "url": "https://github.com/haiying-ai/ai-freebie-radar",
+      "stars": 7,
+      "license": "MIT",
+      "language": "TypeScript",
+      "role": "AI 资源白嫖雷达：89 平台 / 115 项活动（2026-12-12 01:30 UTC 快照，进行中 91 项、折合 ¥749），每日 09:10 自动核验、到期自动下架；data/activities.json 字段含 credit_value / rules / expires_at / status / checked_at，覆盖 API 额度 + GPU 算力金 + 学生包",
+      "lead_use": "唯一同时覆盖「模型 API 额度」与「GPU 算力金」日更源；本轮由它发现 UCloud 星图 25 元算力金（今日新增），可作 GPU 侧福利的固定扫描入口",
+      "added": "2026-12-12"
+    },
+    {
+      "ref": "watch-31",
+      "full_name": "zzhhub6/awesome-verified-free-ai",
+      "url": "https://github.com/zzhhub6/awesome-verified-free-ai",
+      "stars": 2,
+      "license": "MIT",
+      "language": "Markdown / JSON",
+      "role": "aiymao 数据集：1379 条在架免费 AI 计划（1225 条官方条款已核、565 条免卡）+ docs/expired-graveyard.md 285 条「已死/假免费」坟场；提供 Streamable HTTP MCP（https://aiymao.com/mcp）与 REST API v1（CC BY 4.0、免 key 只读），字段含 plan_type / card_required / region / model",
+      "lead_use": "坟场清单可直接反查我方 12 条「失效」条目是否属于假免费；MCP 端点可让采集流程直接查「该渠道此刻是否还活着」，省掉逐页 curl",
+      "added": "2026-12-12"
+    },
+    {
+      "ref": "watch-32",
+      "full_name": "hb250625-dotcom/free-token-hunter",
+      "url": "https://github.com/hb250625-dotcom/free-token-hunter",
+      "stars": 4,
+      "license": "MIT",
+      "language": "Python（零第三方依赖）",
+      "role": "免费额度猎手 CLI：41 个渠道按类别分文件（国内大模型/海外大模型/云服务/学生算力），8 个子命令 list/show/plan/guide/status/verify/export/discover；GitHub Actions daily-discover 每日新增发现、verify 实测 key 可用性",
+      "lead_use": "「领取路线个性化 + key 实测」正好补我们的自动化边界：不自动注册，但可复用其 verify 与 discover 思路做健康检查喂数据；README 自带安全与合规提醒章节，可对读我方 tos_risk 口径",
+      "added": "2026-12-12"
+    },
+    {
+      "ref": "watch-33",
+      "full_name": "dthinkr/openrouter-uptime",
+      "url": "https://github.com/dthinkr/openrouter-uptime",
+      "stars": 2,
+      "license": "未公开（仓库未标）",
+      "language": "Python/JSON",
+      "role": "OpenRouter 全站端点可用性登记簿：**每 15 分钟**轮询公开 API（Railway cron + GitHub Action 双采集互为备份），记录 ~400 个目录模型下 ~1,150 个路由端点状态，原始快照落 `raw/`、派生落 `derived/`，HF/Kaggle 每日镜像",
+      "lead_use": "补我们最缺的「**上下架历史**」：OpenRouter 免费池某模型何时消失可直接从 git 时间戳回查；亦可用其派生数据判定「429 是端点级还是账号级」",
+      "added": "2026-12-13"
+    },
+    {
+      "ref": "watch-34",
+      "full_name": "f-tiger/verified-ai-free-tiers",
+      "url": "https://github.com/f-tiger/verified-ai-free-tiers",
+      "stars": 1,
+      "license": "未公开（仓库未标）",
+      "language": "JSON/Markdown",
+      "role": "人工逐条对官方页核验的 AI 免费额度数据集（每个数字带来源与核验日期），已进官方 MCP Registry；提供 Remote HTTP MCP `https://baipiaoji.com/api/mcp` 与 Agent Skill（`npx skills add f-tiger/verified-ai-free-tiers --skill ai-free-tiers`）",
+      "lead_use": "「带核验日期」这一点与我们字段 `last_verified` 同构，可直接做交叉核对；MCP 免鉴权可当程序化信源",
+      "added": "2026-12-13"
+    },
+    {
+      "ref": "watch-35",
+      "full_name": "aifast-com/free-llm-api-tiers",
+      "url": "https://github.com/aifast-com/free-llm-api-tiers",
+      "stars": 0,
+      "license": "未公开（仓库未标）",
+      "language": "Markdown",
+      "role": "按官方页逐条核对的免费层清单（最新核对 **2026-12-13**）；明确「Not stated 就写 Not stated，不猜」；只收官方免费层/试用/自托管，**明确拒收共享 key、批量注册、绕限**",
+      "lead_use": "其「不猜」与「拒收批量注册」立场可直接引用进我们站点合规说明；作为当日对口信源比对额度口径",
+      "added": "2026-12-13"
+    },
+    {
+      "ref": "watch-36",
+      "full_name": "saya-ch/keyless-llm",
+      "url": "https://github.com/saya-ch/keyless-llm",
+      "stars": 0,
+      "license": "MIT",
+      "language": "Node 22+",
+      "role": "中文自托管免鉴权网关：一个 base_url 聚合多家 keyless 来源，auto 模型自动调度、失败自动换模型，兼容 OpenAI / Anthropic / Responses 三协议；README 专章「只在免鉴权场景有意义」",
+      "lead_use": "工程借鉴（失败换源、协议适配、auto 调度）；其「只在免鉴权场景有意义」的自述可作我们教程里「为什么不要给它塞 key」的反面教材引用",
+      "added": "2026-12-13"
+    },
+    {
+      "ref": "watch-37",
+      "full_name": "happyyboxx/free-llm-atlas",
+      "url": "https://github.com/happyyboxx/free-llm-atlas",
+      "stars": 10,
+      "license": "MIT",
+      "language": "Python/JSON",
+      "role": "免费层图谱：**19 个 provider 每日 06:00 UTC 自动探针**，产出结构化 `data/providers.json`（含 tier、requires_card、rate_limit），可一键导出 Hermes / LiteLLM / Portkey / Open WebUI 网关配置",
+      "lead_use": "它的 `requires_card` 字段正对我们最痛的「免卡与否」；每日探针的快照历史可与我们 `last_verified` 对照，找出「页面写免卡、实际要卡」的错标项",
+      "added": "2026-12-14"
+    },
+    {
+      "ref": "watch-38",
+      "full_name": "scorpioboyznex/freellmwatch",
+      "url": "https://github.com/scorpioboyznex/freellmwatch",
+      "stars": 0,
+      "license": "MIT",
+      "language": "Python（stdlib，零依赖）",
+      "role": "本地免费额度看板/CLI：对自有免费 key 逐家探活，显示剩余配额、**重置时区**（00:00 UTC / Pacific / 滚动 7 天 / 按 IP 小时桶）与限流恢复倒计时；**不是网关**，key 不出本机、无账号无遥测；13 家 provider",
+      "lead_use": "正好回答我们教程里最难写的一栏「额度什么时候回来」；其「按桶区分重置口径」的分类法可直接搬进站点渠道卡的 `Reset` 字段",
+      "added": "2026-12-14"
+    },
+    {
+      "ref": "watch-39",
+      "full_name": "AndrewAvery7/promptspend",
+      "url": "https://github.com/AndrewAvery7/promptspend",
+      "stars": 1,
+      "license": "MIT",
+      "language": "TypeScript",
+      "role": "成本目录：**188 个模型 / 22 家 provider**，每天早上自动重校价格；每个价格都带**来源与时间戳**；提供 MCP 与公开站 promptspend.com",
+      "lead_use": "直接支撑 INS-261「额度字段必须带口径版本 + 取数日期」：它的「价格带出处」结构可套到我们的额度字段；也可作为官方定价变动的早期信号源",
+      "added": "2026-12-14"
+    },
+    {
+      "ref": "watch-40",
+      "full_name": "aichuangyi/Freetoken-Router",
+      "url": "https://github.com/aichuangyi/Freetoken-Router",
+      "stars": 1,
+      "license": "未公开（仓库未标）",
+      "language": "Go + WebView2（Windows 单文件 exe）",
+      "role": "本地免费渠道聚合网关：`127.0.0.1:34567/v1`，把多个**自有**免费渠道 key 归一成「模型族」，**三层路由**（族优先级 → 服务商顺序 → 渠道内按实测错误率/TTFT 排序），单请求最多试 3 个候选、45s 截止；listen 改 0.0.0.0 时强制要求 auth_token",
+      "lead_use": "工程借鉴点：**「错误率优先于速度」的渠道排序**与「族归一」做法；安全上「对外监听必须设 token」这条可写成我们教程的自查项",
+      "added": "2026-12-14"
+    },
+    {
+      "ref": "watch-41",
+      "full_name": "infraone-Inc/llm-free-tier-observed",
+      "url": "https://github.com/infraone-Inc/llm-free-tier-observed",
+      "stars": 0,
+      "license": "CC BY 4.0（数据）；README 中英日三语",
+      "language": "JSON 数据集 + 日文/英文规范页（infraone.jp）",
+      "role": "**唯一一个「按官方重置时刻验证能否恢复」的观测数据集**：对 5 家免费层（阿里云 Model Studio 国际站、Cloudflare Workers AI、Google Gemini 免费层、Groq free plan、OpenRouter `:free`）记录**错误类型**（429 限流 / overload / 其它）与「文档写的重置时刻之后 6 小时内首次调用是否成功」；`data/latest.json` + `data/history/<date>.json`，窗口 60 天，按日更新",
+      "lead_use": "直接解决我们 INS-264「429 按什么计数」与「重置口径」的数据缺口：它的 reset-check 方法（文档时刻 → 6h 内首调）可直接搬成我们的季度体检项；同时它是**日语区信源**，补上 15 语种里日文侧的空白",
+      "added": "2026-12-15"
+    },
+    {
+      "ref": "watch-42",
+      "full_name": "aniketkolse/FreeStack",
+      "url": "https://github.com/aniketkolse/FreeStack",
+      "stars": 10,
+      "license": "AGPL-3.0（第三方 logo 排除）",
+      "language": "静态站 + JSON 数据集（thefreestack.com）",
+      "role": "8,458 条免费开发者资源目录（含 **108 条 AI/LLM API**、5,000 MCP servers、2,424 public APIs），每条记录**真实配额 + 是否要卡**；2026-12-14 做了一次 97.7% 活链审计（8,262/8,458 存活、删 179 死链、修 43 迁移、**196 个 WAF 站点诚实标 `needs_review` 而不假装验过**），并**主动删掉全部 8 条「仅免费试用」条目**",
+      "lead_use": "两个可抄的治理动作：① WAF 拦截要标 `needs_review` 而不是记「失效」——正好对应我们今天 platform.modelbest.ai 403 的处理方式；② **把「仅免费试用」整类剔除**，与我们的 free_mode 分档（限时/一次性/永久）是同一条纪律的两种写法",
+      "added": "2026-12-15"
+    },
+    {
+      "ref": "watch-43",
+      "full_name": "kedamano/FreeLLM-Hub",
+      "url": "https://github.com/kedamano/FreeLLM-Hub",
+      "stars": 2,
+      "license": "MIT",
+      "language": "Electron + 本地 Web 管理端（Win/macOS/Linux）",
+      "role": "本地优先的免费额度聚合器：把散落各家的免费额度收成一个 OpenAI 兼容端点，本地调度器负责**多密钥轮换、每日配额、熔断退避、故障切换、成本台账**，全部不出本机",
+      "lead_use": "比 freellmwatch（只看不调度）更进一步：它的「每日配额 + 熔断退避」是可以直接映射到我们渠道卡「Reset / 冷却」字段的实现样本；也是做「个人免费额度总账」教程的现成骨架",
+      "added": "2026-12-15"
+    },
+    {
+      "ref": "watch-44",
+      "full_name": "giienew/9router-pro",
+      "url": "https://github.com/giienew/9router-pro",
+      "stars": 146,
+      "license": "MIT（基于 decolua/9router v0.6.3 二次开发）",
+      "language": "Node.js ≥20.18.1（Web 面板 + 网关）",
+      "role": "**红旗样本（不推荐、仅记录形态）**：9Router 的「Pro」分支，明确定位「selling API access / key fleet 转售」，带 Prompt Injection（全局/按 key/按模型/按 combo，最多三层叠加、可注入伪造历史）、按 key 的 token 配额与 RPM/TPM/RPH/RPD 限流（429 + Retry-After）、代理池自动健康检查、以及**「OpenCode Free aligned」——请求线格式对齐官方 OpenCode CLI，并做 tool-call 指纹就地归一**",
+      "lead_use": "它把「转售免费额度」做成了产品化流水线（伪造历史注入 + 指纹归一 + 代理池）：① 说明上游指纹校验已被系统性逆向，我们渠道卡应记录「指纹/会话机制」是否已公开被绕过；② 这类项目**不进数据源、不作推荐**，仅作供应链风险样本；③ 其 per-key 配额设计可反用于「多 key 轮换的成本核算」",
+      "added": "2026-12-15"
+    },
+    {
+      "ref": "watch-45",
+      "full_name": "Amitanand983/stillfree",
+      "url": "https://github.com/Amitanand983/stillfree",
+      "stars": 0,
+      "license": "未标（仓库未声明）",
+      "language": "Markdown/数据",
+      "role": "「是不是还免费」社区目录（stillfree.dev）：LLM API、GPU、语音、搜索抓取、托管、数据库、向量库、邮件、图像视频、CI/CD、监控、公共 API、创业额度等，每条限额都**引官方原句**并记录核查日期，另有脚本复检该原句是否仍在页面上",
+      "lead_use": "与 watch-34（verified-ai-free-tiers）、watch-41（llm-free-tier-observed）互补：它提供「引文 + 复检」这一层，可直接借其「引文是否仍在页」的思路做我方健康检查的辅助判据",
+      "added": "2026-12-16"
+    },
+    {
+      "ref": "watch-46",
+      "full_name": "open-free-llm-api/awesome-freellm-apis",
+      "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "stars": 6848,
+      "license": "MIT",
+      "language": "Markdown/脚本",
+      "role": "134+ 免费 LLM API 与 key 集合、40+ provider，一键接入 Claude Code / Cursor / Codex；homepage 指向 freellm.net（我方已收录的聚合站 fm-261101-027）",
+      "lead_use": "**供应链观察样本**：fork 1,085、组织账号 open-free-llm-api（2026-05-10 建），与 freellm.net 站点同源——说明「聚合站 + GitHub 一键脚本」是同一套分发链路，脚本里塞 key 或改 base URL 是高发投毒点，只作线索、不执行其安装脚本",
+      "added": "2026-12-16"
+    },
+    {
+      "ref": "watch-47",
+      "full_name": "lifejx/free-llm-api-list",
+      "url": "https://github.com/lifejx/free-llm-api-list",
+      "stars": 2,
+      "license": "未标",
+      "language": "Python/Markdown",
+      "role": "免费 LLM API 状态清单：每 8 小时自动巡检各大平台免费接口（本轮实测可用 14/101，已配置 6/24），密钥只存 GitHub Secrets、仓库只留状态结果；README 另沉淀「免费额度扛不住 agent 重活」「火山方舟模型要逐个开通」等一手踩坑",
+      "lead_use": "作为第三方交叉核验信源：其 8 小时频次的在架/可用列表可与 token-fbi、toukenai 互相对照；只读取状态表，不使用其密钥流程",
+      "added": "2026-12-17"
+    },
+    {
+      "ref": "watch-48",
+      "full_name": "Radarbg/radar-openai-gateway",
+      "url": "https://github.com/Radarbg/radar-openai-gateway",
+      "stars": 0,
+      "license": "未标",
+      "language": "JavaScript/Markdown",
+      "role": "【12-18 核验：GitHub 仓库已 404（删除或转私），搜索无同名结果；站点 radarbg.com 仍可解析（5.222.137.131）】OpenAI 兼容 AI 网关（x402 计费体系）：留邮箱发 100 次试用 key，付费档 €9/月 5,000 次，另支持 USDC 预付；含 SERP/结构化抽取/Whisper 等，站点 radarbg.com",
+      "lead_use": "观察「x402 + 邮件试用 key + 加密货币预付」商业化样本；需邮箱注册、非免密渠道，不进正式数据源，跟踪其试用门槛与 ToS 演进",
+      "added": "2026-12-17"
+    },
+    {
+      "ref": "watch-49",
+      "full_name": "wlkerwong-boop/free-llm-family-bucket",
+      "url": "https://github.com/wlkerwong-boop/free-llm-family-bucket",
+      "stars": 0,
+      "license": "MIT",
+      "language": "中文聚合",
+      "role": "中文免费额度数据册（providers.json 15 家，每日扫描）；线索源，0★ 新仓观察不采信，与我方实测交叉后再用",
+      "lead_use": "补充国内渠道线索（讯飞/SCNet/MoMA 状态分歧留痕）",
+      "added": "2026-12-19"
+    },
+    {
+      "ref": "watch-50",
+      "full_name": "amardeeplakshkar/awesome-free-llm-apis",
+      "url": "https://github.com/amardeeplakshkar/awesome-free-llm-apis",
+      "stars": 254,
+      "license": "CC0-1.0",
+      "language": "英语",
+      "role": "47 个「永久免费」提供商清单（注册免费层口径，非免密）；实测 11 个候选 /models 公开但推理全部 401 需 key",
+      "lead_use": "注册免费层候选池；免费≠免密，需账号资源到位后再评估｜12-22 星数 252→254（+2）",
+      "added": "2026-12-19"
+    },
+    {
+      "ref": "watch-51",
+      "full_name": "KozyPy/Unlimited-ai-api",
+      "url": "https://github.com/KozyPy/Unlimited-ai-api",
+      "stars": 2,
+      "license": "MIT",
+      "language": "JavaScript",
+      "role": "本地自托管网关（duck.ai/DuckDuckGo AI Chat 包装，OpenAI+Anthropic 双兼容）",
+      "lead_use": "工程借鉴：进程内反滥用挑战求解（10–30ms、无浏览器）、单依赖 parse5、43 测试；非独立上游不录入；明确不做账号轮换/绕限",
+      "added": "2026-12-20"
+    },
+    {
+      "ref": "watch-52",
+      "full_name": "nejib1/Free-LLM",
+      "url": "https://github.com/nejib1/Free-LLM",
+      "stars": 1424,
+      "license": "MIT",
+      "language": "JavaScript",
+      "role": "直接同类：83 家免费 provider / 490+ 免费模型，自称每日核验，MIT",
+      "lead_use": "重点对标——已同时产出 JSON feed 与 Agent Skill，说明「数据源＋技能包」路径被市场验证；另有 Free-LLM Router（单端点故障转移）。需比对其字段口径与本库 24 字段的差异，作为开源形态参考｜12-22 星数 1,406→1,424（+18），体积 2,716→3,260KB",
+      "added": "2026-12-21"
+    },
+    {
+      "ref": "watch-53",
+      "full_name": "yanstd888/awesome-free-ai",
+      "url": "https://github.com/yanstd888/awesome-free-ai",
+      "stars": 72,
+      "license": "MIT",
+      "language": "JavaScript",
+      "role": "同类：免费 LLM API / 聊天 / 编码 Agent / 图像视频音频 / 免费 GPU 与额度聚合，标注 limits、catch 与来源，日检，带 JSON API",
+      "lead_use": "7 天内 67 星，增速快；「limits＋catch＋source」三字段思路与本库 limits_notes/credibility/sources 同源，可作字段命名参考｜12-22 星数 67→72（+5），体积 3,703→4,906KB（+1.2MB 内容）",
+      "added": "2026-12-21"
+    },
+    {
+      "ref": "watch-54",
+      "full_name": "mnfst/awesome-free-llm-apis",
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
+      "stars": 15661,
+      "license": "CC0-1.0",
+      "language": "JavaScript",
+      "role": "品类头部：定位「Permanent Free LLM APIs (API Keys)」，15,661★ / 2,013 fork / CC0 / 1,176KB / README 35KB / 2026-03-21 建，12-22 仍在推送",
+      "lead_use": "本品类真正的第一名（此前误以 1,406★ 的 nejib1/Free-LLM 为头部，量级差 11 倍）。它只做「永久免费层＋需 key」的静态清单，明确不碰免密网关、不做时效验证、不记失效史——这正是我方唯一可差异化、也最难被抄的窄口；开源建站禁止再做第 N 个 awesome list",
+      "added": "2026-12-22"
+    },
+    {
+      "ref": "watch-55",
+      "full_name": "nolimits-sh/skills",
+      "url": "https://github.com/nolimits-sh/skills",
+      "stars": 1,
+      "license": "MIT",
+      "language": "Shell",
+      "role": "技能包即获客漏斗的实例：MIT Shell 123KB，SKILL.md 集合，自述「Try it free in chat; the API is on Pro and Builder」，每个技能展示自家周测真实回答",
+      "lead_use": "直接回应「技能包里插广告」的关切——这不是野路子，已是成熟套路：技能包本体免费开源，把付费 API 与品牌露出做成漏斗。我方技能包显示位只放核验时间与条数、赞助导向网站（用户 12-21 已定），可参照其「免费 chat 试用→Pro/Builder 收费」的三段式而非硬插广告",
+      "added": "2026-12-22"
+    }
+  ],
+  "tos_policy": {
+    "levels": {
+      "低": "官方明确允许的注册免费层/公开免费档，按其限额与条款使用，风险低",
+      "中": "免密/指纹/逆向处于 ToS 灰色地带，官方保留地区限制与封号权；仅承载原型/测试/演示流量，勿发敏感数据",
+      "高": "明确违反 ToS，或涉及账号农场/自动注册/凭据转售；默认不录入、不运行，仅记录风险"
+    },
+    "takendown_rule": "若上游官方明确禁止某集成、关闭免费通道或收紧条款，立即把该条目状态改为失效/归档并停止使用，对标 FCC/OmniRoute 的合规下线机制",
+    "current_distribution": {
+      "低": 29,
+      "中": 45,
+      "高": 0
+    },
+    "note": "同意 ToS 属法律承诺，不自动勾选，由账号本人完成"
+  },
+  "token_audit": {
+    "audited": "2026-12-22",
+    "method": "池去重：同一后端/网关下的多个模型或多语言门面只计一次（OpenCode 11 条、Kilo 7 条合并）；仅对有明确 token 额度口径的池加总，纯速率(RPM/RPD)、积分、金额不折算；区分稳定月度/一次性/限时/区域门槛；单源或待核实不并入高置信总数；数字可双向审计、可升可降",
+    "dedup": {
+      "valid_entries": 72,
+      "independent_pools": 56,
+      "collapsed_entries": 16,
+      "groups": [
+        {
+          "pool": "opencode.ai",
+          "entries": 11
+        },
+        {
+          "pool": "api.kilo.ai",
+          "entries": 7
+        }
+      ]
+    },
+    "recurring_monthly": {
+      "high_confidence": [
+        {
+          "id": "fm-261208-073",
+          "name": "Experiential Labs Free",
+          "tokens_month": 30000000,
+          "basis": "100 万 token/天 × 30（官方定价页）",
+          "confidence": "高"
+        },
+        {
+          "id": "fm-261116-055",
+          "name": "free-ai 匿名网关",
+          "tokens_month": 300000000,
+          "basis": "1000万 token/天 × 30",
+          "confidence": "高"
+        },
+        {
+          "id": "fm-261113-052",
+          "name": "蚂蚁百灵 Ant Ling",
+          "tokens_month": 15000000,
+          "basis": "50万 token/天 × 30",
+          "confidence": "高"
+        },
+        {
+          "id": "fm-261204-065",
+          "name": "IBM watsonx.ai Free Toolbox",
+          "tokens_month": 300000,
+          "basis": "30万 token/月（官方定价页）",
+          "confidence": "高"
+        },
+        {
+          "id": "fm-261204-063",
+          "name": "Gonka Broker",
+          "tokens_month": 1000000,
+          "basis": "至少100万 token/自然月（官方口径）",
+          "confidence": "高"
+        },
+        {
+          "id": "fm-261207-072",
+          "name": "Aion Labs Free Tier",
+          "tokens_month": 600000,
+          "basis": "20,000 token/天 × 30（官方 Rate Limits）",
+          "confidence": "高"
+        },
+        {
+          "id": "fm-261213-080",
+          "name": "JigsawStack Free",
+          "tokens_month": 1000000,
+          "basis": "1M tokens/月（官方定价页，含输入输出）",
+          "confidence": "高"
+        }
+      ],
+      "medium_confidence": [
+        {
+          "id": "fm-261209-074",
+          "name": "AetherComputee 免费层",
+          "tokens_month": 50000000,
+          "basis": "50M/月，经每日手动领 5M 窗口发放（官方 ToS 与定价页）",
+          "confidence": "中"
+        },
+        {
+          "id": "fm-261101-016",
+          "name": "Cloudflare Workers AI",
+          "tokens_month": 29400000,
+          "basis": "约98万输出 token/天 × 30（Neurons 口径估算）",
+          "confidence": "中"
+        },
+        {
+          "id": "fm-261204-062",
+          "name": "AxForge",
+          "tokens_month": 3000000,
+          "basis": "300万 serverless tokens/30天（launch offer，官方保留调整）",
+          "confidence": "中"
+        },
+        {
+          "id": "fm-261207-071",
+          "name": "美团 LongCat API 开放平台",
+          "tokens_month": 15000000,
+          "basis": "按第三方实测默认 50 万 token/天 × 30（官方未统一披露）",
+          "confidence": "中"
+        }
+      ],
+      "low_confidence_addons": [
+        {
+          "id": "fm-261212-077",
+          "name": "雄安国际TOKEN服务平台（个人 Free 1 亿 token）",
+          "tokens_month": 100000000,
+          "basis": "一次性赠送（有效期 1 个月、仅限 AI 工具交互、禁当后端），按月等效上限计入「含低置信」口径，非可持续月度额度",
+          "confidence": "低（单源待核实）"
+        }
+      ],
+      "high_confidence_total": 347900000,
+      "high_plus_medium_total": 445300000,
+      "including_low_confidence_ceiling": 545300000,
+      "all_including_low_confidence_ceiling": 545300000
+    },
+    "one_time_first_month": [
+      {
+        "id": "fm-261120-058",
+        "name": "Ramp Router",
+        "amount": "$26 model credits（非token口径）",
+        "confidence": "高",
+        "gates": "注册"
+      },
+      {
+        "id": "fm-261104-037",
+        "name": "Dahl Inference",
+        "amount": "1 亿 token",
+        "confidence": "高",
+        "gates": "注册（页面 Turnstile）"
+      },
+      {
+        "id": "fm-261106-042",
+        "name": "移动云 MoMA",
+        "amount": "9000 万 token（9 模型独立额度）",
+        "confidence": "低（单源待核实）",
+        "gates": "注册"
+      },
+      {
+        "id": "fm-261109-047",
+        "name": "腾讯 TokenHub",
+        "amount": "每模型 100 万 token、多模型分别领",
+        "confidence": "高",
+        "gates": "手机实名"
+      },
+      {
+        "id": "fm-261102-030",
+        "name": "扣子 Coze",
+        "amount": "1500 活动积分（非 token 口径）",
+        "confidence": "高",
+        "gates": "注册"
+      },
+      {
+        "id": "fm-261103-035",
+        "name": "小米 MiMo",
+        "amount": "¥10 体验金（非 token 口径）",
+        "confidence": "高",
+        "gates": "实名"
+      },
+      {
+        "id": "fm-261101-025",
+        "name": "Cerebras",
+        "amount": "$5 赠额、30 天有效",
+        "confidence": "高",
+        "gates": "绑卡"
+      },
+      {
+        "id": "fm-261101-022",
+        "name": "OpenAI 订阅赠额",
+        "amount": "最高 $50、需先有付费订阅",
+        "confidence": "高",
+        "gates": "付费订阅前提"
+      },
+      {
+        "id": "fm-261212-077",
+        "name": "雄安国际TOKEN服务平台（个人 Free）",
+        "amount": "1 亿 token（折算额度，按模型系数扣减）",
+        "confidence": "低（单源待核实：第三方数据集，官方未公示 Free 档数值）",
+        "gates": "注册 + 手机扫码人脸实名，一次性、有效期 1 个月"
+      },
+      {
+        "id": "fm-261212-078",
+        "name": "UCloud 星图 新客算力金",
+        "amount": "¥25 算力金（非 token 口径）",
+        "confidence": "高",
+        "gates": "注册 + 实名，每人限一张"
+      }
+    ],
+    "limited_time": [
+      {
+        "id": "fm-261105-040",
+        "name": "七牛 Conatus",
+        "amount": "1 亿 token/天（充值后 10 亿）",
+        "deadline": "2026-12-31 23:59",
+        "gates": "实名"
+      },
+      {
+        "id": "fm-261106-041",
+        "name": "SCNet MaaS",
+        "amount": "当前账户无额度、挂起",
+        "deadline": "活动至 2026-11-30 口径待核实",
+        "gates": "待充值/活动"
+      },
+      {
+        "id": "fm-261104-039",
+        "name": "IteraCompute",
+        "amount": "原30M/月促销，已于2026-11-24结束(仅充值用户保留)",
+        "deadline": "2026-11-24(已结束)",
+        "gates": "促销结束"
+      }
+    ],
+    "rate_only_pools": {
+      "count": 22,
+      "note": "仅给 RPM/RPD/并发、无 token 总量，不折算，避免编造；含 OpenCode、Kilo、Groq、Gemini、SiliconFlow、智谱、OpenRouter、火山、OVH、EdgeOne、BlockRun、Mastra、Pollinations、JarvisClaw、LLM7 及两个聚合目录；LLM7 官方TERMS已给匿名50万token/天(约1500万/月)，但与第三方RPM口径有差异、运营主体不透明，暂不并入高置信加总，待稳定验证"
+    },
+    "caveat": "12-19 无新增独立端点；11 个公开目录候选推理均 401/402 需 key，不并入月度；B站 API 无额度口径不并入；金山云一次性无日月口径、面壁 0 积分同样不并入；聚合源 family-bucket 称讯飞 X2.6 10 亿额度 12-19 在架，与我方 11-14 失效裁决冲突，无账号资源前不改状态，留待复核。"
+  }
+}
