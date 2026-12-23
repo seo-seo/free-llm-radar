@@ -541,6 +541,60 @@ def view_method():
 """
 
 
+def view_licensing():
+    body = """
+<h1>Licensing</h1>
+<p class="lede">A snapshot of free quotas is worth almost nothing a week later. What has value here is the record of change — which is licensed, not given away.</p>
+
+<table><thead><tr><th>Tier</th><th>What you get</th><th>Terms</th></tr></thead><tbody>
+<tr><td><b>Code</b></td><td>Generator, parsers, deploy gates</td><td>MIT. Use it, fork it, ship it.</td></tr>
+<tr><td><b>Recent snapshot</b></td><td>The dataset as verified within the last 7 days</td><td>CC BY 4.0 — commercial use fine, attribution required.</td></tr>
+<tr><td><b>Full history &amp; API</b></td><td>The complete time series: every status change, revival, retirement, plus machine access</td><td>By written licence.</td></tr>
+</tbody></table>
+
+<h2>What the licensed tier actually contains</h2>
+<ul>
+<li><b>Continuous time series</b> — daily state for every tracked entry, 2026-11-01 onward, no gaps.</li>
+<li><b>Transition records</b> — the date each entry moved between live / rate-limited / card-required / gateway-error / retired, with the probe evidence behind the change.</li>
+<li><b>Days-live distribution</b> — how long a free tier tends to survive, per provider type. This is the number that predicts whether a quota you find today will still exist next month.</li>
+<li><b>Dead-end dataset</b> — what was tried and failed, with the failure class (quota exhausted / endpoint closed / moved to paid / card now required / WAF blocked). Negative results are the expensive half.</li>
+<li><b>Structured export or API</b> — JSON, 24-field schema, stable field names.</li>
+</ul>
+
+<h2>Typical uses</h2>
+<p>Routing decisions (is this free tier safe to depend on for a month?), cost baselines, procurement comparison, and research on how free-tier offerings decay over time.</p>
+
+<h2>What is not for sale</h2>
+<ul>
+<li>API keys. This project distributes none and proxies no traffic.</li>
+<li>Anything that would let a buyer present our verification as their own without attribution.</li>
+</ul>
+
+<h2>Attribution</h2>
+<p>For any use of the recent snapshot: <code>Source: Free LLM Radar, free.viviai.com (verified YYYY-MM-DD)</code></p>
+
+<h2>中文说明</h2>
+<p>分层授权：<b>代码 MIT</b>；<b>近 7 天快照 CC BY 4.0</b>（可商用，需署名）；<b>全量历史时间序列与 API 需单独书面授权</b>。免费额度表的单次快照会在一周内失效，真正有商业价值的是「变化记录」与「在架天数分布」，因此仅历史层收费。本站不分发任何 API Key。</p>
+
+<h2>Contact</h2>
+<p>Licence enquiries: the contact address on <a href="https://viviai.com">viviai.com</a>.</p>
+
+<p style="margin-top:24px"><a href="/en/">← Free LLM Radar</a> · <a href="/methodology/">Method</a></p>
+"""
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Licensing — Free LLM Radar</title>
+<meta name="description" content="Layered licence for free.viviai.com: code MIT, recent snapshots CC BY 4.0, full history and API by written licence.">
+<link rel="canonical" href="{BASE}/licensing/">
+{hreflang_block("/licensing/")}
+<style>{CSS}</style></head>
+<body><div class="wrap"><header class="top"><div class="bar"><div class="brand"><a href="/en/" style="color:inherit">Free LLM Radar</a> <span>·</span> licensing</div></div></header>
+{body}
+<footer><p><b>Code MIT · Recent snapshots CC BY 4.0 · Full history and API by licence.</b></p>
+<p style="margin-top:8px">Updated {TODAY}</p></footer></div></body></html>
+"""
+
+
 # ---------- 输出 ----------
 
 def build():
@@ -554,6 +608,10 @@ def build():
         src = os.path.join(ROOT, meta)
         if os.path.isfile(src):
             shutil.copy2(src, os.path.join(DIST, meta))
+    # IndexNow 校验文件：{key}.txt 必须可公开访问
+    for fn in os.listdir(ROOT):
+        if fn.endswith(".txt") and len(fn) == 36 and all(c in "0123456789abcdef" for c in fn[:-4]):
+            shutil.copy2(os.path.join(ROOT, fn), os.path.join(DIST, fn))
 
     urls = []
     days = daily["days"]
@@ -577,6 +635,8 @@ def build():
 
     write("methodology/index.html", view_method())
     urls.append("/methodology/")
+    write("licensing/index.html", view_licensing())
+    urls.append("/licensing/")
 
     # 根重定向
     write("index.html", f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
