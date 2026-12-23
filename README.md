@@ -45,6 +45,8 @@ python3 build/gates.py        # exits non-zero if any gate fails
 
 ## Licence
 
+Full terms: https://free.viviai.com/licensing/
+
 - **Code** — MIT (see `LICENSE`).
 - **Recent snapshots** (data current within 7 days) — CC BY 4.0. Use it, cite it.
 - **Full history and API** — by licence. The time series is the product; a single snapshot is not.
