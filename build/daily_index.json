@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23",
- "count": 52,
+ "generated": "2026-12-24",
+ "count": 54,
  "days": [
   {
    "date": "2026-11-01",
@@ -6044,6 +6044,298 @@
    ],
    "picks_total": 8,
    "bytes": 21118
+  },
+  {
+   "date": "2026-12-23",
+   "title": "免费羊毛日报 · 2026-12-23",
+   "entry_count": 93,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "只推两条，两条都是我亲手打通或亲手打死的",
+     "picks": [
+      {
+       "name": "Vaaya 免费层",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日最优"
+        },
+        {
+         "cls": "free",
+         "text": "8 个零价模型"
+        }
+       ],
+       "body": "GET https://vaaya.ai/api/llm/v1/models → 200 / 63,285B / 347 个模型，其中 8 个定价全零（prompt / completion / request 三项都是 0）。不带 key 推理返回 401，正文直接告诉你免费 key 在哪领——通道是真的，只是必须持 key。",
+       "meta": "它的独有价值不在语言模型：同一把 key 覆盖 whisper-large-v3-turbo（转写 30 分钟/日）、kokoro-82m（TTS 5,000 字符/日）、qwen3-embedding-8b（向量）。同类免费层里几乎没人同时给 TTS + STT + Embedding——Groq 只给 Whisper，Gemini 不给 TTS。要做 RAG 或语音管线，这一把 key 能省掉三个供应商。保留项：官方原话「免费层能维持多久取决于我们能负担多久」，属有保留的永久，别把它写进 SLA。"
+      },
+      {
+       "name": "GrexLabs 免密网关",
+       "tags": [
+        {
+         "cls": "warn",
+         "text": "今天已挂"
+        },
+        {
+         "cls": "free",
+         "text": "零 key 零注册"
+        }
+       ],
+       "body": "21 个 :free + auto:free，不要 key、不要注册、不要卡，OpenAI 兼容，另支持 Anthropic Messages 与 Gemini 格式。目录 304 款 / 30+ 提供商。第三方 12-19 实测 auto:free 曾返回 200。",
+       "meta": "但我方 12-23 实测全挂：/models 与 /chat/completions 都是 429 + 17 字节 error code: 1027。加完整浏览器头才拿到 808 字节完整错误体，Cloudflare 原文写着 The site owner has exceeded their Workers free tier daily request limit。UTC 零点才复位。结论：当天能不能用看运气，不能作生产依赖。它的「unlimited requests」是营销口径，不是合同。"
+      },
+      {
+       "name": "中国电信 星辰 TeleChat3-438B",
+       "tags": [
+        {
+         "cls": "warn",
+         "text": "单来源待核"
+        },
+        {
+         "cls": "free",
+         "text": "1 亿 token"
+        }
+       ],
+       "body": "天翼 AI 开放平台实名后领 1 亿 Token，3 个月有效，每秒 1 次请求上限，按官方输入价折约 200 元。领取时须选「免费试用」而非按量后付费。",
+       "meta": "面值是今天所有条目里最高的：1 亿 / 3 个月 ≈ 日均 111 万 token。但 1 req/s 意味着它只能做批处理，做不了交互。本条目目前只有单一中文来源，官方页面我没定位到领取入口，标「待核实」，别按已确认对待。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康",
+     "sub": "12 站目录 + 10 个关键网关 + 5 次零 key 推理",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "93 条，新增 9 条全部带可信度分级",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感",
+     "sub": "INS-309~313，五条都可直接落进 free.viviai.com",
+     "picks": [
+      {
+       "name": "INS-309 · 「上游依赖深度」当成一个正式字段",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "产品"
+        }
+       ],
+       "body": "今天最硬的一条发现是结构性的：GrexLabs 本身跑在 Cloudflare Workers 免费配额上。这意味着免费网关有代数——一手（自建算力）、二手（转发别人的免费层）、三手（转发别人的转发，且自己也靠免费额度活着）。三手最便宜、也最先死。",
+       "meta": "落地：数据源加字段 upstream_depth（1/2/3）+ self_hosted_on_free_tier（true/false）。站点上把「三手 + 自踩免费额度」的条目标红。这是竞品全都没做的维度，而且只有持续探测才能判定——正好是我方的护城河。"
+      },
+      {
+       "name": "INS-310 · 错误码语义变迁本身就是数据",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "产品+SEO"
+        }
+       ],
+       "body": "OpenCode 从 429 变成 400 FreeUsageLimitError，这一个变化的信息量大于它目录里 146 个模型的清单。429 说「慢点」，400 + 订阅引导说「这个生意不做了」。同一家公司在同一个端点上换了错误类型，等于公开宣布策略转向。",
+       "meta": "落地：把每个网关的错误码历史做成时间线页（/zh-cn/errors/opencode/），记录每次错误类型变更及日期。这类页面在搜索引擎里几乎没有竞争，且天然带长尾（「opencode FreeUsageLimitError」是会有人搜的具体问题）。"
+      },
+      {
+       "name": "INS-311 · 免费额度的「代际衰减」要量化，不能只说涨跌",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "增长+内容"
+        }
+       ],
+       "body": "今天的样本很典型：Hanzo 免费层名义 50 请求/日不变，但零价模型从多个塌缩到 1 个；Plugsky 公布 500 请求/日，11-02 后注册实际只给 100；Pollinations 旧端点从多模型塌缩到 1 个。三种不同手法，同一件事：额度没变，可用面缩了。",
+       "meta": "落地：定义「有效额度」= min(公布额度, 实发额度, 零价模型数 × 单模型额度)。站点上同时展示 公布值 / 实发值 / 零价模型数 三个数，而不是一个数。这是最容易被读者截图转发的设计。"
+      },
+      {
+       "name": "INS-312 · 中文聚合站已很拥挤，但都在做「列表」不做「判定」",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "竞争"
+        }
+       ],
+       "body": "今天撞到三个同行：aigazz.com/zh/free-tokens（每条带「核实 12-22」）、jidan.si/deals/free-api（带 FAQ 与 base URL 教学）、token.pencilai.top（Token 羊毛党，实测记录最细，连「匿名 20 请求/10 秒」都写了）。它们的共同短板：给的是当前值，不给判定。",
+       "meta": "落地：我们的差异点不是更全，是给结论 + 给证据 + 给失效史。同一个条目，它们写「限速 30 RPM」，我们写「30 RPM（公布）/ 实发 100 请求/日 / 已连续 3 日未变 / 上游为二手转发 / 失效风险中」。不要跟它们比条数，要比可判定性。"
+      },
+      {
+       "name": "INS-313 · 成本视角：这条赛道的投入产出正在变差",
+       "tags": [
+        {
+         "cls": "warn",
+         "text": "成本"
+        }
+       ],
+       "body": "今天新增 9 条里有 7 条是单来源，其中 4 条（Plugsky / Hanzo / AxForge / Inferaft）连端点都没定位到。要真核实，每条要付：临时邮箱 ≈ 0、但 AxForge 要过卡校验（虚拟卡成本）、Vaaya 要GitHub 账号满 90 天（时间成本，买号≈几十元且违反 ToS）、电信星辰要实名（不可逆）。",
+       "meta": "算账：一条头部免费层（20 万 token/日 × 30 天 = 600 万 token）按 GPT-OSS 级价格折算价值约几十元；而为核实它付出的账号/卡/时间是一次性几十到上百元且不可复用。结论：只核实「额度 ≥ 100 万 token/月 或 覆盖稀缺能力（TTS/STT/Embedding/欧盟驻留）」的条目，其余留在观察池，不投入核验成本。今天这 9 条里符合门槛的只有 Vaaya（稀缺能力）、电信星辰（1 亿 token）、AxForge（欧盟驻留）三条。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "05",
+     "title": "判据、打假与到期",
+     "sub": "今天三件事：学会读错误体、识别「营销 unlimited」、算清到期日",
+     "picks": [],
+     "extra": []
+    }
+   ],
+   "picks_total": 8,
+   "bytes": 24466
+  },
+  {
+   "date": "2026-12-24",
+   "title": "免费羊毛日报 · 2026-12-24",
+   "entry_count": 99,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "今天换了标准：先看稳不稳，再看大不大",
+     "picks": [
+      {
+       "name": "Z.ai GLM Flash 系列（含视觉）",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "今日最优"
+        },
+        {
+         "cls": "free",
+         "text": "厂商自建"
+        }
+       ],
+       "body": "免费位是 GLM-4.7-Flash、GLM-4.5-Flash、GLM-4.6V-Flash（视觉），其余 GLM 付费。Base https://api.z.ai/api/paas/v4，OpenAI 兼容。我方 12-24 无 key 探测 /models 返回 401 / 109B——服务存活、需鉴权。",
+       "meta": "为什么今天把它排第一：昨天那批网关里最贵的一课是「转发别人免费额度的网关，自己也活不久」。Z.ai 是厂商自建端点，不是转发——第三方连续 7 天 100% 可用，这个稳定性在本库里属于第一梯队。而且它给了视觉 Flash 免费位，这一档在免费市场里极稀缺（多数免费视觉通道要么限次、要么是 OCR 专用）。保留项：国内厂商，数据出境与留存条款需读完整 ToS；免费档通常用于产品改进。"
+      },
+      {
+       "name": "LLMTR 聚合网关",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "14 个零价位"
+        },
+        {
+         "cls": "warn",
+         "text": "额度未验证"
+        }
+       ],
+       "body": "GET https://llmtr.com/v1/models → 200 / 375,717B / 441 个模型，pricing 字段完整，其中 14 条 prompt 与 completion 全为 0：nvidia/nemotron-3-ultra-550b-a55b、openai/gpt-oss-safeguard-20b、thinkingmachines/inkling-2-mini-free、nvidia/nemotron-3.5-super-vl-free、liquid/lfm3-1.7b-free、evren/gemma-4-31b、evren/qwen3.8-flash-next、evren/glm-5.3-fp8 等。",
+       "meta": "选它的真实理由不是免费额度，是元数据：响应带 supported_operations / supported_endpoints / architecture / context_length / per_request_limits / reasoning / top_provider，是本库见过最完整的之一。只有 id 的目录只能拿来看，带这些字段的目录可以直接程序化消费——这才是我方要的东西。务必注意：0 价 不等于 可无限调用。是否需注册、有无日/月上限、0 价是否长期，全部未验证。"
+      },
+      {
+       "name": "Inola 概率打分类 API",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "非生成式"
+        },
+        {
+         "cls": "warn",
+         "text": "待核实额度"
+        }
+       ],
+       "body": "它不生成文本。对一段文本提问，返回带 类型标注 + 概率分数的结构化结果，适合分类、路由判定、提示注入检测。官方称约 25,000 文档/月、数据在欧盟处理、免卡。我方探测 inola.ai 200 / 77,469B，api.inola.ai/v1/models 无 key 返回 401 / 132B——服务存活。",
+       "meta": "为什么它比\"又一个聊天 API\"值钱：通用 LLM 做注入检测，输出的是一段自然语言判定，没法设阈值，只能再塞进一次判断；Inola 直接给概率分，可以卡阈值进流水线。这是「专用小模型 vs 通用大模型」最清晰的一次分工演示。代价：不是 OpenAI 兼容接口，不能直接换 SDK。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "网关健康",
+     "sub": "26 站目录 + 8 次零 key 推理（对比 12-23）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "03",
+     "title": "结构分布",
+     "sub": "99 条，其中 10 条待核实、16 条失效",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "今日灵感",
+     "sub": "INS-314~318，五条都能直接落进 free.viviai.com",
+     "picks": [
+      {
+       "name": "INS-314 · 「可验证性」要独立成一个字段，和额度并列",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "产品"
+        }
+       ],
+       "body": "今天的教训可以直接产品化：一条渠道值不值得看，先问它能不能被独立验证，而不是先问额度多大。今天 8 条新增里，2 条域名 NXDOMAIN、2 条与库内重复——它们全都能通过\"看起来很正规\"的目测，但过不了最基本的一级。",
+       "meta": "落地：数据源加 verifiability 字段，四档：L1 可验算（公开端点带 pricing，能算出免费位）→ L2 半可验（目录公开但无 pricing，只能看命名后缀）→ L3 仅官方口径（端点需 key、额度全靠自述）→ L4 不可验证（域名不解析 / 无独立第三方 / 额度异常高于同类 2-3 个数量级）。站点上按 L1-L4 排序，L4 默认折叠并标红。"
+      },
+      {
+       "name": "INS-315 · 把「域名是否解析」做成所有核实动作的第 0 步",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "工程"
+        }
+       ],
+       "body": "今天最有性价比的一次核实，是这一行命令：getent hosts inferaft.ai || echo NXDOMAIN。成本近乎零，却直接否掉了 2 条昨天花时间写进去的条目。而我昨天先做的是去查额度、查 ToS、查上游——顺序错了。",
+       "meta": "落地：在采集流水线最前面加一道 DNS 闸门。注意单次 000 不等于死——AetherComputee 12-23 是 000、12-24 恢复 200；要判死必须域名层 NXDOMAIN，才成立。这两者的区别要写进 CONTRIBUTING。"
+      },
+      {
+       "name": "INS-316 · 用自己的低质来源推翻自己的高质记录，是最贵的错误",
+       "tags": [
+        {
+         "cls": "warn",
+         "text": "流程"
+        }
+       ],
+       "body": "12-09 我用官方 ToS 原文核实过 AetherComputee 的真实额度（50M/月 + 5M/日手动领取窗口）。12-23 我从一个论坛帖子看到\"500 万/日\"，没查库就写成\"额度异常不合常理、疑似营销引流、域名不可达\"。同一个对象，一份高置信记录被一份低置信记录覆盖了。",
+       "meta": "落地：新增流程硬约束——入库前必须做三重查重（名称模糊匹配 / 域名比对 / upstream_endpoint 比对），命中则走\"更新旧条目\"而非\"新增\"。并在顶层加 dedup_log 字段记录每一次合并，避免静默丢失。今天已补上，删掉的 2 条都留痕了。"
+      },
+      {
+       "name": "INS-317 · 中文区的\"准入货币\"是实名，海外是账号年龄",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "增长"
+        }
+       ],
+       "body": "今天看清一个结构性差异：海外的免费门槛正在变成账号资历——Vaaya 要 GitHub 满 90 天、OrcaRouter 要\"已养成\"的 GitHub 账号、xKiro 要绑 Telegram 验证升级。中国的门槛则统一是实名认证——电信星辰、硅基流动 16 元代金券、雄安 1 亿 token、华为云码道，无一例外。两边的共同点：邮箱已经不是门槛了。",
+       "meta": "落地：数据源里 phone_required 和 credit_card_required 中间缺一档——\"身份/GitHub 资历\"。加一个 identity_gate 字段（none / github_age / real_name / telegram_verify）。站点上做一张「免费≠自由」的表：额度越大，要交的身份越多。这个观察竞品全都没写。"
+      },
+      {
+       "name": "INS-318 · 死路页比好路页更值钱，但只覆盖了 16 条",
+       "tags": [
+        {
+         "cls": "warn",
+         "text": "增长+SEO"
+        }
+       ],
+       "body": "今天新增 3 条死路（Hetzner 12-08 结束、Hyperbolic、Arli AI），并使 Inception / GitHub Models / Cerebras 三处口径对齐。光一份 12-22 报告里，就有 6 个曾经的常青条目在半年内消失或改判——老清单的保值期大概 3 个月。",
+       "meta": "落地：现在 /{lang}/dead-ends/ 只覆盖 status=失效 的 16 条，而项目备忘里散落的 40+ 条已验证死路还没结构化导入。搜索意图上，\"XXX 免费额度还在吗\"\"XXX 收费了吗\"这类带怀疑的查询转化意图远强于\"免费 API 列表\"——后者已被几十个站点霸占，前者几乎无人做。这是我认为本周最该补的一件事。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "05",
+     "title": "判据、自纠与到期",
+     "sub": "今天三件事：认三个错、立两条判据、盯一个到期日",
+     "picks": [],
+     "extra": []
+    }
+   ],
+   "picks_total": 8,
+   "bytes": 27459
   }
  ]
 }
