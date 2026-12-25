@@ -1,0 +1,326 @@
+{
+ "generated": "2026-12-26",
+ "note": "Free pools intersected across gateways. If gateway A's free ids are a subset of gateway B's, adding A on top of B adds no capacity at all.",
+ "gateways": [
+  {
+   "key": "kilo",
+   "name": "Kilo",
+   "url": "https://api.kilo.ai/api/gateway/models",
+   "status": 200,
+   "bytes": 642266,
+   "models": 480,
+   "n_colon": 10,
+   "n_zero": 10,
+   "free": 20,
+   "signature": "147278430e24",
+   "sample": [
+    "google/lyria-3-clip-preview",
+    "google/lyria-3-pro-preview",
+    "google/lyria-4",
+    "kilo-auto/free",
+    "liquid/lfm-3-1.7b:free",
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+   ]
+  },
+  {
+   "key": "openrouter",
+   "name": "OpenRouter",
+   "url": "https://openrouter.ai/api/v1/models",
+   "status": 200,
+   "bytes": 985101,
+   "models": 490,
+   "n_colon": 14,
+   "n_zero": 4,
+   "free": 18,
+   "signature": "2a3277d20bad",
+   "sample": [
+    "google/gemma-4-26b-a4b-it:free",
+    "google/gemma-4-31b-it:free",
+    "google/lyria-3-clip-preview",
+    "google/lyria-3-pro-preview",
+    "google/lyria-4",
+    "liquid/lfm-3-1.7b:free"
+   ]
+  },
+  {
+   "key": "orcarouter",
+   "name": "OrcaRouter",
+   "url": "https://api.orcarouter.ai/v1/models",
+   "status": 200,
+   "bytes": 241378,
+   "models": 219,
+   "n_colon": 0,
+   "n_zero": 0,
+   "free": 0,
+   "signature": "da39a3ee5e6b",
+   "sample": []
+  },
+  {
+   "key": "vaaya",
+   "name": "Vaaya",
+   "url": "https://vaaya.ai/api/llm/v1/models",
+   "status": 200,
+   "bytes": 63440,
+   "models": 348,
+   "n_colon": 7,
+   "n_zero": 1,
+   "free": 8,
+   "signature": "5233e08b5af0",
+   "sample": [
+    "deepseek/deepseek-v4.1-flash:free",
+    "google/gemma-4-26b-a4b-it:free",
+    "hexgrad/kokoro-82m:free",
+    "openai/gpt-oss-120b:free",
+    "openai/gpt-oss-20b:free",
+    "openai/whisper-large-v3-turbo:free"
+   ]
+  },
+  {
+   "key": "llmtr",
+   "name": "LLMTR",
+   "url": "https://llmtr.com/v1/models",
+   "status": 200,
+   "bytes": 372062,
+   "models": 437,
+   "n_colon": 0,
+   "n_zero": 15,
+   "free": 15,
+   "signature": "a2d0af479eea",
+   "sample": [
+    "evren/deepseek-v4.1-flash-tr",
+    "evren/gemma-4-31b",
+    "evren/glm-5.3-fp8",
+    "evren/qwen3-vl-30b",
+    "evren/qwen3.8-flash-next",
+    "heabsy/qwen3.8-27b-heabsy-free"
+   ]
+  },
+  {
+   "key": "pollinations",
+   "name": "Pollinations",
+   "url": "https://gen.pollinations.ai/v1/models",
+   "status": 200,
+   "bytes": 581293,
+   "models": 541,
+   "n_colon": 1,
+   "n_zero": 0,
+   "free": 1,
+   "signature": "c719cd9263aa",
+   "sample": [
+    "community/yoanndev90/vercel-nemotron-3.5-lightning:free"
+   ]
+  },
+  {
+   "key": "modelscope",
+   "name": "ModelScope",
+   "url": "https://api-inference.modelscope.cn/v1/models",
+   "status": 200,
+   "bytes": 10197,
+   "models": 112,
+   "n_colon": 0,
+   "n_zero": 0,
+   "free": 0,
+   "signature": "da39a3ee5e6b",
+   "sample": []
+  },
+  {
+   "key": "qiniu",
+   "name": "Qiniu",
+   "url": "https://api.qnaigc.com/v1/models",
+   "status": 200,
+   "bytes": 16072,
+   "models": 99,
+   "n_colon": 0,
+   "n_zero": 0,
+   "free": 0,
+   "signature": "da39a3ee5e6b",
+   "sample": []
+  },
+  {
+   "key": "nous",
+   "name": "Nous",
+   "url": "https://inference-api.nousresearch.com/v1/models",
+   "status": 200,
+   "bytes": 623604,
+   "models": 431,
+   "n_colon": 1,
+   "n_zero": 0,
+   "free": 1,
+   "signature": "3fff76ad7fc7",
+   "sample": [
+    "upstage/solar-mini-4-5:free"
+   ]
+  },
+  {
+   "key": "vercel",
+   "name": "Vercel",
+   "url": "https://ai-gateway.vercel.sh/v1/models",
+   "status": 200,
+   "bytes": 683598,
+   "models": 574,
+   "n_colon": 0,
+   "n_zero": 24,
+   "free": 24,
+   "signature": "6531af1bc217",
+   "sample": [
+    "assemblyai/stt-3.7",
+    "assemblyai/universal-2",
+    "deepgram/nova-3",
+    "deepgram/nova-3-medical",
+    "elevenlabs/scribe-v2",
+    "fish-audio/s3-pro"
+   ]
+  },
+  {
+   "key": "infron",
+   "name": "Infron",
+   "url": "https://llm.onerouter.pro/v1/models",
+   "status": 200,
+   "bytes": 1020743,
+   "models": 604,
+   "n_colon": 2,
+   "n_zero": 0,
+   "free": 2,
+   "signature": "6c9564616a42",
+   "sample": [
+    "qwen/qwen4-35b-a3b-uncensored:free",
+    "z-ai/glm-5.3-flash-abliterated:free"
+   ]
+  },
+  {
+   "key": "requesty",
+   "name": "Requesty",
+   "url": "https://router.requesty.ai/v1/models",
+   "status": 200,
+   "bytes": 1321669,
+   "models": 839,
+   "n_colon": 0,
+   "n_zero": 0,
+   "free": 0,
+   "signature": "da39a3ee5e6b",
+   "sample": []
+  },
+  {
+   "key": "inferbase",
+   "name": "Inferbase",
+   "url": "https://api.inferbase.ai/v1/models",
+   "status": 200,
+   "bytes": 52902,
+   "models": 154,
+   "n_colon": 0,
+   "n_zero": 0,
+   "free": 0,
+   "signature": "da39a3ee5e6b",
+   "sample": []
+  },
+  {
+   "key": "meganova",
+   "name": "MegaNova",
+   "url": "https://api.meganova.ai/v1/models",
+   "status": 200,
+   "bytes": 213376,
+   "models": 167,
+   "n_colon": 0,
+   "n_zero": 16,
+   "free": 16,
+   "signature": "0768e02ea6f0",
+   "sample": [
+    "baai/bge-reranker-v2-m3",
+    "bruhzwater/sapphira-l3.3-70b-0.1",
+    "fallenmerick/mn-violet-lotus-12b",
+    "meganova-ai/manta-flash-1.0",
+    "meganova-ai/manta-mini-1.0",
+    "meganova-ai/manta-pro-1.0"
+   ]
+  },
+  {
+   "key": "plugsky",
+   "name": "Plugsky",
+   "url": "https://api.plugsky.com/v1/models",
+   "status": 200,
+   "bytes": 66515,
+   "models": 47,
+   "n_colon": 0,
+   "n_zero": 0,
+   "free": 0,
+   "signature": "da39a3ee5e6b",
+   "sample": []
+  },
+  {
+   "key": "nvidia",
+   "name": "NVIDIA NIM",
+   "url": "https://integrate.api.nvidia.com/v1/models",
+   "status": 200,
+   "bytes": 3597,
+   "models": 33,
+   "n_colon": 0,
+   "n_zero": 0,
+   "free": 0,
+   "signature": "da39a3ee5e6b",
+   "sample": []
+  }
+ ],
+ "pairs": [
+  {
+   "a": "kilo",
+   "b": "openrouter",
+   "inter": 14,
+   "union": 24,
+   "jaccard": 0.583,
+   "cover_a": 0.7,
+   "cover_b": 0.778,
+   "colon_a": 10,
+   "colon_b": 14,
+   "colon_inter": 10,
+   "colon_jaccard": 0.714,
+   "only_a": [
+    "kilo-auto/free",
+    "recursive/flint-v1.1",
+    "reflection/beam-contributor",
+    "scaledown/toolcall",
+    "stealth/glyph-cluster",
+    "upstage/solar-mini-4-5-free"
+   ],
+   "only_b": [
+    "google/gemma-4-26b-a4b-it:free",
+    "google/gemma-4-31b-it:free",
+    "z-ai/glm-5.3:free",
+    "~z-ai/glm-latest:free"
+   ]
+  },
+  {
+   "a": "kilo",
+   "b": "vercel",
+   "inter": 4,
+   "union": 40,
+   "jaccard": 0.1,
+   "cover_a": 0.2,
+   "cover_b": 0.167,
+   "colon_a": 10,
+   "colon_b": 0,
+   "colon_inter": 0,
+   "colon_jaccard": 0.0,
+   "only_a": [
+    "google/lyria-3-clip-preview",
+    "google/lyria-3-pro-preview",
+    "google/lyria-4",
+    "kilo-auto/free",
+    "liquid/lfm-3-1.7b:free",
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "nvidia/nemotron-3.5-lightning:free"
+   ],
+   "only_b": [
+    "assemblyai/stt-3.7",
+    "assemblyai/universal-2",
+    "deepgram/nova-3",
+    "deepgram/nova-3-medical",
+    "elevenlabs/scribe-v2",
+    "fish-audio/s3-pro",
+    "fish-audio/s3-pro-free",
+    "fish-audio/transcribe-2-pro"
+   ]
+  }
+ ],
+ "dominated": []
+}

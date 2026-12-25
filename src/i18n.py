@@ -514,3 +514,25 @@ if __name__ == "__main__":
             print(f"{slug} 多: {sorted(got - base)}")
     print("缺语种:", missing or "无")
     print("语种数:", len(LANGS), "| 词典 key 数:", len(T["en"]))
+
+
+# ---------- 死路页 v2（2026-12-26）：两栏 + 死因分组 + 更正记录 ----------
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from dead2_i18n import DEAD2 as _DEAD2  # noqa: E402
+
+for _l, _kv in _DEAD2.items():
+    T.setdefault(_l, {}).update(_kv)
+del _l, _kv
+
+# ---------- 冗余度页（2026-12-26） ----------
+from overlap_i18n import OVERLAP as _OVERLAP  # noqa: E402
+for _l, _kv in _OVERLAP.items():
+    T.setdefault(_l, {}).update(_kv)
+del _l, _kv
+
+# ---------- 证据等级（2026-12-26） ----------
+from verif_i18n import VERIF as _VERIF  # noqa: E402
+for _l, _kv in _VERIF.items():
+    T.setdefault(_l, {}).update(_kv)
+del _l, _kv

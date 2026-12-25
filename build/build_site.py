@@ -12,6 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 PROJ = os.path.dirname(ROOT)
 DATA = os.path.join(PROJ, "免费模型福利数据源.json")
+OVERLAP_FILE = os.path.join(ROOT, "data", "overlap.json")
 DAILY = os.path.join(HERE, "daily_index.json")
 DIST = os.path.join(ROOT, "dist")
 BASE = "https://free.viviai.com"
@@ -135,6 +136,11 @@ tbody tr:hover{background:var(--bg2)}
 .tag{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:5px;margin:2px 5px 2px 0;border:1px solid}
 .t-ok{color:var(--ok);border-color:var(--ok)}
 .t-no{color:var(--no);border-color:var(--no)}
+.t-mid{color:var(--fg);opacity:.62;border-color:currentColor}
+details{margin:6px 0;border-left:3px solid var(--ac);padding:4px 0 4px 12px}
+details summary{cursor:pointer;font-size:14.5px;line-height:1.5}
+details[open] summary{margin-bottom:4px}
+details p{font-size:13.5px;line-height:1.6}
 .t-wa{color:var(--wa);border-color:var(--wa)}
 .t-nu{color:var(--fg3);border-color:var(--line2)}
 ul,ol{margin:0 0 18px 0;padding-left:22px}
@@ -216,6 +222,7 @@ def page(lang, path_after_lang, title, desc, body, jsonld=None, rtl=False):
     <a href="/{lang}/">{esc(t(lang,'nav_home'))}</a>
     <a href="/{lang}/models/">{esc(t(lang,'nav_models'))}</a>
     <a href="/{lang}/daily/">{esc(t(lang,'nav_daily'))}</a>
+    <a href="/{lang}/overlap/">{esc(t(lang,'nav_overlap'))}</a>
     <a href="/{lang}/dead-ends/">{esc(t(lang,'nav_dead'))}</a>
     <a href="/methodology/">{esc(t(lang,'nav_method'))}</a>
   </nav>
@@ -341,24 +348,45 @@ def view_home(lang, raw, daily, entries, rtl):
 
 
 def view_models(lang, entries, rtl):
+    L = ' dir="ltr" style="text-align:left"' if rtl else ""
+    VCLS = {"L1": "t-ok", "L2": "t-mid", "L3": "t-mid", "L4": "t-no"}
     rows = []
     for e in entries:
         cls = "t-ok" if e["status_key"] == "st_active" else "t-no"
+        v = e.get("verifiability") or "—"
         rows.append(f"""<tr>
 <td><a href="/{lang}/models/{e['id']}/"><b>{esc(e['short'])}</b></a></td>
 <td>{esc(t(lang,e['type_key']))}</td>
 <td>{esc(t(lang,e['mode_key']))}</td>
 <td><span class="tag {cls}">{esc(t(lang,e['status_key']))}</span></td>
+<td{L}><span class="tag {VCLS.get(v,'t-mid')}">{esc(v)}</span></td>
 <td>{esc(t(lang,e['key_b']))}</td>
 <td>{e['live_days'] if e['live_days'] is not None else '—'}</td>
-<td>{esc(e.get('last_verified') or '—')}</td></tr>""")
+<td{L}>{esc(e.get('last_verified') or '—')}</td></tr>""")
+
+    groups = {k: [e for e in entries if (e.get("verifiability") or "") == k]
+              for k in ("L1", "L2", "L3", "L4")}
+    fold = ""
+    for k in ("L1", "L2", "L3", "L4"):
+        g = groups[k]
+        names = "、 ".join(
+            f'<a href="/{lang}/models/{e["id"]}/">{esc(e["short"])}</a>' for e in g[:12])
+        more = f" … +{len(g)-12}" if len(g) > 12 else ""
+        fold += (f'<details><summary><b>{esc(t(lang,"vfy_"+k))}</b>'
+                 f' <span class="tag {VCLS[k]}">{len(g)}</span></summary>'
+                 f'<p style="margin:8px 0 0">{names}{more or ""}</p></details>')
+
     body = f"""
 <h1>{esc(t(lang,'h_models'))}</h1>
 <p class="lede">{esc(t(lang,'table_hint'))}</p>
+<h2>{esc(t(lang,'lbl_verifiability'))}</h2>
+<p>{esc(t(lang,'vfy_h'))}</p>
+<div style="margin:12px 0 28px">{fold}</div>
 <div class="scroll"><table>
 <thead><tr>
 <th>{esc(t(lang,'lbl_provider'))}</th><th>{esc(t(lang,'lbl_type'))}</th><th>{esc(t(lang,'lbl_quota'))}</th>
-<th>{esc(t(lang,'lbl_status'))}</th><th>{esc(t(lang,'lbl_key'))}</th><th>{esc(t(lang,'lbl_in_stock_days'))}</th><th>{esc(t(lang,'lbl_last_verified'))}</th>
+<th>{esc(t(lang,'lbl_status'))}</th><th>{esc(t(lang,'lbl_verifiability'))}</th>
+<th>{esc(t(lang,'lbl_key'))}</th><th>{esc(t(lang,'lbl_in_stock_days'))}</th><th>{esc(t(lang,'lbl_last_verified'))}</th>
 </tr></thead><tbody>{''.join(rows)}</tbody></table></div>
 {lang_switch(lang, "/models/")}
 """
@@ -478,21 +506,199 @@ def view_daily_day(lang, day, prev_d, next_d, rtl):
                 f"{t(lang,'daily_entries')}: {day['entry_count']}", body, ld, rtl)
 
 
-def view_dead(lang, entries, rtl):
-    retired = [e for e in entries if e["status_key"] == "st_retired"]
-    items = "".join(
-        f'<div class="item"><h3>{esc(e["short"])}</h3><div><span class="tag t-no">{esc(t(lang,"st_retired"))}</span>'
-        f'<span class="tag t-nu">{esc(t(lang,e["type_key"]))}</span></div>'
-        f'<p style="margin:8px 0 0;font-size:13.5px">{esc((e.get("limits") or {}).get("notes","")[:360])}</p></div>'
-        for e in retired)
+CAUSE_ORDER = ["monetized", "shutdown", "capacity", "model_retired", "barrier"]
+KIND_TAG = {
+    "cause_misdiagnosis": "dk_cause_misdiagnosis",
+    "domain_typo": "dk_domain_typo",
+    "same_name_trap": "dk_same_name_trap",
+    "source_quality": "dk_source_quality",
+}
+
+
+def _corr_card(lang, c, accent, rtl=False):
+    """一条更正记录：当时写了什么 / 其实是什么 / 为什么错 / 新增规则 / 证据"""
+    d = ' dir="ltr" style="text-align:left"' if rtl else ""
+
+    def row(label, val):
+        return f'<tr><th style="width:20%">{esc(label)}</th><td{d}>{esc(val)}</td></tr>'
+
+    rows = (row(t(lang, "corr_wrong"), c.get("wrong", ""))
+            + row(t(lang, "corr_right"), c.get("right", ""))
+            + row(t(lang, "corr_cause"), c.get("cause", ""))
+            + row(t(lang, "corr_rule"), c.get("rule", "")))
+    if c.get("evidence"):
+        rows += row(t(lang, "corr_evidence"), c["evidence"])
+    tag = KIND_TAG.get(c.get("kind"), "")
+    badge = f'<span class="tag t-wa">{esc(t(lang, tag))}</span>' if tag else ""
+    tid, _, tname = c.get("target", "").partition(" / ")
+    if not tname:
+        tid, tname = "", tid
+    return (f'<div class="item" style="border-left:3px solid var({accent})">'
+            f'<h3>{esc(tname or tid)} {badge}</h3>'
+            f'<table style="margin:10px 0 0"><tbody>{rows}</tbody></table>'
+            f'<p class="meta" style="margin:8px 0 0"><code>{esc(tid)}</code> · {esc(c.get("date", ""))}</p></div>')
+
+
+def view_dead(lang, raw, entries, rtl):
+    dead = [e for e in entries if e["status_key"] == "st_retired"]
+    by_cause = {}
+    for e in dead:
+        by_cause.setdefault(e.get("death_cause") or "other", []).append(e)
+
+    dnote = ' dir="ltr" style="text-align:left;font-size:13px"' if rtl else ' style="font-size:13px"'
+    groups = []
+    for cause in CAUSE_ORDER:
+        rows = by_cause.get(cause) or []
+        if not rows:
+            continue
+        trs = "".join(
+            f'<tr><td><a href="/{lang}/models/{e["id"]}/"><b>{esc(e["short"])}</b></a></td><td>{esc(t(lang,e["type_key"]))}</td>'
+            f'<td{dnote}>{esc(e.get("death_note") or "")}</td>'
+            f'<td style="white-space:nowrap;font-size:13px">{esc(e.get("last_verified") or "—")}</td></tr>'
+            for e in rows)
+        groups.append(
+            f'<h3>{esc(t(lang,"dc_"+cause))} <span class="tag t-no">{len(rows)}</span></h3>'
+            f'<div class="scroll"><table><thead><tr>'
+            f'<th>{esc(t(lang,"lbl_provider"))}</th><th>{esc(t(lang,"lbl_type"))}</th>'
+            f'<th>{esc(t(lang,"lbl_death"))}</th><th>{esc(t(lang,"lbl_last_verified"))}</th>'
+            f'</tr></thead><tbody>{trs}</tbody></table></div>')
+
+    corrs = raw.get("correction_log") or []
+    flips = [c for c in corrs if c.get("kind") == "verdict_flip"]
+    others = [c for c in corrs if c.get("kind") != "verdict_flip"]
+
+    buried = "".join(_corr_card(lang, c, "--ok", rtl) for c in flips)
+    causes = "".join(_corr_card(lang, c, "--wa", rtl) for c in others)
+
+    stats = f"""
+<div class="cards">
+  <div class="card"><div class="k">{esc(t(lang,'dead_stat_gone'))}</div><div class="v">{len(dead)}</div><div class="n">{len(groups)} {esc(t(lang,'dead_stat_causes'))}</div></div>
+  <div class="card"><div class="k">{esc(t(lang,'dead_stat_revived'))}</div><div class="v">{len(flips)}</div><div class="n">{esc(t(lang,'dead_buried_note'))}</div></div>
+  <div class="card"><div class="k">{esc(t(lang,'dead_stat_causes'))}</div><div class="v">{len(groups)}</div><div class="n">{esc(t(lang,'dc_' + max(by_cause, key=lambda k: len(by_cause[k]))))} × {max(len(v) for v in by_cause.values())}</div></div>
+</div>"""
+
+    rules = "".join(f"<li>{esc(t(lang,'dead_rule_%d' % (i+1)))}</li>" for i in range(3))
+
     body = f"""
 <h1>{esc(t(lang,'dead_title'))}</h1>
 <p class="lede">{esc(t(lang,'dead_intro'))}</p>
-<p>{esc(t(lang,'english_only'))}</p>
-{items or f'<p>{esc(t(lang,"unknown"))}</p>'}
+<p style="font-size:13px;color:var(--fg3)">{esc(t(lang,'english_only'))}</p>
+{stats}
+
+<h2>{esc(t(lang,'dead_h_confirmed'))}</h2>
+<p>{esc(t(lang,'dead_d_confirmed'))}</p>
+{''.join(groups)}
+
+<h2>{esc(t(lang,'dead_h_buried'))}</h2>
+<p>{esc(t(lang,'dead_d_buried'))}</p>
+{buried or f"<p>{esc(t(lang,'unknown'))}</p>"}
+
+<h2>{esc(t(lang,'dead_h_cause'))}</h2>
+<p>{esc(t(lang,'dead_d_cause'))}</p>
+{causes or f"<p>{esc(t(lang,'unknown'))}</p>"}
+
+<h2>{esc(t(lang,'dead_h_rules'))}</h2>
+<p>{esc(t(lang,'dead_d_rules'))}</p>
+<ol>{rules}</ol>
+
 {lang_switch(lang, "/dead-ends/")}
 """
-    return page(lang, "/dead-ends/", f"{t(lang,'dead_title')} — {t(lang,'site_name')}", t(lang, "dead_intro"), body, None, rtl)
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": t(lang, "dead_title"),
+        "description": t(lang, "dead_d_confirmed"),
+        "numberOfItems": len(dead) + len(flips) + len(others),
+        "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": c.get("target", "")}
+            for i, c in enumerate(corrs)
+        ],
+    }
+    return page(lang, "/dead-ends/", f"{t(lang,'dead_title')} — {t(lang,'site_name')}",
+                t(lang, "dead_intro"), body, ld, rtl)
+
+
+def load_overlap():
+    if not os.path.isfile(OVERLAP_FILE):
+        return None
+    with open(OVERLAP_FILE, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def view_overlap(lang, ov, rtl):
+    if not ov:
+        return page(lang, "/overlap/", t(lang, "h_overlap"),
+                    t(lang, "ov_intro"),
+                    f"<h1>{esc(t(lang,'h_overlap'))}</h1><p>{esc(t(lang,'unknown'))}</p>"
+                    + lang_switch(lang, "/overlap/"), None, rtl)
+
+    gws = [g for g in ov["gateways"] if g["free"] > 0]
+    total_free = sum(g["free"] for g in gws)
+    L = ' dir="ltr" style="text-align:left"' if rtl else ""
+    stats = f"""
+<div class="cards">
+  <div class="card"><div class="k">{esc(t(lang,'ov_stat_gw'))}</div><div class="v">{len(ov['gateways'])}</div><div class="n"><span dir="ltr">200 OK × {len(ov['gateways'])}</span></div></div>
+  <div class="card"><div class="k">{esc(t(lang,'ov_stat_free'))}</div><div class="v">{total_free}</div><div class="n"><span dir="ltr">Σ union · {len(gws)}/{len(ov['gateways'])}</span></div></div>
+  <div class="card"><div class="k">{esc(t(lang,'ov_stat_dup'))}</div><div class="v">{len(ov['dominated'])}</div><div class="n"><span dir="ltr">A ⊂ B = ∅</span></div></div>
+</div>"""
+
+    pool_rows = "".join(
+        f'<tr><td{L}><b>{esc(g["name"])}</b></td><td{L}>{g["models"]}</td>'
+        f'<td{L}>{g["n_colon"]}</td><td{L}>{g["n_zero"]}</td><td{L}><b>{g["free"]}</b></td>'
+        f'<td{L}><code>{esc(g["signature"])}</code></td></tr>'
+        for g in sorted(gws, key=lambda x: -x["free"]))
+    pool = f"""<div class="scroll"><table>
+<thead><tr><th>{esc(t(lang,'lbl_provider'))}</th><th>{esc(t(lang,'lbl_total'))}</th>
+<th><span dir="ltr">{esc(t(lang,'lbl_colon'))}</span></th><th>{esc(t(lang,'lbl_zero'))}</th>
+<th>{esc(t(lang,'lbl_union'))}</th><th>{esc(t(lang,'lbl_sig'))}</th></tr></thead>
+<tbody>{pool_rows}</tbody></table></div>"""
+
+    pairs = [p for p in ov["pairs"] if p["inter"] >= 2][:10]
+    pair_rows = "".join(
+        f'<tr><td{L}><b>{esc(p["a"])}</b></td><td{L}><b>{esc(p["b"])}</b></td>'
+        f'<td{L}>{p["inter"]}</td><td{L}>{p["union"]}</td>'
+        f'<td{L}>{p["jaccard"]:.3f}</td>'
+        f'<td{L}><span dir="ltr">{p["cover_a"]*100:.0f}% / {p["cover_b"]*100:.0f}%</span></td></tr>'
+        for p in pairs)
+    pair_tbl = f"""<div class="scroll"><table>
+<thead><tr><th>A</th><th>B</th><th>{esc(t(lang,'lbl_inter'))}</th>
+<th>{esc(t(lang,'lbl_union'))}</th><th><span dir="ltr">Jaccard</span></th>
+<th>{esc(t(lang,'lbl_cover'))}</th></tr></thead>
+<tbody>{pair_rows}</tbody></table></div>"""
+
+    top = pairs[0] if pairs else None
+    caveat = f"""<div class="note warn">
+<p><span dir="ltr"><b>{esc(t(lang,'lbl_colon'))} → {esc(t(lang,'lbl_jaccard'))} = {top['colon_jaccard']:.3f}</b> · {top['colon_inter']} / {top['colon_a']}</span></p>
+<p style="margin:0">{esc(t(lang,'ov_d_caveat'))}</p></div>""" if top else ""
+
+    body = f"""
+<h1>{esc(t(lang,'h_overlap'))}</h1>
+<p class="lede">{esc(t(lang,'ov_intro'))}</p>
+{stats}
+
+<h2>{esc(t(lang,'ov_h_pool'))}</h2>
+<p>{esc(t(lang,'ov_d_pool'))}</p>
+{pool}
+
+<h2>{esc(t(lang,'ov_h_pairs'))}</h2>
+<p>{esc(t(lang,'ov_d_pairs'))}</p>
+{pair_tbl}
+
+<h2>{esc(t(lang,'ov_h_caveat'))}</h2>
+{caveat}
+
+<h2>{esc(t(lang,'ov_h_verdict'))}</h2>
+<p>{esc(t(lang,'ov_d_verdict'))}</p>
+
+{lang_switch(lang, "/overlap/")}
+"""
+    ld = {"@context": "https://schema.org", "@type": "Dataset",
+          "name": t(lang, "h_overlap"), "description": t(lang, "ov_intro"),
+          "url": f"{BASE}/{lang}/overlap/", "dateModified": ov.get("generated", TODAY),
+          "isAccessibleForFree": True,
+          "variableMeasured": ["free model id intersection", "Jaccard overlap"]}
+    return page(lang, "/overlap/", f"{t(lang,'h_overlap')} — {t(lang,'site_name')}",
+                t(lang, "ov_intro"), body, ld, rtl)
 
 
 def view_method():
@@ -599,6 +805,7 @@ def view_licensing():
 
 def build():
     raw, daily, entries = load()
+    ov_data = load_overlap()
     if os.path.isdir(DIST):
         shutil.rmtree(DIST)
     os.makedirs(DIST, exist_ok=True)
@@ -622,8 +829,10 @@ def build():
         write(f"{slug}/index.html", view_home(slug, raw, daily, entries, rtl))
         write(f"{slug}/models/index.html", view_models(slug, entries, rtl))
         write(f"{slug}/daily/index.html", view_daily_index(slug, daily, rtl))
-        write(f"{slug}/dead-ends/index.html", view_dead(slug, entries, rtl))
-        urls += [f"/{slug}/", f"/{slug}/models/", f"/{slug}/daily/", f"/{slug}/dead-ends/"]
+        write(f"{slug}/dead-ends/index.html", view_dead(slug, raw, entries, rtl))
+        write(f"{slug}/overlap/index.html", view_overlap(slug, ov_data, rtl))
+        urls += [f"/{slug}/", f"/{slug}/models/", f"/{slug}/daily/",
+                 f"/{slug}/dead-ends/", f"/{slug}/overlap/"]
         for e in entries:
             write(f"{slug}/models/{e['id']}/index.html", view_entry(slug, e, rtl))
             urls.append(f"/{slug}/models/{e['id']}/")
@@ -705,7 +914,7 @@ Sitemap: {BASE}/sitemap.xml
     n_files = sum(len(fs) for _, _, fs in os.walk(DIST))
     print(f"生成完成：{n_files} 个文件，{len(urls)} 个 URL")
     print(f"  语种 {len(LANGS)} · 条目 {len(entries)} · 日报天 {len(days)}")
-    print(f"  预计页数 {len(LANGS)*(4+len(entries)+len(days)) + 2}")
+    print(f"  站点页 {len(urls)}（含根重定向 1）")
 
 
 if __name__ == "__main__":

@@ -63,7 +63,11 @@
     "https://token-fbi.com/data.json"
    ],
    "last_verified": "2026-12-22",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "公开端点 200 / 292,683B，仅有价格符号（price）无定价结构字段，免费位不可算",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261216-083",
@@ -98,7 +102,12 @@
     "https://token-fbi.com/data.json",
     "https://starflow.console.ksyun.com/"
    ],
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 275,378B，含定价字样（免费额度, 价格, 计费），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null,
+   "last_verified": "2026-12-16"
   },
   {
    "id": "fm-261215-082",
@@ -134,7 +143,12 @@
     "https://www.aipromonow.com/promos/modelbest-minicpm-v-4-7-free-api（2026-11-26）",
     "https://api.modelbest.cn/v1/models（本项目实测 401）"
    ],
-   "verifiability": "未评级"
+   "verifiability": "L3",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "探测返回 403（反爬或过载），页面内容未能读取，额度仅能采信官方自述",
+   "death_cause": null,
+   "death_note": null,
+   "last_verified": "2026-12-15"
   },
   {
    "id": "fm-261214-081",
@@ -171,7 +185,11 @@
     "本项目 2026-12-14 实测 https://api.priorlabs.ai/health 直连 200（{\"is_alive\":true,\"inference_optimizations\":[]}）"
    ],
    "last_verified": "2026-12-15",
-   "verifiability": "未评级"
+   "verifiability": "L3",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "探测返回 503（反爬或过载），页面内容未能读取，额度仅能采信官方自述",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261213-080",
@@ -207,7 +225,11 @@
     "本项目 2026-12-13 实测定价页 200（91,317 字节），正文含上述条款原文"
    ],
    "last_verified": "2026-12-14",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 91,317B，含定价字样（pricing, per million, $），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261213-079",
@@ -247,7 +269,10 @@
    ],
    "last_verified": "2026-12-24",
    "verifiability": "L2",
-   "verifiability_basis": "api-inference.modelscope.cn 实测目录 → L2"
+   "verifiability_basis": "api-inference.modelscope.cn 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261212-078",
@@ -283,7 +308,11 @@
     "本项目 2026-12-12 实测活动页 200 且正文含「注册 + 实名，即可领取，每人限领限兑一张」"
    ],
    "last_verified": "2026-12-12",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 43,140B，含定价字样（计费, credit, ¥），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261212-077",
@@ -321,7 +350,11 @@
     "本项目 2026-12-12 实测 http://xatokenhub.com:30080/tokenplan/v1/models 返回 401 Apikey Extract"
    ],
    "last_verified": "2026-12-12",
-   "verifiability": "未评级"
+   "verifiability": "L3",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "落地页 200 / 3,254B 未见定价或额度字段，额度与期限均靠官方自述，需注册后核实",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261211-076",
@@ -359,7 +392,11 @@
     "https://github.com/aqiu817/magpie-freepi-inference"
    ],
    "last_verified": "2026-12-11",
-   "verifiability": "未评级"
+   "verifiability": "L3",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "探测返回 503（反爬或过载），页面内容未能读取，额度仅能采信官方自述",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261210-075",
@@ -395,7 +432,11 @@
     "https://github.com/mvalentsev/awesome-free-ai-coding"
    ],
    "last_verified": "2026-12-10",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 170,628B，含定价字样（pricing, price, credit），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261209-074",
@@ -433,7 +474,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L3",
-   "verifiability_basis": "api.aethercomputee.com 需 key，目录不可匿名枚举 → L3"
+   "verifiability_basis": "api.aethercomputee.com 需 key，目录不可匿名枚举 → L3",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261208-073",
@@ -471,7 +515,10 @@
    ],
    "last_verified": "2026-12-22",
    "verifiability": "L3",
-   "verifiability_basis": "api.experientiallabs.ai 需 key，目录不可匿名枚举 → L3"
+   "verifiability_basis": "api.experientiallabs.ai 需 key，目录不可匿名枚举 → L3",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261207-072",
@@ -509,7 +556,11 @@
     "https://tokengratis.id/provider/aion-labs（第三方：20K token/天、4 模型，数据源 awesome-free-llm-apis/freellm.net）"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L3",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "探测返回 503（反爬或过载），页面内容未能读取，额度仅能采信官方自述",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261207-071",
@@ -548,7 +599,11 @@
     "https://api.longcat.chat/openai/v1/models（12-07 实测 401，需 key）"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "公开端点 200 / 11,030B，仅有价格符号（$）无定价结构字段，免费位不可算",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261206-070",
@@ -586,7 +641,10 @@
    ],
    "last_verified": "2026-12-22",
    "verifiability": "L2",
-   "verifiability_basis": "ai-gateway.vercel.sh 实测目录 → L2"
+   "verifiability_basis": "ai-gateway.vercel.sh 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261206-069",
@@ -623,7 +681,10 @@
    ],
    "last_verified": "2026-12-22",
    "verifiability": "L2",
-   "verifiability_basis": "api.inferbase.ai 实测目录 → L2"
+   "verifiability_basis": "api.inferbase.ai 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261206-068",
@@ -661,7 +722,10 @@
    ],
    "last_verified": "2026-12-22",
    "verifiability": "L2",
-   "verifiability_basis": "router.requesty.ai 实测目录 → L2"
+   "verifiability_basis": "router.requesty.ai 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261205-067",
@@ -701,7 +765,10 @@
    ],
    "last_verified": "2026-12-22",
    "verifiability": "L1",
-   "verifiability_basis": "inference-api.nousresearch.com 实测目录 → L1"
+   "verifiability_basis": "inference-api.nousresearch.com 实测目录 → L1",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261205-066",
@@ -740,7 +807,10 @@
    ],
    "last_verified": "2026-12-22",
    "verifiability": "L2",
-   "verifiability_basis": "llm.onerouter.pro 实测目录 → L2"
+   "verifiability_basis": "llm.onerouter.pro 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261204-065",
@@ -775,7 +845,11 @@
     "https://token.pencilai.top/（中文额度站，2026-10-23 核验官方定价页）"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 424,661B，含定价字样（pricing, price, $），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261204-064",
@@ -812,7 +886,11 @@
     "本项目 2026-12-04 实测：无key /v1/models 401（需key、服务存活）"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 73,437B，含定价字样（pricing, price, credit），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261204-063",
@@ -850,7 +928,11 @@
     "本项目 2026-12-04 实测：无key /v1/models 200（4模型）、无key 推理 401（需key）"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 68,775B，含定价字样（pricing, price, credit），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261204-062",
@@ -889,7 +971,11 @@
     "本项目 2026-12-04 实测：无key /v1/models 401（需 key、服务存活）"
    ],
    "last_verified": "2026-12-24",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 60,531B，含定价字样（pricing, price, per 1m），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261204-061",
@@ -928,7 +1014,11 @@
     "本项目 2026-12-04 实测：无key /v1/models 200（116模型，含5个免费模型）"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 191,572B，含定价字样（pricing, price, per 1m），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261203-060",
@@ -966,7 +1056,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L2",
-   "verifiability_basis": "197/219 带 pricing，7 条无 pricing 中含 orcarouter/free"
+   "verifiability_basis": "197/219 带 pricing，7 条无 pricing 中含 orcarouter/free",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261123-059",
@@ -1004,7 +1097,11 @@
     "本项目 2026-11-23 经代理匿名 models 与推理 200 实测"
    ],
    "last_verified": "2026-12-22",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 613,912B，含定价字样（pricing, price, per 1m），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261120-058",
@@ -1042,7 +1139,11 @@
     "https://api.router.com/v1/models（当日无key实测401）"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 1,279,490B，含定价字样（pricing, price, credit），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261119-057",
@@ -1083,7 +1184,10 @@
    ],
    "last_verified": "2026-12-22",
    "verifiability": "L2",
-   "verifiability_basis": "api.llm7.io 实测目录 → L2"
+   "verifiability_basis": "api.llm7.io 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261118-056",
@@ -1120,7 +1224,11 @@
     "本项目 2026-11-18 真实无 auth 推理 200、占位 key 401 实测"
    ],
    "last_verified": "2026-12-25",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 13,254B，含定价字样（pricing, price, free tier），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261116-055",
@@ -1162,7 +1270,11 @@
     "https://apillmfreekey.com（第八门面·德文，api.apillmfreekey.com/v1，2026-11-22 实测 models/推理 200）"
    ],
    "last_verified": "2026-12-22",
-   "verifiability": "未评级"
+   "verifiability": "L3",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "探测返回 503（反爬或过载），页面内容未能读取，额度仅能采信官方自述",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261114-054",
@@ -1198,7 +1310,11 @@
     "https://raw.githubusercontent.com/pollinations/pollinations/HEAD/BRING_YOUR_OWN_MODEL.md"
    ],
    "last_verified": "2026-12-24",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 6,428B，含定价字样（$），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261114-053",
@@ -1234,7 +1350,11 @@
     "https://starter-agent-d898.server.mastra.cloud/api/agents（真实key当日HTTP200）"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 17,634B，含定价字样（pricing, credit），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261113-052",
@@ -1270,7 +1390,11 @@
     "https://developer.ant-ling.com/en/docs/api-reference/"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 6,146B，含定价字样（$），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261113-051",
@@ -1307,7 +1431,10 @@
    ],
    "last_verified": "2026-12-23",
    "verifiability": "L4",
-   "verifiability_basis": "已失效或被域名层证伪 → L4"
+   "verifiability_basis": "已失效或被域名层证伪 → L4",
+   "death_cause": "monetized",
+   "death_note": "POST /chat/completions returns 402 Payment Required with x402 v2 instructions (Base chain USDC 0.002/req). /models still lists 126 ids but none carries a free marker. Free subset retired 2026-12-09~12-23.",
+   "verifiability_checked": null
   },
   {
    "id": "fm-261112-050",
@@ -1343,7 +1470,11 @@
     "https://token-fbi.com（新账号50万Token口径）"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 771,437B，含定价字样（pricing, $），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261112-049",
@@ -1381,7 +1512,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L1",
-   "verifiability_basis": "oai.endpoints.kepler.ai.cloud.ovh.net 实测目录 → L1"
+   "verifiability_basis": "oai.endpoints.kepler.ai.cloud.ovh.net 实测目录 → L1",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261111-048",
@@ -1416,7 +1550,10 @@
     "https://api.kilo.ai/api/gateway/models（当日curl HTTP200，isFree实测12免费，ernie-5.5-flash-preview:free pricing=0）"
    ],
    "verifiability": "L1",
-   "verifiability_basis": "api.kilo.ai 实测目录 → L1"
+   "verifiability_basis": "api.kilo.ai 实测目录 → L1",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261109-047",
@@ -1451,7 +1588,11 @@
     "https://cloud.tencent.com/product/tokenhub（官方页面当日fetch确认）",
     "https://token-fbi.com（聚合站同口径，第二来源）"
    ],
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 390,551B，含定价字样（pricing, price, 免费额度），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261108-046",
@@ -1486,7 +1627,11 @@
     "https://www.volcengine.com/product/ark（官方页面当日fetch确认）",
     "https://token-fbi.com（聚合站同口径，第二来源）"
    ],
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 466,219B，含定价字样（pricing, price, 免费额度），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261107-045",
@@ -1521,7 +1666,10 @@
     "https://api.kilo.ai/api/gateway/models（当日curl HTTP200，isFree字段实测）"
    ],
    "verifiability": "L1",
-   "verifiability_basis": "api.kilo.ai 实测目录 → L1"
+   "verifiability_basis": "api.kilo.ai 实测目录 → L1",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261107-044",
@@ -1556,7 +1704,10 @@
     "https://opencode.ai/inference/v1/models（当日curl HTTP200，cost字段实测）"
    ],
    "verifiability": "L2",
-   "verifiability_basis": "opencode.ai 实测目录 → L2"
+   "verifiability_basis": "opencode.ai 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261107-043",
@@ -1591,7 +1742,10 @@
     "https://opencode.ai/inference/v1/models（当日curl HTTP200，cost字段实测）"
    ],
    "verifiability": "L2",
-   "verifiability_basis": "opencode.ai 实测目录 → L2"
+   "verifiability_basis": "opencode.ai 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261106-042",
@@ -1626,7 +1780,11 @@
     "https://ecloud.10086.cn",
     "https://tools321.com/ai/ai-model-free-list/"
    ],
-   "verifiability": "未评级"
+   "verifiability": "L3",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "落地页 200 / 4,627B 未见定价或额度字段，额度与期限均靠官方自述，需注册后核实",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261106-041",
@@ -1663,7 +1821,11 @@
     "https://token-fbi.com",
     "https://igetoken.com"
    ],
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 158,324B，含定价字样（pricing, price, credit），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261105-040",
@@ -1700,7 +1862,10 @@
     "https://token-fbi.com/intel/0040fdzy/"
    ],
    "verifiability": "L2",
-   "verifiability_basis": "api.qnaigc.com 实测目录 → L2"
+   "verifiability_basis": "api.qnaigc.com 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261104-039",
@@ -1737,7 +1902,10 @@
     "https://iteracompute.com/free/"
    ],
    "verifiability": "L4",
-   "verifiability_basis": "已失效或被域名层证伪 → L4"
+   "verifiability_basis": "已失效或被域名层证伪 → L4",
+   "death_cause": "barrier",
+   "death_note": "Promotion closed 2026-11-24 15:00 Beijing. Access retained only for users who topped up before the deadline and stayed net-positive after refunds.",
+   "verifiability_checked": null
   },
   {
    "id": "fm-261104-038",
@@ -1774,7 +1942,10 @@
     "https://www.inceptionlabs.ai/blog/introducing-mercury-3"
    ],
    "verifiability": "L4",
-   "verifiability_basis": "已失效或被域名层证伪 → L4"
+   "verifiability_basis": "已失效或被域名层证伪 → L4",
+   "death_cause": "shutdown",
+   "death_note": "New signups closed; no free API channel left. Former policy was 100M tokens per new key.",
+   "verifiability_checked": null
   },
   {
    "id": "fm-261104-037",
@@ -1811,7 +1982,11 @@
     "https://inference.dahl.global/docs/tokens/",
     "https://inference.dahl.global/v1/models（真实key当日HTTP200，3模型）"
    ],
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 297,125B，含定价字样（pricing, price, per 1m），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261104-036",
@@ -1849,7 +2024,10 @@
     "https://openrouter.ai/stealth/crouton-alpha"
    ],
    "verifiability": "L2",
-   "verifiability_basis": "opencode.ai 实测目录 → L2"
+   "verifiability_basis": "opencode.ai 实测目录 → L2",
+   "death_cause": "capacity",
+   "death_note": "Directory still 200 with 145 ids, but a keyless POST returns 429 FreeUsageLimitError. The free capacity is permanently below demand; the model list is a catalogue, not an offer.",
+   "verifiability_checked": null
   },
   {
    "id": "fm-261103-035",
@@ -1885,7 +2063,11 @@
     "https://platform.xiaomimimo.com/docs/zh-CN/promotions/refer",
     "https://mimo.mi.com/docs/zh-CN/updates/feature/platform"
    ],
-   "verifiability": "未评级"
+   "verifiability": "L3",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "落地页 200 / 9,140B 未见定价或额度字段，额度与期限均靠官方自述，需注册后核实",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261103-034",
@@ -1920,7 +2102,10 @@
     "https://api.kilo.ai/api/gateway/models（当日curl HTTP200，isFree实测17个）"
    ],
    "verifiability": "L1",
-   "verifiability_basis": "api.kilo.ai 实测目录 → L1"
+   "verifiability_basis": "api.kilo.ai 实测目录 → L1",
+   "death_cause": "model_retired",
+   "death_note": "Pulled from the gateway's free list on 2026-11-04, one day after listing. The gateway is fine; this model id is gone.",
+   "verifiability_checked": null
   },
   {
    "id": "fm-261103-033",
@@ -1955,7 +2140,10 @@
     "https://api.kilo.ai/api/gateway/models（当日curl HTTP200，isFree实测17个）"
    ],
    "verifiability": "L1",
-   "verifiability_basis": "api.kilo.ai 实测目录 → L1"
+   "verifiability_basis": "api.kilo.ai 实测目录 → L1",
+   "death_cause": "model_retired",
+   "death_note": "Pulled from the gateway's free list on 2026-11-04, one day after listing.",
+   "verifiability_checked": null
   },
   {
    "id": "fm-261103-032",
@@ -1990,7 +2178,10 @@
     "https://api.kilo.ai/api/gateway/models（当日curl HTTP200，isFree实测17个）"
    ],
    "verifiability": "L1",
-   "verifiability_basis": "api.kilo.ai 实测目录 → L1"
+   "verifiability_basis": "api.kilo.ai 实测目录 → L1",
+   "death_cause": "model_retired",
+   "death_note": "Pulled from the gateway's free list on 2026-11-04, one day after listing.",
+   "verifiability_checked": null
   },
   {
    "id": "fm-261103-031",
@@ -2025,7 +2216,10 @@
     "https://opencode.ai/inference/v1/models（当日curl HTTP200，cost字段实测）"
    ],
    "verifiability": "L2",
-   "verifiability_basis": "opencode.ai 实测目录 → L2"
+   "verifiability_basis": "opencode.ai 实测目录 → L2",
+   "death_cause": "capacity",
+   "death_note": "Same upstream as Crouton Alpha: 429 FreeUsageLimitError on keyless calls while the catalogue stays at 145 ids.",
+   "verifiability_checked": null
   },
   {
    "id": "fm-261102-030",
@@ -2060,7 +2254,11 @@
     "https://docs.coze.cn/guides_coze_points_activity_rules.md",
     "https://www.volcengine.com/docs/84458/2173189?lang=zh"
    ],
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 117,218B，含定价字样（pricing, 价格, 计费），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261102-029",
@@ -2097,7 +2295,10 @@
     "https://news.sohu.com/a/1094288363_122073250"
    ],
    "verifiability": "L4",
-   "verifiability_basis": "已失效或被域名层证伪 → L4"
+   "verifiability_basis": "已失效或被域名层证伪 → L4",
+   "death_cause": "barrier",
+   "death_note": "Key authenticates (no 401) but every live model id returns 11200 'no valid authorisation'. The grant exists on paper and not in the account.",
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-028",
@@ -2132,7 +2333,10 @@
    ],
    "last_verified": "2026-11-11",
    "verifiability": "L4",
-   "verifiability_basis": "已失效或被域名层证伪 → L4"
+   "verifiability_basis": "已失效或被域名层证伪 → L4",
+   "death_cause": "shutdown",
+   "death_note": "GitHub Models retired 2026-07-30. API access withdrawn; confirmed in GitHub's own documentation.",
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-027",
@@ -2166,7 +2370,11 @@
     "https://freellm.net/free-llm-api-keys"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 191,968B，含定价字样（pricing, price, credit），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261101-026",
@@ -2200,7 +2408,11 @@
     "https://freellmapi.co/about"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 10,243B，含定价字样（pricing, credit, free tier），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261101-025",
@@ -2234,7 +2446,11 @@
     "https://free-llm.com/free-api"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 282,582B，含定价字样（pricing, price, per million），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261101-024",
@@ -2269,7 +2485,10 @@
    ],
    "last_verified": "2026-11-14",
    "verifiability": "L4",
-   "verifiability_basis": "已失效或被域名层证伪 → L4"
+   "verifiability_basis": "已失效或被域名层证伪 → L4",
+   "death_cause": "shutdown",
+   "death_note": "International edition flow judged not worth the friction and dropped from tracking. Domestic Tencent Cloud TokenHub is a separate product and still tracked.",
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-023",
@@ -2306,7 +2525,10 @@
    ],
    "last_verified": "2026-11-14",
    "verifiability": "L4",
-   "verifiability_basis": "已失效或被域名层证伪 → L4"
+   "verifiability_basis": "已失效或被域名层证伪 → L4",
+   "death_cause": "barrier",
+   "death_note": "Public beta gated behind an invitation code that could not be found anywhere public. A gate nobody can pass is not a free tier.",
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-022",
@@ -2341,7 +2563,11 @@
     " https://finance.sina.com.cn/tech/roll/2026-10-30/doc-iniwxzqi4831526.shtml"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 74,207B，含定价字样（$），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261101-021",
@@ -2376,7 +2602,10 @@
    ],
    "last_verified": "2026-12-22",
    "verifiability": "L1",
-   "verifiability_basis": "openrouter.ai 实测目录 → L1"
+   "verifiability_basis": "openrouter.ai 实测目录 → L1",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-020",
@@ -2411,7 +2640,10 @@
    ],
    "last_verified": "2026-11-14",
    "verifiability": "L4",
-   "verifiability_basis": "已失效或被域名层证伪 → L4"
+   "verifiability_basis": "已失效或被域名层证伪 → L4",
+   "death_cause": "monetized",
+   "death_note": "Free tier issue no API key at all; Le Chat web/App only. The free API layer this entry described does not exist.",
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-019",
@@ -2445,7 +2677,11 @@
     "https://ai.google.dev/gemini-api/docs/pricing"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L3",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "探测返回 503（反爬或过载），页面内容未能读取，额度仅能采信官方自述",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261101-018",
@@ -2479,7 +2715,11 @@
     "https://open.bigmodel.cn/"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L3",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "落地页 200 / 5,947B 未见定价或额度字段，额度与期限均靠官方自述，需注册后核实",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261101-017",
@@ -2514,7 +2754,10 @@
    ],
    "last_verified": "2026-12-22",
    "verifiability": "L3",
-   "verifiability_basis": "需 key，匿名 /models 返 401 → L3"
+   "verifiability_basis": "需 key，匿名 /models 返 401 → L3",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-016",
@@ -2548,7 +2791,11 @@
     "https://developers.cloudflare.com/workers-ai/"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 153,626B，含定价字样（pricing, $），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261101-015",
@@ -2582,7 +2829,11 @@
     "https://groq.com/groqcloud"
    ],
    "last_verified": "2026-12-07",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 82,248B，含定价字样（$），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261101-014",
@@ -2617,7 +2868,10 @@
    ],
    "last_verified": "2026-12-07",
    "verifiability": "L1",
-   "verifiability_basis": "api.kilo.ai 实测目录 → L1"
+   "verifiability_basis": "api.kilo.ai 实测目录 → L1",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-013",
@@ -2652,7 +2906,10 @@
    ],
    "last_verified": "2026-12-24",
    "verifiability": "L1",
-   "verifiability_basis": "api.kilo.ai 实测目录 → L1"
+   "verifiability_basis": "api.kilo.ai 实测目录 → L1",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-012",
@@ -2687,7 +2944,10 @@
    ],
    "last_verified": "2026-12-07",
    "verifiability": "L1",
-   "verifiability_basis": "api.kilo.ai 实测目录 → L1"
+   "verifiability_basis": "api.kilo.ai 实测目录 → L1",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-011",
@@ -2722,7 +2982,10 @@
    ],
    "last_verified": "2026-12-07",
    "verifiability": "L1",
-   "verifiability_basis": "api.kilo.ai 实测目录 → L1"
+   "verifiability_basis": "api.kilo.ai 实测目录 → L1",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-010",
@@ -2757,7 +3020,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L1",
-   "verifiability_basis": "api.kilo.ai 实测目录 → L1"
+   "verifiability_basis": "api.kilo.ai 实测目录 → L1",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-009",
@@ -2792,7 +3058,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L2",
-   "verifiability_basis": "opencode.ai 实测目录 → L2"
+   "verifiability_basis": "opencode.ai 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-008",
@@ -2827,7 +3096,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L2",
-   "verifiability_basis": "opencode.ai 实测目录 → L2"
+   "verifiability_basis": "opencode.ai 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-007",
@@ -2862,7 +3134,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L2",
-   "verifiability_basis": "opencode.ai 实测目录 → L2"
+   "verifiability_basis": "opencode.ai 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-006",
@@ -2897,7 +3172,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L2",
-   "verifiability_basis": "opencode.ai 实测目录 → L2"
+   "verifiability_basis": "opencode.ai 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-005",
@@ -2932,7 +3210,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L2",
-   "verifiability_basis": "opencode.ai 实测目录 → L2"
+   "verifiability_basis": "opencode.ai 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-004",
@@ -2967,7 +3248,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L2",
-   "verifiability_basis": "opencode.ai 实测目录 → L2"
+   "verifiability_basis": "opencode.ai 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-003",
@@ -3002,7 +3286,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L2",
-   "verifiability_basis": "opencode.ai 实测目录 → L2"
+   "verifiability_basis": "opencode.ai 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-002",
@@ -3037,7 +3324,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L2",
-   "verifiability_basis": "opencode.ai 实测目录 → L2"
+   "verifiability_basis": "opencode.ai 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261101-001",
@@ -3072,7 +3362,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L2",
-   "verifiability_basis": "opencode.ai 实测目录 → L2"
+   "verifiability_basis": "opencode.ai 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261223-085",
@@ -3110,7 +3403,11 @@
     "https://onehack.st/t/need-ai-models-api-providers/326979/8"
    ],
    "last_verified": "2026-12-25",
-   "verifiability": "未评级"
+   "verifiability": "L1",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "公开端点 200 / 56,745B，页面含定价结构字段（pricing, per million），免费位可算",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261223-086",
@@ -3147,7 +3444,10 @@
    ],
    "last_verified": "2026-12-24",
    "verifiability": "L1",
-   "verifiability_basis": "vaaya.ai 实测目录 → L1"
+   "verifiability_basis": "vaaya.ai 实测目录 → L1",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261223-087",
@@ -3182,7 +3482,11 @@
     "https://www.teleai.com.cn/"
    ],
    "last_verified": "2026-12-23",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 207,140B，含定价字样（$），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261223-088",
@@ -3219,7 +3523,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L2",
-   "verifiability_basis": "api.plugsky.com 实测目录 → L2"
+   "verifiability_basis": "api.plugsky.com 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261223-089",
@@ -3253,7 +3560,11 @@
     "https://free-llm.com/guides/free-llm-apis-december-2026-what-changed"
    ],
    "last_verified": "2026-12-23",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 362,333B，含定价字样（pricing, price, credit），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261223-091",
@@ -3290,7 +3601,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L1",
-   "verifiability_basis": "官方 /pricing 明码 + inferaft.com/v1 无 key 401 实测"
+   "verifiability_basis": "官方 /pricing 明码 + inferaft.com/v1 无 key 401 实测",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261223-092",
@@ -3324,7 +3638,11 @@
     "https://aigazz.com/zh/free-tokens"
    ],
    "last_verified": "2026-12-23",
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 175,572B，含定价字样（pricing, price, $），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261224-094",
@@ -3360,7 +3678,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L1",
-   "verifiability_basis": "llmtr.com 实测目录 → L1"
+   "verifiability_basis": "llmtr.com 实测目录 → L1",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   },
   {
    "id": "fm-261224-095",
@@ -3395,7 +3716,12 @@
     "https://api.inola.ai/v1/models",
     "https://free-llm.com/guides/free-llm-apis-december-2026-what-changed"
    ],
-   "verifiability": "未评级"
+   "verifiability": "L2",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "额度说明页公开可读 200 / 77,469B，含定价字样（pricing, price, per 1m），但无端点实测价格",
+   "death_cause": null,
+   "death_note": null,
+   "last_verified": "2026-12-24"
   },
   {
    "id": "fm-261224-096",
@@ -3431,7 +3757,11 @@
     "https://pypi.org/project/freelm/0.7.1/"
    ],
    "verifiability": "L3",
-   "verifiability_basis": "api.z.ai 需 key，目录不可匿名枚举 → L3"
+   "verifiability_basis": "api.z.ai 需 key，目录不可匿名枚举 → L3",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null,
+   "last_verified": "2026-12-24"
   },
   {
    "id": "fm-261224-097",
@@ -3465,7 +3795,11 @@
     "https://free-llm.com/guides/free-llm-apis-december-2026-what-changed"
    ],
    "last_verified": "2026-12-25",
-   "verifiability": "未评级"
+   "verifiability": "L4",
+   "verifiability_checked": "2026-12-26",
+   "verifiability_basis": "探测返回 0，非正常可达",
+   "death_cause": null,
+   "death_note": null
   },
   {
    "id": "fm-261224-098",
@@ -3500,7 +3834,11 @@
     "https://free-llm.com/guides/free-llm-apis-december-2026-what-changed"
    ],
    "verifiability": "L1",
-   "verifiability_basis": "api.meganova.ai 实测目录 → L1"
+   "verifiability_basis": "api.meganova.ai 实测目录 → L1",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null,
+   "last_verified": "2026-12-24"
   },
   {
    "id": "fm-261224-099",
@@ -3534,7 +3872,11 @@
     "https://free-llm.com/guides/free-llm-apis-december-2026-what-changed"
    ],
    "verifiability": "L4",
-   "verifiability_basis": "已失效或被域名层证伪 → L4"
+   "verifiability_basis": "已失效或被域名层证伪 → L4",
+   "death_cause": "shutdown",
+   "death_note": "Free inference experiment ended 2026-12-08. Announced in free-llm.com's Dec-2026 monthly report, not on the provider's own page.",
+   "last_verified": "2026-12-24",
+   "verifiability_checked": null
   },
   {
    "id": "fm-261224-100",
@@ -3568,7 +3910,11 @@
     "https://free-llm.com/guides/free-llm-apis-december-2026-what-changed"
    ],
    "verifiability": "L4",
-   "verifiability_basis": "已失效或被域名层证伪 → L4"
+   "verifiability_basis": "已失效或被域名层证伪 → L4",
+   "death_cause": "monetized",
+   "death_note": "Free tier withdrawn from December 2026. Same monthly report as a batch of three.",
+   "last_verified": "2026-12-24",
+   "verifiability_checked": null
   },
   {
    "id": "fm-261224-101",
@@ -3602,7 +3948,11 @@
     "https://free-llm.com/guides/free-llm-apis-december-2026-what-changed"
    ],
    "verifiability": "L4",
-   "verifiability_basis": "已失效或被域名层证伪 → L4"
+   "verifiability_basis": "已失效或被域名层证伪 → L4",
+   "death_cause": "monetized",
+   "death_note": "Free tier withdrawn from December 2026, same batch. Service still operating, now paid.",
+   "last_verified": "2026-12-24",
+   "verifiability_checked": null
   },
   {
    "id": "fm-261225-102",
@@ -3641,7 +3991,10 @@
    ],
    "last_verified": "2026-12-25",
    "verifiability": "L2",
-   "verifiability_basis": "integrate.api.nvidia.com 实测目录 → L2"
+   "verifiability_basis": "integrate.api.nvidia.com 实测目录 → L2",
+   "death_cause": null,
+   "death_note": null,
+   "verifiability_checked": null
   }
  ],
  "watchlist": [
@@ -4609,26 +4962,145 @@
   {
    "date": "2026-12-25",
    "target": "fm-261223-091 / Inferaft",
-   "wrong": "12-24 用 inferaft.ai 判 NXDOMAIN，认定条目已死",
-   "right": "真实域名 inferaft.com，站点与 /pricing 均 200，免费档 10M tokens/日 DeepSeek V4.1 Flash、免卡、Google 登录、至 2027-01-08 UTC",
-   "cause": "只测了 .ai 一个 TLD 就下结论；域名本身是从第三方清单抄来的，未核对品牌与 TLD",
-   "rule": "NXDOMAIN 判死前必须做 TLD 枚举（.ai/.com/.io/.dev/.app/.co）+ 核对页面 title 与品牌一致"
+   "wrong": "12-24 probed inferaft.ai only, got NXDOMAIN, and recorded the entry as dead.",
+   "right": "The real domain is inferaft.com. Homepage 200 / 244,405B, /pricing 200 / 268,511B. Free tier: 10M tokens/day on DeepSeek V4.1 Flash, 4M cap per rolling 5-hour window, Google sign-in, no card, first 25,000 workspaces, until 2027-01-08 UTC.",
+   "cause": "Only one TLD was tested. The domain came from a third-party list and was never checked against the brand.",
+   "rule": "Never declare dead on one TLD. Enumerate .ai/.com/.io/.dev/.app/.co and compare the page title to the brand.",
+   "kind": "verdict_flip",
+   "severity": "high",
+   "evidence": "GET https://inferaft.com/ 200; GET https://inferaft.com/v1/models 401 (endpoint alive); api.inferaft.com 000",
+   "original_zh": {
+    "wrong": "12-24 用 inferaft.ai 判 NXDOMAIN，认定条目已死",
+    "right": "真实域名 inferaft.com，站点与 /pricing 均 200，免费档 10M tokens/日 DeepSeek V4.1 Flash、免卡、Google 登录、至 2027-01-08 UTC",
+    "cause": "只测了 .ai 一个 TLD 就下结论；域名本身是从第三方清单抄来的，未核对品牌与 TLD",
+    "rule": "NXDOMAIN 判死前必须做 TLD 枚举（.ai/.com/.io/.dev/.app/.co）+ 核对页面 title 与品牌一致",
+    "evidence": "GET https://inferaft.com/ 200; GET https://inferaft.com/v1/models 401 (endpoint alive); api.inferaft.com 000"
+   }
   },
   {
    "date": "2026-12-25",
    "target": "fm-261223-088 / Plugsky",
-   "wrong": "12-24 用 plugsky.ai 判 NXDOMAIN",
-   "right": "真实域名 plugsky.com，首页 200 / 211,365B，api.plugsky.com/v1/models 200 / 47 条",
-   "cause": "同上：TLD 错记 + 单 TLD 判定",
-   "rule": "同上"
+   "wrong": "12-24 probed plugsky.ai, got NXDOMAIN, recorded as dead.",
+   "right": "The real domain is plugsky.com. Homepage 200 / 211,365B, title 'The Flat-Rate AI API for Every Model'. api.plugsky.com/v1/models returns 200 / 66,515B / 47 ids.",
+   "cause": "Same single-TLD error, same third-party list.",
+   "rule": "Same rule. Also: read the business model before writing the quota. Plugsky is flat-rate subscription, not a per-token allowance — 'free tier' here means a trial threshold, not tokens per day.",
+   "kind": "verdict_flip",
+   "severity": "high",
+   "evidence": "GET https://api.plugsky.com/v1/models 200 / 66,515B / 47; no pricing field anywhere (L2)",
+   "original_zh": {
+    "wrong": "12-24 用 plugsky.ai 判 NXDOMAIN",
+    "right": "真实域名 plugsky.com，首页 200 / 211,365B，api.plugsky.com/v1/models 200 / 47 条",
+    "cause": "同上：TLD 错记 + 单 TLD 判定",
+    "rule": "同上",
+    "evidence": "GET https://api.plugsky.com/v1/models 200 / 66,515B / 47; no pricing field anywhere (L2)"
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "cause_misdiagnosis",
+   "severity": "medium",
+   "target": "fm-261224-097 / Poixe AI",
+   "wrong": "12-24 recorded 'domain does not resolve' and rated it very low.",
+   "right": "poixe.com does resolve — it answers 503 with a 91-byte body and no title. The host is up and the service is unavailable. poixe.ai is still NXDOMAIN.",
+   "cause": "NXDOMAIN and 503 were treated as the same verdict. They are not: one means nothing is there, the other means something is there and broken.",
+   "rule": "Record the status code separately from the verdict. 503 is a live host with a dead service; it can come back tomorrow.",
+   "evidence": "poixe.com 503 / 91B; poixe.ai NXDOMAIN; api.poixe.ai 000"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "cause_misdiagnosis",
+   "severity": "high",
+   "target": "fm-261223-085 / GrexLabs",
+   "wrong": "12-23 concluded the 429 was a UTC-midnight quota reset and that waiting would fix it.",
+   "right": "Three consecutive days of 429 + error code 1027, crossing three UTC midnights, zero successful calls in a 48-hour window. Reset is not availability.",
+   "cause": "Assumed the counter resets to a usable state. It resets to zero and is immediately consumed again by anonymous traffic.",
+   "rule": "On 429, read the body. 1027 with no successful call in 48h means the free capacity is permanently below demand — change source, do not wait, do not rotate IP or UA.",
+   "evidence": "GET/POST grexlabs.in/api/v1/models + /chat/completions -> 429 / 17B 'error code: 1027', 12-23/24/25"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "domain_typo",
+   "severity": "medium",
+   "target": "fm-261223-090 / AxForge (merged into fm-261204-062)",
+   "wrong": "12-23 recorded the domain as axforge.eu, which does not exist.",
+   "right": "The domain is axforge.ai. The duplicate entry was removed on 12-24 and merged into the 12-04 record.",
+   "cause": "The TLD was typed from memory during a bulk import instead of being copied from the source.",
+   "rule": "Domains are copied, never retyped. A bulk import gets a resolve check per row before it is written.",
+   "evidence": "axforge.eu NXDOMAIN; axforge.ai resolves"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "same_name_trap",
+   "severity": "medium",
+   "target": "watch-61 / Kado",
+   "wrong": "The AI-side Kado was treated as having 'no credible entry point' after the .ai domain failed.",
+   "right": "kado.com resolves fine — 200 / 172,289B — but its title is 'Kado.com - It's All About the Cake'. It is a cake shop. kado.app and kado.co resolve to other owners.",
+   "cause": "A resolving domain was assumed to be the same entity. Same name is not same business.",
+   "rule": "After resolving, read the title and the first hundred words. A live domain with the wrong business is more deceptive than NXDOMAIN, because it passes the resolve check.",
+   "evidence": "kado.com 200 / 172,289B title checked; kado.ai NXDOMAIN"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "source_quality",
+   "severity": "high",
+   "target": "fm-261209-074 / AetherComputee",
+   "wrong": "12-23 re-recorded this provider from a low-quality source and overwrote the 12-09 record that had been verified against the provider's own ToS (50M/month, 5M/day manual claim window).",
+   "right": "The 12-09 record stands. The 12-23 duplicate was deleted on 12-24 and merged back.",
+   "cause": "A new, worse source was allowed to overwrite an older, better one simply because it was newer.",
+   "rule": "Source quality outranks recency. A new record may only replace an old one if it is at least as well sourced.",
+   "evidence": "dedup_log entry 2026-12-24: fm-261223-093 merged into fm-261209-074"
   }
  ],
  "verifiability_counts": {
-  "未评级": 45,
-  "L2": 23,
-  "L3": 4,
-  "L1": 17,
-  "L4": 11
+  "L1": 18,
+  "L2": 56,
+  "L3": 14,
+  "L4": 12
  },
- "verifiability_rule": "L1 公开端点带完整 pricing，可算出免费位；L2 目录公开但无 pricing（全站无字段，或仅少数条目缺字段）；L3 需 key 才能看目录，额度全靠官方自述；L4 域名不解析 / 无独立第三方 / 额度异常高于同类 2-3 个数量级。只对 L1、L2 投入核实成本。"
+ "verifiability_rule": "L1 公开端点带完整 pricing，可算出免费位；L2 目录公开但无 pricing（全站无字段，或仅少数条目缺字段）；L3 需 key 才能看目录，额度全靠官方自述；L4 域名不解析 / 无独立第三方 / 额度异常高于同类 2-3 个数量级。只对 L1、L2 投入核实成本。",
+ "correction_kind_legend": {
+  "verdict_flip": "判死判错：当时说没了，其实还活着",
+  "cause_misdiagnosis": "死因判错：确实不可用，但原因写错了",
+  "domain_typo": "域名抄错：把 A 记成 B，再用错的去证伪",
+  "same_name_trap": "同名陷阱：域名活着，但是另一家生意",
+  "source_quality": "信源降级：用低质新来源推翻了高质旧记录"
+ },
+ "entry_schema": {
+  "version": 2,
+  "field_count": 25,
+  "fields": [
+   "credibility",
+   "credit_card_required",
+   "data_training",
+   "death_cause",
+   "death_note",
+   "first_found",
+   "free_mode",
+   "id",
+   "key_required",
+   "language",
+   "last_verified",
+   "limits",
+   "name",
+   "phone_required",
+   "region",
+   "sources",
+   "status",
+   "supply_chain",
+   "tos_risk",
+   "type",
+   "upstream_endpoint",
+   "url",
+   "verifiability",
+   "verifiability_basis",
+   "verifiability_checked"
+  ],
+  "conditional_null": [
+   "death_cause",
+   "death_note",
+   "verifiability_basis",
+   "verifiability_checked"
+  ],
+  "note": "所有条目键集完全一致；不适用字段写 null 而非缺键，下游无需再猜字段是否存在。CSV 为其 27 列投影（含 verifiability / death_cause / death_note）。"
+ }
 }
