@@ -17,11 +17,12 @@ This project has been recording both since **2026-11-01** without a gap. That ar
 
 | | |
 |---|---|
-| Entries | 84 tracked, each with last-checked date and days live |
-| Daily archive | 52 consecutive days (2026-11-01 → 2026-12-22) |
+| Entries | 100 tracked, each with last-checked date, days live and an evidence grade |
+| Daily archive | 55 consecutive days (2026-11-01 → 2026-12-25) |
 | Languages | 17 (en, zh-CN, zh-TW, ja, ko, es, fr, de, pt, ru, ar, he, hi, th, vi, id, tl) |
-| Pages | ~2,380, statically generated |
-| Keyless gateways | 31 entries — the category most lists skip, because it needs actual probing |
+| Pages | 2,722 static URLs |
+| Keyless gateways | 32 entries — the category most lists skip, because it needs actual probing |
+| Corrections | 7 logged corrections, 5 kinds — every reversal kept, not deleted |
 
 ## Repository layout
 
@@ -30,8 +31,16 @@ build/parse_reports.py   turn daily HTML reports into a structured time series
 build/build_site.py      static site generator (no framework, no JS bundle)
 build/gates.py           deploy gates: contrast, hreflang, thin pages, JSON-LD
 src/i18n.py              17-language UI dictionary
-data/                    current snapshot (see licence note)
+src/*_i18n.py            per-page dictionaries (dead-ends, redundancy, evidence grades)
+data/                    current snapshot + redundancy probe result (see licence note)
 ```
+
+## Redundancy, not provider count
+
+`https://free.viviai.com/en/overlap/` intersects the free model lists of 16 keyless
+gateways. It exists because a count of integrations answers nothing: filtering on a
+`:free` suffix makes one gateway look 100% contained in another, while counting every
+zero-priced id shows each side owning ids the other lacks. Both numbers are published.
 
 ## Reproduce
 
