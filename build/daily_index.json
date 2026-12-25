@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24",
- "count": 54,
+ "generated": "2026-12-25",
+ "count": 55,
  "days": [
   {
    "date": "2026-11-01",
@@ -6336,6 +6336,153 @@
    ],
    "picks_total": 8,
    "bytes": 27459
+  },
+  {
+   "date": "2026-12-25",
+   "title": "免费羊毛日报 · 2026-12-25",
+   "entry_count": 100,
+   "sections": [
+    {
+     "no": "01",
+     "title": "今日最值得领",
+     "sub": "今天只有一条真新增，但它补的是全库最大的空白",
+     "picks": [
+      {
+       "name": "NVIDIA NIM 免费端点",
+       "tags": [
+        {
+         "cls": "hot",
+         "text": "唯一真·新增"
+        },
+        {
+         "cls": "free",
+         "text": "免绑卡"
+        }
+       ],
+       "body": "注册建 nvapi- Key，端点 https://integrate.api.nvidia.com/v1，OpenAI 兼容。我方实测：GET /v1/models 无 key → 200 / 3,597B / 33 个模型（匿名可读目录）；POST /v1/chat/completions 无 key → 401 / 19B Unauthorized access——服务存活、需鉴权、免信用卡。",
+       "meta": "为什么它值得单占一格：33 条里真正扎眼的是非对话层——nv-embedqa-mistral-7b-v2、llama-3.2-nv-embedqa-1b-v1、nemotron-3.5-embed-1b/8b、llama-3.2-nemoretriever-1b-vlm-embed-v1（视觉嵌入）、llama-3.1-nemotron-safety-guard-8b-v3（内容护栏）、nvclip、fastino/gliner2-pii（PII 抽取）。本库 99 条里，嵌入 + 重排 + 护栏这一层几乎是空白——多数免费网关只给对话模型。NVIDIA 一个人把这块补齐了。额度口径有分歧：Token FBI 称 43 个免费端点、无截止日；aiblogly 称 10,000 请求/日；我方匿名实测只能看到 33 条。以实测 33 为准，差额可能是登录后才可见。已从 NIM 下线：Mistral Large 4、Gemma 4 31B（free-llm.com 12-22）。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "02",
+     "title": "两条翻案：昨天判死的，其实活着",
+     "sub": "12-24 的\"NXDOMAIN 判死\"执行错了，错在只测了一个后缀",
+     "picks": [
+      {
+       "name": "Inferaft（.com 而非 .ai）",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "已翻案 · 有效"
+        },
+        {
+         "cls": "hot",
+         "text": "额度不小"
+        }
+       ],
+       "body": "官方首页与 /pricing 均实读：每日 1,000 万 tokens，仅 DeepSeek V4.1 Flash 一个模型；任意 5 小时窗口上限 400 万 tokens；Google 登录即可、免信用卡；活动至 2027-01-08 UTC；限前 25,000 个 workspace，且官方写「subject to available capacity」。inferaft.com/v1/models 无 key 返 401 / 82B 证活；api.inferaft.com 子域根本不存在（000）——这也是昨天误判的一环。",
+       "meta": "风控坑：单模型、单日 1000 万 token 看着很大，但只有一条腿，没有备用模型，不能进关键路径。付费档同页可读（Lite $10≈$36 用量 / Max $50≈$186 / Ultra $100≈$373），说明免费档是订阅漏斗入口，到期后大概率收紧。可验证性 L1。"
+      },
+      {
+       "name": "Plugsky（.com 而非 .ai）",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "已翻案 · 有效"
+        },
+        {
+         "cls": "warn",
+         "text": "平费不是配额"
+        }
+       ],
+       "body": "首页 200 / 211,365B，title 与品牌一致；GET https://api.plugsky.com/v1/models → 200 / 66,515B / 47 条，模型名是自研别名（plugsky-micro / plugsky-lite / plugsky-plus / plugsky-translate / plugsky-gpu-27b），响应无 pricing 字段 → L2。",
+       "meta": "一个概念要掰开：它是包月平费（\"No per-token bills. No per-token overage\"），不是 token 配额制。所以\"免费层\"在这里的含义是平费档的试用门槛，不是\"每天给你多少 token\"。把它当成额度表来读会完全读错。另：12-23 第三方记录称其「公布 500 请求/日、实发约 100 请求/日」，公布值与实发值有偏差，接入按实发规划。"
+      }
+     ],
+     "extra": []
+    },
+    {
+     "no": "03",
+     "title": "网关健康",
+     "sub": "17 站目录 + 26 次 GET + 8 次零 key 推理（对比 12-24）",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "04",
+     "title": "冗余的错觉",
+     "sub": "今天唯一一条真正的结构性发现",
+     "picks": [],
+     "extra": []
+    },
+    {
+     "no": "05",
+     "title": "今日灵感",
+     "sub": "INS-319~323，五条都能直接落进 free.viviai.com",
+     "picks": [
+      {
+       "name": "INS-319 · 域名证伪必须做成\"按后缀穷举\"的函数，不是一条 getent",
+       "tags": [
+        {
+         "cls": "warn",
+         "text": "流程"
+        }
+       ],
+       "body": "昨天立的规则是 getent hosts inferaft.ai || echo NXDOMAIN。今天证明这条规则本身有 bug：只测一个后缀，会把\"我记错了 TLD\"误判成\"域名不存在\"，一次误杀两个活渠道。",
+       "meta": "落地：写成函数 dead_or_alive(name)，循环 ai/com/io/dev/app/co 六个后缀；任一命中即返回 HIT；命中的还要拉 title 比对品牌（kado.com 解析正常，但那是家蛋糕店）。三条同时满足才判死：多后缀全 NXDOMAIN + 连续两日 000 + 无独立第三方。这个函数进采集流水线第 0 步。"
+      },
+      {
+       "name": "INS-320 · 429 要分三类，处置方式完全相反",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "工程"
+        }
+       ],
+       "body": "同样返回 429，今天同时看到了两种截然相反的结局：OVH 隔日恢复 200，GrexLabs 连续三日仍是 1027。而 OpenCode 在 400/429 之间摇摆，正文始终是同一个 FreeUsageLimitError。",
+       "meta": "落地：冷却型（无实质正文，分钟级恢复）→ 等；配额打穿型（正文带 1027 这类配额码，跨零点不恢复）→ 立刻换源；策略型（正文是订阅话术）→ 判政策变了。看正文，不看状态码——这一条应写进站点的错误码解释页，且按\"错误语义变迁时间线\"来呈现（INS-310 的落地形态）。"
+      },
+      {
+       "name": "INS-321 · 免费位会轮换，探针不能硬编码 model id",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "工程"
+        }
+       ],
+       "body": "本轮 :free 推理探测沿用了上一轮记下的 x-ai/grok-4-fast:free，返回 404 model does not exist。如果只看状态码，会得出\"Kilo 挂了\"的错误结论——但它的目录 200、479 条都好好的，只是那个模型被淘汰了。",
+       "meta": "落地：探针必须先从当次 /models 动态抽 :free 样本再打推理，脚本里一个 model id 都不许写死。\"模型下架\"与\"网关故障\"处置相反：前者是从清单里删掉，后者是换源或等待。这个区分值得在数据源里单开一个 last_model_rotation 时间戳。"
+      },
+      {
+       "name": "INS-322 · 冗余度应该是一个可算的数字，而不是条目数",
+       "tags": [
+        {
+         "cls": "free",
+         "text": "产品"
+        }
+       ],
+       "body": "32 条免密网关，看上去很厚。但 Kilo 的 10 个 :free 100% 落在 OpenRouter 里——这两家在免费容量上是同一份。如果把每家网关的免费清单做两两交集，能得到一张\"真实上游拓扑图\"，而这个数字比条目总数有信息量得多。",
+       "meta": "落地：数据源加 free_pool_signature 字段（该条目当日免费 model id 的排序后哈希），站点上做一个「冗余度」页面：按 signature 分组，同一组内的网关合并显示为一份，并标注\"这 N 家共用同一上游\"。B 端授权卖的就是这张图——\"你有 30 个免费源，但实际只有 7 份独立容量\"这句话，比任何条目列表都值钱。"
+      },
+      {
+       "name": "INS-323 · 死路页仍只覆盖 16 条，而现有素材已够做 50+",
+       "tags": [
+        {
+         "cls": "warn",
+         "text": "增长+SEO"
+        }
+       ],
+       "body": "这是昨天列为\"本周最该补\"的事，今天仍然没动。而今天又新增了两条\"曾经判死、其实活着\"的翻案——这类\"还在吗？\"的页面，本身就有两种写法：真死（Hetzner 12-08 结束、Hyperbolic、Arli AI、BlockRun 转 x402）和假死（Inferaft、Plugsky 被我自己误判）。",
+       "meta": "落地：死路页拆成两栏——「确实没了」与「曾被误传没了，其实还在」。后者是独家内容：搜索「XXX 免费额度还有吗」的用户，最想看到的就是这一栏。而且它自带可信度——因为页面里写清了\"上一次是谁、在什么时候、用什么方法误判的\"。把纠错本身做成内容资产，这是本库唯一竞品抄不走的东西。"
+      }
+     ],
+     "extra": []
+    }
+   ],
+   "picks_total": 8,
+   "bytes": 24709
   }
  ]
 }
