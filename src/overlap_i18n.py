@@ -6,7 +6,7 @@
 OVERLAP = {
 "en": {
  "nav_overlap": "Redundancy",
- "h_overlap": "How redundant is the free supply",
+ "h_overlap": "Free LLM APIs that duplicate each other",
  "ov_intro": "Two gateways can both advertise a free tier and still serve the same upstream. This page intersects their free model lists, so you can see whether adding a gateway actually adds capacity.",
  "ov_stat_gw": "Gateways probed",
  "ov_stat_free": "Free model ids",
@@ -29,7 +29,7 @@ OVERLAP = {
 },
 "zh-cn": {
  "nav_overlap": "冗余度",
- "h_overlap": "免费供给有多冗余",
+ "h_overlap": "重复的免费大模型 API 有多少",
  "ov_intro": "两家网关可以都宣传有免费层，却在卖同一个上游。这一页把各家的免费模型清单两两求交集，用来回答一个问题：多接一家，到底有没有多出容量。",
  "ov_stat_gw": "已探测网关",
  "ov_stat_free": "免费模型 id",
@@ -52,7 +52,7 @@ OVERLAP = {
 },
 "zh-tw": {
  "nav_overlap": "冗餘度",
- "h_overlap": "免費供給有多冗餘",
+ "h_overlap": "重複的免費大模型 API 有多少",
  "ov_intro": "兩家網關可以都宣稱有免費層，卻在賣同一個上游。這一頁把各家的免費模型清單兩兩求交集，用來回答一個問題：多接一家，到底有沒有多出容量。",
  "ov_stat_gw": "已探測網關",
  "ov_stat_free": "免費模型 id",
@@ -75,7 +75,7 @@ OVERLAP = {
 },
 "ja": {
  "nav_overlap": "重複度",
- "h_overlap": "無料供給はどれだけ重複しているか",
+ "h_overlap": "重複している無料 LLM API",
  "ov_intro": "二つのゲートウェイがどちらも無料枠を掲げていても、同じ上流を売っていることがある。ここでは各社の無料モデル一覧を総当たりで交差させ、一社増やすことが本当に容量を増やすのかを見る。",
  "ov_stat_gw": "調査したゲートウェイ",
  "ov_stat_free": "無料モデル id",
@@ -98,7 +98,7 @@ OVERLAP = {
 },
 "ko": {
  "nav_overlap": "중복도",
- "h_overlap": "무료 공급은 얼마나 중복되는가",
+ "h_overlap": "중복되는 무료 LLM API",
  "ov_intro": "두 게이트웨이가 모두 무료 등급을 내세워도 같은 업스트림을 파는 경우가 있다. 여기서는 각 사의 무료 모델 목록을 서로 교차해, 한 곳을 더 붙이는 것이 정말 용량을 늘리는지 본다.",
  "ov_stat_gw": "탐색한 게이트웨이",
  "ov_stat_free": "무료 모델 id",
@@ -121,7 +121,7 @@ OVERLAP = {
 },
 "es": {
  "nav_overlap": "Redundancia",
- "h_overlap": "Cuánta redundancia hay en la oferta gratuita",
+ "h_overlap": "API LLM gratuitas que se solapan",
  "ov_intro": "Dos pasarelas pueden anunciar un nivel gratuito y aun así servir el mismo upstream. Aquí cruzamos sus listas de modelos gratuitos para ver si añadir una pasarela añade capacidad de verdad.",
  "ov_stat_gw": "Pasarelas sondeadas",
  "ov_stat_free": "Ids gratuitos",
@@ -144,7 +144,7 @@ OVERLAP = {
 },
 "fr": {
  "nav_overlap": "Redondance",
- "h_overlap": "Quelle redondance dans l'offre gratuite",
+ "h_overlap": "Les API LLM gratuites qui se recoupent",
  "ov_intro": "Deux passerelles peuvent toutes deux annoncer un palier gratuit et servir pourtant le même amont. Ici, nous croisons leurs listes de modèles gratuits pour voir si ajouter une passerelle ajoute réellement de la capacité.",
  "ov_stat_gw": "Passerelles sondées",
  "ov_stat_free": "Ids gratuits",
@@ -167,7 +167,7 @@ OVERLAP = {
 },
 "de": {
  "nav_overlap": "Redundanz",
- "h_overlap": "Wie redundant ist das Gratisangebot",
+ "h_overlap": "Kostenlose LLM-APIs, die sich überschneiden",
  "ov_intro": "Zwei Gateways können beide eine Gratisstufe bewerben und trotzdem denselben Upstream bedienen. Hier werden ihre Listen kostenloser Modelle gekreuzt, um zu sehen, ob ein weiteres Gateway wirklich Kapazität bringt.",
  "ov_stat_gw": "Geprüfte Gateways",
  "ov_stat_free": "Gratis-Modell-IDs",
@@ -190,7 +190,7 @@ OVERLAP = {
 },
 "pt": {
  "nav_overlap": "Redundância",
- "h_overlap": "Quanta redundância há na oferta gratuita",
+ "h_overlap": "APIs LLM gratuitas que se sobrepõem",
  "ov_intro": "Dois gateways podem anunciar um nível gratuito e ainda assim servir o mesmo upstream. Aqui cruzamos as listas de modelos gratuitos para ver se adicionar um gateway realmente acrescenta capacidade.",
  "ov_stat_gw": "Gateways sondados",
  "ov_stat_free": "Ids gratuitos",
@@ -213,7 +213,7 @@ OVERLAP = {
 },
 "ru": {
  "nav_overlap": "Дублирование",
- "h_overlap": "Насколько дублируется бесплатная выдача",
+ "h_overlap": "Бесплатные LLM API, которые дублируют друг друга",
  "ov_intro": "Два шлюза могут оба рекламировать бесплатный тариф и при этом обслуживать один и тот же апстрим. Здесь списки бесплатных моделей пересекаются, чтобы понять, добавляет ли ещё один шлюз реальную ёмкость.",
  "ov_stat_gw": "Проверено шлюзов",
  "ov_stat_free": "Бесплатных id",
@@ -236,7 +236,7 @@ OVERLAP = {
 },
 "ar": {
  "nav_overlap": "التكرار",
- "h_overlap": "ما مقدار تكرار العرض المجاني",
+ "h_overlap": "واجهات LLM المجانية المكرّرة",
  "ov_intro": "قد يعلن موقعان عن طبقة مجانية وكلاهما يخدم المنبع نفسه. هنا نتقاطع قوائم النماذج المجانية لنرى هل إضافة بوابة تزيد السعة فعلًا.",
  "ov_stat_gw": "بوابات مفحوصة",
  "ov_stat_free": "معرّفات مجانية",
@@ -259,7 +259,7 @@ OVERLAP = {
 },
 "he": {
  "nav_overlap": "כפילות",
- "h_overlap": "כמה כפילות יש בהיצע החינמי",
+ "h_overlap": "ממשקי LLM חינמיים שחופפים זה לזה",
  "ov_intro": "שני שערים יכולים שניהם לפרסם מסלול חינמי ובכל זאת להגיש מאותו upstream. כאן מצליבים את רשימות המודלים החינמיים כדי לראות אם הוספת שער מוסיפה קיבולת.",
  "ov_stat_gw": "שערים שנבדקו",
  "ov_stat_free": "מזהי מודל חינמיים",
@@ -282,7 +282,7 @@ OVERLAP = {
 },
 "hi": {
  "nav_overlap": "अतिरेक",
- "h_overlap": "मुफ़्त आपूर्ति में कितना अतिरेक है",
+ "h_overlap": "एक-दूसरे से टकराने वाले मुफ़्त LLM API",
  "ov_intro": "दो गेटवे दोनों मुफ़्त टियर का दावा कर सकते हैं और फिर भी एक ही अपस्ट्रीम पर चल सकते हैं। यहाँ मुफ़्त मॉडल सूचियों का टकराव करके देखा गया है कि एक और गेटवे जोड़ने से सचमुच क्षमता बढ़ती है या नहीं।",
  "ov_stat_gw": "जाँचे गए गेटवे",
  "ov_stat_free": "मुफ़्त मॉडल id",
@@ -305,7 +305,7 @@ OVERLAP = {
 },
 "th": {
  "nav_overlap": "ความซ้ำซ้อน",
- "h_overlap": "อุปทานฟรีซ้ำซ้อนแค่ไหน",
+ "h_overlap": "LLM API ฟรีที่ซ้ำกัน",
  "ov_intro": "เกตเวย์สองรายอาจประกาศชั้นฟรีทั้งคู่แต่ขายอัปสตรีมเดียวกัน หน้านี้ตัดกันรายการโมเดลฟรีของแต่ละราย เพื่อดูว่าการเพิ่มเกตเวย์อีกหนึ่งรายเพิ่มกำลังได้จริงหรือไม่",
  "ov_stat_gw": "เกตเวย์ที่ตรวจ",
  "ov_stat_free": "โมเดลฟรี (id)",
@@ -328,7 +328,7 @@ OVERLAP = {
 },
 "vi": {
  "nav_overlap": "Mức trùng lặp",
- "h_overlap": "Nguồn cung miễn phí trùng lặp đến đâu",
+ "h_overlap": "Các LLM API miễn phí trùng nhau",
  "ov_intro": "Hai gateway có thể cùng quảng cáo gói miễn phí mà vẫn phục vụ cùng một upstream. Trang này giao các danh sách mô hình miễn phí để xem thêm một gateway có thực sự thêm công suất.",
  "ov_stat_gw": "Gateway đã dò",
  "ov_stat_free": "Id mô hình miễn phí",
@@ -351,7 +351,7 @@ OVERLAP = {
 },
 "id": {
  "nav_overlap": "Redundansi",
- "h_overlap": "Seberapa redundan pasokan gratis",
+ "h_overlap": "LLM API gratis yang tumpang tindih",
  "ov_intro": "Dua gateway bisa sama-sama mengiklankan tingkat gratis namun melayani upstream yang sama. Halaman ini menyilangkan daftar model gratis mereka untuk melihat apakah menambah gateway benar-benar menambah kapasitas.",
  "ov_stat_gw": "Gateway diperiksa",
  "ov_stat_free": "Id model gratis",
@@ -374,7 +374,7 @@ OVERLAP = {
 },
 "tl": {
  "nav_overlap": "Kalabisan",
- "h_overlap": "Gaano kalabisan ang libreng suplay",
+ "h_overlap": "Mga libreng LLM API na magkatulad",
  "ov_intro": "Maaaring parehong mag-anunsyo ng libreng tier ang dalawang gateway pero iisa ang upstream. Pinagtatagpo rito ang listahan ng libreng modelo para makita kung talagang dumaragdag ang kapasidad kapag may idinagdag na gateway.",
  "ov_stat_gw": "Mga gateway na sinuri",
  "ov_stat_free": "Libreng model id",

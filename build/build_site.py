@@ -274,8 +274,9 @@ def page(lang, path_after_lang, title, desc, body, jsonld=None, rtl=False):
     d = t(lang, "site_name")
     # description 兜底：过短时补站点描述，保证各语种都够长
     desc = (desc or "").strip()
-    if len(desc) < 70:
-        desc = f"{desc} · {t(lang,'site_desc')}" if desc else t(lang, "site_desc")
+    _sd = t(lang, "site_desc")
+    if len(desc.encode("utf-8")) < 110 and desc != _sd and _sd not in desc:
+        desc = f"{desc} · {_sd}" if desc else _sd
     canon = f"{BASE}/{lang}{path_after_lang}"
     ld = ""
     if jsonld:
@@ -409,7 +410,7 @@ def view_home(lang, raw, daily, entries, rtl):
              "A list of live links copies easily and goes stale in a week. A record of what died, when, and why is expensive to produce, and it is the part that tells you whether a free tier you just found will still exist next month."),
         ]
         items = "".join(f"<dt>{esc(q)}</dt><dd>{esc(a)}</dd>" for q, a in QA)
-        faq_html = f'<h2>Questions this dataset answers</h2><dl class="qa">{items}</dl>'
+        faq_html = f'<h2>Questions people ask about free LLM APIs</h2><dl class="qa">{items}</dl>'
         faq_ld = {
             "@context": "https://schema.org",
             "@type": "FAQPage",
@@ -697,7 +698,7 @@ def view_dead(lang, raw, entries, rtl):
     rules = "".join(f"<li>{esc(t(lang,'dead_rule_%d' % (i+1)))}</li>" for i in range(3))
 
     body = f"""
-<h1>{esc(t(lang,'dead_title'))}</h1>
+<h1>{esc(t(lang,'h_dead'))}</h1>
 <p class="lede">{esc(t(lang,'dead_intro'))}</p>
 <p style="font-size:13px;color:var(--fg3)">{esc(t(lang,'english_only'))}</p>
 {stats}
@@ -723,7 +724,7 @@ def view_dead(lang, raw, entries, rtl):
     ld = {
         "@context": "https://schema.org",
         "@type": "ItemList",
-        "name": t(lang, "dead_title"),
+        "name": t(lang, "h_dead"),
         "description": t(lang, "dead_d_confirmed"),
         "numberOfItems": len(dead) + len(flips) + len(others),
         "itemListElement": [
@@ -731,8 +732,8 @@ def view_dead(lang, raw, entries, rtl):
             for i, c in enumerate(corrs)
         ],
     }
-    return page(lang, "/dead-ends/", f"{t(lang,'dead_title')} · {t(lang,'site_name')}",
-                t(lang, "dead_intro"), body, ld, rtl)
+    return page(lang, "/dead-ends/", f"{t(lang,'h_dead')} · {t(lang,'site_name')}",
+                t(lang, "dead_desc"), body, ld, rtl)
 
 
 def load_overlap():
