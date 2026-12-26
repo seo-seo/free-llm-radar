@@ -384,7 +384,7 @@ def view_home(lang, raw, daily, entries, rtl):
              + f'<p class="sparkcap"><span dir="ltr"><bdi>{esc(days[-30]["date"])}</bdi> - <bdi>{esc(days[-1]["date"])}</bdi></span>'
              + f'<span>{esc(t(lang,"lbl_total"))} {maxv}</span></p>')
 
-    dead_n = sum(1 for e in entries if e["status_key"] == "st_dead")
+    dead_n = (raw.get("status_counts") or {}).get("失效", 0) or sum(1 for e in entries if e.get("status") == "失效")
     flip_n = sum(1 for c in raw.get("correction_log", []) if c.get("kind") == "verdict_flip")
 
     body = f"""
