@@ -26,10 +26,10 @@ LANGS = [
 T = {}
 
 T["en"] = {
- "site_name":"Free LLM Radar","site_tagline":"Which free model quotas are still live today, and since when",
- "site_desc":"A daily-verified tracker of free LLM API tiers, keyless gateways and signup credits. Every entry carries the day it was last checked, how long it has been live, and what happened before.",
+ "site_name":"Free LLM Radar","site_tagline":"Free LLM APIs and free AI tokens, checked every day",
+ "site_desc":"Free LLM APIs and free AI tokens, checked daily: keyless gateways, signup credits, free tiers, each with its last-verified date and how long it has stayed live.",
  "nav_home":"Home","nav_models":"All entries","nav_daily":"Daily archive","nav_dead":"Dead ends","nav_method":"Method",
- "h_home":"Today's free LLM supply","h_models":"Every tracked entry","h_daily":"Daily archive","h_dead":"Dead ends","h_method":"How we verify",
+ "h_home":"Free LLM APIs, still live today","h_models":"All free LLM APIs","h_daily":"Free LLM API changes, day by day","h_dead":"Free LLM APIs that stopped working","h_method":"How we verify",
  "lbl_total":"Entries","lbl_instock":"Live","lbl_days":"Days archived","lbl_first_found":"First seen","lbl_last_verified":"Last checked",
  "lbl_in_stock_days":"Days live","lbl_provider":"Name","lbl_type":"Type","lbl_region":"Region","lbl_endpoint":"Upstream endpoint",
  "lbl_quota":"Quota","lbl_rpm":"RPM","lbl_rpd":"RPD","lbl_tpm":"TPM","lbl_concurrent":"Concurrent",
@@ -52,10 +52,10 @@ T["en"] = {
  "since_note":"Days live counts from the day this project first recorded the entry (2026-11-01 at the earliest), not from the provider's launch date.",
 }
 T["zh-cn"] = {
- "site_name":"免费模型雷达","site_tagline":"今天还有哪些免费额度活着，以及它们活了多久",
- "site_desc":"每日核验的免费大模型 API 额度、免密网关与注册赠送追踪。每条都带最后核验日、在架天数与来龙去脉。",
+ "site_name":"免费模型雷达","site_tagline":"每日核验的免费大模型 API 与 AI Token",
+ "site_desc":"每日核验的免费大模型 API 与 AI Token 清单：免密网关、注册赠送、免费额度，每条都写明最后一次核验日期与已在线天数。",
  "nav_home":"首页","nav_models":"全部条目","nav_daily":"每日存档","nav_dead":"死路记录","nav_method":"核查方法",
- "h_home":"今天的免费模型供给","h_models":"全部在册条目","h_daily":"每日存档","h_dead":"死路记录","h_method":"我们怎么核验",
+ "h_home":"免费大模型 API，今天还在线的","h_models":"全部免费大模型 API","h_daily":"免费大模型 API 的逐日变动","h_dead":"已经失效的免费大模型 API","h_method":"我们怎么核验",
  "lbl_total":"条目","lbl_instock":"在架","lbl_days":"已存档天数","lbl_first_found":"首次发现","lbl_last_verified":"最后核验",
  "lbl_in_stock_days":"在架天数","lbl_provider":"名称","lbl_type":"类型","lbl_region":"地区","lbl_endpoint":"上游端点",
  "lbl_quota":"额度","lbl_rpm":"每分钟请求","lbl_rpd":"每日请求","lbl_tpm":"每分钟 Token","lbl_concurrent":"并发",
@@ -78,10 +78,10 @@ T["zh-cn"] = {
  "since_note":"「在架天数」自本项目首次记录该条目起算（最早 2026-11-01），不等于提供方的上线日期。",
 }
 T["zh-tw"] = {
- "site_name":"免費模型雷達","site_tagline":"今天還有哪些免費額度活著，以及它們活了多久",
- "site_desc":"每日查核的免費大模型 API 額度、免密閘道與註冊贈送追蹤。每條都附最後查核日、在架天數與來龍去脈。",
+ "site_name":"免費模型雷達","site_tagline":"每日核驗的免費大模型 API 與 AI Token",
+ "site_desc":"每日核驗的免費大模型 API 與 AI Token 清單：免密網關、註冊贈送、免費額度，每條都寫明最後一次核驗日期與已上線天數。",
  "nav_home":"首頁","nav_models":"全部條目","nav_daily":"每日存檔","nav_dead":"死路記錄","nav_method":"查核方法",
- "h_home":"今天的免費模型供給","h_models":"全部在冊條目","h_daily":"每日存檔","h_dead":"死路記錄","h_method":"我們怎麼查核",
+ "h_home":"免費大模型 API，今天還在線的","h_models":"全部免費大模型 API","h_daily":"免費大模型 API 的逐日變動","h_dead":"已經失效的免費大模型 API","h_method":"我們怎麼查核",
  "lbl_total":"條目","lbl_instock":"在架","lbl_days":"已存檔天數","lbl_first_found":"首次發現","lbl_last_verified":"最後查核",
  "lbl_in_stock_days":"在架天數","lbl_provider":"名稱","lbl_type":"類型","lbl_region":"地區","lbl_endpoint":"上游端點",
  "lbl_quota":"額度","lbl_rpm":"每分鐘請求","lbl_rpd":"每日請求","lbl_tpm":"每分鐘 Token","lbl_concurrent":"併發",
@@ -104,10 +104,10 @@ T["zh-tw"] = {
  "since_note":"「在架天數」自本專案首次記錄該條目起算（最早 2026-11-01），不等於提供方的上線日期。",
 }
 T["ja"] = {
- "site_name":"無料LLMレーダー","site_tagline":"今日まだ使える無料枠はどれか、そしていつから使えているか",
- "site_desc":"無料のLLM API枠・キー不要ゲートウェイ・登録特典を毎日検証して追跡。各項目に最終確認日、稼働日数、経緯を記載。",
+ "site_name":"無料LLMレーダー","site_tagline":"毎日検証する無料 LLM API と AI トークン",
+ "site_desc":"毎日検証している無料 LLM API と AI トークンの一覧。キー不要ゲートウェイ、登録特典、無料枠を、最終確認日と稼働日数つきで載せています。",
  "nav_home":"ホーム","nav_models":"全項目","nav_daily":"日次アーカイブ","nav_dead":"失敗記録","nav_method":"検証方法",
- "h_home":"今日の無料モデル供給","h_models":"追跡中の全項目","h_daily":"日次アーカイブ","h_dead":"失敗記録","h_method":"検証のしかた",
+ "h_home":"今も使える無料 LLM API","h_models":"無料 LLM API 一覧","h_daily":"無料 LLM API の日次変化","h_dead":"使えなくなった無料 LLM API","h_method":"検証のしかた",
  "lbl_total":"項目","lbl_instock":"稼働中","lbl_days":"記録日数","lbl_first_found":"初回確認","lbl_last_verified":"最終確認",
  "lbl_in_stock_days":"稼働日数","lbl_provider":"名称","lbl_type":"種別","lbl_region":"地域","lbl_endpoint":"上流エンドポイント",
  "lbl_quota":"枠","lbl_rpm":"毎分リクエスト","lbl_rpd":"1日リクエスト","lbl_tpm":"毎分トークン","lbl_concurrent":"同時接続",
@@ -130,10 +130,10 @@ T["ja"] = {
  "since_note":"「稼働日数」は本プロジェクトが最初に記録した日（最短でも 2026-11-01）から数えたもので、提供元の提供開始日ではありません。",
 }
 T["ko"] = {
- "site_name":"무료 LLM 레이더","site_tagline":"오늘 아직 살아 있는 무료 할당량, 그리고 언제부터 살아 있었는지",
- "site_desc":"무료 LLM API 티어, 키 없는 게이트웨이, 가입 크레딧을 매일 검증해 추적합니다. 각 항목에 최종 확인일, 유지 일수, 이력을 표기합니다.",
+ "site_name":"무료 LLM 레이더","site_tagline":"매일 검증하는 무료 LLM API와 AI 토큰",
+ "site_desc":"매일 검증하는 무료 LLM API와 AI 토큰 목록. 키 없는 게이트웨이, 가입 크레딧, 무료 한도를 마지막 확인일과 유지 일수와 함께 적었습니다.",
  "nav_home":"홈","nav_models":"전체 항목","nav_daily":"일별 아카이브","nav_dead":"실패 기록","nav_method":"검증 방법",
- "h_home":"오늘의 무료 모델 공급","h_models":"추적 중인 전체 항목","h_daily":"일별 아카이브","h_dead":"실패 기록","h_method":"검증 방식",
+ "h_home":"오늘도 살아 있는 무료 LLM API","h_models":"무료 LLM API 전체","h_daily":"무료 LLM API 일별 변화","h_dead":"작동이 멈춘 무료 LLM API","h_method":"검증 방식",
  "lbl_total":"항목","lbl_instock":"가동 중","lbl_days":"기록 일수","lbl_first_found":"최초 발견","lbl_last_verified":"최종 확인",
  "lbl_in_stock_days":"가동 일수","lbl_provider":"이름","lbl_type":"유형","lbl_region":"지역","lbl_endpoint":"업스트림 엔드포인트",
  "lbl_quota":"할당량","lbl_rpm":"분당 요청","lbl_rpd":"일일 요청","lbl_tpm":"분당 토큰","lbl_concurrent":"동시 연결",
@@ -156,10 +156,10 @@ T["ko"] = {
  "since_note":"'가동 일수'는 이 프로젝트가 해당 항목을 처음 기록한 날(최소 2026-11-01)부터 계산하며, 제공자의 출시일과 같지 않습니다.",
 }
 T["es"] = {
- "site_name":"Radar LLM gratis","site_tagline":"Qué cuotas gratuitas siguen activas hoy y desde cuándo",
- "site_desc":"Seguimiento verificado a diario de niveles gratuitos de API LLM, pasarelas sin clave y créditos de registro. Cada entrada indica su última comprobación, sus días activos y su historial.",
+ "site_name":"Radar LLM gratis","site_tagline":"APIs de LLM gratis y tokens de IA, verificados a diario",
+ "site_desc":"APIs de LLM gratis y tokens de IA verificados cada día: pasarelas sin clave, créditos de registro y planes gratuitos, cada uno con su última fecha de comprobación y los días que lleva activo.",
  "nav_home":"Inicio","nav_models":"Todas las entradas","nav_daily":"Archivo diario","nav_dead":"Callejones sin salida","nav_method":"Método",
- "h_home":"La oferta gratuita de hoy","h_models":"Todas las entradas seguidas","h_daily":"Archivo diario","h_dead":"Callejones sin salida","h_method":"Cómo verificamos",
+ "h_home":"APIs de LLM gratis que siguen activas","h_models":"Todas las APIs de LLM gratis","h_daily":"Cambios diarios en las APIs de LLM gratis","h_dead":"APIs de LLM gratis que dejaron de funcionar","h_method":"Cómo verificamos",
  "lbl_total":"Entradas","lbl_instock":"Activas","lbl_days":"Días archivados","lbl_first_found":"Primera vez","lbl_last_verified":"Última comprobación",
  "lbl_in_stock_days":"Días activa","lbl_provider":"Nombre","lbl_type":"Tipo","lbl_region":"Región","lbl_endpoint":"Endpoint de origen",
  "lbl_quota":"Cuota","lbl_rpm":"RPM","lbl_rpd":"RPD","lbl_tpm":"TPM","lbl_concurrent":"Concurrentes",
@@ -182,10 +182,10 @@ T["es"] = {
  "since_note":"Los «días activa» se cuentan desde el primer registro en este proyecto (como muy pronto el 2026-11-01), no desde el lanzamiento del proveedor.",
 }
 T["fr"] = {
- "site_name":"Radar LLM gratuit","site_tagline":"Quels quotas gratuits sont encore actifs aujourd'hui, et depuis quand",
- "site_desc":"Suivi vérifié chaque jour des paliers gratuits d'API LLM, des passerelles sans clé et des crédits d'inscription. Chaque entrée indique sa dernière vérification, ses jours d'activité et son historique.",
+ "site_name":"Radar LLM gratuit","site_tagline":"API LLM gratuites et jetons IA, vérifiés chaque jour",
+ "site_desc":"API LLM gratuites et jetons IA vérifiés chaque jour : passerelles sans clé, crédits d'inscription et paliers gratuits, chacun avec sa dernière date de contrôle et son nombre de jours en ligne.",
  "nav_home":"Accueil","nav_models":"Toutes les entrées","nav_daily":"Archives quotidiennes","nav_dead":"Impasses","nav_method":"Méthode",
- "h_home":"L'offre gratuite du jour","h_models":"Toutes les entrées suivies","h_daily":"Archives quotidiennes","h_dead":"Impasses","h_method":"Notre vérification",
+ "h_home":"Les API LLM gratuites encore ouvertes","h_models":"Toutes les API LLM gratuites","h_daily":"Les changements quotidiens des API LLM gratuites","h_dead":"Les API LLM gratuites qui ont fermé","h_method":"Notre vérification",
  "lbl_total":"Entrées","lbl_instock":"Actives","lbl_days":"Jours archivés","lbl_first_found":"Première vue","lbl_last_verified":"Dernière vérification",
  "lbl_in_stock_days":"Jours d'activité","lbl_provider":"Nom","lbl_type":"Type","lbl_region":"Région","lbl_endpoint":"Point d'accès amont",
  "lbl_quota":"Quota","lbl_rpm":"RPM","lbl_rpd":"RPD","lbl_tpm":"TPM","lbl_concurrent":"Connexions",
@@ -208,10 +208,10 @@ T["fr"] = {
  "since_note":"Les « jours d'activité » sont comptés depuis la première consignation dans ce projet (au plus tôt le 2026-11-01), et non depuis le lancement chez le fournisseur.",
 }
 T["de"] = {
- "site_name":"Gratis-LLM-Radar","site_tagline":"Welche kostenlosen Kontingente heute noch laufen – und seit wann",
- "site_desc":"Täglich geprüfte Verfolgung kostenloser LLM-API-Tarife, schlüsselfreier Gateways und Registrierungsguthaben. Jeder Eintrag nennt letzte Prüfung, Laufzeit und Vorgeschichte.",
+ "site_name":"Gratis-LLM-Radar","site_tagline":"Kostenlose LLM-APIs und KI-Token, täglich geprüft",
+ "site_desc":"Kostenlose LLM-APIs und KI-Token, täglich geprüft: Gateways ohne Schlüssel, Anmeldeguthaben und Gratis-Tarife, jeweils mit letztem Prüfdatum und Zahl der Tage online.",
  "nav_home":"Start","nav_models":"Alle Einträge","nav_daily":"Tagesarchiv","nav_dead":"Sackgassen","nav_method":"Methode",
- "h_home":"Das heutige Gratis-Angebot","h_models":"Alle verfolgten Einträge","h_daily":"Tagesarchiv","h_dead":"Sackgassen","h_method":"Wie wir prüfen",
+ "h_home":"Kostenlose LLM-APIs, die noch laufen","h_models":"Alle kostenlosen LLM-APIs","h_daily":"Tägliche Änderungen bei kostenlosen LLM-APIs","h_dead":"Kostenlose LLM-APIs, die nicht mehr laufen","h_method":"Wie wir prüfen",
  "lbl_total":"Einträge","lbl_instock":"Aktiv","lbl_days":"Archivierte Tage","lbl_first_found":"Zuerst gesehen","lbl_last_verified":"Zuletzt geprüft",
  "lbl_in_stock_days":"Tage aktiv","lbl_provider":"Name","lbl_type":"Typ","lbl_region":"Region","lbl_endpoint":"Upstream-Endpunkt",
  "lbl_quota":"Kontingent","lbl_rpm":"RPM","lbl_rpd":"RPD","lbl_tpm":"TPM","lbl_concurrent":"Parallel",
@@ -234,10 +234,10 @@ T["de"] = {
  "since_note":"„Tage aktiv“ zählt ab der ersten Erfassung in diesem Projekt (frühestens 2026-11-01), nicht ab dem Start beim Anbieter.",
 }
 T["pt"] = {
- "site_name":"Radar LLM grátis","site_tagline":"Quais cotas gratuitas ainda estão ativas hoje — e desde quando",
- "site_desc":"Acompanhamento verificado diariamente de níveis gratuitos de API LLM, gateways sem chave e créditos de cadastro. Cada entrada traz a última verificação, os dias ativos e o histórico.",
+ "site_name":"Radar LLM grátis","site_tagline":"APIs de LLM grátis e tokens de IA, checados todo dia",
+ "site_desc":"APIs de LLM grátis e tokens de IA checados todo dia: gateways sem chave, créditos de cadastro e planos gratuitos, cada um com a última data de verificação e os dias no ar.",
  "nav_home":"Início","nav_models":"Todas as entradas","nav_daily":"Arquivo diário","nav_dead":"Ruas sem saída","nav_method":"Método",
- "h_home":"A oferta gratuita de hoje","h_models":"Todas as entradas monitoradas","h_daily":"Arquivo diário","h_dead":"Ruas sem saída","h_method":"Como verificamos",
+ "h_home":"APIs de LLM grátis que ainda funcionam","h_models":"Todas as APIs de LLM grátis","h_daily":"Mudanças diárias nas APIs de LLM grátis","h_dead":"APIs de LLM grátis que pararam de funcionar","h_method":"Como verificamos",
  "lbl_total":"Entradas","lbl_instock":"Ativas","lbl_days":"Dias arquivados","lbl_first_found":"Primeira vez","lbl_last_verified":"Última verificação",
  "lbl_in_stock_days":"Dias ativa","lbl_provider":"Nome","lbl_type":"Tipo","lbl_region":"Região","lbl_endpoint":"Endpoint de origem",
  "lbl_quota":"Cota","lbl_rpm":"RPM","lbl_rpd":"RPD","lbl_tpm":"TPM","lbl_concurrent":"Concorrência",
@@ -260,10 +260,10 @@ T["pt"] = {
  "since_note":"Os «dias ativa» contam desde o primeiro registro neste projeto (no mínimo 2026-11-01), não desde o lançamento no provedor.",
 }
 T["ru"] = {
- "site_name":"Радар бесплатных LLM","site_tagline":"Какие бесплатные квоты ещё живы сегодня — и с какого дня",
- "site_desc":"Ежедневно проверяемый трекер бесплатных тарифов LLM API, шлюзов без ключа и бонусов за регистрацию. У каждой записи есть дата последней проверки, срок в строю и история.",
+ "site_name":"Радар бесплатных LLM","site_tagline":"Бесплатные LLM API и AI-токены, проверяем ежедневно",
+ "site_desc":"Бесплатные LLM API и AI-токены, проверяемые каждый день: шлюзы без ключа, бонусы за регистрацию и бесплатные тарифы, у каждого дата последней проверки и число дней работы.",
  "nav_home":"Главная","nav_models":"Все записи","nav_daily":"Архив по дням","nav_dead":"Тупики","nav_method":"Методика",
- "h_home":"Бесплатное предложение сегодня","h_models":"Все отслеживаемые записи","h_daily":"Архив по дням","h_dead":"Тупики","h_method":"Как мы проверяем",
+ "h_home":"Бесплатные LLM API, которые ещё работают","h_models":"Все бесплатные LLM API","h_daily":"Ежедневные изменения бесплатных LLM API","h_dead":"Бесплатные LLM API, которые перестали работать","h_method":"Как мы проверяем",
  "lbl_total":"Записи","lbl_instock":"Работают","lbl_days":"Дней в архиве","lbl_first_found":"Первое обнаружение","lbl_last_verified":"Последняя проверка",
  "lbl_in_stock_days":"Дней в строю","lbl_provider":"Название","lbl_type":"Тип","lbl_region":"Регион","lbl_endpoint":"Вышестоящий эндпоинт",
  "lbl_quota":"Квота","lbl_rpm":"RPM","lbl_rpd":"RPD","lbl_tpm":"TPM","lbl_concurrent":"Параллельно",
@@ -286,10 +286,10 @@ T["ru"] = {
  "since_note":"«Дней в строю» считается с первого упоминания в этом проекте (не ранее 2026-11-01), а не с запуска у провайдера.",
 }
 T["ar"] = {
- "site_name":"رادار النماذج المجانية","site_tagline":"أي حصص مجانية ما زالت تعمل اليوم، ومنذ متى",
- "site_desc":"تتبّع مُتحقَّق منه يوميًا لطبقات واجهات LLM المجانية، والبوابات بلا مفاتيح، وأرصدة التسجيل. كل إدخال يحمل تاريخ آخر تحقق، وعدد أيام التشغيل، وسجل التغيّرات.",
+ "site_name":"رادار النماذج المجانية","site_tagline":"واجهات LLM المجانية ورموز AI، تُفحص يوميًا",
+ "site_desc":"واجهات LLM المجانية ورموز AI تُفحص كل يوم: بوابات بلا مفاتيح، وأرصدة تسجيل، وطبقات مجانية، ولكل منها تاريخ آخر فحص وعدد الأيام التي ظلّت فيه عاملة.",
  "nav_home":"الرئيسية","nav_models":"كل الإدخالات","nav_daily":"الأرشيف اليومي","nav_dead":"طرق مسدودة","nav_method":"المنهج",
- "h_home":"المعروض المجاني اليوم","h_models":"كل الإدخالات المتتبَّعة","h_daily":"الأرشيف اليومي","h_dead":"طرق مسدودة","h_method":"كيف نتحقق",
+ "h_home":"واجهات LLM المجانية التي ما زالت تعمل","h_models":"كل واجهات LLM المجانية","h_daily":"تغيّرات واجهات LLM المجانية يومًا بيوم","h_dead":"واجهات LLM المجانية التي توقفت","h_method":"كيف نتحقق",
  "lbl_total":"إدخالات","lbl_instock":"تعمل","lbl_days":"أيام مؤرشفة","lbl_first_found":"أول رصد","lbl_last_verified":"آخر تحقق",
  "lbl_in_stock_days":"أيام التشغيل","lbl_provider":"الاسم","lbl_type":"النوع","lbl_region":"المنطقة","lbl_endpoint":"نقطة الوصول الأصلية",
  "lbl_quota":"الحصة","lbl_rpm":"طلبات/دقيقة","lbl_rpd":"طلبات/يوم","lbl_tpm":"رموز/دقيقة","lbl_concurrent":"تزامن",
@@ -312,10 +312,10 @@ T["ar"] = {
  "since_note":"تُحسب «أيام التشغيل» من أول تسجيل في هذا المشروع (في أقرب تقدير 2026-11-01)، وليس من تاريخ إطلاق المزوّد.",
 }
 T["he"] = {
- "site_name":"רדאר מודלים חינמיים","site_tagline":"אילו מכסות חינמיות עוד פעילות היום — וממתי",
- "site_desc":"מעקב יומי מאומת אחר מסלולים חינמיים של LLM API, שערים ללא מפתח וזיכויים בהרשמה. בכל רשומה: תאריך הבדיקה האחרון, ימי פעילות והיסטוריה.",
+ "site_name":"רדאר מודלים חינמיים","site_tagline":"API LLM בחינם ואסימוני AI, נבדקים כל יום",
+ "site_desc":"API LLM בחינם ואסימוני AI שנבדקים כל יום: שערים בלי מפתח, זיכויי הרשמה ומסלולים חינמיים, כל אחד עם תאריך הבדיקה האחרון ומספר הימים שבהם פעל.",
  "nav_home":"דף הבית","nav_models":"כל הרשומות","nav_daily":"ארכיון יומי","nav_dead":"מבוי סתום","nav_method":"שיטה",
- "h_home":"ההיצע החינמי של היום","h_models":"כל הרשומות במעקב","h_daily":"ארכיון יומי","h_dead":"מבוי סתום","h_method":"איך אנחנו מאמתים",
+ "h_home":"API LLM בחינם שעדיין עובדים","h_models":"כל API ה-LLM בחינם","h_daily":"שינויים יומיים ב-API LLM בחינם","h_dead":"API LLM בחינם שהפסיקו לעבוד","h_method":"איך אנחנו מאמתים",
  "lbl_total":"רשומות","lbl_instock":"פעילות","lbl_days":"ימים בארכיון","lbl_first_found":"נצפה לראשונה","lbl_last_verified":"בדיקה אחרונה",
  "lbl_in_stock_days":"ימי פעילות","lbl_provider":"שם","lbl_type":"סוג","lbl_region":"אזור","lbl_endpoint":"נקודת קצה במעלה הזרם",
  "lbl_quota":"מכסה","lbl_rpm":"בקשות/דקה","lbl_rpd":"בקשות/יום","lbl_tpm":"טוקנים/דקה","lbl_concurrent":"במקביל",
@@ -338,10 +338,10 @@ T["he"] = {
  "since_note":"«ימי פעילות» נספרים מהתיעוד הראשון בפרויקט זה (למוקדם ב-2026-11-01), ולא מתאריך ההשקה של הספק.",
 }
 T["hi"] = {
- "site_name":"फ़्री LLM रडार","site_tagline":"आज कौन-से मुफ़्त कोटा ज़िंदा हैं — और कब से",
- "site_desc":"मुफ़्त LLM API टियर, बिना-की गेटवे और साइनअप क्रेडिट का रोज़ जाँचा गया ट्रैकर। हर प्रविष्टि में अंतिम जाँच की तारीख, कितने दिन से सक्रिय और पूरा इतिहास।",
+ "site_name":"फ़्री LLM रडार","site_tagline":"मुफ़्त LLM API और AI टोकन, रोज़ जाँचे जाते हैं",
+ "site_desc":"मुफ़्त LLM API और AI टोकन, रोज़ जाँचे जाते हैं: बिना कुंजी वाले गेटवे, साइनअप क्रेडिट और फ्री टियर, हर एक के साथ आख़िरी जाँच की तारीख़ और कितने दिन से चल रहा है।",
  "nav_home":"होम","nav_models":"सभी प्रविष्टियाँ","nav_daily":"दैनिक संग्रह","nav_dead":"बंद रास्ते","nav_method":"तरीका",
- "h_home":"आज की मुफ़्त आपूर्ति","h_models":"सभी ट्रैक की गई प्रविष्टियाँ","h_daily":"दैनिक संग्रह","h_dead":"बंद रास्ते","h_method":"हम कैसे जाँचते हैं",
+ "h_home":"मुफ़्त LLM API जो आज भी चल रहे हैं","h_models":"सभी मुफ़्त LLM API","h_daily":"मुफ़्त LLM API के रोज़ाना बदलाव","h_dead":"मुफ़्त LLM API जो बंद हो गए","h_method":"हम कैसे जाँचते हैं",
  "lbl_total":"प्रविष्टियाँ","lbl_instock":"सक्रिय","lbl_days":"संग्रहित दिन","lbl_first_found":"पहली बार दिखा","lbl_last_verified":"अंतिम जाँच",
  "lbl_in_stock_days":"सक्रिय दिन","lbl_provider":"नाम","lbl_type":"प्रकार","lbl_region":"क्षेत्र","lbl_endpoint":"अपस्ट्रीम एंडपॉइंट",
  "lbl_quota":"कोटा","lbl_rpm":"RPM","lbl_rpd":"RPD","lbl_tpm":"TPM","lbl_concurrent":"समवर्ती",
@@ -364,10 +364,10 @@ T["hi"] = {
  "since_note":"«सक्रिय दिन» इस परियोजना में पहली प्रविष्टि (सबसे पहले 2026-11-01) से गिने जाते हैं, प्रदाता के लॉन्च से नहीं।",
 }
 T["th"] = {
- "site_name":"เรดาร์โมเดลฟรี","site_tagline":"วันนี้โควตาฟรียังใช้ได้ตัวไหน และเปิดมาแล้วกี่วัน",
- "site_desc":"ติดตามและตรวจสอบทุกวันสำหรับระดับฟรีของ LLM API, เกตเวย์ไม่ต้องใช้คีย์ และเครดิตสมัครสมาชิก แต่ละรายการมีวันที่ตรวจล่าสุด จำนวนวันที่ใช้งาน และประวัติ",
+ "site_name":"เรดาร์โมเดลฟรี","site_tagline":"LLM API ฟรีและโทเคน AI ตรวจทุกวัน",
+ "site_desc":"LLM API ฟรีและโทเคน AI ที่ตรวจทุกวัน: เกตเวย์ไม่ต้องใช้คีย์ เครดิตสมัครสมาชิก และแพ็กเกจฟรี แต่ละรายการบอกวันที่ตรวจล่าสุดและจำนวนวันที่ยังใช้งานได้",
  "nav_home":"หน้าแรก","nav_models":"ทุกรายการ","nav_daily":"คลังรายวัน","nav_dead":"ทางตัน","nav_method":"วิธีการ",
- "h_home":"ของฟรีวันนี้","h_models":"ทุกรายการที่ติดตาม","h_daily":"คลังรายวัน","h_dead":"ทางตัน","h_method":"เราตรวจอย่างไร",
+ "h_home":"LLM API ฟรีที่ยังใช้ได้วันนี้","h_models":"LLM API ฟรีทั้งหมด","h_daily":"การเปลี่ยนแปลงรายวันของ LLM API ฟรี","h_dead":"LLM API ฟรีที่เลิกใช้ได้แล้ว","h_method":"เราตรวจอย่างไร",
  "lbl_total":"รายการ","lbl_instock":"ใช้งานอยู่","lbl_days":"วันที่เก็บไว้","lbl_first_found":"พบครั้งแรก","lbl_last_verified":"ตรวจล่าสุด",
  "lbl_in_stock_days":"วันที่ใช้งาน","lbl_provider":"ชื่อ","lbl_type":"ประเภท","lbl_region":"ภูมิภาค","lbl_endpoint":"ปลายทางต้นทาง",
  "lbl_quota":"โควตา","lbl_rpm":"RPM","lbl_rpd":"RPD","lbl_tpm":"TPM","lbl_concurrent":"พร้อมกัน",
@@ -390,10 +390,10 @@ T["th"] = {
  "since_note":"«วันที่ใช้งาน» นับจากวันที่โครงการนี้บันทึกครั้งแรก (เร็วสุด 2026-11-01) ไม่ใช่วันเปิดตัวของผู้ให้บริการ",
 }
 T["vi"] = {
- "site_name":"Ra-đa LLM miễn phí","site_tagline":"Hôm nay còn hạn mức miễn phí nào, và đã sống từ khi nào",
- "site_desc":"Theo dõi và kiểm chứng hằng ngày các gói miễn phí của LLM API, cổng không cần khoá và tín dụng đăng ký. Mỗi mục ghi ngày kiểm tra cuối, số ngày còn sống và lịch sử.",
+ "site_name":"Ra-đa LLM miễn phí","site_tagline":"API LLM miễn phí và token AI, kiểm tra mỗi ngày",
+ "site_desc":"API LLM miễn phí và token AI được kiểm tra mỗi ngày: gateway không cần key, credit khi đăng ký và gói miễn phí, mỗi mục ghi ngày kiểm tra gần nhất và số ngày còn sống.",
  "nav_home":"Trang chủ","nav_models":"Tất cả mục","nav_daily":"Lưu trữ theo ngày","nav_dead":"Đường cụt","nav_method":"Phương pháp",
- "h_home":"Nguồn miễn phí hôm nay","h_models":"Toàn bộ mục đang theo dõi","h_daily":"Lưu trữ theo ngày","h_dead":"Đường cụt","h_method":"Cách chúng tôi kiểm chứng",
+ "h_home":"API LLM miễn phí còn sống hôm nay","h_models":"Tất cả API LLM miễn phí","h_daily":"Thay đổi hằng ngày của API LLM miễn phí","h_dead":"API LLM miễn phí đã ngừng hoạt động","h_method":"Cách chúng tôi kiểm chứng",
  "lbl_total":"Mục","lbl_instock":"Đang sống","lbl_days":"Ngày đã lưu","lbl_first_found":"Lần đầu thấy","lbl_last_verified":"Kiểm tra cuối",
  "lbl_in_stock_days":"Số ngày sống","lbl_provider":"Tên","lbl_type":"Loại","lbl_region":"Khu vực","lbl_endpoint":"Điểm cuối thượng nguồn",
  "lbl_quota":"Hạn mức","lbl_rpm":"RPM","lbl_rpd":"RPD","lbl_tpm":"TPM","lbl_concurrent":"Đồng thời",
@@ -416,10 +416,10 @@ T["vi"] = {
  "since_note":"«Số ngày sống» tính từ lần đầu dự án này ghi nhận (sớm nhất 2026-11-01), không phải từ ngày nhà cung cấp ra mắt.",
 }
 T["id"] = {
- "site_name":"Radar LLM Gratis","site_tagline":"Kuota gratis mana yang masih hidup hari ini — dan sejak kapan",
- "site_desc":"Pelacakan terverifikasi harian atas tier gratis LLM API, gateway tanpa kunci, dan kredit pendaftaran. Setiap entri mencantumkan pemeriksaan terakhir, lama aktif, dan riwayatnya.",
+ "site_name":"Radar LLM Gratis","site_tagline":"API LLM gratis dan token AI, diperiksa tiap hari",
+ "site_desc":"API LLM gratis dan token AI yang diperiksa setiap hari: gateway tanpa kunci, kredit pendaftaran, dan paket gratis, masing-masing dengan tanggal pemeriksaan terakhir dan berapa hari masih hidup.",
  "nav_home":"Beranda","nav_models":"Semua entri","nav_daily":"Arsip harian","nav_dead":"Jalan buntu","nav_method":"Metode",
- "h_home":"Pasokan gratis hari ini","h_models":"Semua entri terlacak","h_daily":"Arsip harian","h_dead":"Jalan buntu","h_method":"Cara kami memverifikasi",
+ "h_home":"API LLM gratis yang masih hidup hari ini","h_models":"Semua API LLM gratis","h_daily":"Perubahan harian API LLM gratis","h_dead":"API LLM gratis yang sudah mati","h_method":"Cara kami memverifikasi",
  "lbl_total":"Entri","lbl_instock":"Aktif","lbl_days":"Hari terarsip","lbl_first_found":"Pertama terlihat","lbl_last_verified":"Terakhir diperiksa",
  "lbl_in_stock_days":"Hari aktif","lbl_provider":"Nama","lbl_type":"Jenis","lbl_region":"Wilayah","lbl_endpoint":"Endpoint hulu",
  "lbl_quota":"Kuota","lbl_rpm":"RPM","lbl_rpd":"RPD","lbl_tpm":"TPM","lbl_concurrent":"Bersamaan",
@@ -442,10 +442,10 @@ T["id"] = {
  "since_note":"«Hari aktif» dihitung sejak proyek ini pertama mencatat entri (paling awal 2026-11-01), bukan sejak peluncuran penyedia.",
 }
 T["tl"] = {
- "site_name":"Free LLM Radar","site_tagline":"Aling libreng quota ang buhay pa ngayon — at kailan pa",
- "site_desc":"Araw-araw na beripikadong pagsubaybay sa mga libreng tier ng LLM API, gateway na walang key, at credit sa pag-sign up. Bawat entry may huling pagsusuri, bilang ng araw na buhay, at kasaysayan.",
+ "site_name":"Free LLM Radar","site_tagline":"Libreng LLM API at AI token, sinusuri araw-araw",
+ "site_desc":"Libreng LLM API at AI token na sinusuri araw-araw: mga gateway na walang key, credit sa pag-sign up, at free tier, bawat isa may huling petsa ng pagsusuri at bilang ng araw na buhay pa.",
  "nav_home":"Home","nav_models":"Lahat ng entry","nav_daily":"Araw-araw na archive","nav_dead":"Mga dead end","nav_method":"Paraan",
- "h_home":"Libreng supply ngayong araw","h_models":"Lahat ng sinusubaybayang entry","h_daily":"Araw-araw na archive","h_dead":"Mga dead end","h_method":"Paano namin binibigyang-katunayan",
+ "h_home":"Mga libreng LLM API na buhay pa ngayon","h_models":"Lahat ng libreng LLM API","h_daily":"Araw-araw na pagbabago sa libreng LLM API","h_dead":"Mga libreng LLM API na tumigil na","h_method":"Paano namin binibigyang-katunayan",
  "lbl_total":"Mga entry","lbl_instock":"Buhay","lbl_days":"Araw na naka-archive","lbl_first_found":"Unang nakita","lbl_last_verified":"Huling sinuri",
  "lbl_in_stock_days":"Araw na buhay","lbl_provider":"Pangalan","lbl_type":"Uri","lbl_region":"Rehiyon","lbl_endpoint":"Upstream endpoint",
  "lbl_quota":"Quota","lbl_rpm":"RPM","lbl_rpd":"RPD","lbl_tpm":"TPM","lbl_concurrent":"Sabay",

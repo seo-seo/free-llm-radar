@@ -32,18 +32,26 @@ def cr(a, b):
     return (l1 + 0.05) / (l2 + 0.05)
 
 
-DARK = {"bg": "#0b1017", "bg2": "#121a24", "bg3": "#18232f", "fg": "#e8eef6", "fg2": "#a6b6c8",
-        "fg3": "#8595a8", "ac": "#f7c052", "ac2": "#ffd88a", "ok": "#6ee7a8", "no": "#ff8a7a",
-        "wa": "#ffc46b", "ln": "#7cc4ff"}
-LIGHT = {"bg": "#ffffff", "bg2": "#f5f8fb", "bg3": "#e9eff5", "fg": "#101820", "fg2": "#41505e",
-         "fg3": "#586675", "ac": "#7a4a00", "ac2": "#5c3800", "ok": "#0b6b41", "no": "#a3241a",
-         "wa": "#7a4a00", "ln": "#0b4f82"}
+import re as _re
+_html = open(os.path.join(DIST, "en/index.html"), encoding="utf-8").read()
+_css = _re.search(r"<style>(.*?)</style>", _html, _re.S).group(1)
 
+
+def _tokens(block):
+    return dict(_re.findall(r"--([\w-]+):\s*(#[0-9a-fA-F]{6})", block))
+
+
+_root = _re.search(r":root\{([^}]*)\}", _css).group(1)
+_light = _css.split("prefers-color-scheme:light")[1]
+_light = _light[_light.index("{"):_light.index("}")]
+DARK = _tokens(_root)
+LIGHT = _tokens(_root + _light)
+DARK_PAL, LIGHT_PAL = DARK, LIGHT
 PAIRS = [("fg", "bg"), ("fg2", "bg"), ("fg3", "bg"), ("fg", "bg2"), ("fg2", "bg2"),
          ("fg2", "bg3"), ("fg", "bg3"), ("ac", "bg"), ("ac", "bg2"), ("ac", "bg3"),
          ("ac2", "bg3"), ("ln", "bg"), ("ln", "bg2"), ("fg3", "bg2"), ("fg3", "bg3"),
          ("ok", "bg"), ("no", "bg"), ("wa", "bg"), ("ok", "bg2"), ("no", "bg2")]
-for nm, pal in (("dark", DARK), ("light", LIGHT)):
+for nm, pal in (("dark", DARK_PAL), ("light", LIGHT_PAL)):
     for f, b in PAIRS:
         r = cr(pal[f], pal[b])
         if r < 4.5:

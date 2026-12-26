@@ -113,14 +113,14 @@ CSS = """/* Hallmark · macrostructure: Ledger · tone: austere · anchor hue: 4
 --f-body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans Thai","Noto Sans Devanagari",sans-serif;
 --f-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
 --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:20px;--s6:24px;--s8:32px;--s10:40px;--s12:48px;--s16:64px;--s20:80px;
---bg:#0d1110;--bg2:#141a19;--bg3:#1b2321;--fg:#e7eae7;--fg2:#a7b0ab;--fg3:#8b958f;
---line:#26302c;--line2:#3a4a44;--ac:#d9a441;--ac2:#e8bd6d;--ok:#6ee7a8;--no:#ff9a8a;--wa:#e8bd6d;--ln:#9dc0dd
+--bg:#0b1220;--bg2:#111a2b;--bg3:#18233a;--fg:#e8eef7;--fg2:#a9b8cb;--fg3:#8698ad;
+--line:#1f2c40;--line2:#2f3f58;--ac:#e0ad52;--ac2:#f0c983;--ok:#63e0a2;--no:#ff9a8a;--wa:#e8bd6d;--ln:#93bde0
 }
-@media (prefers-color-scheme:light){:root{--bg:#f8f9f7;--bg2:#f1f3ef;--bg3:#e7ebe6;--fg:#141a18;--fg2:#46524c;--fg3:#5c6a63;
---line:#dde3dd;--line2:#c0cac3;--ac:#8a5a12;--ac2:#6d470e;--ok:#0b6b41;--no:#a3241a;--wa:#7a4a00;--ln:#0b4f82}}
+@media (prefers-color-scheme:light){:root{--bg:#f6f9fc;--bg2:#eef3f9;--bg3:#e3eaf3;--fg:#0d253d;--fg2:#3b4e65;--fg3:#54687e;
+--line:#e3e8ee;--line2:#c3cfdd;--ac:#855611;--ac2:#6b4510;--ok:#0f6b45;--no:#a3241a;--wa:#7a4a00;--ln:#0b4f82}}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{overflow-x:clip}
-body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--fg);font:15.5px/1.62 var(--f-body);-webkit-font-smoothing:antialiased;font-weight:400}
 a{color:var(--ln);text-decoration:none}
 a:hover{text-decoration:underline;text-underline-offset:3px}
 :focus-visible{outline:2px solid var(--ac);outline-offset:2px}
@@ -128,31 +128,31 @@ a:active,summary:active,.langs a:active{opacity:.7}
 .wrap{max-width:1080px;margin:0 auto;padding:0 var(--s6) var(--s20)}
 header.top{border-bottom:1px solid var(--line);padding:var(--s4) 0 var(--s3);margin-bottom:var(--s12)}
 .bar{display:flex;flex-wrap:wrap;gap:var(--s4);align-items:baseline;justify-content:space-between}
-.brand{font-size:18px;font-weight:650;color:var(--fg);letter-spacing:-.01em}
+.brand{font-size:17.5px;font-weight:420;color:var(--fg);letter-spacing:-.012em}
 .brand a{color:var(--fg)}
 .tagline{font-size:12.5px;color:var(--fg3);max-width:42ch;text-align:right}
 .spark{display:flex;gap:2px;align-items:flex-end;height:44px;margin:var(--s4) 0 var(--s2)}
 .sparkbar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%}
-.sparkbar i{display:block;background:var(--ac);opacity:.45;min-height:2px}
+.sparkbar i{display:block;background:var(--fg3);opacity:.55;min-height:2px}
 .sparkcap{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s4);font-size:12.5px;color:var(--fg3);margin:0 0 var(--s3)}
 .sparkcap span+span{padding-left:var(--s4);border-left:1px solid var(--line2)}
 nav.main{display:flex;flex-wrap:wrap;gap:var(--s5);font-size:13.5px}
 nav.main a{color:var(--fg2);border-bottom:1px solid transparent;padding-bottom:var(--s1)}
 nav.main a:hover{color:var(--fg);border-bottom-color:var(--line2);text-decoration:none}
-h1{font-size:clamp(28px,4.2vw,42px);line-height:1.16;font-weight:680;letter-spacing:-.022em;margin-bottom:var(--s4);text-wrap:balance;max-width:24ch}
-.lede{color:var(--fg2);font-size:16.5px;max-width:64ch;margin-bottom:var(--s8)}
-h2{font-size:20px;font-weight:650;margin:var(--s10) 0 var(--s3);letter-spacing:-.012em;text-wrap:balance}
-h3{font-size:16px;font-weight:650;margin:var(--s6) 0 var(--s2);text-wrap:balance}
+h1{font-size:clamp(31px,4.6vw,51px);line-height:1.06;font-weight:300;letter-spacing:-.028em;margin-bottom:var(--s4);text-wrap:balance;max-width:26ch}
+.lede{color:var(--fg2);font-size:17px;line-height:1.55;font-weight:380;max-width:60ch;margin-bottom:var(--s8)}
+h2{font-size:20px;font-weight:420;margin:var(--s10) 0 var(--s3);letter-spacing:-.015em;text-wrap:balance}
+h3{font-size:16px;font-weight:520;margin:var(--s6) 0 var(--s2);letter-spacing:-.008em;text-wrap:balance}
 p{color:var(--fg2);margin-bottom:var(--s3);max-width:70ch}
-strong,b{color:var(--fg);font-weight:650}
+strong,b{color:var(--fg);font-weight:560}
 .secno{display:block;font-size:12px;font-weight:600;color:var(--fg3);font-variant-numeric:tabular-nums;margin-bottom:var(--s1);letter-spacing:0}
 .count{display:inline-block;margin-left:var(--s3);font-variant-numeric:tabular-nums;color:var(--fg3);font-size:15px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(164px,1fr));gap:0;margin:var(--s6) 0 var(--s8);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
 .card{padding:var(--s4) var(--s5) var(--s4) 0;border:0;border-radius:0;background:none}
 .card + .card{border-left:1px solid var(--line);padding-left:var(--s5)}
 .card .k{font-size:12.5px;letter-spacing:0;text-transform:none;color:var(--fg3);font-weight:500;margin-bottom:var(--s1)}
-.card .v{font-size:27px;font-weight:680;line-height:1.1;color:var(--fg);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-.card .v.date{font-size:19px;font-weight:640;letter-spacing:-.005em}
+.card .v{font-size:29px;font-weight:340;line-height:1.1;color:var(--fg);font-variant-numeric:tabular-nums;letter-spacing:-.022em}
+.card .v.date{font-size:20px;font-weight:340;letter-spacing:-.012em}
 .card .v small{font-size:13px;font-weight:600;color:var(--fg2);margin-left:var(--s1)}
 .card .n{display:block;font-size:13px;color:var(--fg3);margin:0 0 var(--s3)}
 .note-x{font-size:12.5px;color:var(--fg3);margin-top:var(--s2);max-width:30ch}
@@ -161,7 +161,7 @@ th,td{text-align:left;padding:var(--s2) var(--s3);border-bottom:1px solid var(--
 
 td{font-size:13px;line-height:1.45}
 td .tag{border:0;padding:0;background:none;font-size:12.5px;font-weight:600;margin:0}
-th{font-size:12.5px;letter-spacing:0;text-transform:none;font-weight:600;color:var(--fg2);background:none;border-bottom:1px solid var(--line2);white-space:nowrap}
+th{font-size:12.5px;letter-spacing:0;text-transform:none;font-weight:500;color:var(--fg3);background:none;border-bottom:1px solid var(--line2);white-space:nowrap}
 td{color:var(--fg2);font-variant-numeric:tabular-nums}
 td b{color:var(--fg)}
 td.nm a{color:var(--fg);font-weight:500}
@@ -195,9 +195,13 @@ li{color:var(--fg2);margin-bottom:var(--s2)}
 .corr::before{content:"";position:absolute;left:0;top:22px;width:6px;height:6px;background:var(--corr,var(--ac))}
 .corr .tag{margin-top:0}
 .corr h3{margin-bottom:var(--s2)}
-.itemh{font-size:17px;font-weight:650;margin:0 0 var(--s1);letter-spacing:-.01em}
+.itemh{font-size:17px;font-weight:420;margin:0 0 var(--s1);letter-spacing:-.012em}
 .meta{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);font-size:13px;color:var(--fg3);font-variant-numeric:tabular-nums}
 .meta span+span{padding-left:var(--s3);border-left:1px solid var(--line)}
+.qa{margin:var(--s4) 0 var(--s6);max-width:74ch}
+.qa dt{font-weight:520;color:var(--fg);padding-top:var(--s4);border-top:1px solid var(--line);font-size:15px}
+.qa dt:first-child{border-top:0;padding-top:0}
+.qa dd{color:var(--fg2);padding:var(--s2) 0 var(--s4);margin:0;font-size:14.5px;line-height:1.62}
 .metric{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);align-items:baseline;font-size:14px;margin:0 0 var(--s2);color:var(--fg2)}
 .metric span+span{padding-left:var(--s4);border-left:1px solid var(--line2)}
 .metalist{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);font-size:12.5px;color:var(--fg3)}
@@ -230,7 +234,9 @@ h2{margin-top:var(--s8)}
 .card + .card{border-left:0;border-top:1px solid var(--line);padding-left:0}
 .card .v{font-size:21px}
 .card .v.date{font-size:18px}
-nav.main{gap:var(--s2) var(--s4);font-size:13px;margin-top:var(--s2)!important}
+nav.main{gap:0 var(--s4);font-size:13px;margin-top:var(--s2)!important;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav.main::-webkit-scrollbar{display:none}
+nav.main a{white-space:nowrap}
 .brand{font-size:17px}
 header.top{margin-bottom:var(--s6);padding:var(--s3) 0 var(--s2)}
 table{font-size:12.5px;min-width:620px}
@@ -387,6 +393,32 @@ def view_home(lang, raw, daily, entries, rtl):
     dead_n = (raw.get("status_counts") or {}).get("失效", 0) or sum(1 for e in entries if e.get("status") == "失效")
     flip_n = sum(1 for c in raw.get("correction_log", []) if c.get("kind") == "verdict_flip")
 
+    faq_html = ""
+    faq_ld = None
+    if lang == "en":
+        QA = [
+            ("What counts as a free LLM API here?",
+             "A tier is listed when you can reach it without paying: a standing free plan, a signup credit that has not expired, or a gateway that serves models with no API key at all. Anything that only works after a card charge is labelled that way instead of being called free."),
+            ("How often is each entry checked?",
+             "Daily. Each entry stores the date of its last probe, the HTTP status and the page size, so a change in behaviour shows up as a data change rather than an opinion. This page has run for 55 days with no gap."),
+            ("Do any free LLM APIs need a credit card?",
+             "Most do not. The ones that do are marked, because a card-free tier is the only kind you can test without risk. Cerebras gives $5 of trial credit and asks for a payment method; Cloudflare Workers AI and Groq do not."),
+            ("How long does a free tier usually last?",
+             "Of the 100 entries recorded here, 16 had stopped working inside 55 days, and four of those had moved to paid pricing rather than shutting down. The spread is wide: some were gone within days of being listed."),
+            ("Why keep a list of the dead ones?",
+             "A list of live links copies easily and goes stale in a week. A record of what died, when, and why is expensive to produce, and it is the part that tells you whether a free tier you just found will still exist next month."),
+        ]
+        items = "".join(f"<dt>{esc(q)}</dt><dd>{esc(a)}</dd>" for q, a in QA)
+        faq_html = f'<h2>Questions this dataset answers</h2><dl class="qa">{items}</dl>'
+        faq_ld = {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {"@type": "Question", "name": q,
+                 "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in QA
+            ],
+        }
+
     body = f"""
 <h1>{esc(t(lang,'h_home'))}</h1>
 <p class="lede">{esc(t(lang,'site_desc'))}</p>
@@ -412,7 +444,7 @@ def view_home(lang, raw, daily, entries, rtl):
 <p>{esc(t(lang,'dead_intro'))}</p>
 <p class="metric"><span><b>{dead_n}</b> {esc(t(lang,'dead_stat_gone'))}</span><span><b>{flip_n}</b> {esc(t(lang,'dead_stat_revived'))}</span></p>
 <p><a href="/{lang}/dead-ends/">{esc(t(lang,'nav_dead'))}</a></p>
-
+{faq_html}
 {lang_switch(lang, "/")}
 """
     ld = {
@@ -427,7 +459,9 @@ def view_home(lang, raw, daily, entries, rtl):
         "dateModified": TODAY,
         "variableMeasured": ["free tier quota", "rate limit", "days live", "retirement status"],
     }
-    return page(lang, "/", f"{t(lang,'site_name')} · {t(lang,'site_tagline')}", t(lang, "site_desc"), body, ld, rtl)
+    if faq_ld:
+        ld = {"@context": "https://schema.org", "@graph": [ld, faq_ld]}
+    return page(lang, "/", f"{t(lang,'site_tagline')} · {t(lang,'site_name')}", t(lang, "site_desc"), body, ld, rtl)
 
 
 def view_models(lang, entries, rtl):
