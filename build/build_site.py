@@ -222,7 +222,12 @@ footer p{font-size:13px;color:var(--fg3);max-width:74ch}
 .rtl .langs{direction:rtl}
 .rtl .card + .card{border-left:0;border-right:1px solid var(--line);padding-left:0;padding-right:var(--s5)}
 .rtl .metric span+span{border-left:0;border-right:1px solid var(--line2);padding-left:0;padding-right:var(--s4)}
-@media (min-width:721px){td:nth-child(n+2):nth-child(-n+8){white-space:nowrap}}
+@media (min-width:721px){table.nw td:nth-child(n+2):nth-child(-n+8){white-space:nowrap}}
+table{width:100%}
+table td{vertical-align:top}
+table td:first-child,table th:first-child{min-width:150px}
+table td:last-child{min-width:120px}
+table .wide{white-space:normal!important;min-width:280px}
 @media (max-width:640px){
 body{font-size:15px;line-height:1.58}
 .wrap{padding:0 var(--s4) var(--s16)}
@@ -432,7 +437,7 @@ def view_home(lang, raw, daily, entries, rtl):
 
 <h2>{esc(t(lang,'h_models'))}</h2>
 <p class="n">{esc(t(lang,'since_note'))}</p>
-<div class="scroll"><table>
+<div class="scroll"><table class="nw">
 <thead><tr><th>{esc(t(lang,'lbl_provider'))}</th><th>{esc(t(lang,'lbl_type'))}</th><th>{esc(t(lang,'lbl_quota'))}</th><th>{esc(t(lang,'lbl_in_stock_days'))}</th><th>{esc(t(lang,'lbl_last_verified'))}</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>
 <p><a href="/{lang}/models/">{esc(t(lang,'nav_models'))}</a></p>
@@ -500,7 +505,7 @@ def view_models(lang, entries, rtl):
 <h2>{esc(t(lang,'lbl_verifiability'))}</h2>
 <p>{esc(t(lang,'vfy_h'))}</p>
 <div style="margin:12px 0 28px">{fold}</div>
-<div class="scroll"><table>
+<div class="scroll"><table class="nw">
 <thead><tr>
 <th>{esc(t(lang,'lbl_provider'))}</th><th>{esc(t(lang,'lbl_type'))}</th><th>{esc(t(lang,'lbl_quota'))}</th>
 <th>{esc(t(lang,'lbl_status'))}</th><th>{esc(t(lang,'lbl_verifiability'))}</th>
@@ -549,7 +554,7 @@ def view_entry(lang, e, rtl):
 <h1>{esc(e['short'])}</h1>
 <p class="lede">{esc(e['name'])}</p>
 <p><a href="{esc(e.get('url') or '#')}" rel="nofollow noopener">{esc(e.get('url') or '')}</a></p>
-<div class="scroll"><table><tbody>{rows}</tbody></table></div>
+<div class="scroll"><table class="nw"><tbody>{rows}</tbody></table></div>
 <h3>{esc(t(lang,'lbl_notes'))}</h3>
 <pre><code>{notes or esc(t(lang,'unknown'))}</code></pre>
 <p style="font-size:12.5px;color:var(--fg3)">{esc(t(lang,'translated_note'))}</p>
@@ -676,7 +681,7 @@ def view_dead(lang, raw, entries, rtl):
             for e in rows)
         groups.append(
             f'<h3>{esc(t(lang,"dc_"+cause))}</h3><p class="cnt">{len(rows)}</p>'
-            f'<div class="scroll"><table><thead><tr>'
+            f'<div class="scroll"><table class="nw"><thead><tr>'
             f'<th>{esc(t(lang,"lbl_provider"))}</th><th>{esc(t(lang,"lbl_type"))}</th>'
             f'<th>{esc(t(lang,"lbl_death"))}</th><th>{esc(t(lang,"lbl_last_verified"))}</th>'
             f'</tr></thead><tbody>{trs}</tbody></table></div>')
@@ -765,7 +770,7 @@ def view_overlap(lang, ov, rtl):
         f'<td{L}>{g["n_colon"]}</td><td{L}>{g["n_zero"]}</td><td{L}><b>{g["free"]}</b></td>'
         f'<td{L}><code>{esc(g["signature"])}</code></td></tr>'
         for g in sorted(gws, key=lambda x: -x["free"]))
-    pool = f"""<div class="scroll"><table>
+    pool = f"""<div class="scroll"><table class="nw">
 <thead><tr><th>{esc(t(lang,'lbl_provider'))}</th><th>{esc(t(lang,'lbl_total'))}</th>
 <th><span dir="ltr">{esc(t(lang,'lbl_colon'))}</span></th><th>{esc(t(lang,'lbl_zero'))}</th>
 <th>{esc(t(lang,'lbl_union'))}</th><th>{esc(t(lang,'lbl_sig'))}</th></tr></thead>
@@ -778,7 +783,7 @@ def view_overlap(lang, ov, rtl):
         f'<td{L}>{p["jaccard"]:.3f}</td>'
         f'<td{L}><span dir="ltr">{p["cover_a"]*100:.0f}% / {p["cover_b"]*100:.0f}%</span></td></tr>'
         for p in pairs)
-    pair_tbl = f"""<div class="scroll"><table>
+    pair_tbl = f"""<div class="scroll"><table class="nw">
 <thead><tr><th>A</th><th>B</th><th>{esc(t(lang,'lbl_inter'))}</th>
 <th>{esc(t(lang,'lbl_union'))}</th><th><span dir="ltr">Jaccard</span></th>
 <th>{esc(t(lang,'lbl_cover'))}</th></tr></thead>
