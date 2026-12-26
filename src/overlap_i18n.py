@@ -23,7 +23,7 @@ OVERLAP = {
  "lbl_jaccard": "Jaccard",
  "lbl_cover": "A inside B",
  "ov_h_caveat": "03 — One question, two answers",
- "ov_d_caveat": "Count only ids ending in ':free' and Kilo looks fully contained in OpenRouter — all ten of its suffixed ids appear there too. Count every zero-priced model and fourteen are shared while six exist only on Kilo. The redundancy figure depends entirely on the filter, so we now publish both.",
+ "ov_d_caveat": "Count only ids ending in ':free' and Kilo looks fully contained in OpenRouter. All ten of its suffixed ids appear there too. Count every zero-priced model and fourteen are shared while six exist only on Kilo. The redundancy figure depends entirely on the filter, so we now publish both.",
  "ov_h_verdict": "04 — What this means",
  "ov_d_verdict": "No gateway's free pool is a subset of another's, so each of the nine that publish a free tier contributes at least one model nobody else lists. But the deepest overlap covers more than half of both pools: 'we integrate sixteen gateways' means sixteen integrations, not sixteen times the capacity.",
 },

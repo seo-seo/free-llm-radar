@@ -99,69 +99,149 @@ def quota_line(e, lang):
 
 # ---------- 样式 ----------
 
-CSS = """
-:root{--bg:#0b1017;--bg2:#121a24;--bg3:#18232f;--fg:#e8eef6;--fg2:#a6b6c8;--fg3:#8595a8;
---line:#22303f;--line2:#31445a;--ac:#f7c052;--ac2:#ffd88a;--ok:#6ee7a8;--no:#ff8a7a;--wa:#ffc46b;--ln:#7cc4ff}
-@media (prefers-color-scheme:light){:root{--bg:#ffffff;--bg2:#f5f8fb;--bg3:#e9eff5;--fg:#101820;--fg2:#41505e;--fg3:#586675;
---line:#dbe3ea;--line2:#c4d0dc;--ac:#7a4a00;--ac2:#5c3800;--ok:#0b6b41;--no:#a3241a;--wa:#7a4a00;--ln:#0b4f82}}
+_SECNO = re.compile(r"^\s*(\d{2})\s*[\u2014\u2013-]\s*")
+
+def h2(text):
+    """章节标题：把前导 "01 — " 编号剥到 .secno，正文只留标题本身。"""
+    m = _SECNO.match(text or "")
+    if m:
+        return f'<h2><span class="secno">{m.group(1)}</span> {esc(_SECNO.sub("", text).strip())}</h2>'
+    return f"<h2>{esc(text)}</h2>"
+
+CSS = """/* Hallmark · macrostructure: Ledger · tone: austere · anchor hue: 40 · surface: tinted · nav: N2 · footer: Ft1 · hero: Colophon · posture: restrained · shape: data ledger, hairlines over cards */
+:root{
+--f-body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans Thai","Noto Sans Devanagari",sans-serif;
+--f-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:20px;--s6:24px;--s8:32px;--s10:40px;--s12:48px;--s16:64px;--s20:80px;
+--bg:#0d1110;--bg2:#141a19;--bg3:#1b2321;--fg:#e7eae7;--fg2:#a7b0ab;--fg3:#8b958f;
+--line:#26302c;--line2:#3a4a44;--ac:#d9a441;--ac2:#e8bd6d;--ok:#6ee7a8;--no:#ff9a8a;--wa:#e8bd6d;--ln:#9dc0dd
+}
+@media (prefers-color-scheme:light){:root{--bg:#f8f9f7;--bg2:#f1f3ef;--bg3:#e7ebe6;--fg:#141a18;--fg2:#46524c;--fg3:#5c6a63;
+--line:#dde3dd;--line2:#c0cac3;--ac:#8a5a12;--ac2:#6d470e;--ok:#0b6b41;--no:#a3241a;--wa:#7a4a00;--ln:#0b4f82}}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--fg);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
-a{color:var(--ln);text-decoration:none}a:hover{text-decoration:underline}
-.wrap{max-width:1080px;margin:0 auto;padding:0 22px 90px}
-header.top{border-bottom:1px solid var(--line);padding:20px 0 16px;margin-bottom:34px}
-.bar{display:flex;flex-wrap:wrap;gap:16px;align-items:baseline;justify-content:space-between}
-.brand{font-size:19px;font-weight:800;color:var(--fg);letter-spacing:-.01em}
-.brand span{color:var(--ac)}
-nav.main{display:flex;flex-wrap:wrap;gap:14px;font-size:14px}
-nav.main a{color:var(--fg2)}nav.main a:hover{color:var(--fg)}
-h1{font-size:clamp(26px,4vw,38px);line-height:1.24;font-weight:800;letter-spacing:-.015em;margin-bottom:14px}
-h1 em{font-style:normal;color:var(--ac)}
-.lede{color:var(--fg2);font-size:17px;max-width:760px;margin-bottom:26px}
-h2{font-size:22px;font-weight:800;margin:44px 0 14px;letter-spacing:-.01em}
-h3{font-size:17px;font-weight:700;margin:26px 0 10px}
-p{color:var(--fg2);margin-bottom:14px}
-strong,b{color:var(--fg);font-weight:700}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(178px,1fr));gap:14px;margin:24px 0}
-.card{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
-.card .k{font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--fg3);font-weight:700;margin-bottom:7px}
-.card .v{font-size:27px;font-weight:800;line-height:1.15;color:var(--fg)}
-.card .v small{font-size:13px;font-weight:600;color:var(--fg2);margin-left:4px}
-.card .n{font-size:12.5px;color:var(--fg3);margin-top:6px}
-table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px}
-th,td{text-align:left;padding:10px 11px;border-bottom:1px solid var(--line);vertical-align:top}
-th{background:var(--bg3);font-size:12px;letter-spacing:.04em;text-transform:uppercase;font-weight:700;color:var(--fg);white-space:nowrap}
-td{color:var(--fg2)}td b{color:var(--fg)}
+html,body{overflow-x:clip}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);-webkit-font-smoothing:antialiased}
+a{color:var(--ln);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+a:active,summary:active,.langs a:active{opacity:.7}
+.wrap{max-width:1080px;margin:0 auto;padding:0 var(--s6) var(--s20)}
+header.top{border-bottom:1px solid var(--line);padding:var(--s4) 0 var(--s3);margin-bottom:var(--s12)}
+.bar{display:flex;flex-wrap:wrap;gap:var(--s4);align-items:baseline;justify-content:space-between}
+.brand{font-size:18px;font-weight:650;color:var(--fg);letter-spacing:-.01em}
+.brand a{color:var(--fg)}
+.tagline{font-size:12.5px;color:var(--fg3);max-width:42ch;text-align:right}
+.spark{display:flex;gap:2px;align-items:flex-end;height:44px;margin:var(--s4) 0 var(--s2)}
+.sparkbar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.sparkbar i{display:block;background:var(--ac);opacity:.45;min-height:2px}
+.sparkcap{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s4);font-size:12.5px;color:var(--fg3);margin:0 0 var(--s3)}
+.sparkcap span+span{padding-left:var(--s4);border-left:1px solid var(--line2)}
+nav.main{display:flex;flex-wrap:wrap;gap:var(--s5);font-size:13.5px}
+nav.main a{color:var(--fg2);border-bottom:1px solid transparent;padding-bottom:var(--s1)}
+nav.main a:hover{color:var(--fg);border-bottom-color:var(--line2);text-decoration:none}
+h1{font-size:clamp(28px,4.2vw,42px);line-height:1.16;font-weight:680;letter-spacing:-.022em;margin-bottom:var(--s4);text-wrap:balance;max-width:24ch}
+.lede{color:var(--fg2);font-size:16.5px;max-width:64ch;margin-bottom:var(--s8)}
+h2{font-size:20px;font-weight:650;margin:var(--s10) 0 var(--s3);letter-spacing:-.012em;text-wrap:balance}
+h3{font-size:16px;font-weight:650;margin:var(--s6) 0 var(--s2);text-wrap:balance}
+p{color:var(--fg2);margin-bottom:var(--s3);max-width:70ch}
+strong,b{color:var(--fg);font-weight:650}
+.secno{display:block;font-size:12px;font-weight:600;color:var(--fg3);font-variant-numeric:tabular-nums;margin-bottom:var(--s1);letter-spacing:0}
+.count{display:inline-block;margin-left:var(--s3);font-variant-numeric:tabular-nums;color:var(--fg3);font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(164px,1fr));gap:0;margin:var(--s6) 0 var(--s8);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.card{padding:var(--s4) var(--s5) var(--s4) 0;border:0;border-radius:0;background:none}
+.card + .card{border-left:1px solid var(--line);padding-left:var(--s5)}
+.card .k{font-size:12.5px;letter-spacing:0;text-transform:none;color:var(--fg3);font-weight:500;margin-bottom:var(--s1)}
+.card .v{font-size:27px;font-weight:680;line-height:1.1;color:var(--fg);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.card .v.date{font-size:19px;font-weight:640;letter-spacing:-.005em}
+.card .v small{font-size:13px;font-weight:600;color:var(--fg2);margin-left:var(--s1)}
+.card .n{display:block;font-size:13px;color:var(--fg3);margin:0 0 var(--s3)}
+.note-x{font-size:12.5px;color:var(--fg3);margin-top:var(--s2);max-width:30ch}
+table{width:100%;border-collapse:collapse;margin:var(--s5) 0 var(--s6);font-size:13px}
+th,td{text-align:left;padding:var(--s2) var(--s3);border-bottom:1px solid var(--line);vertical-align:middle}
+
+td{font-size:13px;line-height:1.45}
+td .tag{border:0;padding:0;background:none;font-size:12.5px;font-weight:600;margin:0}
+th{font-size:12.5px;letter-spacing:0;text-transform:none;font-weight:600;color:var(--fg2);background:none;border-bottom:1px solid var(--line2);white-space:nowrap}
+td{color:var(--fg2);font-variant-numeric:tabular-nums}
+td b{color:var(--fg)}
+td.nm a{color:var(--fg);font-weight:500}
+td.nm a:hover{color:var(--ac2)}
 tbody tr:hover{background:var(--bg2)}
 .scroll{overflow-x:auto}
-.tag{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:5px;margin:2px 5px 2px 0;border:1px solid}
-.t-ok{color:var(--ok);border-color:var(--ok)}
-.t-no{color:var(--no);border-color:var(--no)}
-.t-mid{color:var(--fg);opacity:.62;border-color:currentColor}
-details{margin:6px 0;border-left:3px solid var(--ac);padding:4px 0 4px 12px}
-details summary{cursor:pointer;font-size:14.5px;line-height:1.5}
-details[open] summary{margin-bottom:4px}
-details p{font-size:13.5px;line-height:1.6}
-.t-wa{color:var(--wa);border-color:var(--wa)}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;padding:1px var(--s2);border-radius:3px;margin:0 var(--s1) 0 0;border:1px solid;letter-spacing:0}
+.t-ok{color:var(--ok);border-color:currentColor}
+.t-no{color:var(--no);border-color:currentColor}
+.t-mid{color:var(--fg2);border-color:currentColor}
+.t-wa{color:var(--wa);border-color:currentColor}
 .t-nu{color:var(--fg3);border-color:var(--line2)}
-ul,ol{margin:0 0 18px 0;padding-left:22px}
-li{color:var(--fg2);margin-bottom:9px}
-.item{border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:12px 0;background:var(--bg2)}
-.item h3{margin:0 0 6px;font-size:16.5px}
-.item .meta{font-size:13px;color:var(--fg3)}
-.note{background:var(--bg2);border-left:3px solid var(--ac);border-radius:0 8px 8px 0;padding:14px 18px;margin:18px 0;font-size:14.5px;color:var(--fg2)}
-.note.warn{border-left-color:var(--no)}
-.note.ok{border-left-color:var(--ok)}
-code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;background:var(--bg3);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--ac2)}
-pre{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:14px 16px;overflow-x:auto;font-size:12.5px;margin:14px 0}
+details{margin:0;border-top:1px solid var(--line);padding:0}
+details summary{cursor:pointer;font-size:14px;line-height:1.5;padding:var(--s3) 0 var(--s3) 0;list-style:none;display:flex;gap:var(--s3);align-items:baseline}
+details summary::-webkit-details-marker{display:none}
+details summary::before{content:"+";color:var(--fg3);font-variant-numeric:tabular-nums;font-weight:600}
+details[open] summary::before{content:"−"}
+details p{font-size:13.5px;line-height:1.6;padding-bottom:var(--s3);max-width:70ch}
+ul,ol{margin:0 0 var(--s5) 0;padding-left:var(--s5)}
+li{color:var(--fg2);margin-bottom:var(--s2)}
+.item{border:0;border-top:1px solid var(--line);border-radius:0;padding:var(--s4) 0;margin:0;background:none}
+.item h3{margin:0 0 var(--s1);font-size:16px}
+.item .meta{font-size:13px;color:var(--fg3);font-variant-numeric:tabular-nums}
+.note{background:none;border:1px solid var(--line);border-radius:0;padding:var(--s4) var(--s5);margin:var(--s5) 0;font-size:14.5px;color:var(--fg2);position:relative}
+.note::before{content:"";position:absolute;left:-1px;top:-1px;width:6px;height:6px;background:var(--ac)}
+.note.warn::before{background:var(--no)}
+.note.ok::before{background:var(--ok)}
+.note p:last-child{margin-bottom:0}
+.cnt{color:var(--fg3);font-variant-numeric:tabular-nums;font-weight:500;font-size:13px;margin:0 0 var(--s3)}
+.corr{position:relative;padding-left:var(--s5)}
+.corr::before{content:"";position:absolute;left:0;top:22px;width:6px;height:6px;background:var(--corr,var(--ac))}
+.corr .tag{margin-top:0}
+.corr h3{margin-bottom:var(--s2)}
+.itemh{font-size:17px;font-weight:650;margin:0 0 var(--s1);letter-spacing:-.01em}
+.meta{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);font-size:13px;color:var(--fg3);font-variant-numeric:tabular-nums}
+.meta span+span{padding-left:var(--s3);border-left:1px solid var(--line)}
+.metric{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);align-items:baseline;font-size:14px;margin:0 0 var(--s2);color:var(--fg2)}
+.metric span+span{padding-left:var(--s4);border-left:1px solid var(--line2)}
+.metalist{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);font-size:12.5px;color:var(--fg3)}
+.metalist span+span{position:relative;padding-left:var(--s5)}
+.metalist span+span::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:1px;background:var(--line2)}
+code{font-family:var(--f-mono);font-size:.88em;background:var(--bg3);border:1px solid var(--line);border-radius:3px;padding:1px var(--s1);color:var(--ac2)}
+pre{background:var(--bg2);border:1px solid var(--line);border-radius:0;padding:var(--s4);overflow-x:auto;font-size:12.5px;margin:var(--s4) 0}
 pre code{background:none;border:none;padding:0;color:var(--fg2)}
-.langs{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0}
-.langs a{font-size:12.5px;color:var(--fg2);border:1px solid var(--line);border-radius:5px;padding:3px 9px}
-.langs a:hover{border-color:var(--ac);color:var(--fg);text-decoration:none}
-footer{border-top:1px solid var(--line);margin-top:56px;padding-top:24px;font-size:13px;color:var(--fg3)}
-footer p{font-size:13px;color:var(--fg3)}
-.pager{display:flex;justify-content:space-between;gap:16px;margin:30px 0 0;font-size:14px}
+.langs{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s3);margin:var(--s6) 0 0;align-items:baseline}
+.langs a{font-size:12.5px;color:var(--fg2);padding:0}
+.langs a.on{color:var(--fg);font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.langs a:hover{color:var(--fg)}
+
+footer{border-top:1px solid var(--line);margin-top:var(--s16);padding-top:var(--s6);font-size:13px;color:var(--fg3)}
+footer p{font-size:13px;color:var(--fg3);max-width:74ch}
+.pager{display:flex;justify-content:space-between;gap:var(--s4);margin:var(--s8) 0 0;font-size:14px}
 .rtl{direction:rtl;text-align:right}
 .rtl .langs{direction:rtl}
+.rtl .card + .card{border-left:0;border-right:1px solid var(--line);padding-left:0;padding-right:var(--s5)}
+.rtl .metric span+span{border-left:0;border-right:1px solid var(--line2);padding-left:0;padding-right:var(--s4)}
+@media (min-width:721px){td:nth-child(n+2):nth-child(-n+8){white-space:nowrap}}
+@media (max-width:640px){
+body{font-size:15px;line-height:1.58}
+.wrap{padding:0 var(--s4) var(--s16)}
+h1{font-size:26px;line-height:1.2}
+.lede{font-size:15px;margin-bottom:var(--s6)}
+h2{margin-top:var(--s8)}
+.cards{grid-template-columns:1fr;margin-bottom:var(--s8)}
+.card{padding:var(--s2) 0}
+.card + .card{border-left:0;border-top:1px solid var(--line);padding-left:0}
+.card .v{font-size:21px}
+.card .v.date{font-size:18px}
+nav.main{gap:var(--s2) var(--s4);font-size:13px;margin-top:var(--s2)!important}
+.brand{font-size:17px}
+header.top{margin-bottom:var(--s6);padding:var(--s3) 0 var(--s2)}
+table{font-size:12.5px;min-width:620px}
+bdi{white-space:nowrap}
+th,td{padding:var(--s2)}
+td{font-size:12.5px}
+.spark{height:34px}
+.pager{margin-top:var(--s6)}
+footer{margin-top:var(--s12)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 """
 
 
@@ -179,7 +259,7 @@ def hreflang_block(path_after_lang, extra=""):
 def lang_switch(cur, path_after_lang):
     items = []
     for slug, name, hl, _ in LANGS:
-        cls = ' style="border-color:var(--ac);color:var(--fg)"' if slug == cur else ""
+        cls = ' class="on"' if slug == cur else ""
         items.append(f'<a href="/{slug}{path_after_lang}" hreflang="{hl}"{cls}>{esc(name)}</a>')
     return f'<div class="langs">{"".join(items)}</div>'
 
@@ -189,7 +269,7 @@ def page(lang, path_after_lang, title, desc, body, jsonld=None, rtl=False):
     # description 兜底：过短时补站点描述，保证各语种都够长
     desc = (desc or "").strip()
     if len(desc) < 70:
-        desc = f"{desc} — {t(lang,'site_desc')}" if desc else t(lang, "site_desc")
+        desc = f"{desc} · {t(lang,'site_desc')}" if desc else t(lang, "site_desc")
     canon = f"{BASE}/{lang}{path_after_lang}"
     ld = ""
     if jsonld:
@@ -216,7 +296,7 @@ def page(lang, path_after_lang, title, desc, body, jsonld=None, rtl=False):
 <div class="wrap">
 <header class="top">
   <div class="bar">
-    <div class="brand"><a href="/{lang}/" style="color:inherit">{esc(d)}</a> <span>·</span> {esc(t(lang,'site_tagline'))}</div>
+    <div class="brand"><a href="/{lang}/">{esc(d)}</a></div>
   </div>
   <nav class="main" style="margin-top:12px">
     <a href="/{lang}/">{esc(t(lang,'nav_home'))}</a>
@@ -229,7 +309,7 @@ def page(lang, path_after_lang, title, desc, body, jsonld=None, rtl=False):
 </header>
 {body}
 <footer>
-  <p><b>{esc(t(lang,'license_note'))}</b></p>
+  <p class="metalist">{"".join(f"<span>{esc(x.strip())}</span>" for x in t(lang,'license_note').split('·') if x.strip())}</p>
   <p style="margin-top:8px">{esc(t(lang,'disclaimer'))}</p>
   <p style="margin-top:8px">{esc(t(lang,'updated'))} {TODAY} · {esc(t(lang,'translated_note'))}</p>
 </footer>
@@ -287,11 +367,11 @@ def view_home(lang, raw, daily, entries, rtl):
     rows = []
     for e in live[:12]:
         rows.append(f"""<tr>
-<td><a href="/{lang}/models/{e['id']}/"><b>{esc(e['short'])}</b></a></td>
+<td class="nm"><a href="/{lang}/models/{e['id']}/">{esc(e['short'])}</a></td>
 <td>{esc(t(lang,e['type_key']))}</td>
 <td>{esc(t(lang,e['mode_key']))}</td>
-<td>{e['live_days'] if e['live_days'] is not None else '—'}</td>
-<td>{esc(e.get('last_verified') or '—')}</td></tr>""")
+<td><bdi>{e['live_days'] if e['live_days'] is not None else '—'}</bdi></td>
+<td><bdi>{esc(e.get('last_verified') or '—')}</bdi></td></tr>""")
 
     # 时间线：条目数曲线（纯 CSS 柱状）
     maxv = max((d["entry_count"] or 0) for d in days) or 1
@@ -299,36 +379,39 @@ def view_home(lang, raw, daily, entries, rtl):
     for d in days[-30:]:
         v = d["entry_count"] or 0
         hgt = int(round(v / maxv * 100))
-        bars.append(f'<div title="{d["date"]}: {v}" style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100px">'
-                    f'<div style="height:{hgt}%;min-height:2px;background:var(--ac);border-radius:2px 2px 0 0"></div></div>')
-    chart = ('<div style="display:flex;gap:2px;align-items:flex-end;height:110px;margin:18px 0 6px">'
-             + "".join(bars) + "</div>"
-             + f'<p style="font-size:12.5px;color:var(--fg3);margin:0 0 4px">{esc(days[-30]["date"])} → {esc(days[-1]["date"])} · {esc(t(lang,"lbl_total"))}: {maxv}</p>')
+        bars.append(f'<div class="sparkbar" title="{d["date"]}: {v}"><i style="height:{hgt}%"></i></div>')
+    chart = ('<div class="spark">' + "".join(bars) + "</div>"
+             + f'<p class="sparkcap"><span dir="ltr"><bdi>{esc(days[-30]["date"])}</bdi> - <bdi>{esc(days[-1]["date"])}</bdi></span>'
+             + f'<span>{esc(t(lang,"lbl_total"))} {maxv}</span></p>')
+
+    dead_n = sum(1 for e in entries if e["status_key"] == "st_dead")
+    flip_n = sum(1 for c in raw.get("correction_log", []) if c.get("kind") == "verdict_flip")
 
     body = f"""
 <h1>{esc(t(lang,'h_home'))}</h1>
 <p class="lede">{esc(t(lang,'site_desc'))}</p>
 
 <div class="cards">
-  <div class="card"><div class="k">{esc(t(lang,'lbl_total'))}</div><div class="v">{len(entries)}</div><div class="n">{len(live)} {esc(t(lang,'lbl_instock'))}</div></div>
-  <div class="card"><div class="k">{esc(t(lang,'lbl_days'))}</div><div class="v">{n_days}</div><div class="n">{esc(days[0]['date'])} → {esc(latest['date'])}</div></div>
-  <div class="card"><div class="k">{esc(t(lang,'lbl_last_verified'))}</div><div class="v">{esc(latest['date'])}</div><div class="n">{esc(t(lang,'daily_entries'))}: {latest['entry_count']}</div></div>
+  <div class="card"><div class="k">{esc(t(lang,'lbl_total'))}</div><div class="v"><bdi>{len(entries)}</bdi></div><div class="n"><bdi>{len(live)}</bdi> {esc(t(lang,'lbl_instock'))}</div></div>
+  <div class="card"><div class="k">{esc(t(lang,'lbl_days'))}</div><div class="v"><bdi>{n_days}</bdi></div><div class="n"><span dir="ltr"><bdi>{esc(days[0]['date'])}</bdi> - <bdi>{esc(latest['date'])}</bdi></span></div></div>
+  <div class="card"><div class="k">{esc(t(lang,'lbl_last_verified'))}</div><div class="v date"><bdi>{esc(latest['date'])}</bdi></div><div class="n">{esc(t(lang,'daily_entries'))}: {latest['entry_count']}</div></div>
 </div>
 
 <h2>{esc(t(lang,'h_models'))}</h2>
-<p style="font-size:13px;color:var(--fg3)">{esc(t(lang,'since_note'))}</p>
+<p class="n">{esc(t(lang,'since_note'))}</p>
 <div class="scroll"><table>
 <thead><tr><th>{esc(t(lang,'lbl_provider'))}</th><th>{esc(t(lang,'lbl_type'))}</th><th>{esc(t(lang,'lbl_quota'))}</th><th>{esc(t(lang,'lbl_in_stock_days'))}</th><th>{esc(t(lang,'lbl_last_verified'))}</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>
-<p><a href="/{lang}/models/">{esc(t(lang,'nav_models'))} →</a></p>
+<p><a href="/{lang}/models/">{esc(t(lang,'nav_models'))}</a></p>
 
 <h2>{esc(t(lang,'h_daily'))}</h2>
 {chart}
-<p><a href="/{lang}/daily/">{esc(t(lang,'nav_daily'))} →</a> · <a href="/{lang}/daily/{latest['date']}/">{esc(latest['date'])}</a></p>
+<p><a href="/{lang}/daily/">{esc(t(lang,'nav_daily'))}</a> <a class="sub" href="/{lang}/daily/{latest['date']}/">{esc(latest['date'])}</a></p>
 
 <h2>{esc(t(lang,'h_dead'))}</h2>
 <p>{esc(t(lang,'dead_intro'))}</p>
-<p><a href="/{lang}/dead-ends/">{esc(t(lang,'nav_dead'))} →</a></p>
+<p class="metric"><span><b>{dead_n}</b> {esc(t(lang,'dead_stat_gone'))}</span><span><b>{flip_n}</b> {esc(t(lang,'dead_stat_revived'))}</span></p>
+<p><a href="/{lang}/dead-ends/">{esc(t(lang,'nav_dead'))}</a></p>
 
 {lang_switch(lang, "/")}
 """
@@ -344,7 +427,7 @@ def view_home(lang, raw, daily, entries, rtl):
         "dateModified": TODAY,
         "variableMeasured": ["free tier quota", "rate limit", "days live", "retirement status"],
     }
-    return page(lang, "/", f"{t(lang,'site_name')} — {t(lang,'site_tagline')}", t(lang, "site_desc"), body, ld, rtl)
+    return page(lang, "/", f"{t(lang,'site_name')} · {t(lang,'site_tagline')}", t(lang, "site_desc"), body, ld, rtl)
 
 
 def view_models(lang, entries, rtl):
@@ -355,14 +438,14 @@ def view_models(lang, entries, rtl):
         cls = "t-ok" if e["status_key"] == "st_active" else "t-no"
         v = e.get("verifiability") or "—"
         rows.append(f"""<tr>
-<td><a href="/{lang}/models/{e['id']}/"><b>{esc(e['short'])}</b></a></td>
+<td class="nm"><a href="/{lang}/models/{e['id']}/">{esc(e['short'])}</a></td>
 <td>{esc(t(lang,e['type_key']))}</td>
 <td>{esc(t(lang,e['mode_key']))}</td>
 <td><span class="tag {cls}">{esc(t(lang,e['status_key']))}</span></td>
 <td{L}><span class="tag {VCLS.get(v,'t-mid')}">{esc(v)}</span></td>
 <td>{esc(t(lang,e['key_b']))}</td>
-<td>{e['live_days'] if e['live_days'] is not None else '—'}</td>
-<td{L}>{esc(e.get('last_verified') or '—')}</td></tr>""")
+<td><bdi>{e['live_days'] if e['live_days'] is not None else '—'}</bdi></td>
+<td{L}><bdi>{esc(e.get('last_verified') or '—')}</bdi></td></tr>""")
 
     groups = {k: [e for e in entries if (e.get("verifiability") or "") == k]
               for k in ("L1", "L2", "L3", "L4")}
@@ -390,7 +473,7 @@ def view_models(lang, entries, rtl):
 </tr></thead><tbody>{''.join(rows)}</tbody></table></div>
 {lang_switch(lang, "/models/")}
 """
-    return page(lang, "/models/", f"{t(lang,'h_models')} — {t(lang,'site_name')}", t(lang, "site_desc"), body, None, rtl)
+    return page(lang, "/models/", f"{t(lang,'h_models')} · {t(lang,'site_name')}", t(lang, "site_desc"), body, None, rtl)
 
 
 def view_entry(lang, e, rtl):
@@ -448,7 +531,7 @@ def view_entry(lang, e, rtl):
         "datePublished": e.get("first_found") or TODAY,
         "isPartOf": {"@type": "Dataset", "name": t(lang, "site_name"), "url": f"{BASE}/{lang}/"},
     }
-    return page(lang, f"/models/{e['id']}/", f"{e['short']} — {t(lang,'site_name')}", e["name"][:180], body, ld, rtl)
+    return page(lang, f"/models/{e['id']}/", f"{e['short']} · {t(lang,'site_name')}", e["name"][:180], body, ld, rtl)
 
 
 def view_daily_index(lang, daily, rtl):
@@ -456,15 +539,15 @@ def view_daily_index(lang, daily, rtl):
     items = []
     for d in days:
         top = d["sections"][0]["picks"][0]["name"] if d["sections"] and d["sections"][0]["picks"] else ""
-        items.append(f"""<div class="item"><h3><a href="/{lang}/daily/{d['date']}/">{esc(d['date'])}</a></h3>
-<div class="meta">{esc(t(lang,'daily_entries'))}: <b>{d['entry_count'] or '—'}</b>{(' · ' + esc(top)) if top else ''}</div></div>""")
+        items.append(f"""<div class="item"><h2 class="itemh"><a href="/{lang}/daily/{d['date']}/">{esc(d['date'])}</a></h2>
+<div class="meta"><span>{esc(t(lang,'daily_entries'))} <b>{d['entry_count'] or '0'}</b></span>{('<span>' + esc(top) + '</span>') if top else ''}</div></div>""")
     body = f"""
 <h1>{esc(t(lang,'h_daily'))}</h1>
-<p class="lede">{esc(t(lang,'daily_index_title'))} — {len(days)}</p>
+<p class="lede">{esc(t(lang,'daily_index_title'))}<span class="count">{len(days)}</span></p>
 {''.join(items)}
 {lang_switch(lang, "/daily/")}
 """
-    return page(lang, "/daily/", f"{t(lang,'h_daily')} — {t(lang,'site_name')}", t(lang, "daily_index_title"), body, None, rtl)
+    return page(lang, "/daily/", f"{t(lang,'h_daily')} · {t(lang,'site_name')}", t(lang, "daily_index_title"), body, None, rtl)
 
 
 def view_daily_day(lang, day, prev_d, next_d, rtl):
@@ -487,7 +570,7 @@ def view_daily_day(lang, day, prev_d, next_d, rtl):
 
     pager = ['<div class="pager">']
     pager.append(f'<div>{("← " + f"<a href=\"/{lang}/daily/{prev_d}/\">{prev_d}</a>") if prev_d else ""}</div>')
-    pager.append(f'<div>{("'" + f'<a href="/{lang}/daily/{next_d}/">{next_d}</a> →') if next_d else ""}</div>')
+    pager.append(f'<div>{("'" + f'<a href="/{lang}/daily/{next_d}/">{next_d}</a>') if next_d else ""}</div>')
     pager.append("</div>")
 
     body = f"""
@@ -500,9 +583,9 @@ def view_daily_day(lang, day, prev_d, next_d, rtl):
 {lang_switch(lang, f"/daily/{day['date']}/")}
 """
     ld = {"@context": "https://schema.org", "@type": "BlogPosting",
-          "headline": f"{day['date']} — {t(lang,'h_daily')}", "datePublished": day["date"],
+          "headline": f"{day['date']} · {t(lang,'h_daily')}", "datePublished": day["date"],
           "dateModified": day["date"], "inLanguage": dict((s,h) for s,_,h,_ in LANGS)[lang]}
-    return page(lang, f"/daily/{day['date']}/", f"{day['date']} — {t(lang,'h_daily')} · {t(lang,'site_name')}",
+    return page(lang, f"/daily/{day['date']}/", f"{day['date']} · {t(lang,'h_daily')} · {t(lang,'site_name')}",
                 f"{t(lang,'daily_entries')}: {day['entry_count']}", body, ld, rtl)
 
 
@@ -533,8 +616,8 @@ def _corr_card(lang, c, accent, rtl=False):
     tid, _, tname = c.get("target", "").partition(" / ")
     if not tname:
         tid, tname = "", tid
-    return (f'<div class="item" style="border-left:3px solid var({accent})">'
-            f'<h3>{esc(tname or tid)} {badge}</h3>'
+    return (f'<div class="item corr" style="--corr:{accent}">'
+            f'<h3>{esc(tname or tid)}</h3>{badge}'
             f'<table style="margin:10px 0 0"><tbody>{rows}</tbody></table>'
             f'<p class="meta" style="margin:8px 0 0"><code>{esc(tid)}</code> · {esc(c.get("date", ""))}</p></div>')
 
@@ -552,12 +635,12 @@ def view_dead(lang, raw, entries, rtl):
         if not rows:
             continue
         trs = "".join(
-            f'<tr><td><a href="/{lang}/models/{e["id"]}/"><b>{esc(e["short"])}</b></a></td><td>{esc(t(lang,e["type_key"]))}</td>'
+            f'<tr><td class="nm"><a href="/{lang}/models/{e["id"]}/">{esc(e["short"])}</a></td><td>{esc(t(lang,e["type_key"]))}</td>'
             f'<td{dnote}>{esc(e.get("death_note") or "")}</td>'
             f'<td style="white-space:nowrap;font-size:13px">{esc(e.get("last_verified") or "—")}</td></tr>'
             for e in rows)
         groups.append(
-            f'<h3>{esc(t(lang,"dc_"+cause))} <span class="tag t-no">{len(rows)}</span></h3>'
+            f'<h3>{esc(t(lang,"dc_"+cause))}</h3><p class="cnt">{len(rows)}</p>'
             f'<div class="scroll"><table><thead><tr>'
             f'<th>{esc(t(lang,"lbl_provider"))}</th><th>{esc(t(lang,"lbl_type"))}</th>'
             f'<th>{esc(t(lang,"lbl_death"))}</th><th>{esc(t(lang,"lbl_last_verified"))}</th>'
@@ -585,19 +668,19 @@ def view_dead(lang, raw, entries, rtl):
 <p style="font-size:13px;color:var(--fg3)">{esc(t(lang,'english_only'))}</p>
 {stats}
 
-<h2>{esc(t(lang,'dead_h_confirmed'))}</h2>
+{h2(t(lang,'dead_h_confirmed'))}
 <p>{esc(t(lang,'dead_d_confirmed'))}</p>
 {''.join(groups)}
 
-<h2>{esc(t(lang,'dead_h_buried'))}</h2>
+{h2(t(lang,'dead_h_buried'))}
 <p>{esc(t(lang,'dead_d_buried'))}</p>
 {buried or f"<p>{esc(t(lang,'unknown'))}</p>"}
 
-<h2>{esc(t(lang,'dead_h_cause'))}</h2>
+{h2(t(lang,'dead_h_cause'))}
 <p>{esc(t(lang,'dead_d_cause'))}</p>
 {causes or f"<p>{esc(t(lang,'unknown'))}</p>"}
 
-<h2>{esc(t(lang,'dead_h_rules'))}</h2>
+{h2(t(lang,'dead_h_rules'))}
 <p>{esc(t(lang,'dead_d_rules'))}</p>
 <ol>{rules}</ol>
 
@@ -614,7 +697,7 @@ def view_dead(lang, raw, entries, rtl):
             for i, c in enumerate(corrs)
         ],
     }
-    return page(lang, "/dead-ends/", f"{t(lang,'dead_title')} — {t(lang,'site_name')}",
+    return page(lang, "/dead-ends/", f"{t(lang,'dead_title')} · {t(lang,'site_name')}",
                 t(lang, "dead_intro"), body, ld, rtl)
 
 
@@ -668,7 +751,7 @@ def view_overlap(lang, ov, rtl):
 
     top = pairs[0] if pairs else None
     caveat = f"""<div class="note warn">
-<p><span dir="ltr"><b>{esc(t(lang,'lbl_colon'))} → {esc(t(lang,'lbl_jaccard'))} = {top['colon_jaccard']:.3f}</b> · {top['colon_inter']} / {top['colon_a']}</span></p>
+<p class="metric" dir="ltr"><span><b>{esc(t(lang,'lbl_colon'))}</b></span><span>{esc(t(lang,'lbl_jaccard'))} {top['colon_jaccard']:.3f}</span><span>{top['colon_inter']} / {top['colon_a']}</span></p>
 <p style="margin:0">{esc(t(lang,'ov_d_caveat'))}</p></div>""" if top else ""
 
     body = f"""
@@ -676,18 +759,18 @@ def view_overlap(lang, ov, rtl):
 <p class="lede">{esc(t(lang,'ov_intro'))}</p>
 {stats}
 
-<h2>{esc(t(lang,'ov_h_pool'))}</h2>
+{h2(t(lang,'ov_h_pool'))}
 <p>{esc(t(lang,'ov_d_pool'))}</p>
 {pool}
 
-<h2>{esc(t(lang,'ov_h_pairs'))}</h2>
+{h2(t(lang,'ov_h_pairs'))}
 <p>{esc(t(lang,'ov_d_pairs'))}</p>
 {pair_tbl}
 
-<h2>{esc(t(lang,'ov_h_caveat'))}</h2>
+{h2(t(lang,'ov_h_caveat'))}
 {caveat}
 
-<h2>{esc(t(lang,'ov_h_verdict'))}</h2>
+{h2(t(lang,'ov_h_verdict'))}
 <p>{esc(t(lang,'ov_d_verdict'))}</p>
 
 {lang_switch(lang, "/overlap/")}
@@ -697,7 +780,7 @@ def view_overlap(lang, ov, rtl):
           "url": f"{BASE}/{lang}/overlap/", "dateModified": ov.get("generated", TODAY),
           "isAccessibleForFree": True,
           "variableMeasured": ["free model id intersection", "Jaccard overlap"]}
-    return page(lang, "/overlap/", f"{t(lang,'h_overlap')} — {t(lang,'site_name')}",
+    return page(lang, "/overlap/", f"{t(lang,'h_overlap')} · {t(lang,'site_name')}",
                 t(lang, "ov_intro"), body, ld, rtl)
 
 
@@ -707,7 +790,7 @@ def view_method():
 <p class="lede">Every figure on this site carries the day it was read and the method used to read it. Nothing here is copied from another aggregator without a second source.</p>
 
 <h2>1. Probe first, trust later</h2>
-<p>Each entry is reached with a direct request (proxy variables cleared), follow-redirects on, recording status code, bytes downloaded, elapsed time and remote IP. A first 5xx or 4xx is always re-probed before it is recorded — a single failure is not evidence.</p>
+<p>Each entry is reached with a direct request (proxy variables cleared), follow-redirects on, recording status code, bytes downloaded, elapsed time and remote IP. A first 5xx or 4xx is always re-probed before it is recorded. A single failure is not evidence.</p>
 
 <h2>2. Read the body, not the status</h2>
 <p>A 503 with a 91-byte body and a 503 with a 120 KB body are different events. We fetch and read the body: a gateway error page (<code>upstream connect error</code>) means the site's own backend is down, not that our exit IP was blocked. The two were confused once; this section exists because of it.</p>
@@ -735,7 +818,7 @@ def view_method():
 """
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Method — Free LLM Radar</title>
+<title>Method · Free LLM Radar</title>
 <meta name="description" content="How free.viviai.com verifies free LLM API quotas: probe first, read the body, two sources, count the days.">
 <link rel="canonical" href="{BASE}/methodology/">
 {hreflang_block("/methodology/")}
@@ -750,21 +833,21 @@ def view_method():
 def view_licensing():
     body = """
 <h1>Licensing</h1>
-<p class="lede">A snapshot of free quotas is worth almost nothing a week later. What has value here is the record of change — which is licensed, not given away.</p>
+<p class="lede">A snapshot of free quotas is worth almost nothing a week later. What has value here is the record of change, and that part is licensed, not given away.</p>
 
 <table><thead><tr><th>Tier</th><th>What you get</th><th>Terms</th></tr></thead><tbody>
 <tr><td><b>Code</b></td><td>Generator, parsers, deploy gates</td><td>MIT. Use it, fork it, ship it.</td></tr>
-<tr><td><b>Recent snapshot</b></td><td>The dataset as verified within the last 7 days</td><td>CC BY 4.0 — commercial use fine, attribution required.</td></tr>
+<tr><td><b>Recent snapshot</b></td><td>The dataset as verified within the last 7 days</td><td>CC BY 4.0. Commercial use fine, attribution required.</td></tr>
 <tr><td><b>Full history &amp; API</b></td><td>The complete time series: every status change, revival, retirement, plus machine access</td><td>By written licence.</td></tr>
 </tbody></table>
 
 <h2>What the licensed tier actually contains</h2>
 <ul>
-<li><b>Continuous time series</b> — daily state for every tracked entry, 2026-11-01 onward, no gaps.</li>
-<li><b>Transition records</b> — the date each entry moved between live / rate-limited / card-required / gateway-error / retired, with the probe evidence behind the change.</li>
-<li><b>Days-live distribution</b> — how long a free tier tends to survive, per provider type. This is the number that predicts whether a quota you find today will still exist next month.</li>
-<li><b>Dead-end dataset</b> — what was tried and failed, with the failure class (quota exhausted / endpoint closed / moved to paid / card now required / WAF blocked). Negative results are the expensive half.</li>
-<li><b>Structured export or API</b> — JSON, 24-field schema, stable field names.</li>
+<li><b>Continuous time series</b>: daily state for every tracked entry, 2026-11-01 onward, no gaps.</li>
+<li><b>Transition records</b>: the date each entry moved between live / rate-limited / card-required / gateway-error / retired, with the probe evidence behind the change.</li>
+<li><b>Days-live distribution</b>: how long a free tier tends to survive, per provider type. This is the number that predicts whether a quota you find today will still exist next month.</li>
+<li><b>Dead-end dataset</b>: what was tried and failed, with the failure class (quota exhausted / endpoint closed / moved to paid / card now required / WAF blocked). Negative results are the expensive half.</li>
+<li><b>Structured export or API</b>: JSON, 25-field schema, stable field names.</li>
 </ul>
 
 <h2>Typical uses</h2>
@@ -789,7 +872,7 @@ def view_licensing():
 """
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Licensing — Free LLM Radar</title>
+<title>Licensing · Free LLM Radar</title>
 <meta name="description" content="Layered licence for free.viviai.com: code MIT, recent snapshots CC BY 4.0, full history and API by written licence.">
 <link rel="canonical" href="{BASE}/licensing/">
 {hreflang_block("/licensing/")}
@@ -857,7 +940,7 @@ def build():
 
     # 404
     write("404.html", f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
-<title>404 — Free LLM Radar</title><style>{CSS}</style></head><body><div class="wrap" style="padding-top:80px">
+<title>404 · Free LLM Radar</title><style>{CSS}</style></head><body><div class="wrap" style="padding-top:80px">
 <h1>404</h1><p>That page does not exist. Start from <a href="/en/">the front page</a>.</p>
 </div></body></html>""")
 
@@ -896,7 +979,7 @@ Sitemap: {BASE}/sitemap.xml
     write("llms.txt", "\n".join(llms))
 
     # llms-full.txt
-    full = ["# Free LLM Radar — full listing", "", f"Generated {TODAY}", ""]
+    full = ["# Free LLM Radar · full listing", "", f"Generated {TODAY}", ""]
     for e in entries:
         full += [f"## {e['short']}",
                  f"- id: {e['id']}",

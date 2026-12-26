@@ -6,10 +6,10 @@ VERIF = {
 "en": {
  "lbl_verifiability": "Evidence grade",
  "vfy_h": "How far each entry's quota can be checked independently",
- "vfy_L1": "L1 — public endpoint with pricing fields; the free allowance can be computed",
- "vfy_L2": "L2 — endpoint or quota page is public but has no pricing fields; the size of the free allowance rests on the provider's own wording",
- "vfy_L3": "L3 — the page blocks automated reads (403/429/503) or is only a campaign landing page; the quota rests on self-description",
- "vfy_L4": "L4 — 404/5xx or no response; no independent evidence exists",
+ "vfy_L1": "L1: public endpoint with pricing fields; the free allowance can be computed",
+ "vfy_L2": "L2: endpoint or quota page is public but has no pricing fields; the size of the free allowance rests on the provider's own wording",
+ "vfy_L3": "L3: the page blocks automated reads (403/429/503) or is only a campaign landing page; the quota rests on self-description",
+ "vfy_L4": "L4: 404/5xx or no response; no independent evidence exists",
 },
 "zh-cn": {
  "lbl_verifiability": "证据等级",

@@ -26,7 +26,7 @@ LANGS = [
 T = {}
 
 T["en"] = {
- "site_name":"Free LLM Radar","site_tagline":"Which free model quotas are still live today — and since when",
+ "site_name":"Free LLM Radar","site_tagline":"Which free model quotas are still live today, and since when",
  "site_desc":"A daily-verified tracker of free LLM API tiers, keyless gateways and signup credits. Every entry carries the day it was last checked, how long it has been live, and what happened before.",
  "nav_home":"Home","nav_models":"All entries","nav_daily":"Daily archive","nav_dead":"Dead ends","nav_method":"Method",
  "h_home":"Today's free LLM supply","h_models":"Every tracked entry","h_daily":"Daily archive","h_dead":"Dead ends","h_method":"How we verify",
