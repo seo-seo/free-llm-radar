@@ -109,6 +109,7 @@ def h2(text):
     return f"<h2>{esc(text)}</h2>"
 
 CSS = """/* Hallmark · macrostructure: Ledger · tone: austere · anchor hue: 40 · surface: tinted · nav: N2 · footer: Ft1 · hero: Colophon · posture: restrained · shape: data ledger, hairlines over cards */
+/* Hallmark · gate 67 · provider acronyms (LLMTR and the like) are institution names, kept in caps but wrapped in <abbr> at render time, so the caps are a name and not a tracked label. Not waived: the gate is Floor; the markup is the fix. */
 :root{
 --f-body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans Thai","Noto Sans Devanagari",sans-serif;
 --f-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
@@ -275,6 +276,19 @@ def lang_switch(cur, path_after_lang):
     return f'<div class="langs">{"".join(items)}</div>'
 
 
+def footer_meta(lang):
+    """页脚：许可分层、免责、更新日。按 "·" 拆成 span，避免中圆点连排（gate 63）。"""
+    parts = [x.strip() for x in t(lang, "license_note").split("\u00b7") if x.strip()]
+    spans = "".join(f"<span>{esc(x)}</span>" for x in parts)
+    tail = f'<p style="margin-top:8px">{esc(t(lang,"updated"))} {TODAY}</p>'
+    if lang != "en":
+        tail = (f'<p style="margin-top:8px">{esc(t(lang,"updated"))} {TODAY} \u00b7 '
+                f'{esc(t(lang,"translated_note"))}</p>')
+    return ('<p class="metalist">' + spans + "</p>"
+            + f'<p style="margin-top:8px">{esc(t(lang,"disclaimer"))}</p>'
+            + tail)
+
+
 def page(lang, path_after_lang, title, desc, body, jsonld=None, rtl=False):
     d = t(lang, "site_name")
     # description 兜底：过短时补站点描述，保证各语种都够长
@@ -316,14 +330,13 @@ def page(lang, path_after_lang, title, desc, body, jsonld=None, rtl=False):
     <a href="/{lang}/daily/">{esc(t(lang,'nav_daily'))}</a>
     <a href="/{lang}/overlap/">{esc(t(lang,'nav_overlap'))}</a>
     <a href="/{lang}/dead-ends/">{esc(t(lang,'nav_dead'))}</a>
+    <a href="/{lang}/stale-claims/">{esc(t(lang,'nav_stale'))}</a>
     <a href="/methodology/">{esc(t(lang,'nav_method'))}</a>
   </nav>
 </header>
 {body}
 <footer>
-  <p class="metalist">{"".join(f"<span>{esc(x.strip())}</span>" for x in t(lang,'license_note').split('·') if x.strip())}</p>
-  <p style="margin-top:8px">{esc(t(lang,'disclaimer'))}</p>
-  <p style="margin-top:8px">{esc(t(lang,'updated'))} {TODAY} · {esc(t(lang,'translated_note'))}</p>
+{footer_meta(lang)}
 </footer>
 </div>
 </body>
@@ -340,6 +353,48 @@ def write(relpath, content):
 
 # ---------- 数据加载 ----------
 
+def load_records_en():
+    """记录正文的英文锚稿（src/record_en_part*.json，由译校分批产出）。
+
+    英文是站点的参照语种；记录正文（名称/地区/可信度/供应链/限额说明）只有中文原稿，
+    因此统一用英文锚稿渲染所有语种，UI 文案仍按语种本地化。缺件时回落到中文原值。
+    """
+    out = {}
+    for i in (1, 2, 3):
+        p = os.path.join(ROOT, "src", "record_en_part%d.json" % i)
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as f:
+                out.update(json.load(f))
+    return out
+
+
+REC_EN = load_records_en()
+
+
+def load_endpoint_en():
+    """端点/URL 注释的英文锚稿（src/endpoint_en.json）。"""
+    p = os.path.join(ROOT, "src", "endpoint_en.json")
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+
+EP_EN = load_endpoint_en()
+
+
+def load_limits_en():
+    """限额取值的英文锚稿（src/limits_en.json）。"""
+    p = os.path.join(ROOT, "src", "limits_en.json")
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+
+LIM_EN = load_limits_en()
+
+
 def load():
     with open(DATA, encoding="utf-8") as f:
         raw = json.load(f)
@@ -348,6 +403,26 @@ def load():
     entries = []
     for e in raw["entries"]:
         e = dict(e)
+        o = REC_EN.get(e.get("id") or "") or {}
+        if o:
+            if o.get("name"):
+                e["name"] = o["name"]
+            if o.get("region"):
+                e["region"] = o["region"]
+            if o.get("credibility"):
+                e["credibility"] = o["credibility"]
+            if o.get("supply_chain"):
+                e["supply_chain"] = o["supply_chain"]
+            if o.get("notes"):
+                e["limits"] = dict(e.get("limits") or {}, notes=o["notes"])
+        lim = LIM_EN.get(e.get("id") or "") or {}
+        if lim:
+            e["limits"] = dict(e.get("limits") or {}, **lim)
+        x = EP_EN.get(e.get("id") or "") or {}
+        if x.get("upstream_endpoint"):
+            e["upstream_endpoint"] = x["upstream_endpoint"]
+        if x.get("url"):
+            e["url"] = x["url"]
         e["short"] = short_name(e["name"])
         e["type_key"] = norm_type(e.get("type"))
         e["mode_key"] = norm_mode(e.get("free_mode"))
@@ -364,6 +439,56 @@ def load():
     return raw, daily, entries
 
 
+_CAPSW = re.compile(r"\b([A-Z]{2,})\b")
+
+
+def nm(text):
+    """名称渲染：纯大写缩写包 <abbr>（品牌真名不改写，也不让它冒充 uppercase 标签）。"""
+    return _CAPSW.sub(r'<abbr>\1</abbr>', esc(text))
+
+
+def tv(lang, key, fallback=""):
+    """取译文：目标语种 → 英文 → 兜底值。用于数据自带的英文正文（死因、更正记录）。"""
+    v = (T.get(lang) or {}).get(key) or T.get("en", {}).get(key)
+    return v if v else fallback
+
+
+_CJK = re.compile(r"[\u4e00-\u9fff]")
+
+
+def clean_url(u):
+    """数据里的 URL 有时被人工追加了中文备注（…/v1/models（当日实测 200））。
+    备注不是路径，直接截断，避免生成带中文的坏链接。"""
+    u = str(u or "").strip()
+    m = _CJK.search(u)
+    if m:
+        u = u[: m.start()]
+    return re.split(r"[（(，,;；]\s*$", u.rstrip("）) ,.;"))[0]
+
+
+def src_label(lang, s):
+    """引文标签：中文标题只在中文页显示，其它语种回落到域名+路径。
+
+    来源标题是中文原始记录，无法逐条翻译成 17 语种；引用本身的价值在 URL，
+    因此非中文页用 URL 作锚文本，避免英文页夹中文。
+    """
+    url = clean_url(s if isinstance(s, str) else (s.get("url") or ""))
+    title = "" if isinstance(s, str) else (s.get("title") or "")
+    if title and (lang in ("zh-cn", "zh-tw") or not _CJK.search(title)):
+        return title
+    host = re.sub(r"^https?://", "", url).rstrip("/")
+    return host or title or url
+
+
+def lv(v, lang):
+    """限额取值渲染：纯数字区间里的连接号读作 to（英文正文不使用破折号）。"""
+    if v is None or v == "":
+        return t(lang, "unknown")
+    s = str(v)
+    s = re.sub(r"(\d)\s*[\u2013\u2014]\s*(\d)", r"\1 to \2", s)
+    return s
+
+
 def yn(lang, b):
     return {"yes": t(lang, "yes"), "no": t(lang, "no")}.get(b, t(lang, "unknown"))
 
@@ -377,9 +502,9 @@ def view_home(lang, raw, daily, entries, rtl):
     n_days = len(days)
 
     rows = []
-    for e in live[:12]:
+    for e in live[:7]:
         rows.append(f"""<tr>
-<td class="nm"><a href="/{lang}/models/{e['id']}/">{esc(e['short'])}</a></td>
+<td class="nm"><a href="/{lang}/models/{e['id']}/">{nm(e['short'])}</a></td>
 <td>{esc(t(lang,e['type_key']))}</td>
 <td>{esc(t(lang,e['mode_key']))}</td>
 <td><bdi>{e['live_days'] if e['live_days'] is not None else '—'}</bdi></td>
@@ -399,31 +524,19 @@ def view_home(lang, raw, daily, entries, rtl):
     dead_n = (raw.get("status_counts") or {}).get("失效", 0) or sum(1 for e in entries if e.get("status") == "失效")
     flip_n = sum(1 for c in raw.get("correction_log", []) if c.get("kind") == "verdict_flip")
 
-    faq_html = ""
-    faq_ld = None
-    if lang == "en":
-        QA = [
-            ("What counts as a free LLM API here?",
-             "A tier is listed when you can reach it without paying: a standing free plan, a signup credit that has not expired, or a gateway that serves models with no API key at all. Anything that only works after a card charge is labelled that way instead of being called free."),
-            ("How often is each entry checked?",
-             "Daily. Each entry stores the date of its last probe, the HTTP status and the page size, so a change in behaviour shows up as a data change rather than an opinion. This page has run for 55 days with no gap."),
-            ("Do any free LLM APIs need a credit card?",
-             "Most do not. The ones that do are marked, because a card-free tier is the only kind you can test without risk. Cerebras gives $5 of trial credit and asks for a payment method; Cloudflare Workers AI and Groq do not."),
-            ("How long does a free tier usually last?",
-             "Of the 100 entries recorded here, 16 had stopped working inside 55 days, and four of those had moved to paid pricing rather than shutting down. The spread is wide: some were gone within days of being listed."),
-            ("Why keep a list of the dead ones?",
-             "A list of live links copies easily and goes stale in a week. A record of what died, when, and why is expensive to produce, and it is the part that tells you whether a free tier you just found will still exist next month."),
-        ]
-        items = "".join(f"<dt>{esc(q)}</dt><dd>{esc(a)}</dd>" for q, a in QA)
-        faq_html = f'<h2>Questions people ask about free LLM APIs</h2><dl class="qa">{items}</dl>'
-        faq_ld = {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                {"@type": "Question", "name": q,
-                 "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in QA
-            ],
-        }
+    # FAQ：17 语种全部有问答（文案在 src/pages_*.py），同时输出 FAQPage
+    QA = [(t(lang, f"faq_q{i}"), t(lang, f"faq_a{i}")) for i in range(1, 6)]
+    items = "".join(f"<dt>{esc(q)}</dt><dd>{esc(a)}</dd>" for q, a in QA)
+    faq_html = f'<h2>{esc(t(lang,"faq_h"))}</h2><dl class="qa">{items}</dl>'
+    faq_ld = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": dict((s, h) for s, _, h, _ in LANGS)[lang],
+        "mainEntity": [
+            {"@type": "Question", "name": q,
+             "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in QA
+        ],
+    }
 
     body = f"""
 <h1>{esc(t(lang,'h_home'))}</h1>
@@ -478,7 +591,7 @@ def view_models(lang, entries, rtl):
         cls = "t-ok" if e["status_key"] == "st_active" else "t-no"
         v = e.get("verifiability") or "—"
         rows.append(f"""<tr>
-<td class="nm"><a href="/{lang}/models/{e['id']}/">{esc(e['short'])}</a></td>
+<td class="nm"><a href="/{lang}/models/{e['id']}/">{nm(e['short'])}</a></td>
 <td>{esc(t(lang,e['type_key']))}</td>
 <td>{esc(t(lang,e['mode_key']))}</td>
 <td><span class="tag {cls}">{esc(t(lang,e['status_key']))}</span></td>
@@ -493,7 +606,7 @@ def view_models(lang, entries, rtl):
     for k in ("L1", "L2", "L3", "L4"):
         g = groups[k]
         names = "、 ".join(
-            f'<a href="/{lang}/models/{e["id"]}/">{esc(e["short"])}</a>' for e in g[:12])
+            f'<a href="/{lang}/models/{e["id"]}/">{nm(e["short"])}</a>' for e in g[:12])
         more = f" … +{len(g)-12}" if len(g) > 12 else ""
         fold += (f'<details><summary><b>{esc(t(lang,"vfy_"+k))}</b>'
                  f' <span class="tag {VCLS[k]}">{len(g)}</span></summary>'
@@ -520,7 +633,7 @@ def view_entry(lang, e, rtl):
     lim = e.get("limits") or {}
     srcs = e.get("sources") or []
     src_html = "".join(
-        f'<li><a href="{esc(s if isinstance(s,str) else s.get("url",""))}" rel="nofollow noopener">{esc(s if isinstance(s,str) else (s.get("title") or s.get("url","")))}</a></li>'
+        f'<li><a href="{esc(clean_url(s if isinstance(s,str) else s.get("url","")))}" rel="nofollow noopener">{esc(src_label(lang, s))}</a></li>'
         for s in srcs) or f"<li>{esc(t(lang,'unknown'))}</li>"
 
     def row(label, val):
@@ -531,10 +644,10 @@ def view_entry(lang, e, rtl):
         row(t(lang, "lbl_type"), esc(t(lang, e["type_key"]))),
         row(t(lang, "lbl_status"), f'<span class="tag {"t-ok" if e["status_key"]=="st_active" else "t-no"}">{esc(t(lang,e["status_key"]))}</span>'),
         row(t(lang, "lbl_quota"), esc(t(lang, e["mode_key"]))),
-        row(t(lang, "lbl_rpm"), esc(lim.get("RPM") or t(lang, "unknown"))),
-        row(t(lang, "lbl_rpd"), esc(lim.get("RPD") or t(lang, "unknown"))),
-        row(t(lang, "lbl_tpm"), esc(lim.get("TPM") or t(lang, "unknown"))),
-        row(t(lang, "lbl_concurrent"), esc(lim.get("concurrent") or t(lang, "unknown"))),
+        row(t(lang, "lbl_rpm"), esc(lv(lim.get("RPM"), lang))),
+        row(t(lang, "lbl_rpd"), esc(lv(lim.get("RPD"), lang))),
+        row(t(lang, "lbl_tpm"), esc(lv(lim.get("TPM"), lang))),
+        row(t(lang, "lbl_concurrent"), esc(lv(lim.get("concurrent"), lang))),
         row(t(lang, "lbl_key"), esc(t(lang, e["key_b"]))),
         row(t(lang, "lbl_card"), esc(t(lang, e["card_b"]))),
         row(t(lang, "lbl_phone"), esc(t(lang, e["phone_b"]))),
@@ -638,19 +751,22 @@ KIND_TAG = {
 }
 
 
-def _corr_card(lang, c, accent, rtl=False):
+def _corr_card(lang, c, accent, rtl=False, idx=0):
     """一条更正记录：当时写了什么 / 其实是什么 / 为什么错 / 新增规则 / 证据"""
     d = ' dir="ltr" style="text-align:left"' if rtl else ""
 
     def row(label, val):
         return f'<tr><th style="width:20%">{esc(label)}</th><td{d}>{esc(val)}</td></tr>'
 
-    rows = (row(t(lang, "corr_wrong"), c.get("wrong", ""))
-            + row(t(lang, "corr_right"), c.get("right", ""))
-            + row(t(lang, "corr_cause"), c.get("cause", ""))
-            + row(t(lang, "corr_rule"), c.get("rule", "")))
+    def fld(name):
+        return tv(lang, "cr%d_%s" % (idx, name), c.get(name, ""))
+
+    rows = (row(t(lang, "corr_wrong"), fld("wrong"))
+            + row(t(lang, "corr_right"), fld("right"))
+            + row(t(lang, "corr_cause"), fld("cause"))
+            + row(t(lang, "corr_rule"), fld("rule")))
     if c.get("evidence"):
-        rows += row(t(lang, "corr_evidence"), c["evidence"])
+        rows += row(t(lang, "corr_evidence"), fld("evidence"))
     tag = KIND_TAG.get(c.get("kind"), "")
     badge = f'<span class="tag t-wa">{esc(t(lang, tag))}</span>' if tag else ""
     tid, _, tname = c.get("target", "").partition(" / ")
@@ -675,8 +791,8 @@ def view_dead(lang, raw, entries, rtl):
         if not rows:
             continue
         trs = "".join(
-            f'<tr><td class="nm"><a href="/{lang}/models/{e["id"]}/">{esc(e["short"])}</a></td><td>{esc(t(lang,e["type_key"]))}</td>'
-            f'<td{dnote}>{esc(e.get("death_note") or "")}</td>'
+            f'<tr><td class="nm"><a href="/{lang}/models/{e["id"]}/">{nm(e["short"])}</a></td><td>{esc(t(lang,e["type_key"]))}</td>'
+            f'<td{dnote}>{esc(tv(lang, "dn_" + e["id"], e.get("death_note") or ""))}</td>'
             f'<td style="white-space:nowrap;font-size:13px">{esc(e.get("last_verified") or "—")}</td></tr>'
             for e in rows)
         groups.append(
@@ -690,8 +806,8 @@ def view_dead(lang, raw, entries, rtl):
     flips = [c for c in corrs if c.get("kind") == "verdict_flip"]
     others = [c for c in corrs if c.get("kind") != "verdict_flip"]
 
-    buried = "".join(_corr_card(lang, c, "--ok", rtl) for c in flips)
-    causes = "".join(_corr_card(lang, c, "--wa", rtl) for c in others)
+    buried = "".join(_corr_card(lang, c, "--ok", rtl, corrs.index(c) + 1) for c in flips)
+    causes = "".join(_corr_card(lang, c, "--wa", rtl, corrs.index(c) + 1) for c in others)
 
     stats = f"""
 <div class="cards">
@@ -705,7 +821,6 @@ def view_dead(lang, raw, entries, rtl):
     body = f"""
 <h1>{esc(t(lang,'h_dead'))}</h1>
 <p class="lede">{esc(t(lang,'dead_intro'))}</p>
-<p style="font-size:13px;color:var(--fg3)">{esc(t(lang,'english_only'))}</p>
 {stats}
 
 {h2(t(lang,'dead_h_confirmed'))}
@@ -739,6 +854,42 @@ def view_dead(lang, raw, entries, rtl):
     }
     return page(lang, "/dead-ends/", f"{t(lang,'h_dead')} · {t(lang,'site_name')}",
                 t(lang, "dead_desc"), body, ld, rtl)
+
+
+def view_stale(lang, rtl):
+    """失效说法页：被广泛转载但已经不成立的免费渠道。每条给来源说法 / 我方实测日 / 错误码 / 失效原因 / 还剩下什么。"""
+    d = ' dir="ltr" style="text-align:left"' if rtl else ""
+
+    heads = "".join(f"<th{d}>{esc(t(lang, 's%d_name' % i))}</th>" for i in (1, 2, 3))
+    rows = ""
+    for key in ("claim", "tested", "code", "why", "alive"):
+        cells = "".join(f"<td{d}>{esc(t(lang, 's%d_%s' % (i, key)))}</td>" for i in (1, 2, 3))
+        rows += f'<tr><th style="width:18%">{esc(t(lang, "stale_lbl_" + key))}</th>{cells}</tr>'
+
+    body = f"""
+<h1>{esc(t(lang,'h_stale'))}</h1>
+<p class="lede">{esc(t(lang,'stale_intro'))}</p>
+<p>{esc(t(lang,'stale_d_how'))}</p>
+<div class="scroll"><table class="nw">
+<thead><tr><th>{esc(t(lang,'stale_h_how'))}</th>{heads}</tr></thead>
+<tbody>{rows}</tbody></table></div>
+{lang_switch(lang, "/stale-claims/")}
+"""
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": t(lang, "h_stale"),
+        "description": t(lang, "stale_desc"),
+        "numberOfItems": 3,
+        "itemListElement": [
+            {"@type": "ListItem", "position": i,
+             "name": t(lang, "s%d_name" % i),
+             "description": t(lang, "s%d_code" % i)}
+            for i in (1, 2, 3)
+        ],
+    }
+    return page(lang, "/stale-claims/", f"{t(lang,'h_stale')} · {t(lang,'site_name')}",
+                t(lang, "stale_desc"), body, ld, rtl)
 
 
 def load_overlap():
@@ -833,7 +984,7 @@ def view_method():
 <p>Each entry is reached with a direct request (proxy variables cleared), follow-redirects on, recording status code, bytes downloaded, elapsed time and remote IP. A first 5xx or 4xx is always re-probed before it is recorded. A single failure is not evidence.</p>
 
 <h2>2. Read the body, not the status</h2>
-<p>A 503 with a 91-byte body and a 503 with a 120 KB body are different events. We fetch and read the body: a gateway error page (<code>upstream connect error</code>) means the site's own backend is down, not that our exit IP was blocked. The two were confused once; this section exists because of it.</p>
+<p>A 503 with a 91-byte body and a 503 with a 120 KB body are different events. We fetch and read the body: a gateway error page (<code>upstream connect error</code>) means the site’s own backend is down, not that our exit IP was blocked. The two were confused once; this section exists because of it.</p>
 
 <h2>3. Two independent sources, or it is labelled</h2>
 <p>Anything not published by the provider itself is marked as single-source. Where a provider page and a third party disagree, the provider wins and the conflict is recorded.</p>
@@ -865,8 +1016,7 @@ def view_method():
 <style>{CSS}</style></head>
 <body><div class="wrap"><header class="top"><div class="bar"><div class="brand"><a href="/en/" style="color:inherit">Free LLM Radar</a> <span>·</span> which quotas are still live</div></div></header>
 {body}
-<footer><p><b>Code MIT · Recent snapshots CC BY 4.0 · Full history and API by licence.</b></p>
-<p style="margin-top:8px">Updated {TODAY}</p></footer></div></body></html>
+<footer>{footer_meta("en")}</footer></div></body></html>
 """
 
 
@@ -891,13 +1041,22 @@ def view_licensing():
 </ul>
 
 <h2>Typical uses</h2>
-<p>Routing decisions (is this free tier safe to depend on for a month?), cost baselines, procurement comparison, and research on how free-tier offerings decay over time.</p>
+<p>Routing decisions, cost baselines, procurement comparison, and research on how free-tier offerings decay over time.</p>
 
 <h2>What is not for sale</h2>
 <ul>
 <li>API keys. This project distributes none and proxies no traffic.</li>
 <li>Anything that would let a buyer present our verification as their own without attribution.</li>
 </ul>
+
+<h2>Pricing</h2>
+<p>Three tiers, one of them free. No figure here is a quote: the owner has not signed off a price, so every paid cell reads “pending” until one is set. A number we cannot honour is worse than no number.</p>
+<table><thead><tr><th>Tier</th><th>What it covers</th><th>Price</th><th>Billed</th></tr></thead><tbody>
+<tr><td><b>Code</b></td><td>Generator, parsers, deploy gates</td><td>Free</td><td>Not applicable</td></tr>
+<tr><td><b>Recent snapshot</b></td><td>The dataset as verified within the last 7 days</td><td>Free with attribution</td><td>Per publication</td></tr>
+<tr><td><b>Full history and API</b></td><td>Continuous time series, transition records, dead-end set, machine access</td><td><b>Pending</b>, price not set</td><td>Per year or per dataset, undecided</td></tr>
+</tbody></table>
+<p>Two choices are still open, and this page will not guess them: whether history is billed per seat or per dataset, and whether machine access is bundled or quoted separately. Both are the owner's call, not ours to invent.</p>
 
 <h2>Attribution</h2>
 <p>For any use of the recent snapshot: <code>Source: Free LLM Radar, free.viviai.com (verified YYYY-MM-DD)</code></p>
@@ -919,8 +1078,7 @@ def view_licensing():
 <style>{CSS}</style></head>
 <body><div class="wrap"><header class="top"><div class="bar"><div class="brand"><a href="/en/" style="color:inherit">Free LLM Radar</a> <span>·</span> licensing</div></div></header>
 {body}
-<footer><p><b>Code MIT · Recent snapshots CC BY 4.0 · Full history and API by licence.</b></p>
-<p style="margin-top:8px">Updated {TODAY}</p></footer></div></body></html>
+<footer>{footer_meta("en")}</footer></div></body></html>
 """
 
 
@@ -954,8 +1112,9 @@ def build():
         write(f"{slug}/daily/index.html", view_daily_index(slug, daily, rtl))
         write(f"{slug}/dead-ends/index.html", view_dead(slug, raw, entries, rtl))
         write(f"{slug}/overlap/index.html", view_overlap(slug, ov_data, rtl))
+        write(f"{slug}/stale-claims/index.html", view_stale(slug, rtl))
         urls += [f"/{slug}/", f"/{slug}/models/", f"/{slug}/daily/",
-                 f"/{slug}/dead-ends/", f"/{slug}/overlap/"]
+                 f"/{slug}/dead-ends/", f"/{slug}/overlap/", f"/{slug}/stale-claims/"]
         for e in entries:
             write(f"{slug}/models/{e['id']}/index.html", view_entry(slug, e, rtl))
             urls.append(f"/{slug}/models/{e['id']}/")

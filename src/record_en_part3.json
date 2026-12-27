@@ -1,0 +1,254 @@
+{
+ "fm-261101-012": {
+  "name": "OpenRouter Free aggregator",
+  "region": "Global",
+  "credibility": "High",
+  "supply_chain": "official gateway, isFree=true tested by our own test",
+  "notes": "Free route exposed via Kilo, mayTrain=true; anonymous about 200 req/hr/IP"
+ },
+ "fm-261101-011": {
+  "name": "Kilo Auto Free automatic routing",
+  "region": "Global",
+  "credibility": "High",
+  "supply_chain": "official gateway, isFree=true tested by our own test",
+  "notes": "256K, rotated across free models, mayTrain=true; anonymous about 200 req/hr/IP"
+ },
+ "fm-261101-010": {
+  "name": "Kilo AI public gateway",
+  "region": "Global",
+  "credibility": "High",
+  "supply_chain": "official gateway, endpoint reachable in our own test",
+  "notes": "[12-25 review, structural finding] Catalog 479 (480 yesterday, -1), :free 10, zero-price 20 (both flat). Key point: today all 10 Kilo :free entries are contained within OpenRouter's 14 :free entries (10/10, overlap 100%): nemotron-3-ultra-550b, nemotron-3-nano-omni, nemotron-3.5-lightning, nemotron-3.5-super-vl, intellect-4, recursive/flint-v1.1, ~recursive/flint-latest, scaledown/toolcall, particle-1, liquid/lfm-3-1.7b, all ten IDs identical on both sides. Kilo's extras are only paid slots absent on OpenRouter; OpenRouter extras include gemma-4-26b/31b, glm-5.3:free etc. Conclusion: Kilo adds no marginal capacity on these free contributor models; switching gateways does not change the upstream. Also this round's :free inference probe used fixed id x-ai/grok-4-fast:free and returned 404 model does not exist; that id has been retired from the catalog, this is free slot rotation not a gateway fault (compare the 503 upstream timeouts on 12-23/12-24, which mean something different). Future :free probes must sample dynamically from the current /models; hardcoding model ids is forbidden. [12-23 review] /v1/models 200 / 641,626B / 478 ids (481 on 12-22), :free suffix 10 (11 on 12-22), zero-price 20 (21 on 12-22), a small two-day contraction. :free model inference tested 503: upstream connect error or disconnect/reset before headers. reset reason: connection timeout (prime-intellect/intellect-4:free and ~recursive/flint-latest:free two samples same basis). Verdict: Kilo catalog and gateway alive; the free model upstream was unreachable on 12-23, an upstream fault not a Kilo shutdown. [12-22 review] catalog 481 (+8), :free 11 (+1 particle-ai/particle-1:free), zero-price 21; 11 of 12 free slots overlap OpenRouter; :free 10 flat, zero-price 20 (script basis, 21 yesterday); first probe 200, no FLAP. [12-19 review] Kilo catalog 477 (+6); :free 10 flat, zero-price 21 flat; first probe 503, retest 200, logged FLAP. [12-18 review] Kilo first probe 503, retest 200 after 6s, second retest after another 8s still 200 (both 631,462 bytes), judged FLAP; catalog 471 (+2), :free 10 flat, zero-price 21 flat. [12-17 review] Kilo catalog 469 flat, :free 10 (+1), zero-price 21 (+2); first probe this round 200 (636,418 bytes / 1.16s). [12-16 review] Kilo catalog 469 (+5); this 45s probe first 503 (91 bytes), retest 200 after 4s (638,021 bytes), judged gateway jitter not takedown, so status stays Active and noted 50x needs retest. [12-15 review] catalog 464 (-5) (476->475->469->465->465->469->464), :free 9, zero-price (incl. aliases) 18; direct 200 / about 630k bytes. [12-14 review] Kilo catalog 469 (465 yesterday, +4; 476->475->469->465->465->469, rebound after stabilization); OpenRouter was also 469 today, same number coincidental, do not conflate. [12-13 review] Kilo catalog 465 (635,166 bytes, four daily reports flat: 476->475->469->465->465, first stop after four-day decline); models 200 still the alive criterion. [12-12 review] Kilo models 200 / 465 (-4; 12-09 476 -> 475 -> 469 -> 465, down 11 over four days), the only catalog declining four days in a row among nine sites. [12-11 review] Kilo models 200 / 469 (12-09 476 -> 12-10 475 -> today 469, down 11 over three days); third party audit citing official docs records free models 200 requests/hour/IP, same limit anonymous and logged in. [12-10 review] public catalog 475 (12-09 476, -1); dual egress models 200, still the largest keyless catalog (about 630k bytes single file). [12-09 review] public catalog 476 models (12-08 470, +6); dual egress models 200, still growing, largest free catalog this round. [12-08 review] models 200, 470 (+10, rebound after 12-06 shrink); 45s timeout still enough. [12-07 review] models 200, 460 (flat vs 12-06, full about 62.5 x 10k bytes, about 625k, 45s timeout basis); no further shrink, yesterday's -8 is the new baseline. [12-06 review] models 200, 460 (net -8 vs 468 on 12-05, not timeout truncation: full 624,958 bytes downloaded in 1.1s and rechecked); public gateway alive and normal, free subset shrink must be recomputed from catalog. [2026-12-04 review] via Webshare proxy models 200 (465->467, +2); direct same day also 200, response body 630,686 bytes, JSON parsed 467 entries (script count_models once still shows 0, a parse anomaly not an empty catalog), 467 taken as basis, stays Active. [2026-12-03 review] via Webshare proxy models 200 (461->465, +4); Beijing egress direct also returned 200 this time (627KB full catalog, script count shows 0 due to one-off parse anomaly, proxy basis taken), public gateway alive, stays Active. [2026-12-02 review] via Webshare proxy models 200 (460->461, +1), public gateway alive; Beijing egress direct timed out, proxy basis taken, stays Active. [2026-12-01 review] via Webshare proxy models 200 (463->460, -3), public gateway alive; Beijing egress direct timed out, proxy basis taken, stays Active. [2026-11-30 review] via Webshare proxy models 200 (464->463, -1), public gateway alive; Beijing egress direct timed out, proxy basis taken, stays Active. [2026-11-29 review] GET models 200 (464 flat); public gateway models 200 means alive, stays Active. [2026-11-28 review] public gateway direct models 200 (465->464, -1), host alive. [2026-11-27 review] direct models 200 (463->465, +2); public gateway judged alive by models 200, no separate inference probe, status Active. [2026-11-26 review] direct GET models 200, catalog 467->463 (-4, paid model tuning); anonymous about 200 req/hr/IP basis unchanged, host alive. Anonymous about 200 req/hr/IP; total models 382->475 (94 paid models added), free 12->13: added reflection/beam-free (returned after 11-10 removal, 1M context) and nvidia/nemotron-3.5-lightning-free (same model as existing :free route, 1M context, an alias); removed thinkingmachines/inkling-2-small:free (still usable on OpenCode); all 13 free models mayTrainOnYourPrompts=true."
+ },
+ "fm-261101-009": {
+  "name": "GLM 5.3 Flash Free (open source)",
+  "region": "Global",
+  "credibility": "High",
+  "supply_chain": "official gateway model, cost=0 tested by our own test",
+  "notes": "[12-26 review] glm-5.3-flash-free is no longer in the opencode free set, only paid glm-5.3-flash remains; the kilo free set also has no GLM. This free channel is judged closed, the entry is kept for observation and is not a claimable recommendation. | History: [12-26 evening review, major state] keyless POST now returns 429 across the board: {\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached…subscribe to OpenCode Go\"}, same behavior for big-pickle and all -free suffix models. The free quota now accrues per client/IP and throttles globally once exhausted, no longer the unlimited keyless access seen in November. Separately, jev-1.13-free returns 403 RegionError (region unavailable), unrelated to the throttle. | History: [12-25 review] catalog 200 / 187,993B / 145 (flat); zero ke"
+ },
+ "fm-261101-008": {
+  "name": "DeepSeek V4.1 Flash Free (open source)",
+  "region": "Global",
+  "credibility": "High",
+  "supply_chain": "official gateway model, cost=0 tested by our own test",
+  "notes": "[12-26 evening review, major state] keyless POST now returns 429 across the board: {\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached…subscribe to OpenCode Go\"}, same behavior for big-pickle and all -free suffix models. The free quota now accrues per client/IP and throttles globally once exhausted, no longer the unlimited keyless access seen in November. Separately, jev-1.13-free returns 403 RegionError (region unavailable), unrelated to the throttle. | History: [12-25 review] catalog 200 / 187,993B / 145 (flat); keyless POST still 429 / 270B FreeUsageLimitError, second day running. Criterion confirmed: whether it is still free must be judged by the error type name, not the HTTP status code; 12-23 was 400, 12-24 and 12-25 were 429, but all three bodies are the same FreeUsageLimitError plus subscription prompt. The status code reflects queueing at the CDN/WAF layer, not a policy signal. 200K context, official zero retention, not used for training; via OpenCode keyless gateway, session throttled. | State verdict: endpoint alive but today's quota is exhausted, kept Active, self-test before integrating."
+ },
+ "fm-261101-007": {
+  "name": "Nemotron 3.5 Lightning Free (open source)",
+  "region": "Global",
+  "credibility": "High",
+  "supply_chain": "official gateway model, cost=0 tested by our own test",
+  "notes": "[12-26 evening review, major state] keyless POST now returns 429 across the board: {\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached…subscribe to OpenCode Go\"}, same behavior for big-pickle and all -free suffix models. The free quota now accrues per client/IP and throttles globally once exhausted, no longer the unlimited keyless access seen in November. Separately, jev-1.13-free returns 403 RegionError (region unavailable), unrelated to the throttle. | History: [12-25 review] catalog 200 / 187,993B / 145 (flat); keyless POST still 429 / 270B FreeUsageLimitError, second day running. Criterion confirmed: whether it is still free must be judged by the error type name, not the HTTP status code; 12-23 was 400, 12-24 and 12-25 were 429, but all three bodies are the same FreeUsageLimitError plus subscription prompt. The status code reflects queueing at the CDN/WAF layer, not a policy signal. 262K context, open source fast inference; via OpenCode keyless gateway, session throttled. | State verdict: endpoint alive but today's quota is exhausted, kept Active, self-test before integrating."
+ },
+ "fm-261101-006": {
+  "name": "Nemotron 3.5 Super VL Free (open source)",
+  "region": "Global",
+  "credibility": "High",
+  "supply_chain": "official gateway model, cost=0 tested by our own test",
+  "notes": "[12-26 evening review, major state] keyless POST now returns 429 across the board: {\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached…subscribe to OpenCode Go\"}, same behavior for big-pickle and all -free suffix models. The free quota now accrues per client/IP and throttles globally once exhausted, no longer the unlimited keyless access seen in November. Separately, jev-1.13-free returns 403 RegionError (region unavailable), unrelated to the throttle. | History: [12-25 review] catalog 200 / 187,993B / 145 (flat); keyless POST still 429 / 270B FreeUsageLimitError, second day running. Criterion confirmed: whether it is still free must be judged by the error type name, not the HTTP status code; 12-23 was 400, 12-24 and 12-25 were 429, but all three bodies are the same FreeUsageLimitError plus subscription prompt. The status code reflects queueing at the CDN/WAF layer, not a policy signal. 1M context, multimodal MoE, text/image/video; via OpenCode keyless gateway, session throttled. | State verdict: endpoint alive but today's quota is exhausted, kept Active, self-test before integrating."
+ },
+ "fm-261101-005": {
+  "name": "MiMo v2.6 Flash Free (open source)",
+  "region": "Global",
+  "credibility": "High",
+  "supply_chain": "official gateway model, cost=0 tested by our own test",
+  "notes": "[12-26 evening review, major state] keyless POST now returns 429 across the board: {\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached…subscribe to OpenCode Go\"}, same behavior for big-pickle and all -free suffix models. The free quota now accrues per client/IP and throttles globally once exhausted, no longer the unlimited keyless access seen in November. Separately, jev-1.13-free returns 403 RegionError (region unavailable), unrelated to the throttle. | History: [12-25 review] catalog 200 / 187,993B / 145 (flat); keyless POST still 429 / 270B FreeUsageLimitError, second day running. Criterion confirmed: whether it is still free must be judged by the error type name, not the HTTP status code; 12-23 was 400, 12-24 and 12-25 were 429, but all three bodies are the same FreeUsageLimitError plus subscription prompt. The status code reflects queueing at the CDN/WAF layer, not a policy signal. 200K context, open source lightweight; via OpenCode keyless gateway, session throttled. | State verdict: endpoint alive but today's quota is exhausted, kept Active, self-test before integrating."
+ },
+ "fm-261101-004": {
+  "name": "Flint 40B Free (open source)",
+  "region": "Global",
+  "credibility": "High",
+  "supply_chain": "official gateway model, cost=0 tested by our own test",
+  "notes": "12-26 review: flint-40b is no longer in the model lists of opencode.ai/inference or api.kilo.ai; the same family is now flint-v1.1 (kilo has a :free tier, tested 200). Judged a model generation retirement, not a gateway fault. | History: [12-26 evening review, major state] keyless POST now returns 429 across the board: {\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached…subscribe to OpenCode Go\"}, same behavior for big-pickle and all -free suffix models. The free quota now accrues per client/IP and throttles globally once exhausted, no longer the unlimited keyless access seen in November. Separately, jev-1.13-free returns 403 RegionError (region unavailable), unrelated to the throttle. | History: [12-25 review] catalog 200 / 187,993B / 145 (flat); zero ke"
+ },
+ "fm-261101-003": {
+  "name": "Beam Free sparse MoE (open source)",
+  "region": "Global",
+  "credibility": "High",
+  "supply_chain": "official gateway model, cost=0 tested by our own test",
+  "notes": "[12-26 review] Beam is no longer in the public model lists of opencode and kilo; but the kilo-auto/free tested response (12-26 200) returned model field reflection/beam-contributor, so Beam is still served indirectly through the auto route, it just cannot be specified explicitly. To reproduce reliably, use kilo-auto/free, do not call by model name. | History: [12-26 evening review, major state] keyless POST now returns 429 across the board: {\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached…subscribe to OpenCode Go\"}, same behavior for big-pickle and all -free suffix models. The free quota now accrues per client/IP and throttles globally once exhausted, no longer the unlimited keyless access seen in November. Separately, jev-1.13-free returns 403 RegionError (region unavailable), unrelated to the throttle. | History: [12-25 review] catalog 200 / 187,993B / 145 (flat); zero ke"
+ },
+ "fm-261101-002": {
+  "name": "Big Pickle reasoning model (closed source)",
+  "region": "Global",
+  "credibility": "High",
+  "supply_chain": "official gateway model, cost=0 tested by our own test",
+  "notes": "[12-26 evening review, major state] keyless POST now returns 429 across the board: {\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached…subscribe to OpenCode Go\"}, same behavior for big-pickle and all -free suffix models. The free quota now accrues per client/IP and throttles globally once exhausted, no longer the unlimited keyless access seen in November. Separately, jev-1.13-free returns 403 RegionError (region unavailable), unrelated to the throttle. | History: [12-25 review] catalog 200 / 187,993B / 145 (flat); keyless POST still 429 / 270B FreeUsageLimitError, second day running. Criterion confirmed: whether it is still free must be judged by the error type name, not the HTTP status code; 12-23 was 400, 12-24 and 12-25 were 429, but all three bodies are the same FreeUsageLimitError plus subscription prompt. The status code reflects queueing at the CDN/WAF layer, not a policy signal. 200K context, reasoning/tool calling, closed weights; via OpenCode keyless gateway, session throttled. | State verdict: endpoint alive but today's quota is exhausted, kept Active, self-test before integrating."
+ },
+ "fm-261101-001": {
+  "name": "OpenCode Inference keyless gateway",
+  "region": "Global",
+  "credibility": "High",
+  "supply_chain": "official gateway, endpoint reachable in our own test",
+  "notes": "[12-26 evening review, major state] keyless POST now returns 429 across the board: {\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached…subscribe to OpenCode Go\"}, same behavior for big-pickle and all -free suffix models. The free quota now accrues per client/IP and throttles globally once exhausted, no longer the unlimited keyless access seen in November. Separately, jev-1.13-free returns 403 RegionError (region unavailable), unrelated to the throttle. | History: [12-25 review] catalog 200 / 187,993B / 145 (flat); keyless POST still 429 / 270B FreeUsageLimitError, second day running. Criterion confirmed: whether it is still free must be judged by the error type name, not the HTTP status code; 12-23 was 400, 12-24 and 12-25 were 429, but all three bodies are the same FreeUsageLimitError plus subscription prompt. The status code reflects queueing at the CDN/WAF layer, not a policy signal. [12-23 semantic change, important] POST inference error type changed from HTTP 429 (throttle) for 30 straight days to 400 plus FreeUsageLimitError; body original text: Free usage limit reached. Free models work in OpenCode (https://opencode.ai); | State verdict: endpoint alive but today's quota is exhausted, kept Active, self-test before integrating."
+ },
+ "fm-261223-085": {
+  "name": "GrexLabs keyless gateway (21 :free plus auto:free, no Key/signup/credit card)",
+  "region": "Global (India team; marketing page grexlabs.in)",
+  "credibility": "Medium: our own test captured twice (429/1027 plus 808B full error body) plus an independent third party description; facts align but availability is poor",
+  "supply_chain": "domain grexlabs.in (India .in), not an npm/PyPI package, no supply chain poisoning surface; as a forwarding layer it can see all prompts, do not send sensitive data",
+  "notes": "[12-25 review, criterion confirmed] third day running of 429 plus 17B error code: 1027 (first seen 12-23, retested across midnight 12-24, retested 12-25), same basis on main domain www.grexlabs.in and backup api.grexlabs.in, 0 successes in the 48-hour observable window. The criterion raised on 12-24 holds: 1027 means this Worker's daily quota was exhausted by overall traffic and is re-exhausted every day, so a reset does not mean available. Action: on 429+1027 switch source immediately, do not wait for midnight, do not change IP/UA, do not retry. Status kept Active (site and service not shut down), but availability recorded as 0 and it must not be counted in the redundancy pool. Third party corroboration: free-llm.com still lists it as no key at all on its :free models; catalog listing state and actual availability have decoupled. [12-23 our own test, unavailable that day] GET /models and POST /chat/completions both returned HTTP 429 plus 17B body error code: 1027; switching base to api.grexlabs.in/v1 same basis. With full browser headers (Accept/Accept-Language/sec-ch-ua/Sec-Fetch-*/Referer) an 808B full error body was obtained, Cloudflare original text: Error 1027: This website has been temporarily rate limited. The site owner has exceeded their Workers free tier daily request limit. The limit resets at midnight [UTC]. Verdict: not an IP ban, not our own throttle; GrexLabs itself runs on the Cloudflare Workers free quota, which daily request volume has exhausted, and the whole site API is unavailable until the UTC midnight reset. The marketing page still says unlimited requests, which does not match reality. Catalog size (third party 12-19 direct pull plus 12-21 recheck): 304 models / 30+ providers / 21 :free IDs plus auto:free. The :free list includes deepseek-v4:free, nvidia/nemotron-3-ultra-550b:free, meta/llama-3.2-3b:free, google/gemma-3-4b:free, meta/llama-3-70b:free, mistral-small-2409:free, meta/llama-4-maverick:free, moonshotai/kimi-k4:free, zhipu/glm-5.3:free, deepseek-r2:free, baidu/ernie-5.5-flash-preview:free, gemma-4-31b-it:free, gemma-4-26b-a4b-it:free etc. Third party 12-19 keyless POST auto:free once returned 200. [Key risk] the gateway itself relies on the free Workers quota; its availability ceiling is set by Cloudflare's daily 100k requests, and the more users it attracts the sooner it fails; this kind of free gateway carries a structural second-order risk and cannot be a production dependency. [12-24 recheck, overturning 12-23 assumption] More than 24 hours after the first 429/1027 capture on 12-23, and past at least one UTC midnight, today's /models and /chat/completions still returned 429 plus 17 bytes error code: 1027 (main domain www.grexlabs.in and backup base api.grexlabs.in same basis). The 12-23 reading that it should recover after the UTC midnight reset does not hold. The correct explanation: Cloudflare 1027 expresses that this Worker's daily request quota is exhausted, and a free gateway continuously called by heavy anonymous traffic gets re-exhausted every day; reset does not mean available. So the practical meaning of 429/1027 should shift from temporarily unavailable to this gateway's free capacity is chronically below demand; when troubleshooting do not wait for reset, switch source directly. Status kept Active but availability rating downgraded: 0 successes in the past 48-hour observable window. Third party 12-22 independent statement corroborates: free-llm.com says it runs on fair use, fair use is not a number, do not plan by volume."
+ },
+ "fm-261223-086": {
+  "name": "Vaaya free tier (200k tokens/day, includes TTS/STT/Embedding, no card)",
+  "region": "India (reset at IST midnight, 18:30 UTC)",
+  "credibility": "our own test (/models 200 plus 401 body) plus official blog plus free-llm.com 12-22 report, 3 sources total",
+  "supply_chain": "own domain vaaya.ai, not distributed via package manager, no name-squatting surface",
+  "notes": "[12-23 our own test] GET https://vaaya.ai/api/llm/v1/models -> 200 / 63,285B / 347 models, of which 8 have all-zero pricing (prompt=0 / completion=0 / request=0): vaaya/free, deepseek/deepseek-v4.1-flash:free, openai/gpt-oss-120b:free, google/gemma-4-26b-a4b-it:free, openai/gpt-oss-20b:free, hexgrad/kokoro-82m:free (TTS), openai/whisper-large-v3-turbo:free (STT), qwen/qwen3-embedding-8b:free (Embedding). Keyless inference returns 401 invalid_api_key, body states: Free models need your Vaaya API key... Get a free key at https://vaaya.ai/free-llm-api/key; a free key channel does exist, it just requires holding a key. Official quota: 200,000 tokens/day plus 30 RPM across GPT-OSS 120B / GPT-OSS 20B / DeepSeek V4.1 Flash / Gemma 4 26B (image support); the same key also includes voice 5,000 chars/day, transcription 30 min/day, embedding. Resets at IST midnight (18:30 UTC). Official self-description: how long the free tier lasts depends on how long we can afford it; an explicit non-sustainability statement. Unique value of this entry: the free quota covers TTS plus STT plus Embedding at the same time, rare among comparable free tiers (Groq only gives Whisper, Gemini gives no TTS). [12-24 recheck] /models 200 / 63,447B / 348 entries (347 on 12-23); :free suffix 7 entries, all-zero pricing three-field 8 entries; the zero-price set did not shrink, one model just moved from :free naming to zero-price billing expression. The 8 zero-price models confirmed one by one: vaaya/free, deepseek/deepseek-v4.1-flash:free, openai/gpt-oss-120b:free, openai/gpt-oss-20b:free, google/gemma-4-26b-a4b-it:free, hexgrad/kokoro-82m:free (TTS), openai/whisper-large-v3-turbo:free (STT), qwen/qwen3-embedding-8b:free (vector). Keyless inference still 401 invalid_api_key, body links to the key claim page."
+ },
+ "fm-261223-087": {
+  "name": "China Telecom Xingchen TeleChat3-438B-A24B free 100M Token (real-name required)",
+  "region": "Mainland China (Tianyi AI Open Platform)",
+  "credibility": "Low: single source (Chinese aggregator), official page not located or confirmed, not tested",
+  "supply_chain": "China Telecom own platform, not a third party forwarding layer",
+  "notes": "[12-23 single source, not rechecked] Source aigazz.com/zh/free-tokens (verified 12-22) states: after real-name verification on the Tianyi AI Open Platform, enter activation management, choose TeleChat3-438B-A24B free trial, claim 100M Token, valid for 3 months, at most 1 request per second; at official input price worth about 200 RMB; when claiming choose free trial rather than pay-as-you-go post-paid. Our own 12-23 probe: teleai.com.cn home 200 / 207,140B, page contains the words free, trial, Token but the exact URL of the free quota page was not located; ai.ctyun.cn 200 / 1,308B (likely a redirect shell page). The claim entry and quota figure have not been second-confirmed on an official page, marked single source. Value judgment: 100M token over 3 months is about 111 ten-thousand token per day (1.11M), paired with the 1 req/s cap, suitable for batch processing rather than interaction; unit price about 200 RMB, the highest face value per entry in the current Chinese region, but real-name required and account non-transferable."
+ },
+ "fm-261223-088": {
+  "name": "Plugsky free tier (self-built dual engine, 30 RPM)",
+  "region": "Global",
+  "credibility": "Medium: site and catalog tested 200, but free quota still official figure only (L2), issued amount not tested",
+  "supply_chain": "undisclosed",
+  "notes": "[12-25 reversal, our own test] Domain correction: the real site is plugsky.com (not plugsky.ai); the 12-24 NXDOMAIN verdict using .ai is void. Home 200 / 211,365B, title The Flat-Rate AI API for Every Model | Plugsky, brand matches. GET https://api.plugsky.com/v1/models -> 200 / 66,515B / 47 entries, model names are self-built aliases (plugsky-micro / plugsky-lite / plugsky-plus / plugsky-translate / plugsky-gpu-27b etc.); the response has no pricing field, so free slots cannot be determined from the public endpoint -> verifiability L2. Official wording: Free to start. No card. Builder and Scale tiers have no monthly token cap and no overage pay-as-you-go fee, subject to fair use; support VPC / on-prem / air-gapped deployment. Note its business model is a flat monthly fee rather than per-token pricing, so free quota in this library should be read as the trial threshold of the flat-fee tier, not a token allowance. [12-23 single source, not rechecked] Source free-llm.com 12-22 report: free tier limited to its two self-built engines plugsky-micro and plugsky-lite, 30 RPM; published allowance 500 requests plus 250,000 tokens/day, but accounts created after 2026-11-02 actually get about 100 requests plus 50,000 tokens/day; the published allowance and actual issuance mismatch, a typical published-vs-issued deviation. The aggregator page also lists its catalog at 39 models total. Our own 12-23 probe could not locate a reachable /v1/models endpoint, not tested."
+ },
+ "fm-261223-089": {
+  "name": "Hanzo AI free tier (50 requests/day, no card)",
+  "region": "Global (US team)",
+  "credibility": "Low: single source, not tested",
+  "supply_chain": "undisclosed",
+  "notes": "[12-23 single source, not rechecked] free-llm.com 12-22 report: the free plan advertises 50 requests/day, no card; but the zero-price model list kept shrinking through December; on 12-22 the report found only 1 free model in its catalog: Nemotron 3 Ultra. This is a typical decay shape where the free tier exists in name but the actual selectable surface has collapsed to 1 model."
+ },
+ "fm-261223-091": {
+  "name": "Inferaft daily free allowance (10M tokens/day DeepSeek V4.1 Flash, until 2027-01-08 UTC)",
+  "region": "Global",
+  "credibility": "High: official pricing page read directly plus endpoint test",
+  "supply_chain": "self-built (US and EU dual regions, official says prompts are not stored)",
+  "notes": "[12-25 reversal, official page read directly] Domain correction: the real site is inferaft.com, not inferaft.ai. On 12-24 our own inferaft.ai probe returned NXDOMAIN and we marked this entry dead; that verdict is void, a TLD misremembering caused a false kill. Official home and /pricing both read directly (200 / 244,405B and 268,511B): Free tier = 10M tokens per day, DeepSeek V4.1 Flash only; cap 400 ten-thousand tokens (4M) in any 5-hour window; Google login enough, no credit card; promotion until 2027-01-08 UTC (standard throttle resumes January 9); limited to the first 25,000 workspaces, and subject to available capacity (may tighten early if capacity is insufficient). Inference endpoint http://inferaft.com/v1/models returns 401 (82B) keyless to prove alive; api.inferaft.com subdomain does not exist (000). Paid tiers readable on the same page: Lite $10/month about $36 usage, Max $50 about $186, Ultra $100 about $373, pay-as-you-go $5 no subscription; the free tier is a subscription funnel entry and is expected to tighten over time. Verifiability L1 (official stated prices plus our own endpoint test)."
+ },
+ "fm-261223-092": {
+  "name": "Agenta cloud free edition registration bonus 500 credits (valid 12 months)",
+  "region": "Global",
+  "credibility": "Low: single source, not tested",
+  "supply_chain": "undisclosed",
+  "notes": "[12-23 single source, not rechecked] aigazz.com verified 12-22: registering the Agenta cloud free edition gives the organization 500 credits (valid 12 months); additionally up to 10 days per month, 75 credits given per day (cleared at 08:00 Beijing time); no card, stops when used up. Agent runtime is charged at 50 credits/hour. Key note: Gemini 3.7/3.8 Flash will double in unit price from January 2027, so the same credits buy half as much then. Nature note: these are in-product credits, not a bare-callable API allowance; they can only be spent on agents/workflows inside the Agenta platform and cannot be transferred out."
+ },
+ "fm-261224-094": {
+  "name": "LLMTR aggregator gateway (441 models / 14 zero-price entries / free during preview)",
+  "region": "Global",
+  "credibility": "Medium-high: our own test of catalog and zero-price entries plus independent third party 12-22 report, but quota and stability unverified",
+  "supply_chain": "undisclosed; gateway layer forwards, upstream compute ownership cannot be confirmed",
+  "notes": "[12-25 review] llmtr.com/v1/models 200 / 371,054B / 436 entries (441 on 12-24, -5), entries with all-zero pricing three fields 15 (14 on 12-24, +1). Catalog and free slots both rolling slightly, no sign of shutdown; whether registration is required and whether there are daily/monthly caps remain unverified (status kept Unconfirmed in the library). [12-24 our own test] GET https://llmtr.com/v1/models -> 200 / 375,717B / 441 entries; pricing field complete (prompt/completion/request all present), of which 14 entries have prompt and completion all 0: nvidia/nemotron-3-ultra-550b-a55b, openai/gpt-oss-safeguard-20b, thinkingmachines/inkling-2-mini-free, nvidia/nemotron-3.5-super-vl-free, liquid/lfm3-1.7b-free, evren/gemma-4-31b, evren/qwen3.8-flash-next, evren/glm-5.3-fp8 etc. The response carries full metadata including supported_operations / supported_endpoints / architecture / context_length / per_request_limits / reasoning, one of the most complete free gateways seen this month. Third party 12-22 report says LLMTR marks sybil/north-alpha-1 (North Alpha 1) and Inkling 2 Mini as $0 preview-free, consistent with the 14 zero-price entries we saw. Unverified items: whether registration is required, whether there are daily/monthly caps, whether zero-price lasts long. Zero price does not mean unlimited calls."
+ },
+ "fm-261224-095": {
+  "name": "Inola probability scoring API (non-generative, 25k docs/month free, processed in EU)",
+  "region": "EU/Global",
+  "credibility": "Medium: official site plus our own probe proving alive plus third party 12-22 description align; quota number is official figure only, not tested",
+  "supply_chain": "self-built model (not forwarding), lower supply chain risk than aggregator gateways",
+  "notes": "[12-24 recheck] inola.ai home 200 / 77,469B; api.inola.ai/v1/models keyless returns 401 / 132B; service alive, requires auth. Positioning (the core value of this entry): Inola does not do text generation; it answers a question over a text passage and returns a structured result with type labels and probability scores. Suitable for tasks that need a comparable score rather than a paragraph, such as classification, routing decisions, prompt injection detection. Official says free tier about 25,000 docs/month, data processed in the EU, no card. It is not an OpenAI-compatible interface and cannot replace an existing SDK directly. It has direct value for our own red team/security evaluation chain: prompt injection detection needs classification plus confidence score, while generic LLM output is natural-language judgment that is hard to threshold."
+ },
+ "fm-261224-096": {
+  "name": "Z.ai GLM Flash series free (GLM-4.7-Flash / 4.5-Flash / 4.6V-Flash vision)",
+  "region": "Global",
+  "credibility": "Medium-high: two independent third party tests align plus our own probe proving alive, quota cap not tested",
+  "supply_chain": "vendor self-built (not forwarding), low supply chain risk",
+  "notes": "[12-24 probe] GET https://api.z.ai/api/paas/v4/models keyless -> 401 / 109B, service alive, requires auth. Zero-price range: GLM-4.7-Flash, GLM-4.5-Flash, and GLM-4.6V-Flash (vision); other GLM models are paid. Sources are two unrelated independent testers: klymentiev.com in its 12-22 overnight automated check lists Z.ai as Working, 2 of 2 models answering, fastest first token 0.75s, 7/7 days available, and says its page does not request payment; the provider table in PyPI freelm 0.7.1 likewise lists GLM-4.7-Flash / 4.5-Flash / 4.6V-Flash as free and other GLM as intercepted paid tiers. The two sources fully agree on which Flash models are free. Value point: this is a rare current official endpoint from a Chinese vendor that also offers a vision Flash free slot, and it has been tested stable by a third party for 7 straight days; stability is better than most keyless gateways in this library."
+ },
+ "fm-261224-097": {
+  "name": "Poixe AI aggregator gateway (about 106 models daily quota, large models 2 RPM)",
+  "region": "Global",
+  "credibility": "Very low: single source, and our own probe found the domain does not resolve",
+  "supply_chain": "cannot be confirmed",
+  "notes": "[12-25 recheck] Multi-TLD enumeration: poixe.ai still NXDOMAIN; poixe.com resolves but returns 503 / 91B no title, cannot confirm it is the same brand; api.poixe.ai still 000. Verdict kept unverifiable L4; note 503 and NXDOMAIN mean different things, 503 means the host is present but the service is unavailable, not that the domain does not exist. [12-24 single source, not rechecked] free-llm.com 12-22 report: about 106 models carry a daily quota, large models limited to 2 requests/minute; this site and AetherComputee are named together in the same paragraph as making big free claims, and it explicitly notes closed frontier models are listed as free; i.e. the models claimed free include closed flagships that should not be free. Our own 12-24 probe of api.poixe.ai/v1/models and poixe.ai/v1/models both returned 000 (domain does not resolve), could not prove alive independently. The similar prior cases (Inferaft, Plugsky) turned out to be domain NXDOMAIN; this entry likewise cannot be confirmed to exist at the domain level."
+ },
+ "fm-261224-098": {
+  "name": "MegaNova AI (167 models, Artemis 31B v1.2 / Skyfall 31B v4.2 marked $0)",
+  "region": "Global",
+  "credibility": "Low-medium: our own test confirms the catalog, but free slot count contradicts third party figure, unresolved",
+  "supply_chain": "undisclosed",
+  "notes": "[12-24 our own test] GET https://api.meganova.ai/v1/models -> 200 / 213,376B / 167 entries, very complete fields (tags / limits / pricing / capabilities / hugging_face_id / canonical_slug / default_parameters / per_request_limits); after precise filter pricing.prompt==0 only 1 zero-price entry remains. Third party 12-22 calls TheDrummer/Artemis-31B-v1.2 and Skyfall-31B-v4.2 free slots; this differs in count from our own test of only 1 zero-price entry, possibly because its free slots are not expressed via the pricing field (e.g. via the limits field). The discrepancy is unresolved, so only marked Unconfirmed. Note: the official site meganova.ai/v1/models returns 404; the correct entry is api.meganova.ai."
+ },
+ "fm-261224-099": {
+  "name": "Hetzner Inference API (experimental period ended)",
+  "region": "Europe",
+  "credibility": "Medium: single third party report, official announcement not checked",
+  "supply_chain": "not applicable",
+  "notes": "[12-24 record, dead end] The free inference experiment ended 2026-12-08. Source: free-llm.com 12-22 monthly change report. Hetzner previously marketed German datacenter plus no card, one of the few card-free options in the Europe region of this library; after shutdown the remaining card-free Europe inference options are OVH (anonymous throttle) and AxForge (card check required)."
+ },
+ "fm-261224-100": {
+  "name": "Hyperbolic free allowance (cancelled)",
+  "region": "Global",
+  "credibility": "Low: single third party report, official source not checked",
+  "supply_chain": "not applicable",
+  "notes": "[12-24 record, dead end] No longer free from December. Source: free-llm.com 12-22 monthly change report, listed in the same batch as Arli AI and Inception Labs under no longer free / shut down. The exact date has not been checked against an official announcement."
+ },
+ "fm-261224-101": {
+  "name": "Arli AI free allowance (cancelled)",
+  "region": "Global",
+  "credibility": "Low: single third party report, official source not checked",
+  "supply_chain": "not applicable",
+  "notes": "[12-24 record, dead end] No longer free from December. Source: free-llm.com 12-22 monthly change report. This service was positioned around uncensored roleplay models, a long-tail demand; the shutdown has limited impact on mainstream selection."
+ },
+ "fm-261225-102": {
+  "name": "NVIDIA NIM free API endpoint (build.nvidia.com, no card)",
+  "region": "Global",
+  "credibility": "Medium-high: endpoint test plus two independent third party figures align (quota number single source)",
+  "supply_chain": "first-party self-built (NVIDIA own compute and NGC catalog)",
+  "notes": "[12-25 our own test plus dual third party sources] GET https://integrate.api.nvidia.com/v1/models keyless returns 200 / 3,597B / 33 models (anonymous readable catalog); POST /v1/chat/completions keyless -> 401 / 19B Unauthorized access (proves alive, needs key). The 33 entries include nvidia/nemotron-3-ultra-550b-a55b, nvidia/nemotron-3.5-lightning-30b-a3b, nvidia/nemotron-3.5-embed-8b, z-ai/glm-5.3-flash, minimaxai/minimax-m3.1-flash, qwen/qwen4-35b-a3b, moonshotai/kimi-k3.1-pro (context_window 1,048,576), thinkingmachines/inkling-2-mini, stepfun-ai/step-5-preview, and NVIDIA's own embedding/rerank/guardrail series (nv-embedqa-mistral-7b-v2, llama-3.2-nv-embedqa-1b-v1, nemotron-3.5-embed-1b/8b, llama-3.1-nemotron-safety-guard-8b-v3, nvclip). This is currently the most complete station in this library for embedding plus rerank plus multimodal embedding plus content guardrail, while most free gateways only give chat models. Third party figures diverge: Token FBI (12-25) says 43 free endpoints with no end date; aiblogly says 10,000 requests/day; our own anonymous test only saw 33 entries, 33 tested is the basis, 43 may include entries visible only after login. Historical change (free-llm.com 12-22): Mistral Large 4 and Gemma 4 31B have been retired from NIM. Verifiability L1 (public endpoint plus enumerable catalog)."
+ },
+ "fm-261226-103": {
+  "name": "GrexLabs keyless gateway (auto:free and about 30 :free models, anonymous 100/day/IP)",
+  "region": "Global (third party aggregation, upstream includes vlmrun etc.)",
+  "credibility": "Medium",
+  "supply_chain": "third party aggregator gateway (India entity), not official direct connection, a relay layer",
+  "notes": "[12-26 self-test] POST auto:free without Authorization -> 200, returned chatcmpl-3b9393...; response header x-grexlabs-provider exposes the upstream provider (vlmrun in the test). Anonymous limits: 20 per 10s, 60/min, 100/UTC day/IP; IPs with 10 or more failed key attempts that day drop to 10/day. With an own sk-gl- key it reaches 120/min. Official docs say 21 :free plus auto:free; the tested /v1/models list has about 30 of 304 ids marked free."
+ },
+ "fm-261226-104": {
+  "name": "BlockRun keyless gateway (9 of 126 models billing_mode=free, 10/min 100/hr per IP)",
+  "region": "Global",
+  "credibility": "Medium",
+  "supply_chain": "third party aggregator gateway, models forwarded via upstream provider",
+  "notes": "[12-26 self-test] POST nvidia/nemotron-3.5-lightning without key -> 200, returned chatcmpl-a7767..., actually routed to nvidia/nemotron-3-nano-omni-30b-a3b-reasoning. Official throttle page: free models 10 requests/min, 100 requests/hr per IP; paid models settle via x402 in USDC, unrelated to the free tier. Free model context starts at 131,072, output cap 16,384-32,768."
+ },
+ "fm-261226-105": {
+  "name": "Vireonix keyless gateway (single model auto, 20M input tokens/hr per IP)",
+  "region": "Global",
+  "credibility": "Medium",
+  "supply_chain": "third party routing gateway (auto upstream selection), not official direct connection",
+  "notes": "[12-26 self-test] POST model=auto without key -> 200, returned chatcmpl_local_... Quota is counted in tokens not requests: 2000 ten-thousand input tokens (20M) plus 200k output tokens/hr per IP, remaining balance returned as a percentage in X-RateLimit-* headers. Only the auto model can be chosen, upstream cannot be specified; the documented test once routed to qwen4. Context cap and output cap differ by about 100x, watch for long-output scenarios."
+ },
+ "fm-261226-106": {
+  "name": "APIsFreeLLM keyless gateway (single model free-ai, 10M tokens/day per IP)",
+  "region": "Global",
+  "credibility": "Medium",
+  "supply_chain": "small third party gateway, single-model facade",
+  "notes": "[12-26 self-test] POST model=free-ai without key -> 200. Quota is 10M tokens/day or 10000 requests/day per IP, whichever hits first; 1 request/sec, concurrency 2, context 32000, single output cap 16000. Response headers carry x-ratelimit-limit-requests and x-ratelimit-limit-tokens, and the body also has a related_apis recommendation block. Only 1 model id, no specific upstream selectable."
+ },
+ "fm-261226-107": {
+  "name": "Pollinations Classic keyless gateway (text.pollinations.ai/openai, 1 per 45s, 100/day)",
+  "region": "Global",
+  "credibility": "High",
+  "supply_chain": "Pollinations official service (legacy text.* domain), not a relay black box",
+  "notes": "[12-26 self-test] POST model=openai -> 200, actually returned FW-Nemotron-Lightning-3.5-30B-A3B. Throttle: 1 text request per IP per 45s, 100/day, prompt cap 16000 chars, reply cap 1500 token; response carries user_tier: anonymous. The new-generation host gen.pollinations.ai/v1 returns 401 and requires a key; the old domain is still free, do not mix them up."
+ },
+ "fm-261226-108": {
+  "name": "Free.ai anonymous layer (api.free.ai, 6000 token/day, 30000 after email confirmation)",
+  "region": "Global",
+  "credibility": "Medium",
+  "supply_chain": "mixed self-owned and resold, self-hosted models take priority",
+  "notes": "[12-26 self-test] POST model=mistral without key -> 200, actual backend Qwen/Qwen3-30B-A3B-Instruct (vllm fingerprint). Anonymous allowance 6000 token/day; email confirmation (no card) raises it to 30000 token/day and issues a sk-free- free key, which has a separate 1000 calls/month cap. Catalog 577 models, self-hosted models draw on that pool first. Note the model alias does not match the real backend."
+ },
+ "fm-261226-109": {
+  "name": "Kilo free pool addition: NVIDIA Nemotron 3 Nano Omni 30B-A3B (:free, tested 200)",
+  "region": "Global",
+  "credibility": "High",
+  "supply_chain": "official gateway, model via NVIDIA NIM upstream",
+  "notes": "[12-26 self-test] POST without key -> 200, chat.completion normal. This id was not in the 12-25 :free list, it is a new addition. Same batch new but unreachable in test: nvidia/nemotron-3-ultra-550b-a55b:free (404 upstream), prime-intellect/intellect-4:free (429 upstream), scaledown/toolcall:free (400, requires a non-empty tools array, a tool-specific model)."
+ },
+ "fm-261226-110": {
+  "name": "Kilo free pool addition: Recursive Flint 1.1 (:free, tested 200)",
+  "region": "Global",
+  "credibility": "High",
+  "supply_chain": "official gateway, model from Recursive",
+  "notes": "[12-26 self-test] POST without key -> 200. The same family's recursive/flint-v1.1 (without :free) is a paid tier; the old entry's Flint 40B Free is no longer in the callable lists of opencode and kilo, judged model_retired and replaced by 1.1."
+ }
+}

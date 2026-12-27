@@ -1,0 +1,120 @@
+{
+ "fm-261217-084": {
+  "upstream_endpoint": "https://index-translate.bilibili.com/v1/chat/completions (also supports /v1/responses; /v1/models tested 200 / 11,557 bytes)"
+ },
+ "fm-261216-083": {
+  "upstream_endpoint": "Not published (official docs only mention \"activate model API service\" and \"API Key management\"; no base URL given on the billing page; console https://starflow.console.ksyun.com/ 200 / 4,059 bytes)"
+ },
+ "fm-261215-082": {
+  "upstream_endpoint": "https://api.modelbest.cn/v1 (our test on 2026-12-15: /v1/models returned 401, meaning the domain and endpoint exist and a Key is required; full paths on platform.modelbest.ai and api.modelbest.ai returned 403 (WAF page: noindex + CSP default-src none); anti-bot measures were not bypassed in this round; first-party pricing page not retrieved)"
+ },
+ "fm-261214-081": {
+  "upstream_endpoint": "https://api.priorlabs.ai (official REST/MCP backend; our test on 2026-12-14: direct /health 200, returns {\"is_alive\":true}; platform.priorlabs.ai/api/v1/models returned 404, indicating the directory is not exposed on the platform domain)"
+ },
+ "fm-261213-080": {
+  "upstream_endpoint": "https://api.jigsawstack.com/v1 (official docs base; capabilities lean toward task endpoints such as OCR, structured output, and scraping; not a general chat gateway; no signup this round, auth was not tested)"
+ },
+ "fm-261213-079": {
+  "upstream_endpoint": "https://api-inference.modelscope.cn/v1 (OpenAI-compatible /chat/completions; /v1/models anonymous 200; 2026-12-13 test found 42 models, including DeepSeek-V4/V4.1-Flash, MiniMax-M3, Kimi-K3.1-Pro, LongCat-Flash-Lite)"
+ },
+ "fm-261212-078": {
+  "upstream_endpoint": "UCloud AstraFlow platform OpenAI-compatible API (the campaign page does not publish the base URL and model list; they must be retrieved after logging into the console; no signup this round)"
+ },
+ "fm-261212-077": {
+  "upstream_endpoint": "http://xatokenhub.com:30080/tokenplan/v1 (OpenAI-compatible, http protocol on port 30080; model names carry a provider prefix such as ZHENZE/DeepSeek-V4-Flash-0731, CMSS/GLM-5.3-Flash); tested without Authorization, returned 401 \"Request denied by Apikey Extract check. No Bearer Authentication information found.\""
+ },
+ "fm-261211-076": {
+  "upstream_endpoint": "https://inference.freepi.ai/v1 (OpenAI-compatible; official GET /v1/models tested to return 1 model, deepseek-v4.1-flash, owned_by=freepi); there is also a CLI backend api.freepi.ai (OAuth + ad display)"
+ },
+ "fm-261210-075": {
+  "upstream_endpoint": "Proxied calls inside the web app (model and upstream not published); local MCP stdio service and remote MCP separately require an API token"
+ },
+ "fm-261209-074": {
+  "upstream_endpoint": "https://api.aethercomputee.com/v1 (OpenAI-compatible; the official site states it also exposes an Anthropic-style /v1/messages)"
+ },
+ "fm-261208-073": {
+  "upstream_endpoint": "https://api.experientiallabs.ai/v1 (OpenAI-compatible; officially also stated to be Anthropic / Gemini compatible)"
+ },
+ "fm-261207-072": {
+  "upstream_endpoint": "https://api.aionlabs.ai/v1 (OpenAI-compatible, Bearer / Api-Key)"
+ },
+ "fm-261207-071": {
+  "upstream_endpoint": "https://api.longcat.chat/openai/v1 (OpenAI-compatible); https://api.longcat.chat/anthropic/v1 (Anthropic-compatible, /v1/messages)"
+ },
+ "fm-261206-070": {
+  "upstream_endpoint": "https://ai-gateway.vercel.sh/v1 (OpenAI-compatible, Bearer Vercel API key / OIDC token)"
+ },
+ "fm-261206-069": {
+  "upstream_endpoint": "https://api.inferbase.ai/v1 (OpenAI-compatible, Bearer inf_...)"
+ },
+ "fm-261206-068": {
+  "upstream_endpoint": "https://router.requesty.ai/v1 (OpenAI-compatible; EU region https://router.eu.requesty.ai/v1; Anthropic-compatible /anthropic/v1/messages)"
+ },
+ "fm-261205-067": {
+  "upstream_endpoint": "https://inference-api.nousresearch.com/v1 (OpenAI Chat Completions compatible; anonymous request returned 402 x402 payment challenge)"
+ },
+ "fm-261205-066": {
+  "upstream_endpoint": "https://llm.onerouter.pro/v1 (compatible with OpenAI / Anthropic / OpenResponses protocols; balance query https://api.onerouter.pro/v1/balance)"
+ },
+ "fm-261204-065": {
+  "upstream_endpoint": "watsonx.ai REST (regional endpoint, e.g. https://us-south.ml.cloud.ibm.com; not natively OpenAI-compatible; can be integrated via the LiteLLM watsonx provider)"
+ },
+ "fm-261109-047": {
+  "upstream_endpoint": "See the official product documentation (Tencent Cloud large model API, OpenAI-compatible)"
+ },
+ "fm-261101-026": {
+  "upstream_endpoint": "Self-hosted OpenAI-compatible endpoint"
+ },
+ "fm-261101-001": {
+  "upstream_endpoint": "https://opencode.ai/inference/openai/v1/chat/completions (/v1/models 200 without key; /chat/completions without key returned 400 FreeUsageLimitError)"
+ },
+ "fm-261223-085": {
+  "upstream_endpoint": "https://www.grexlabs.in/api/v1 (OpenAI-compatible; also offers Anthropic Messages and Google Gemini formats). Both /models and /chat/completions support calls without Authorization"
+ },
+ "fm-261223-086": {
+  "upstream_endpoint": "https://vaaya.ai/api/llm/v1 (OpenAI-compatible; /models readable without key)"
+ },
+ "fm-261223-087": {
+  "upstream_endpoint": "Obtained after activation in the Telecom Xingchen AI Open Platform console (model TeleChat3-438B-A24B)"
+ },
+ "fm-261223-089": {
+  "upstream_endpoint": "Not located (our guessed domains did not hit)"
+ },
+ "fm-261223-092": {
+  "upstream_endpoint": "Used within the product (not a bare API); built-in Gemini 3.7/3.8 Flash, Gemini 4 Hydrogen/Argon/Carbon/Neon"
+ },
+ "fm-261224-094": {
+  "upstream_endpoint": "https://llmtr.com/v1 (OpenAI-compatible; /v1/models publicly readable)"
+ },
+ "fm-261224-095": {
+  "upstream_endpoint": "Unified base URL Not published (officially stated as not OpenAI-compatible; must be called according to its own REST spec)"
+ },
+ "fm-261224-096": {
+  "upstream_endpoint": "https://api.z.ai/api/paas/v4 (OpenAI-compatible; /models without key returned 401 / 109B)"
+ },
+ "fm-261224-097": {
+  "upstream_endpoint": "Not located",
+  "url": "https://poixe.ai/ (our 12-24 probe of api.poixe.ai and poixe.ai/v1 both returned 000; the exact base could not be located)"
+ },
+ "fm-261224-098": {
+  "upstream_endpoint": "https://api.meganova.ai/v1 (OpenAI-compatible; /v1/models publicly readable)"
+ },
+ "fm-261224-099": {
+  "upstream_endpoint": "Discontinued (formerly experimental inference API)"
+ },
+ "fm-261224-100": {
+  "upstream_endpoint": "Free quota canceled"
+ },
+ "fm-261224-101": {
+  "upstream_endpoint": "Free quota canceled"
+ },
+ "fm-261226-103": {
+  "upstream_endpoint": "https://www.grexlabs.in/api/v1/chat/completions (also supports Anthropic Messages and Gemini formats)"
+ },
+ "fm-261226-105": {
+  "upstream_endpoint": "https://vireonix.ai/v1/chat/completions (GET /api/limits to check remaining quota)"
+ },
+ "fm-261226-110": {
+  "upstream_endpoint": "https://api.kilo.ai/api/gateway/chat/completions, model=recursive/flint-v1.1:free (also has the ~recursive/flint-latest:free alias)"
+ }
+}

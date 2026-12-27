@@ -1,0 +1,254 @@
+{
+  "fm-261111-048": {
+    "name": "Baidu ERNIE 5.5 Flash Preview (free on Kilo)",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Kilo gateway, tested same day via curl HTTP200: isFree, pricing=0, context_length=1024000",
+    "notes": "Latest base model of Baidu ERNIE family, with broad improvements in coding, agents, knowledge work, and deep research; 280B total parameters; plain text text-to-text, 1M context (1,024,000), max output 921,600; Kilo free route isFree, pricing=0, free only on Kilo (OpenCode has no ernie); anonymous gateway about 200 req/hr/IP. [12-24 recheck] /models 200 / 642,101B / 480 entries (+2), :free 10 / zero-price 20, exactly consistent with 12-23. :free inference still returns 503 upstream connect error ... reset reason: connection timeout, same cause for two consecutive days, an upstream link fault rather than shutdown; entry status unchanged."
+  },
+  "fm-261109-047": {
+    "name": "Tencent Cloud TokenHub LLM Service Platform",
+    "region": "China",
+    "credibility": "High",
+    "supply_chain": "Confirmed on official product page (new users get a 1 million free trial pack per model); aggregator Token FBI matches the same account.",
+    "notes": "Official Tencent Cloud LLM platform integrating Hunyuan and third-party models. Official product page confirms: new users have zero threshold, each model gets a 100 x 10,000 Tokens (1,000,000) free trial pack (Hy4, Kimi K3.1, MiniMax-M3.1, MiMo, DeepSeek-V4.1, GLM-5.3 and other models, claimable separately). Aggregator says valid 1 year, claim deadline 12-31 (not stated on official page, console prevails); registration requires real-name phone, no card binding."
+  },
+  "fm-261108-046": {
+    "name": "Volcano Engine Ark Collaboration Reward Program",
+    "region": "China",
+    "credibility": "High",
+    "supply_chain": "Confirmed on official product page (phase 2 of the collaboration reward program); aggregator Token FBI matches the same account.",
+    "notes": "Official platform of ByteDance Volcano Engine. Collaboration reward phase 2: free daily claim, up to 5 million Tokens per model, reset daily; standard free quota also available (Doubao-Seed and others, 500,000 Tokens per model; image, speech, embedding and others also have free tiers). OpenAI compatible, registration requires real-name phone, no card binding."
+  },
+  "fm-261107-045": {
+    "name": "Liquid LFM-3 1.7B Free Inference Model",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Kilo gateway tested isFree, pricing prompt/completion both 0.",
+    "notes": "LiquidAI LFM3-1.7B (compact 1.7B parameters, 256K / 262144 context, max output 8192 per request, plain text), post-trained for agents, tool calls, and structured output, reasoning before answering; via Kilo gateway isFree=true, mayTrainOnYourPrompts=true (prompts and outputs may be retained and used); a paid version exists under the same ID."
+  },
+  "fm-261107-044": {
+    "name": "Inkling 2 Small Free Multimodal Inference (closed source)",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Official gateway tested cost=0 (input/output price both 0).",
+    "notes": "[12-26 evening recheck, major status] POST without key now returns 429 across the board: {\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached...subscribe to OpenCode Go\"}; big-pickle and all -free suffix models show the same behavior. Free quota now accumulates per client/IP; once exhausted, global throttling applies, no longer the unlimited passwordless access of November. Separately, jev-1.13-free returns a 403 RegionError (region unavailable), unrelated to throttling. | History: [12-25 recheck] catalog 200 / 187,993B / 145 (flat); zero-key POST still 429 / 270B FreeUsageLimitError, 2nd consecutive day. Criterion confirmed: whether it is still free should be judged by the error type name, not the HTTP status code; 12-23 was 400, 12-24 and 12-25 were 429, but all three bodies are the same FreeUsageLimitError plus subscription prompt. The status code reflects CDN/WAF queuing, not a policy signal. Thinking Machines second-generation Inkling Small (canonical thinkingmachines/inkling-2-small, closed source), text + image input, 1M context, 131K output, 6 reasoning levels. Channel change: Kilo removed this model on 11-12 (:free route); OpenCode still free (inkling-2-sm. | Status: endpoint alive but today's quota exhausted, kept Active; self-test before integration."
+  },
+  "fm-261107-043": {
+    "name": "Iceman Free Inference Model (closed source)",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Official gateway tested cost=0 (input/output price both 0).",
+    "notes": "[12-26 evening recheck, major status] POST without key now returns 429 across the board: {\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached...subscribe to OpenCode Go\"}; big-pickle and all -free suffix models show the same behavior. Free quota now accumulates per client/IP; once exhausted, global throttling applies, no longer the unlimited passwordless access of November. Separately, jev-1.13-free returns a 403 RegionError (region unavailable), unrelated to throttling. | History: [12-25 recheck] catalog 200 / 187,993B / 145 (flat); zero-key POST still 429 / 270B FreeUsageLimitError, 2nd consecutive day. Criterion confirmed: whether it is still free should be judged by the error type name, not the HTTP status code; 12-23 was 400, 12-24 and 12-25 were 429, but all three bodies are the same FreeUsageLimitError plus subscription prompt. The status code reflects CDN/WAF queuing, not a policy signal. Stealth closed-source model (open_weights=false), officially marked limited-time free; released 2026-11-06, plain text in/out, 262K context, 131K output, tool calls and reasoning supported; session-limited via OpenCode gateway, may be delisted at any time. | Status: endpoint alive but today's quota exhausted, kept Active; self-test before integration."
+  },
+  "fm-261106-042": {
+    "name": "China Mobile Cloud MoMA New User Trial Pack",
+    "region": "Mainland China",
+    "credibility": "Medium",
+    "supply_chain": "Official platform domain confirmed + Tools321 (quota single source); iGetoken/TokenFBI use the old 25 million account, single source Unconfirmed.",
+    "notes": "Mobile Cloud MoMA (Mobile Model Service Platform, released 2026-05-08): per aggregator sources, new users get a 9000 x 10,000 Tokens (90,000,000) trial pack (covering 9 models such as Ernie/X1/DeepSeek, separate quota per model); the previous 2500 x 10,000 tokens (25,000,000) new-user campaign (ended 2025-12-31) has been replaced by MoMA; 300+ models connected, OpenAI compatible. [The 9000 x 10,000 quota account comes from a single aggregator source; official page is JS-rendered and not directly verified, console prevails, marked Unconfirmed]"
+  },
+  "fm-261106-041": {
+    "name": "SCNet MaaS New Customer Free Quota Pack",
+    "region": "Mainland China",
+    "credibility": "High",
+    "supply_chain": "Official platform + real key (no quota pending).",
+    "notes": "[12-09 recheck] SCNet new-customer pack still in account-side pending state, no new quota granted (per 12-08 conclusion). [2026-11-29 recheck] account still has no quota, remains pending; official site has not restored the new-customer free pack, waiting for campaign, status unchanged. [2026-11-14 test, pending] key saved, current account has no quota, temporarily pending until recharge or campaign; enable later when a campaign appears; OpenAI compatible, api.scnet.cn/v1. Old MaaS promo has ended; official site promotes a scientific computing agent co-creation plan; new-user account Unconfirmed."
+  },
+  "fm-261105-040": {
+    "name": "Qiniu Cloud Conatus Limited-Time Free Models",
+    "region": "Mainland China",
+    "credibility": "High",
+    "supply_chain": "Official announcement + iGetoken + TokenFBI, three-source cross-verified.",
+    "notes": "[12-25 recheck] catalog 99 flat, free slots 4 flat; 6 days left before expiry 2026-12-31; renewal account must be confirmed this week, otherwise archived as Retired. [12-23 recheck] /v1/models 200 / 16,075B / 99 ids (12-22: 98). Free slots still 4: z-ai/glm-4.5-air-free, nvidia/nemotron-3-ultra-550b-a55b-free, moonshotai/kimi-k3-free, qiniu/conatus-free. Per 12-22 record 9 days left, today 8 days left (official page prevails). [12-22 recheck] catalog 98 flat, free slots 4 flat; campaign endAt 2026-12-31, 9 days left; campaign endAt 2026-12-31, 10 days left; campaign page endAt 2026-12-31, 11 days left. [12-19 recheck] Qiniu Conatus 97 same, free slots 4 same; campaign active, endAt 2026-12-31, 12 days left. [12-18 recheck] catalog 97 flat / free slots 4 flat; campaign page status=active, endAt=2026-12-31T23:59:59+08:00, 13 days left. [12-17 recheck] catalog 97 flat / free slots 4 flat; campaign page status=active, endAt=2026-12-31T23:59:59+08:00, 14 days left. [12-16 recheck] catalog 97 flat / free slots 4 flat; campaign page status=active (appears 3 times), endAt=2026-12-31T23:59:59+08:00, 15 days left. [12-15 recheck] catalog 97 flat, free slots 4 flat (qiniu/conatus-free, z-ai/glm-4.5-air-free, nemotron-3-ultra-550b-a55b0-free, kimi-k3-free); campaign page status=active, endAt=2026-12-31T23:59:59+08:00, 16 days left. [12-14 recheck] catalog 97 (yesterday 95, +2), free slots 4 flat (qiniu/conatus-free, z-ai/glm-4.5-air-free, nvidia/nemotron-3-ultra-550b-a55b0-free, moonshotai/kimi-k3-free); campaign page status=active, endAt=2026-12-31T23:59:59+08:00, 17 days left. [12-13 recheck] catalog 95 flat, free slots 4 flat (qiniu/conatus-free, z-ai/glm-4.5-air-free, nvidia/nemotron-3-ultra-550b-a55b0-free, moonshotai/kimi-k3-free); deadline 2026-12-31 23:59, 18 days left. [12-12 recheck] catalog 95 / free slots 4 both flat; campaign ends 2026-12-31 23:59 (19 days left). [12-11 recheck] models 200 / 95 flat, free slots 4 (qiniu/conatus-free, z-ai/glm-4.5-air-free, nvidia/nemotron-3-ultra-550b-a55b-0-free, moonshotai/kimi-k3-free), 20 days to 12-31 23:59 expiry. | [12-10 recheck] models 200, 95 flat, qiniu/conatus-free still available; free 4 unchanged; limited-time expiry 2026-12-31 23:59 (21 days left). [12-09 recheck] models 200, 95 flat, qiniu/conatus-free still available (context 1,000,000 / max_tokens 128,000); free 4; rules page validity still 2026-12-31 23:59 (22 days left). [12-08 recheck] models 200, 95 (flat); qiniu/conatus-free service_status=available (1M context / 128K output); catalog free 4; rules page validity 2026-12-31 23:59 (23 days left). [12-07 recheck] models 200, 95 (flat); qiniu/conatus-free still service_status=available (context 1,000,000 / max_tokens 128,000); free list 4 including z-ai/glm-4.5-air-free, kimi-k3-free and others; validity account 2026-12-31 23:59 (24 days left). [12-06 recheck] models 200, 95 flat; qiniu/conatus-free still service_status=available (context 1,000,000 / max_tokens 128,000); rules page validity stays 2026-12-31 23:59, 25 days left. [12-05] [2026-12-04 recheck] tested models 200 (94 to 95, +1), qiniu/conatus-free still service_status=available, context_length 1 million, max_tokens 128000; rules page account stays 2026-12-31 23:59, kept Active, 12-31 is next observation point. [2026-12-03 recheck] tested models 200 (94 flat), qiniu/conatus-free still service_status=available, context_length 1 million, max_tokens 128000; rules page account stays end 2026-12-31 23:59, kept Active, 12-31 next observation point. [2026-12-02 recheck] tested models 200 (93 to 94, +1), qiniu/conatus-free still service_status=available; rules page account stays end 2026-12-31 23:59 (residual 11.30 on page verified as SVG path digit coincidence, not a date), kept Active, 12-31 next observation point. [2026-12-01 recheck, account conflict resolution] official rules page, SSR origin, model plaza, model detail page all unified to end 2026-12-31 23:59 (campaign ongoing); last night's 11-30 was the old account corrected by official; tested models 200 (92 to 93, +1), qiniu/conatus-free still available; fake key returns 401 Invalid API key (not a service-down notice), kept Active, 12-31 next observation point. [2026-11-30 recheck, conflict continues] main site rules page (www.qiniu.com, cache-busted refetch), Double 11 marketing page, Alibaba Cloud developer community all mark end 11-30 23:59; but Qiniu SSR origin (www-2020-source-ssr), model platform page (/ai/agent), model plaza (/ai/models) some cards still mark 12-31 / end of December, the same plaza page contradicts itself. qiniu/conatus-free still in the 92-model catalog, service_status=available; no valid key to adjudicate real inference. Tonight 23:59 is a strong-signal observation point; retest endpoint and catalog first thing tomorrow (12-1), adjudicate only with delisting or shutdown as hard evidence; status kept Active for now. [2026-11-29 recheck, account conflict] official campaign rules page (conatus-2026) and model detail page both mark campaign to end 2026-12-31 23:59, while Double 11 marketing page and plaza cards still mark 11-30; two accounts coexist, do not judge Retired by 11-30; decide tomorrow (11-30) after testing whether calls still work; status kept Active. 1024 Programmer's Day campaign (official account 2026-10-24 to 11-30 23:59): real-name users get 100 million Tokens daily, raised to 1 billion daily after a single recharge over ¥100; resets daily at 00:00, no rollover, all keys under the same account share; model id qiniu/conatus-free, 1M context, 128K output, text/image input, tool calls/structured output/deep thinking supported; quota exhaustion errors out directly, does not deduct balance, does not auto-switch; service stops when campaign ends, no paid conversion; underlying composition of the fused model not disclosed, unsuitable for strict benchmarks."
+  },
+  "fm-261104-039": {
+    "name": "IteraCompute 30 Million Free Tokens Per Month",
+    "region": "Global",
+    "credibility": "Medium",
+    "supply_chain": "Official free page + API test + third-party directory multiple sources; campaign end account prevails per official announcement.",
+    "notes": "Limited-time promo ended 2026-11-24 00:00 Pacific Time (11-24 15:00 Beijing Time): only users who completed a net recharge (still positive after refunds) before the promo ended keep their plan's monthly Auto quota; later recharge cannot unlock or upgrade; Qwen3.8-27B retired; no-key inference returns 401 invalid_api_key, new users have no free tier. The old 30M/month, 160K TPM account is void."
+  },
+  "fm-261104-038": {
+    "name": "Inception Mercury 100 Million Tokens On Signup",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Official models page + Mercury2/Mercury3 blog + test showing new users cannot register.",
+    "notes": "[2026-11-14 Retired] new users can no longer register, no free API channel provided (our own test); original policy: each new API key gets 100 million token (raised from 10M on 2026-10-19, limits scaled 10x in sync), one-time; diffusion model (dLLM) parallel generation, Mercury 3, configurable data retention and compliance controls, OpenAI compatible."
+  },
+  "fm-261104-037": {
+    "name": "Dahl Inference 100 Million Tokens On Signup",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Official quickstart/authentication/tokens docs + real key test (both /v1/models and chat/completions 200).",
+    "notes": "[12-23 recheck] GET /v1/models 200 / 305B, only 3 models: MiniMaxAI/MiniMax-M2.7, deepseek-ai/DeepSeek-V4-Flash-0731, zai-org/GLM-5.3-Flash (owned_by all gonka). Model lineup shrank notably vs before, all three are Flash tier. The 100 million token signup policy was not rechecked this round (needs account state); only endpoint alive and catalog readable confirmed. last_verified moved from 12-07 to 12-23. [2026-11-14 test] API direct reachable, no proxy needed (browser registration page stuck on Turnstile does not affect API); key valid, all 3 listed models called live returning 200 DAHL_OK: MiniMaxAI/MiniMax-M2.7 (thinking embedded in content, reasoning_tokens=0), deepseek-ai/DeepSeek-V4-Flash-0731, zai-org/GLM-5.3-Flash (latter two have separate reasoning field); backend vLLM, owned_by=gonka. Signup 100 million token enters account pool, must be manually allocated to a key on the web/account; no public quota API (/v1/credits and others 404); one-time, no monthly reset, terms allow termination at any time; original record included Qwen3.8, now delisted. [12-24] still 200 / 305B / 3 entries (MiniMax-M2.7, DeepSeek-V4-Flash-0731, GLM-5.3-Flash), unchanged for 2nd consecutive day, the shrunk 3-tier lineup stable."
+  },
+  "fm-261104-036": {
+    "name": "Crouton Alpha Multimodal Inference (Dual Gateway)",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Dual gateway test + media coverage; OpenRouter listed 11-03.",
+    "notes": "[12-26 evening recheck, major status] POST without key now returns 429 across the board: {\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached...subscribe to OpenCode Go\"}; big-pickle and all -free suffix models show the same behavior. Free quota now accumulates per client/IP; once exhausted, global throttling applies, no longer the unlimited passwordless access of November. Separately, jev-1.13-free returns a 403 RegionError (region unavailable), unrelated to throttling. | History: [12-25 recheck] catalog 200 / 187,993B / 145 (flat); zero-key POST still 429 / 270B FreeUsageLimitError, 2nd consecutive day. Criterion confirmed: whether it is still free should be judged by the error type name, not the HTTP status code; 12-23 was 400, 12-24 and 12-25 were 429, but all three bodies are the same FreeUsageLimitError plus subscription prompt. The status code reflects CDN/WAF queuing, not a policy signal. [11-10 Retired] both gateways removed the Crouton Alpha free entry the same day (OpenCode crouton-alpha-free, Kilo stealth/crouton-alpha); tested no crouton model remains on either gateway; model listed 11-04, delisted 11-10, listed 6 days. Original account: closed-source stealth multimodal inference, 1M context, inference."
+  },
+  "fm-261103-035": {
+    "name": "Xiaomi MiMo Open Platform Signup Credit",
+    "region": "Mainland China",
+    "credibility": "High",
+    "supply_chain": "Official FAQ + invite page + changelog, multiple sources.",
+    "notes": "[12-08 addition, single source] third party (aigazz 12-08) says Xiaomi MiMo open platform's three TTS/voice models are limited-time free, per account 100 times/minute, 1000 x 10,000 token (10,000,000) limit; official page does not disclose this uniformly, observed as single source. New users get ¥10 trial credit after registration and real-name verification, valid within 40 days; invite reward: first 30 bindings give both sides ¥10 (Mainland registered accounts only), gifted credit deducted first."
+  },
+  "fm-261103-034": {
+    "name": "Google Gemma 4 31B Free",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Official gateway tested isFree=true.",
+    "notes": "Kilo free list removed this model on 2026-11-04 (listed only 1 day); currently no free entry; original specs: 30.7B dense multimodal, 256K context, text/image/video input, configurable reasoning, native function calling; via Kilo anonymous gateway, mayTrain=true."
+  },
+  "fm-261103-033": {
+    "name": "Thinking Machines Inkling Small Free",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Official gateway tested isFree=true.",
+    "notes": "Kilo free list removed this model on 2026-11-04 (listed only 1 day); currently no free entry; original specs: open-weight multimodal MoE, 276B total / 12B activated, 1M context, 262K output, text/image/audio; lightweight and efficient, via Kilo anonymous gateway, mayTrain=true."
+  },
+  "fm-261103-032": {
+    "name": "Thinking Machines Inkling Free",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Official gateway tested isFree=true.",
+    "notes": "Kilo free list removed this model on 2026-11-04 (listed only 1 day); currently no free entry; original specs: open-weight multimodal MoE, 975B total / 41B activated, 1M context, 262K output, text/image/audio input, for inference/coding/agents; via Kilo anonymous gateway, mayTrain=true."
+  },
+  "fm-261103-031": {
+    "name": "Pulse Alpha Free Multimodal Inference (closed source)",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Official gateway tested cost=0.",
+    "notes": "[12-26 evening recheck, major status] POST without key now returns 429 across the board: {\"type\":\"FreeUsageLimitError\",\"message\":\"Free usage limit reached...subscribe to OpenCode Go\"}; big-pickle and all -free suffix models show the same behavior. Free quota now accumulates per client/IP; once exhausted, global throttling applies, no longer the unlimited passwordless access of November. Separately, jev-1.13-free returns a 403 RegionError (region unavailable), unrelated to throttling. | History: [12-25 recheck] catalog 200 / 187,993B / 145 (flat); zero-key POST still 429 / 270B FreeUsageLimitError, 2nd consecutive day. Criterion confirmed: whether it is still free should be judged by the error type name, not the HTTP status code; 12-23 was 400, 12-24 and 12-25 were 429, but all three bodies are the same FreeUsageLimitError plus subscription prompt. The status code reflects CDN/WAF queuing, not a policy signal. Closed-source stealth inference model, text + image, 1M context; removed by OpenCode gateway on 2026-11-07 (Kilo has no such free entry either); currently no free entry, marked Retired."
+  },
+  "fm-261102-030": {
+    "name": "Coze Personal Edition Signup Credits",
+    "region": "Mainland China",
+    "credibility": "High",
+    "supply_chain": "Coze official docs + Volcano Engine docs.",
+    "notes": "Personal free edition first-time registration gives 1500 campaign credits one-time, valid 30 days, deductible against Coze tasks, Coze coding, Tokens, and plugin calls."
+  },
+  "fm-261102-029": {
+    "name": "iFlytek Spark-X2.6 Free Quota",
+    "region": "Mainland China",
+    "credibility": "High",
+    "supply_chain": "iFlytek official site + Spark API + real key test (11200; SaaS side decided to remove).",
+    "notes": "[2026-11-14 Retired] key authenticated (no 401), but valid models spark-x2.5/x2.6 all return 11200 no valid authorization; SaaS side assessed the gifted quota (1 billion token / 31 days) as insufficient value, decided to remove and no longer enable authorization. Original campaign: Star MaaS zero-threshold claim of 1 billion token, valid 31 days, 1M context; watch default checkboxes in the claim popup."
+  },
+  "fm-261101-028": {
+    "name": "GitHub Models (Retired)",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Official retirement announcement.",
+    "notes": "Officially retired 2026-07-30, no longer provides API access."
+  },
+  "fm-261101-027": {
+    "name": "freellm.net Free Model Directory (584+ Models)",
+    "region": "Global",
+    "credibility": "Medium",
+    "supply_chain": "Directory aggregation, not an endpoint.",
+    "notes": "31 providers, 584+ free models, of which 496 require no card; directory nature, updated to 2026-10-28."
+  },
+  "fm-261101-026": {
+    "name": "FreeLLMAPI Open-Source Self-Hosted Router",
+    "region": "Global",
+    "credibility": "Medium",
+    "supply_chain": "Open-source project; recommend auditing the source code.",
+    "notes": "Open-source router aggregating real free tiers from Google/Groq/Cerebras/NVIDIA/Mistral and others into a single endpoint, self-hosted."
+  },
+  "fm-261101-025": {
+    "name": "Cerebras $5 Credit (Card Binding Required)",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Directory site + historical account consistent.",
+    "notes": "The no-card free tier ended from August 2026; now a verified payment method is required, giving $5, valid 30 days, about 1M TPD. 2026-11-22 third-party directories (freellm.net and others) report the Cerebras no-card free text inference endpoint is currently paused (host still alive, no key 403); this entry uses the card-binding credit account; whether still claimable prevails on the official console."
+  },
+  "fm-261101-024": {
+    "name": "Tencent TokenHub New User Free Trial Pack",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Official docs + SaaS side decided to remove.",
+    "notes": "[2026-11-14 Retired] international version process is cumbersome; SaaS side decided to remove directly; original campaign: 100 x 10,000 token (1,000,000) per language model, valid 1 year, campaign ends 2026-12-31, once per main account."
+  },
+  "fm-261101-023": {
+    "name": "SenseTime SenseNova Token Plan Free Public Beta",
+    "region": "Mainland China",
+    "credibility": "High",
+    "supply_chain": "Official FAQ/TokenPlan + test showing invite code required and no public source.",
+    "notes": "[2026-11-14 Retired] registration/access requires an invite code; web-wide search found no public invite code (our own test + search confirmed), removed per instruction; original beta Free tier ¥0/month, 1500 calls per model per 5 hours, including SenseNova 6.8 Flash Lite and U1 Fast."
+  },
+  "fm-261101-022": {
+    "name": "OpenAI Subscriber Monthly API Credit (Up to $500)",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Official campaign, multiple-source cross-verified.",
+    "notes": "Pro matches top-up (100/200/500); Business standard seat $20 / premium $100, workspace cap $500; subscription active >=7 days, manual claim required, no rollover; Plus/free/Enterprise and others excluded."
+  },
+  "fm-261101-021": {
+    "name": "OpenRouter Free Models (:free)",
+    "region": "Multi-region",
+    "credibility": "High",
+    "supply_chain": "Official aggregation.",
+    "notes": "[12-22 recheck] catalog 489 (+7), :free 15 (+1 particle-ai/particle-1:free), zero-price 19; :free 14 flat, zero-price 18 flat. [12-19 recheck] OpenRouter 479 (+7) / :free 14 (+1, new google/gemma-4-26b-a4b-it:free) / zero-price 18 (+1). [12-18 recheck] catalog 472 flat / :free 13 flat (including 2 ~ aliases) / zero-price 17 flat. [12-17 recheck] catalog 472 (-1) / :free 13 flat (including 2 ~ aliases) / zero-price 17 flat. [12-16 recheck] catalog 473 (+4) / :free 13 flat (including 2 ~latest aliases) / zero-price 17 (+1, new liquid/lfm-3-1.7b:free class zero-price). [12-15 recheck] catalog 469 flat, :free 13 flat (including 2 ~ latest aliases), alias openrouter/free 1, zero-price (prompt=0 and completion=0) 16 flat; free slots unchanged for 2nd consecutive day. [12-14 recheck] catalog 469 (+3); :free suffix 13 (yesterday 11, +2), including 2 ~ prefix latest aliases (~recursive/flint-latest:free, ~z-ai/glm-latest:free); route alias openrouter/free still listed; prompt=0 and completion=0 total 16 (yesterday 14, +2). New faces today meta/muse-ember-1.1:free, scaledown/toolcall:free; the latter matches token-fbi entry ScaleDown 5 task models free all December, cross-validation. [12-13 recheck] catalog 466 flat; :free suffix 11 + route alias openrouter/free 1 = 12 flat (alias still listed, not delisted); pricing prompt=0 14 flat. [12-12 recheck] catalog 466 (+2) / :free 12 (+1, after addition 12 including openrouter/free route alias) / prompt=0 account 14 flat. [12-11 recheck] free pool: models 464 (-10), :free 11 flat (openrouter/free route alias not listed separately); prompt=0 account 14 (including non-:free zero-price entries). | [12-10 recheck] catalog 474 (12-09 475, -1), :free dropped from 13 to 11 (-2), free share 2.3%. [12-09 recheck] catalog 475 models, :free 13 (meta/muse-ember-1.1, recursive/flint, scaledown/toolcall, liquid/lfm-3-1.7b, particle-ai/particle-1, nvidia/nemotron-3.5 series and others); free share 2.7%. [12-08 recheck] OpenRouter listed recursive/flint-v1.1:free on 12-02 (262K context, free, single provider Recursive, 100% availability); free models still 50/day (1000/day after cumulative $10 recharge). Free models have limited global daily capacity, key required, some mayTrain."
+  },
+  "fm-261101-020": {
+    "name": "Mistral La Plateforme Free Tier",
+    "region": "Multi-region",
+    "credibility": "High",
+    "supply_chain": "Official direct connection.",
+    "notes": "SaaS side registered and tested 2026-11-14: free tier provides no API key, cannot be called via API (Le Chat web/App only); original free API tier account void; original record: free tier opts in to training by default, can be turned off manually in settings."
+  },
+  "fm-261101-019": {
+    "name": "Google Gemini Developer Free Tier",
+    "region": "Multi-region",
+    "credibility": "High",
+    "supply_chain": "Official direct connection (proxy required to access).",
+    "notes": "Tested key valid, catalog 50 models; new users cannot use 2.5 series (404, official points to 3.x), currently on gemini-3.5-flash-lite/gemini-3.8-flash; real generateContent 200 success; new models carry thoughtSignature, maxOutputTokens must be >= about 100 otherwise content is empty; 3.8 occasionally 503 high demand; direct generativelanguage times out, proxy required (auth header x-goog-api-key)."
+  },
+  "fm-261101-018": {
+    "name": "Zhipu GLM Free Tier / Batch",
+    "region": "Multi-region",
+    "credibility": "High",
+    "supply_chain": "Official direct connection + real key test (models and chat both 200).",
+    "notes": "[2026-11-14 test] key valid, direct connection no proxy needed, plain Bearer works (no self-signed JWT); 12 listed models: glm-4.5/4.5-air/4.6/4.7/5/5-turbo/5.1/5.2/5.3, 5.3-flash/flashx/flashx-legal; glm-5.3-flash live call 200 returns ZHIPU_OK (reasoning_tokens=85), non-flash glm-4.5 also callable; first chat once returned transient 401, recovered on retry. Registration page for new users only needs phone number + slider; Batch API free with no concurrency limit."
+  },
+  "fm-261101-017": {
+    "name": "SiliconFlow Free Model Pool",
+    "region": "Multi-region",
+    "credibility": "High",
+    "supply_chain": "Official direct connection.",
+    "notes": "[12-22 recheck] 401 (no key, consistent with history); Xing4.1-Preview paid price ¥0.30 / ¥1.20 stable for 4th consecutive day. [12-18 recheck] api.siliconflow.cn/v1/models 401 without key; pricing page 301 redirect to www.siliconflow.cn/pricing (200/491,218 bytes), Xing4.1-Preview stable for 3rd day at ¥0.30 input / ¥1.20 output. [12-17 recheck] api.siliconflow.cn/v1/models 401 without key; pricing page (491,000 bytes) Xing4.1-Preview stable for 2nd day at ¥0.30 input / ¥1.20 output, paid price unchanged, free-period adjudication closed. [12-16 recheck] api.siliconflow.cn/v1/models 401 without key; official pricing page now marks Xing4.1-Preview ¥0.30 input / ¥1.20 output (about 20% of list); the 12-15 single-source 12-15 is last free day account is verified true, free period ended. [12-15 recheck] official pricing page (siliconflow.cn/pricing, 200 / 519,480 bytes) Xing4.1-Preview three columns still all marked free; first-hand official still free evidence obtained today, but public expiry account (12-15 last day) still single source toukenai. -> Tomorrow (12-16) if still marked free, the third-party 12-15 deadline account must be downgraded to misinformation. [12-14 recheck] SiliconFlow Xing4.1-Preview: toukenai directory 12-14 still marks limited-time free / verified 2026-12-14, note real-name required, charged after free period; per public expiry account 12-15 is last day, 12-16 to 12-20 switch to 20% of list (single-source expiry account, final ruling tomorrow). api.siliconflow.cn/v1/models still 401 without key. [12-13 recheck] Xing4.1-Preview free period to 12-15 (2 days left), 12-16 to 12-20 switch to 20% of list; toukenai directory still lists the same deadline (single-source expiry account). [12-12 recheck] catalog normal; Xing4.1-Preview limited free until 2026-12-15 (3 days left), still single source (toukenai listed list), no official expiry announcement obtained. 40K TPM/model, permanently free small model pool, high online throughput in China."
+  },
+  "fm-261101-016": {
+    "name": "Cloudflare Workers AI Free Tier",
+    "region": "Multi-region",
+    "credibility": "High",
+    "supply_chain": "Official direct connection.",
+    "notes": "10,000 Neurons daily, small models about 980,000 output tokens/day, largest total quota."
+  },
+  "fm-261101-015": {
+    "name": "GroqCloud Free Tier",
+    "region": "Multi-region",
+    "credibility": "High",
+    "supply_chain": "Official direct connection.",
+    "notes": "200K TPD/model, no training, no retention, no credit card, top pick for overseas online."
+  },
+  "fm-261101-014": {
+    "name": "Beam Free (via Kilo)",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Official gateway tested isFree=true.",
+    "notes": "[12-26 recheck] Beam no longer in opencode and kilo public model lists; but the kilo-auto/free test response (12-26 200) returns model field reflection/beam-contributor, meaning Beam is still supplied indirectly via auto route, just cannot be specified explicitly. For stable reproduction use kilo-auto/free, do not hard-call by model name. | History: 1M MoE, mayTrain=true; anonymous about 200 req/hr/IP. Listing history: delisted on Kilo 11-10, relisted 11-12."
+  },
+  "fm-261101-013": {
+    "name": "Nemotron 3.5 Super VL Free",
+    "region": "Global",
+    "credibility": "High",
+    "supply_chain": "Official gateway tested isFree=true.",
+    "notes": "Multimodal MoE, 12B/120B, mayTrain=true; anonymous about 200 req/hr/IP. [12-24 recheck, downgrade signal] /models 200 / 9,482B / 33 entries (zero-price 11 unchanged), but zero-key inference POST /chat/completions changed from 200 on 12-23 to 429 API rate limit exceeded + request_id. Typical anonymous quota tightening: catalog stays public, inference rate-limited by IP. Anonymous availability downgraded from Available to Restricted, needs retry or off-peak."
+  }
+}

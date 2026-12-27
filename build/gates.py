@@ -113,6 +113,78 @@ if empty:
     if len(empty) > 12:
         fail(f"…另有 {len(empty)-12} 个薄页")
 
+# ---------- 4b. 本语种内容完整性（2026-12-27） ----------
+# 教训代码化：FAQ 曾经只有英文、死路页正文只有英文、失效说法页根本不存在。
+for slug, _, _, _ in LANGS:
+    home = open(os.path.join(DIST, slug, "index.html"), encoding="utf-8").read()
+    if '"@type": "FAQPage"' not in home:
+        fail(f"{slug}/ 缺 FAQPage 结构化数据")
+    if home.count('"@type": "Question"') < 5:
+        fail(f"{slug}/ FAQ 问题数 {home.count('"@type": "Question"')} < 5")
+    dead = os.path.join(DIST, slug, "dead-ends", "index.html")
+    if not os.path.exists(dead):
+        fail(f"{slug}/dead-ends/ 缺失")
+    else:
+        dsrc = open(dead, encoding="utf-8").read()
+        if "English only" in dsrc or "仅提供英文" in dsrc or "只有英文" in dsrc:
+            fail(f"{slug}/dead-ends/ 仍在声明英文正文")
+        if dsrc.count("<tr>") < 10:
+            fail(f"{slug}/dead-ends/ 表格行过少，正文可能缺失")
+    stale = os.path.join(DIST, slug, "stale-claims", "index.html")
+    if not os.path.exists(stale):
+        fail(f"{slug}/stale-claims/ 缺失")
+    else:
+        ssrc = open(stale, encoding="utf-8").read()
+        if ssrc.count("<tr>") < 5:
+            fail(f"{slug}/stale-claims/ 条目行不足 5")
+
+# ---------- 4c. 记录正文语言（2026-12-27 教训） ----------
+# 教训：数据记录（名称/地区/可信度/供应链/限额说明）只有中文原稿，曾直接铺到 /en/ 详情页，
+# 造成英文页夹中文。现用英文锚稿渲染所有语种，中文只允许出现在 zh-cn / zh-tw 与日报原文。
+import glob as _glob
+CJK = re.compile(r"[\u4e00-\u9fff]")
+# 日文正文本来就用汉字，不能用 CJK 区间判；只查「简体专属字」（日文从不这样写）。
+SIMP_ONLY = re.compile(
+    "[这说们时个为关开对从门问题实际经历发现应该还让觉东车电话读听语认识习见种样网络员银钱购买卖单据简复杂额证编无变]"
+)
+zh_ok = {"zh-cn", "zh-tw"}
+offenders = []
+for slug, _, _, _ in LANGS:
+    if slug in zh_ok:
+        continue
+    for f in _glob.glob(os.path.join(DIST, slug, "**", "*.html"), recursive=True):
+        if os.sep + "daily" + os.sep in f:
+            continue
+        txt = open(f, encoding="utf-8").read()
+        txt = re.sub(r"<(script|style)[^>]*>.*?</\1>", "", txt, flags=re.S)
+        # 语言切换器按惯例用各语言自身文字标注（简体中文/日本語/한국어），不算夹中文
+        txt = re.sub(r'<a[^>]*hreflang="[^"]*"[^>]*>.*?</a>', " ", txt, flags=re.S)
+        txt = re.sub(r"<[^>]+>", " ", txt)
+        probe = SIMP_ONLY if slug == "ja" else CJK
+        m = probe.search(txt)
+        if m:
+            offenders.append(os.path.relpath(f, DIST) + " :: " + txt[max(0, m.start() - 20):m.start() + 20].strip())
+if offenders:
+    fail(f"{len(offenders)} 个非中文页夹中文：{offenders[:6]}")
+
+REC_FILES = [os.path.join(ROOT, "src", "record_en_part%d.json" % i) for i in (1, 2, 3)]
+if all(os.path.exists(f) for f in REC_FILES):
+    cov = {}
+    for f in REC_FILES:
+        cov.update(json.load(open(f, encoding="utf-8")))
+    raw = json.load(open(os.path.join(os.path.dirname(ROOT), "免费模型福利数据源.json"), encoding="utf-8"))
+    want = [e["id"] for e in raw["entries"]]
+    miss = [i for i in want if i not in cov]
+    if miss:
+        fail(f"英文记录锚稿缺 {len(miss)} 条：{miss[:5]}")
+    for i in want:
+        v = cov.get(i) or {}
+        for k in ("name", "region", "credibility", "supply_chain", "notes"):
+            if not str(v.get(k, "")).strip():
+                fail(f"英文记录锚稿 {i} 缺字段 {k}")
+else:
+    warn("英文记录锚稿文件不全，回落中文原值")
+
 # ---------- 5. 必需文件 ----------
 for f in ("sitemap.xml", "robots.txt", "llms.txt", "llms-full.txt", "404.html",
           "methodology/index.html", "en/index.html"):
@@ -123,8 +195,12 @@ for f in ("sitemap.xml", "robots.txt", "llms.txt", "llms-full.txt", "404.html",
 # sitemap 条数
 sm = open(os.path.join(DIST, "sitemap.xml"), encoding="utf-8").read()
 n_url = sm.count("<loc>")
-if n_url < 2000:
-    fail(f"sitemap 仅 {n_url} 条 URL")
+# 语言只加不减：URL 总数不得低于 2026-12-27 的 2875（加页可以，掉页不行）
+MIN_URLS = 2875
+if n_url < MIN_URLS:
+    fail(f"sitemap 仅 {n_url} 条 URL，低于下限 {MIN_URLS}")
+if n_url != len(urls := sorted(set(re.findall(r"<loc>[^<]+</loc>", sm)))):
+    fail(f"sitemap 有重复 URL：{n_url} 条 loc，去重后 {len(urls)}")
 
 print(f"页面数 {len(pages)}（含根重定向）· 语种页 {n_langpages} · sitemap {n_url}")
 print(f"FAIL {len(fails)} · WARN {len(warns)}")

@@ -43,14 +43,14 @@ T["en"] = {
  "sec_picks":"Best to claim today","sec_gateway":"Gateway health","sec_structure":"Structure","sec_ideas":"Ideas","sec_alerts":"Alerts and retirements",
  "daily_index_title":"Free LLM API changes, logged day by day: new gateways, new limits, deaths and recoveries, with the HTTP status we saw.","daily_day_n":"Day {n}","daily_entries":"Entries that day",
  "view_detail":"Details","back":"Back","prev":"Previous","next":"Next","date_label":"Date","source_label":"Source",
- "license_note":"Code MIT · Recent snapshots CC BY 4.0 · Full history and API by licence.","disclaimer":"Facts and risks only. Verify with the provider before relying on any quota. Free tiers change without notice.",
+ "license_note":"Code: MIT licence. Snapshots: CC BY 4.0. Full history by licence.","disclaimer":"Facts and risks only. Confirm with the provider before relying on a quota.",
  "translated_note":"This page is machine-assisted localisation. The English version is the reference.","english_only":"Full text available in English only.",
  "dead_title":"What we tried and what failed", "dead_desc":"Free LLM APIs that stopped working: 16 confirmed dead and 2 wrongly buried, each with the probe that proved it and why it died.",
  "dead_intro":"Negative results are the hardest thing to copy. Each line cost a probe.",
  "method_title":"Method","updated":"Updated",
  "search":"Search","all":"All","lang_switch":"Language","no_js":"This page works without JavaScript.","table_hint":"Quota figures are published values, not measured throughput.",
  "zh_source_note":"Daily entries below were written in Chinese, the project's working language. Headings and figures are localised; the prose is the original record.",
- "since_note":"Days live counts from the day this project first recorded the entry (2026-11-01 at the earliest), not from the provider's launch date.",
+ "since_note":"Days live counts from our first record of the entry (2026-11-01 at the earliest), not the provider's launch.",
 }
 T["zh-cn"] = {
  "site_name":"免费模型雷达","site_tagline":"每日核验的免费大模型 API 与 AI Token",
@@ -553,3 +553,15 @@ from verif_i18n import VERIF as _VERIF  # noqa: E402
 for _l, _kv in _VERIF.items():
     T.setdefault(_l, {}).update(_kv)
 del _l, _kv
+
+# ---------- 首页 FAQ / 失效说法页 / 死路页正文（2026-12-27） ----------
+# 每个 pages_*.py 导出 PAGES = {lang: {key: text}}；英文基准在 pages_en.py。
+for _m in ("pages_en", "pages_zh", "pages_ja_ko", "pages_es_fr",
+           "pages_de_pt", "pages_ru_ar_he", "pages_hi_th", "pages_vi_id_tl"):
+    try:
+        _mod = __import__(_m)
+    except ImportError:      # 该组译文缺失时不阻断构建，缺的键回落英文
+        continue
+    for _l, _kv in _mod.PAGES.items():
+        T.setdefault(_l, {}).update(_kv)
+del _m

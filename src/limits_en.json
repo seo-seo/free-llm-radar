@@ -1,0 +1,175 @@
+{
+ "fm-261213-079": {
+  "RPD": "2000 (historic figure; the official current page no longer publishes a fixed value)",
+  "concurrent": "Rate limited dynamically by platform load (official principle: single concurrency guaranteed available)"
+ },
+ "fm-261211-076": {
+  "concurrent": "1 (only 1 active CLI session allowed per account)"
+ },
+ "fm-261209-074": {
+  "RPD": "5,000,000 token window claimable manually in the console each day (Dashboard \"Claim Daily Allowance\")",
+  "TPM": "Not disclosed"
+ },
+ "fm-261208-073": {
+  "RPM": "10 (Free tier, core free models); same page notes new accounts additionally have 60 RPM covering \"other models\"",
+  "RPD": "Not disclosed (daily token limit)",
+  "TPM": "250,000 (Free); same page notes new accounts additionally have 1M TPM covering \"other models\"",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261207-072": {
+  "RPM": "15 (Free tier)",
+  "RPD": "Not disclosed (daily token limit)",
+  "TPM": "20,000 (Free tier; same value as the daily limit)",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261207-071": {
+  "RPM": "Not disclosed (official only states rate limited by key; 429 on excess)",
+  "RPD": "Daily token allowance basis, not request count",
+  "TPM": "Not disclosed",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261206-070": {
+  "RPM": "Not disclosed (rate limited by model; below the paid tier; 429 on excess)",
+  "RPD": "Not disclosed (constrained by a monthly $5 allowance; allowance counted from the first request)",
+  "TPM": "Not disclosed",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261206-069": {
+  "RPM": "60 (per API key); hosted inference 10 (per organization)",
+  "RPD": "100 hosted inferences/day (also constrained by a 5000/month total; per organization, reset at 00:00 UTC on the 1st of each month)",
+  "TPM": "Per-request cap 8,192 input / 1,024 output tokens (not a TPM basis)",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261206-068": {
+  "RPM": "20 (new organization free models); 60 for paid organizations",
+  "RPD": "200 (new organization); 1000 for paid organizations; merged count across all free models; per organization; reset daily",
+  "TPM": "Not disclosed",
+  "concurrent": "Not disclosed (in-flight limits additionally tiered by plan)"
+ },
+ "fm-261205-067": {
+  "RPM": "Not disclosed (official states free models follow the \"standard rate limit\"; per-model limits not published)",
+  "RPD": "Not disclosed",
+  "TPM": "Not disclosed (the $0 plan includes free models only; no monthly credit)",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261205-066": {
+  "RPM": "5 (limited-time promotional free models only, e.g. qwen/qwen3.8-max-preview:free); standard free models follow the account default limit; official specific values not disclosed",
+  "RPD": "1000 (all standard :free models share one counter; per account; reset at 00:00 UTC)",
+  "TPM": "Not disclosed (:free billed at $0.00/token; balance not deducted)",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261204-065": {
+  "RPM": "Not disclosed",
+  "RPD": "Not disclosed",
+  "TPM": "300000/month (base models; input + output included)",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261204-064": {
+  "TPM": "Not disclosed",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261204-063": {
+  "RPM": "Not disclosed (free tier limits below the paid tier)",
+  "RPD": "Not disclosed",
+  "TPM": "1000000/calendar month (at least; account-level; varies by model)",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261204-062": {
+  "RPM": "120 (per key; counted separately by call type)",
+  "RPD": "Not disclosed",
+  "TPM": "3000000/30 days (serverless tokens; shared at account level)"
+ },
+ "fm-261204-061": {
+  "RPM": "Not disclosed",
+  "RPD": "Not disclosed (weekly allowance; reset every Monday; allowance value not disclosed)",
+  "TPM": "Not disclosed",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261203-060": {
+  "RPM": "Not disclosed",
+  "RPD": "Not disclosed",
+  "TPM": "Not disclosed",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261123-059": {
+  "RPM": "10 (anonymous)",
+  "RPD": "100 (anonymous)"
+ },
+ "fm-261119-057": {
+  "RPM": "10 (official TERMS) / third party states 30"
+ },
+ "fm-261118-056": {
+  "RPM": "Not disclosed"
+ },
+ "fm-261102-029": {
+  "TPM": "10 x 100 million tokens"
+ },
+ "fm-261101-016": {
+  "RPD": "10000 Neurons/day"
+ },
+ "fm-261223-085": {
+  "RPM": "Anonymous per IP: 20 requests/10 seconds, 60 requests/minute (official Rate Limits table); with sk-gl- Key: 120 requests/minute",
+  "RPD": "Anonymous 100 requests/UTC day; suspected abnormal IPs reduced to 10 requests/day",
+  "TPM": "Free tier table lists 100K TPM",
+  "concurrent": "Free tier table lists concurrency 5"
+ },
+ "fm-261223-087": {
+  "RPM": "1 (at most 1 request per second)"
+ },
+ "fm-261223-088": {
+  "RPD": "Official lists 500 requests/day; new registrations from 2026-11-02 about 100 requests/day",
+  "TPM": "Official lists 250,000 tokens/day; new accounts about 50,000 tokens/day"
+ },
+ "fm-261223-091": {
+  "RPM": "Not disclosed",
+  "RPD": "10,000,000 tokens/day (DeepSeek V4.1 Flash, single model)",
+  "TPM": "Not disclosed",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261224-094": {
+  "RPM": "Not disclosed",
+  "RPD": "Not disclosed",
+  "TPM": "Not disclosed",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261224-095": {
+  "RPM": "Not disclosed",
+  "RPD": "About 25,000 documents/month (official figure)",
+  "TPM": "Not disclosed",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261224-096": {
+  "RPM": "Not disclosed",
+  "RPD": "Not disclosed (Flash series listed as free tier)",
+  "TPM": "Not disclosed",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261224-097": {
+  "RPM": "Large models 2 RPM",
+  "RPD": "About 106 models each have a daily allowance (value not disclosed)",
+  "TPM": "Not disclosed",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261224-098": {
+  "RPM": "Not disclosed",
+  "RPD": "Not disclosed",
+  "TPM": "Not disclosed",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261225-102": {
+  "RPM": "Not disclosed",
+  "RPD": "Third party figure 10,000 requests/day (official does not list separately on a public page)",
+  "TPM": "Not disclosed",
+  "concurrent": "Not disclosed"
+ },
+ "fm-261226-103": {
+  "RPM": "60 (anonymous 20 requests/10 seconds)",
+  "RPD": "100 (per UTC day, per IP)"
+ },
+ "fm-261226-106": {
+  "RPM": "60 (1 request/second)"
+ },
+ "fm-261226-107": {
+  "RPD": "100 (per IP, 1 text per 45 seconds)"
+ }
+}
