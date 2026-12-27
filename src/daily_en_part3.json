@@ -1,0 +1,2347 @@
+{
+ "2026-12-09": {
+  "date": "2026-12-09",
+  "title": "Free API Free-Tier Daily, 2026-12-09",
+  "entry_count": 74,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first, only what official pages can anchor",
+    "picks": [
+     {
+      "name": "AetherComputee free tier",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "No card required"
+       }
+      ],
+      "body": "India-based gateway, OpenAI compatible (the official site also lists an Anthropic-style /v1/messages). $0: 5000 wan token per month, but the ToS literally states a “5M daily manual console claim window”: you click once in the Dashboard each day to claim 500 wan, and a missed day is not credited. Sign in with Google and it issues a aether-sk-live-… key; no card check or phone number seen.",
+      "meta": "Limits: 30 RPM, 20-30 concurrency, 200k context, 128k output. Catalog: keyless /v1/models 200, 7 models (5 in the free slots). Risk: model names include claude-opus-5.5 and gpt-6.2-sol, but owned_by is this gateway; upstream authorization not disclosed."
+     },
+     {
+      "name": "Qiniu Conatus limited-time free",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "22 days left"
+       },
+       {
+        "cls": "free",
+        "text": "Stable catalog"
+       }
+      ],
+      "body": "Official rules page valid until 2026-12-31 23:59; qiniu/conatus-free is still available (context 1,000,000 / max_tokens 128,000), and 4 of the 95 catalog models are free. Currently the most stable long-context free slot in the China region; requires real-name verification.",
+      "meta": "Action: get it working this week, do not wait until 12-31; we will provide a same-protocol alternative before expiry."
+     },
+     {
+      "name": "SiliconFlow Xing4.1-Preview",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "6 days left"
+       }
+      ],
+      "body": "Free until 12-15; a Chinese quota site confirmed it still live on 12-08 (some models, real-name required, paid after the free period). The expiry date is single source only; the official campaign page was not retrieved, so treat it as single source.",
+      "meta": "Suggestion: trial it, but do not put it in a long-term plan; it switches to paid after expiry."
+     },
+     {
+      "name": "Kilo public gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Largest today"
+       }
+      ],
+      "body": "Free catalog of 476 models (470 on 12-08, +6); models 200 on both exits. Still the broadest model coverage among keyless/near-keyless options, good for quick multi-model checks.",
+      "meta": "Note: the catalog is 63 wan bytes, so relax timeouts when crawling; Auto Free may route prompts to an upstream that logs data."
+     },
+     {
+      "name": "LLM7 anonymous gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Restored"
+       }
+      ],
+      "body": "Yesterday both direct and proxy returned 429; today both exits are back to inference 200 (92 models, anonymous 50 wan tokens/day). This is the best lesson that 429 is not dead: back off one day, no need to switch exits, let alone accounts.",
+      "meta": "Suggestion: keep it as a daily-quota sample in tutorials, so readers do not mark a source dead at the first 429."
+     },
+     {
+      "name": "OpenCode Inference",
+      "tags": [],
+      "body": "Catalog 116 (111 on 12-08, +5) still growing, but inference 429 for the 17th straight day (same code on both exits). Host is alive, shared quota has not loosened; keep it as backup, not primary.",
+      "meta": "Note: a growing catalog does not mean you can call it; place it in the second tier."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "Direct + proxy dual exit, IPv4 forced, 2026-12-09 22:47 CST",
+    "picks": [],
+    "extra": [
+     "Direct (proxy env cleared)",
+     "Proxy (Webshare exit)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Composition",
+    "sub": "Type composition of 74 entries, and the free-share metric that matters more",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights today",
+    "sub": "INS-239~243, logged in the insight register and tracked to delivery",
+    "picks": [],
+    "extra": [
+     "SEO / Product",
+     "Growth",
+     "Security",
+     "Cost / Operations",
+     "Side income / GEO"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Debunking and expiry alerts",
+    "sub": "Items that failed verification today, and expiring ones to act on",
+    "picks": [],
+    "extra": [
+     "Agnes AI unreachable: a catalog site claims 3 free models, 512k context, about 30 RPM, but on 12-09 both agnes-ai.com and apihub.agnes-ai.com timed out at 25-30s on direct (000). Single source plus unreachable endpoint, logged only to watch pool watch-24.",
+     "Star growth keeps decoupling: freelane 76 to 176 stars (+100 in 24h, 0 fork), while its endpoint aimitlab.tech has refused 443 since 12-08. Doubled stars in 24h with 0 fork is set as an automatic red flag; similar newcomer luqman-v1/9router-go (334 stars/24h) goes to watch-25 pending code review.",
+     "Low-trust catalog: dhaulagani/awesome-free-ai-apis (3 stars); its badge Last Check is stuck at 2026-10-24, and the homepage sells a $149/month featured placement. The catalog is an ad slot, not a source.",
+     "Expiry list: SiliconFlow Xing4.1-Preview 12-15 (6 days left, single source); Inception Mercury service ends 12-28; Qiniu Conatus 12-31 23:59 (22 days left); Tencent TokenHub / OpenRouter Dots 12-31; Hetzner was archived on 12-08 (free to paid with no transition).",
+     "Real limits on automatic claiming: today we first met a channel whose quota needs a manual button claim (AetherComputee's 5M claim), plus Pollinations' human check for browser requests and BazaarLink's IP guard. In 2026 the three gates are registration, daily manual trigger, and exit IP. Disposable mail and SMS bypass only the first; account farms have negative return on the other two."
+    ]
+   }
+  ],
+  "picks_total": 6,
+  "bytes": 21768
+ },
+ "2026-12-10": {
+  "date": "2026-12-10",
+  "title": "Free API Free-Tier Daily, 2026-12-10",
+  "entry_count": 75,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first, only what official pages can anchor",
+    "picks": [
+     {
+      "name": "MySpec free beta",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "No card required"
+       }
+      ],
+      "body": "Spec-driven AI architect: it turns one requirement into a four-file package (constitution / requirements / solution / tasks), then hands it to a coding agent; it also provides a local MCP for Claude Code and Cursor. During beta the homepage says “OPEN BETA - UNLIMITED AI”; sign in in the browser, no credit card.",
+      "meta": "Three things to note: 1) “unlimited” only lasts before GA; after GA the Free tier becomes 20 projects / 100 spec files / 20 shared links per month (homepage: “PRICING KICKS IN AT GA”). 2) The countdown numbers are unfilled and there is no clear deadline; ToS §12 states the Beta may be terminated at any time, so use it as if it could close anytime. 3) The specific Free AI quota is not disclosed; check Requests / tokens / sessions yourself in the Usage panel."
+     },
+     {
+      "name": "Qiniu Conatus limited-time free",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "21 days left"
+       },
+       {
+        "cls": "free",
+        "text": "Stable catalog"
+       }
+      ],
+      "body": "Official rules page valid until 2026-12-31 23:59; qiniu/conatus-free still available (context 1,000,000 / max_tokens 128,000), 4 of 95 catalog models free. The most stable long-context slot in the China region; requires real-name verification.",
+      "meta": "Action: get it working this week, do not wait until 12-31; we will provide a same-protocol alternative at expiry."
+     },
+     {
+      "name": "SiliconFlow Xing4.1-Preview",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "5 days left"
+       }
+      ],
+      "body": "Free until 12-15; a Chinese quota site confirms it still live daily (some models, real-name required, paid after the free period). The expiry date remains single source; the official campaign page was not retrieved.",
+      "meta": "Suggestion: trial it, do not put it in a long-term plan; it switches to paid automatically after expiry."
+     },
+     {
+      "name": "Kilo public gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Largest today"
+       }
+      ],
+      "body": "Free catalog of 475 models (476 on 12-09, -1); models 200 on both exits. Still the broadest coverage among keyless/near-keyless options, good for quick multi-model checks.",
+      "meta": "Note: the catalog is about 63 wan bytes, so relax timeouts when crawling; Auto Free may route prompts to an upstream that logs data."
+     },
+     {
+      "name": "LLM7 anonymous gateway",
+      "tags": [],
+      "body": "Today direct inference 200, proxy 429 (91 models, anonymous 50 wan tokens/day). Three combinations over three days (both 429, both 200, direct 200/proxy 429) show 429 depends only on that day's anonymous pool usage, not the exit.",
+      "meta": "Usage: on a 429, back off one day and recheck the next day; do not switch accounts or exits."
+     },
+     {
+      "name": "VLM Run vision gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Proxy reachable"
+       }
+      ],
+      "body": "Via proxy exit, models 36 (flat), inference 200; direct still SKIP. Only 20 self-hosted models are free; external provider models return 401.",
+      "meta": "Note: suited only to image/vision tasks; poor value for text workloads."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "Direct + proxy dual exit, IPv4 forced, 2026-12-10 22:47 CST",
+    "picks": [],
+    "extra": [
+     "Direct (proxy env cleared)",
+     "Proxy (Webshare exit)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Composition",
+    "sub": "Type composition of 75 entries, and the free-share metric that matters more",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights today",
+    "sub": "INS-244~248, logged in the insight register and tracked to delivery",
+    "picks": [],
+    "extra": [
+     "Product / Content",
+     "Growth",
+     "SEO / GEO",
+     "Security",
+     "Cost / side income"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Debunking and expiry alerts",
+    "sub": "Items that failed verification today, and expiring ones to act on",
+    "picks": [],
+    "extra": [
+     "Pollinations 503 is not dead: first direct inference 503 while proxy was 200; then direct was retested 3 times at 6-second intervals, all 200. Transient congestion on the shared default key. Retest any single 503/429 before judging; do not remove it from tutorials the same day.",
+     "Chinese quota sites are dropping entries: toukenai.com/free-tokens live 81 to 66 (-15), daily claimable 17 to 13 (-4) (last verified 12-10); aitujian.cn 167 entries flat. First drop this month rather than growth, suggesting platforms are cleaning up expired campaigns.",
+     "Stars and credibility keep decoupling: freelane 176 to 177 stars, while aimitlab.tech still refused 443 on 12-10. Two new boundary cases: TheGitAI (free coding agent, but may need phone verification and the official does not disclose quota) and UncensoredLabs (one-time $0.10 allowance). Not entered this round; the former goes to the watch pool, the latter archived by ROI.",
+     "Expiry list: SiliconFlow Xing4.1-Preview 12-15 (5 days left, single source); Inception Mercury service ends 12-28; Qiniu Conatus 12-31 23:59 (21 days left); Tencent TokenHub / OpenRouter Dots 3 12-31. Hetzner archived on 12-08 (free to paid with no transition).",
+     "Real limits on automatic claiming (continued): in 2026 the three gates are registration, daily manual trigger, and exit IP. Today's MySpec is the lightest of the first type (browser login, no card), but it is a beta product: quota can reset anytime. This is a fourth-type risk, product lifecycle risk; account farms are pointless here."
+    ]
+   }
+  ],
+  "picks_total": 6,
+  "bytes": 22533
+ },
+ "2026-12-11": {
+  "date": "2026-12-11",
+  "title": "Free API Free-Tier Daily, 2026-12-11",
+  "entry_count": 76,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Sorted by actual value / threshold",
+    "picks": [
+     {
+      "name": "FreePi free inference API",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Newly listed today"
+       },
+       {
+        "cls": "dead",
+        "text": "Trains on your sessions"
+       }
+      ],
+      "body": "inference.freepi.ai/v1, OpenAI compatible, currently only 1 model deepseek-v4.1-flash. Sign in with GitHub/Google/Apple, no card; claim a free key in the dashboard; calling chat without a key returns 401 “Missing bearer API key”.",
+      "meta": "Quota: the official states it is set server-side with no fixed number; `/usage` shows the daily percentage, warns at 80%, and beyond that you move to a slow backup lane that resets the next day. Cost: session traces are used for training and may be shared or sold; after accepting there is no opt-out. Only 1 concurrent session per account; alpha, no SLA."
+     },
+     {
+      "name": "Qiniu Conatus free slot",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Live"
+       },
+       {
+        "cls": "hot",
+        "text": "20 days left"
+       }
+      ],
+      "body": "api.qnaigc.com/v1, catalog 95, free 4 (qiniu/conatus-free context 100 wan, output cap 12.8 wan).",
+      "meta": "Expiry: 2026-12-31 23:59, 20 days left; real-name required, allowance 100 wan tokens/day (1000 wan after top-up)."
+     },
+     {
+      "name": "OrcaRouter orcarouter/free",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Back live"
+       }
+      ],
+      "body": "Yesterday free slots went 6 to 5; today catalog 211 to 212 and free slots back to 6. The other 5: deepseek-v4-flash-free, deepseek-v4.1-flash-free, tencent/hy3-free, tencent/hy4-preview-free, z-ai/glm-5.3-flash-free.",
+      "meta": "Note: keyless calls without a key return 401. For switches that drop one day and return the next, do not read a policy change into them."
+     },
+     {
+      "name": "Infron free slot (audio included)",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Back live"
+       }
+      ],
+      "body": "Catalog 587 flat, :free back from 5 to 6: yesterday's missing fish-audio/s2.1-pro-free/text-to-audio is live again; the rest are qwen3.8-27b, glm-5.3, kimi-k3.1-pro, qwen4-35b-a3b-uncensored, deepseek-v4.1-flash-1017.",
+      "meta": "Threshold: $5 balance required, 1000 calls/day shared."
+     },
+     {
+      "name": "LLM7 anonymous gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Both exits 200"
+       }
+      ],
+      "body": "Catalog 89 (-2), inference 200 on both direct and proxy (yesterday's proxy 429 recovered).",
+      "meta": "Note: anonymous 50 wan tokens/day; Bearer unused is allowed only for free models; 429 is a daily anonymous-pool usage type, unrelated to the exit."
+     },
+     {
+      "name": "SiliconFlow Xing4.1-Preview",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Expires in 4 days"
+       }
+      ],
+      "body": "The free model pool still works, but the preview activity ends 2026-12-15 (single source: toukenai quota site).",
+      "meta": "Action: if you trial it, finish before expiry; after expiry check the official model page on whether it moves to the regular free pool, and do not host a demo on a preview model."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "2026-12-11 22:47-22:48, IPv4 forced, dual exit",
+    "picks": [],
+    "extra": [
+     "0 real failures. Kilo 469 is the only catalog among nine sites still declining (476 to 475 to 469, down 11 over three days), but models 200 shows host and gateway are normal; what matters is whether its dropped free slots return."
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Composition",
+    "sub": "76 entries, 64 valid / 12 failed",
+    "picks": [],
+    "extra": [
+     "The main trend shifted: 12-10 was catalog +10, free slots -4; 12-11 was catalog -12, free slots +2. Read over a two-day window, these are two near-equal opposite moves. From this weekly report we use 3-day free-slot stability rather than single-day net change."
+    ]
+   },
+   {
+    "no": "04",
+    "title": "Insights today",
+    "sub": "Based on Prompt Methodology, can go straight into backlog",
+    "picks": [],
+    "extra": [
+     "INS-249. Product",
+     "INS-250. Growth",
+     "INS-251. SEO",
+     "INS-252. Security",
+     "INS-253. Cost"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Debunking and expiry alerts",
+    "sub": "Check these before the quota",
+    "picks": [],
+    "extra": [
+     "Free slots are switches, not policy: Orca vanished yesterday and returned today; Infron's fish-audio audio slot likewise came back the next day. When a slot drops for one day, mark it unconfirmed; only write it into conclusions after 3 consecutive days in the same direction.",
+     "Existing record correction: Requesty's no-training claim applies only to paid tiers. Official ToS (2026-08-14 version) 5.9 + 6.2(a) states free-tier account content may be used for training, and a few free models marked “Training Permitted Model” train at the upstream by design; logs are on by default, retained up to 30 days. data_training updated to yes (free tier only), ToS risk low to medium.",
+     "FreePi's free tier trades sessions for quota: the official consent page reads “Ads and training on your sessions keep it free”; traces may be shared or sold, and after accepting there is no opt-out. The cloud sandbox also rebuilds project snapshots for training. Run only public code.",
+     "Expiry list (as of 12-11): SiliconFlow Xing4.1-Preview 12-15 (4 days left, single source); Inception Mercury ends 12-28; Qiniu Conatus 12-31 23:59 (20 days left); Tencent TokenHub 12-31; OpenRouter Dots 3 Note 12-31.",
+     "Automatic claiming limits: FreePi allows only 1 active session per account, quota floats with account age, alpha no SLA. Until dedicated mail / SMS / account farm resources are ready, only collect information and prepare tutorials; do not run automatic registration or automatic claiming."
+    ]
+   }
+  ],
+  "picks_total": 6,
+  "bytes": 19927
+ },
+ "2026-12-12": {
+  "date": "2026-12-12",
+  "title": "Free API Free-Tier Daily, 2026-12-12",
+  "entry_count": 78,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Sorted by actual value / threshold",
+    "picks": [
+     {
+      "name": "Xiong'an International TOKEN Platform (personal Free tier)",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Newly listed today"
+       },
+       {
+        "cls": "dead",
+        "text": "Do not use as backend"
+       }
+      ],
+      "body": "Operated jointly by China Mobile and China Xiong'an Group, claims 300+ models. 0 yuan for 100 wan Tokens (converted allowance); endpoint http://xatokenhub.com:30080/tokenplan/v1; tested keyless returns 401 “Apikey Extract check”. Endpoint real, key required.",
+      "meta": "Threshold: phone scan plus face real-name verification, one-time, valid 1 month, reset at expiry; deducted by model coefficient (DeepSeek-V4-Flash-0731 about 0.6x, Kimi-K2.6 about 15x). Red line: the order page states it is only for interaction with AI tools such as Claude Code / OpenCode / OpenClaw; it must not be used for automation scripts or application backends, violations cause account suspension and allowance clawback."
+     },
+     {
+      "name": "UCloud Xingtu new-user 25 yuan compute credit",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Newly listed today"
+       },
+       {
+        "cls": "free",
+        "text": "Verified by two sources"
+       }
+      ],
+      "body": "Official campaign page: register plus real-name to claim, one per person; the ¥25 Xingli card offsets model call fees on the Xingtu platform, covering DeepSeek, Tongyi Qianwen, Kimi, Zhipu GLM, MiniMax, Doubao and hundreds more.",
+      "meta": "Nature: one-time subsidy, exhausted once used, no unified published deadline, first come first served; the coupon has its own validity period. Its use is to trial a few models, not long-term volume; after the coupon runs out it moves to normal billing."
+     },
+     {
+      "name": "Qiniu Conatus free slot",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Live"
+       },
+       {
+        "cls": "hot",
+        "text": "19 days left"
+       }
+      ],
+      "body": "api.qnaigc.com/v1, catalog 95, free 4 (qiniu/conatus-free context 100 wan, output cap 12.8 wan), fully flat vs yesterday.",
+      "meta": "Expiry: 2026-12-31 23:59, 19 days left; real-name required, allowance 100 wan tokens/day (raised to 1000 wan after a single top-up of 100 yuan)."
+     },
+     {
+      "name": "OpenRouter :free slots",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "+1 recovery"
+       }
+      ],
+      "body": "Catalog 466 (+2), :free back from 11 to 12 (including the openrouter/free route alias, 11 real free models); prompt=0 count flat at 14.",
+      "meta": "Note: third-party Chinese sites say “OpenRouter 11 free models”; the difference is exactly that route alias; do not count the alias as a model when tallying."
+     },
+     {
+      "name": "Infron free slot (audio included)",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Second day back live"
+       }
+      ],
+      "body": "Catalog 588 (+1), :free stable at 6: qwen3.8-27b, glm-5.3, kimi-k3.1-pro, qwen4-35b-a3b-uncensored, deepseek-v4.1-flash-1017, fish-audio/s2.1-pro-free.",
+      "meta": "Threshold: $5 balance required, 1000 calls/day shared; yesterday's returned audio slot is live for a second consecutive day."
+     },
+     {
+      "name": "SiliconFlow Xing4.1-Preview",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Expires in 3 days"
+       }
+      ],
+      "body": "The free model pool still works; the preview activity ends 2026-12-15 (still single source: toukenai quota site live list).",
+      "meta": "Action: if you trial it, finish before expiry; after expiry check the official model page on whether it moves to the regular free pool, and do not host a demo on this preview model."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "2026-12-12 22:47-23:05, IPv4 forced, dual exit",
+    "picks": [],
+    "extra": [
+     "Correction: VLM Run's 401 is not a failure, it hit the wrong domain. The health script probes api.vlm.run (platform API, key required); today both direct and proxy returned 401 “Missing Authorization bearer token”. The anonymous gateway listed in official docs, gateway.vlm.run/openai/models, returned 200 / 35 models via proxy and /chat/completions inference 200 (qwen/qwen3.5-0.8b, 2.5s); direct still 000 (region unreachable). -> pro",
+     "0 real failures. Kilo 465 is the only catalog among nine sites down four days running (476 to 475 to 469 to 465, cumulative -11), but models 200 shows host and gateway are normal; BlockRun and LLM7 split today (direct 200 / proxy 429), so rate limits are counted per exit IP / shared pool."
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Composition",
+    "sub": "78 entries, 66 valid / 12 failed",
+    "picks": [],
+    "extra": [
+     "Free slots recovered for two days running, but the trend is not established: 12-10 -4, 12-11 +2, 12-12 +1; two days same direction, one opposite, so by our own rule (3 consecutive days same direction) it does not hold; this report says only two days of recovery. Catalog net -3 over the same period; the two switches keep moving separately.",
+     "Watch pool 28 to 32; four new programmatically callable data sources: token-fbi.com/data.json (55 entries), ai-freebie-radar activities.json (89 platforms / 115 items, including GPU compute credit), aiymao /api/v1 and MCP (1379 entries + 285 graveyard), free-token-hunter (41 channels CLI, verify/discover). Today's two new entries were first found by the former two."
+    ]
+   },
+   {
+    "no": "04",
+    "title": "Insights today",
+    "sub": "Based on Prompt Methodology, can go straight into backlog",
+    "picks": [],
+    "extra": [
+     "INS-254. Engineering / Ops",
+     "INS-255. Product / Content",
+     "INS-256. SEO",
+     "INS-257. Cost / side income",
+     "INS-258. Security / Supply chain"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Debunking and expiry alerts",
+    "sub": "Check these before the quota",
+    "picks": [],
+    "extra": [
+     "Two kinds of 401, do not mix: one is the anonymous layer truly closed, the other is probing the wrong domain. The test is to hit the official doc base URL manually; VLM Run today is the latter, api.vlm.run 401 while gateway.vlm.run/openai 200/35.",
+     "Two caveats for the Xiong'an 100 wan Tokens: 1) the allowance figure is currently single source from a third-party dataset, the official Free tier page does not publish it, so it is logged medium confidence only, within a low-confidence upper bound; 2) the order page explicitly bans automation scripts / application backends, and using it as a fixed daily upstream for a site would violate the terms.",
+     "Free slots are switches, not policy: Orca 212/6 and Infron 588/6 have been stable two days after returning; OpenRouter :free +1 again. A one-day drop is marked unconfirmed; write a conclusion only after 3 consecutive days same direction.",
+     "Expiry list (as of 12-12): SiliconFlow Xing4.1-Preview 12-15 (3 days left, single source); Qiniu Conatus 12-31 23:59 (19 days left); Inception Mercury ends 12-28; Tencent TokenHub 12-31; OpenRouter Dots 3 Note 12-31.",
+     "15-language platform liveness spot check: 403 does not mean dead. Of today's 15 samples, 7 are 403 (Cloudflare anti-bot, site alive), 1 is 000 plus US proxy 200 (region restriction), 1 is 000 plus DNS AAAA only (PTT, IPv6 single stack), 2 are old-domain migration (toloka.yandex.com to toloka.ai). Automatic claiming still not run: until resources are ready, only collection and tutorial prep."
+    ]
+   }
+  ],
+  "picks_total": 6,
+  "bytes": 21919
+ },
+ "2026-12-13": {
+  "date": "2026-12-13",
+  "title": "Free API Free-Tier Daily, 2026-12-13",
+  "entry_count": 80,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Sorted by actual value / threshold",
+    "picks": [
+     {
+      "name": "ModelScope API-Inference",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Newly listed today"
+       },
+       {
+        "cls": "free",
+        "text": "Domestic direct"
+       }
+      ],
+      "body": "A first-party free tier on Alibaba Cloud self-operated compute, api-inference.modelscope.cn/v1, OpenAI compatible. Tested today: anonymous catalog 200 / 42 models (DeepSeek-V4.1-Flash-1017, MiniMax-M3, Kimi-K3.1-Pro, LongCat-Flash-Lite).",
+      "meta": "Threshold: link an Alibaba Cloud account plus real-name verification (most third-party sources omit this). Quota: the current official page says dynamic rate limiting by platform load; beyond that you can redeem with Moli credits (0.5/1/2 Moli per call)."
+     },
+     {
+      "name": "JigsawStack Free tier",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Newly listed today"
+       },
+       {
+        "cls": "dead",
+        "text": "Not a chat gateway"
+       }
+      ],
+      "body": "Official pricing page is very clear: 1M tokens/month, all models available, 1 project 1 member, logs kept 2 days only, no card. Good for low-frequency high-value tasks like OCR / structured extraction; do not use it to replace a chat backend.",
+      "meta": "Two pitfalls: inference time also counts as token (1ms = 1 token), so long OCR calls eat the nominal quota; the Free tier requires putting the official badge in the site footer; overage is paused until the cycle ends, it does not switch to paid automatically."
+     },
+     {
+      "name": "Qiniu Conatus 1024 free model season",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "18 days left"
+       }
+      ],
+      "body": "Catalog 95, free slots 4 (qiniu/conatus-free, z-ai/glm-4.5-air-free, nemotron-3-ultra-550b-a55b0-free, kimi-k3-free); after real-name, 100 wan tokens/day, raised to 1000 wan/day after a 100 yuan top-up.",
+      "meta": "Ends 2026-12-31 23:59; resets daily at 00:00, no carryover."
+     },
+     {
+      "name": "OpenRouter free pool",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "12 zero-price slots"
+       }
+      ],
+      "body": "Catalog 466 flat; 11 :free suffix entries + 1 route alias openrouter/free = 12 flat; pricing.prompt=0 still 14.",
+      "meta": "Yesterday's report said :free 11 to 12; today's check concludes the alias was always listed. Yesterday's -1 was a counting difference, not a removal."
+     },
+     {
+      "name": "Infron / OrcaRouter (keyless catalog type)",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Free slots 6 + 6"
+       }
+      ],
+      "body": "Infron catalog 588 flat, :free 6 (including fish-audio/s2.1-pro-free audio slot, $5 balance threshold); OrcaRouter catalog 213 (+1), free slots 6 flat (deepseek-v4-flash/free, tencent/hy3-free, glm-5.3-flash-free).",
+      "meta": "Both have a large catalog but few free slots; the free share is the usability metric, do not treat catalog size as the free benefit."
+     },
+     {
+      "name": "SiliconFlow Xing4.1-Preview",
+      "tags": [
+       {
+        "cls": "dead",
+        "text": "2 days left"
+       }
+      ],
+      "body": "Xing4.1-Preview (285B, 17B activated, 1M context) is free to 12-15, then 20% pricing from 12-16 to 12-20. Last window to trial long context.",
+      "meta": "Expiry is single source (toukenai); the official console is authoritative."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health: dual exit, 0 real failures",
+    "sub": "Direct 7 OK / 1 RATE / 1 SKIP; proxy 6 OK / 2 RATE / 1 TIMEOUT",
+    "picks": [],
+    "extra": [
+     "VLM Run is not dead, the probe timed out. The script waited 20s with no inference response, so it logged TIMEOUT; manual retest via the same proxy was 3/3 all 200 (1.47s / 2.51s / 2.32s). Rule: always retry TIMEOUT 2-3 times, log FAIL only if still unreachable. Direct still 000 (region unreachable), unchanged.",
+     "Second day of dual-exit split. Yesterday BlockRun / LLM7 were direct 200, proxy 429; today OVH is the same. This shows rate limits are counted per exit IP; the two sides at the same time cannot corroborate each other, track them separately; do not overturn one side's 429 because another exit works."
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Composition",
+    "sub": "80 entries / 68 valid / 12 failed",
+    "picks": [],
+    "extra": [
+     "Free slots' two-day recovery broke today. 12-10 -4, 12-11 +2, 12-12 +1, 12-13 ±0. By our 3-consecutive-day rule the recovery trend does not hold; today we say flat, not continued recovery.",
+     "Watch pool 32 to 36, four categories. openrouter-uptime (15-minute polling of ~1,150 endpoints, tracks removal history); verified-ai-free-tiers (every figure carries source + verification date, auth-free MCP); free-llm-api-tiers (does not guess not stated, rejects shared keys / bulk signup); keyless-llm (Chinese self-hosted, README chapter: meaningful only in auth-free scenarios)."
+    ]
+   },
+   {
+    "no": "04",
+    "title": "Insights today",
+    "sub": "INS-259~263, logged in the insight register",
+    "picks": [],
+    "extra": [
+     "Engineering / Ops",
+     "Security / Supply chain",
+     "Content / SEO",
+     "Cost / side income",
+     "Growth / Product"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Criteria, debunking and expiry",
+    "sub": "What changed today is the criteria",
+    "picks": [],
+    "extra": [
+     "403 does not mean alive (today's counterexample). yimresearch.com was logged yesterday as anti-bot alive at 403; today a 302 lands on hugedomains.com/domain_profile.cfm?d=yimresearch.com (parked for sale), so the platform abandoned the site. Always follow a 403/302 once with -L; landing on a HugeDomains / Sedo / GoDaddy parking page means dead.",
+     "301 is not a failure. Comologia (to comologia.com) and BountyCore (to www.bountycore.com) are just canonicalization, follow once and 200. PTT 000 is IPv6 single stack, EZMoney 000 is no DNS resolution (proxy also 502); keep these three 000 types separate, do not merge them into failed.",
+     "Stale figures get copied indefinitely. ModelScope's “2000 calls/day, 500 per model” appears identically in Cherry Studio docs, freeairouter, token-fbi, while the official page has removed it; token-fbi also says no real-name, conflicting with the official real-name required. Third-party consistency is not the current official figure; quota numbers must be taken from the current official page.",
+     "Expiry list (as of 12-13). SiliconFlow Xing4.1-Preview 12-15 (2 days left); Qiniu Conatus 12-31 (18 days left); Inception Mercury ends 12-28; Tencent TokenHub / OpenRouter Dots 12-31.",
+     "Excluded today. Morph (api.morphllm.com, old free allowance no longer documented, moved to non-zero pricing, all routes disabled in freellmpool); Ollama Cloud (account required, no public free allowance figure); zcode2api (reverse proxy of Zhipu allowance, gray area). Still leads only: XuexGao/free-llm-router, YangmaoSwitch/catalog, manthan-run."
+    ]
+   }
+  ],
+  "picks_total": 6,
+  "bytes": 20784
+ },
+ "2026-12-14": {
+  "date": "2026-12-14",
+  "title": "Free API Free-Tier Daily, 2026-12-14",
+  "entry_count": 81,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Sorted by actual value / threshold",
+    "picks": [
+     {
+      "name": "Prior Labs TabPFN-4 Free",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Newly listed today"
+       },
+       {
+        "cls": "dead",
+        "text": "Token is not a character"
+       }
+      ],
+      "body": "The most presentable official doc here: 500 wan/day / 500 wan/month of compute tokens (new accounts 2000 wan/month for the first 14 days); prediction and Thinking share a budget, over budget returns 429 directly without throttling, warning email at 70%. Capability is classification and regression prediction on tabular data, via SDK / REST / MCP.",
+      "meta": "Threshold: the official does not mention a card (third parties say email only); not registered this round. Endpoint tested api.priorlabs.ai/health 200. Key pitfall: the token here is a compute unit, not comparable to chat model word counts, and not counted in our text total."
+     },
+     {
+      "name": "VLM Run anonymous vision gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "First script self-judged OK"
+       }
+      ],
+      "body": "Today via proxy models 200/35 plus inference 200, and the health script self-judged OK; yesterday's TIMEOUT is confirmed as probe jitter. 20 self-hosted models anonymous free, limited by IP only (10/min, 30/hr, 100/day).",
+      "meta": "Direct still SKIP (region unreachable); api.vlm.run and gateway.vlm.run are two domains, the probe recognizes only the latter."
+     },
+     {
+      "name": "Qiniu Conatus 1024 free model season",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "17 days left"
+       }
+      ],
+      "body": "Catalog 97 (+2), free slots 4 flat (qiniu/conatus-free, z-ai/glm-4.5-air-free, nemotron-3-ultra-550b-a55b0-free, kimi-k3-free). Campaign page tested today status=active, endAt=2026-12-31T23:59:59+08:00.",
+      "meta": "After real-name, 100 wan tokens/day, raised to 1000 wan/day after a 100 yuan top-up; resets daily at 00:00, no carryover."
+     },
+     {
+      "name": "OpenRouter free pool",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "13 + 1 alias"
+       }
+      ],
+      "body": "Catalog 469 (+3), 13 :free suffix entries (+2), including 2 ~-prefixed latest aliases (~recursive/flint-latest:free, ~z-ai/glm-latest:free); route alias openrouter/free still listed; prompt=0 and completion=0 total 16 (+2).",
+      "meta": "Among today's newcomers, scaledown/toolcall:free matches token-fbi's ScaleDown 5 task models free throughout the 12 month; this is the only mutual confirmation this round between a catalog change and a third-party entry."
+     },
+     {
+      "name": "Infron / OrcaRouter",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Catalog 619 / 218"
+       }
+      ],
+      "body": "Infron 619 (+31, largest single-day gain), :free 6 flat (including fish-audio/s2.1-pro-free audio slot, $5 balance threshold); OrcaRouter 218 (+5), free slots 6 flat.",
+      "meta": "Catalog up 31 with no new free slot; catalog size is not free-benefit size, confirmed again today."
+     },
+     {
+      "name": "SiliconFlow Xing4.1-Preview",
+      "tags": [
+       {
+        "cls": "dead",
+        "text": "Last 1 day"
+       }
+      ],
+      "body": "toukenai today (2026-12-14) still marks limited-time free / real-name required / paid after free period. By the public expiry figure, 12-15 is the last day, then 20% pricing from 12-16 to 12-20.",
+      "meta": "Expiry single source (toukenai); api.siliconflow.cn/v1/models still 401 keyless, final ruling tomorrow."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health: dual exit, 0 real failures",
+    "sub": "Direct 5 OK / 3 RATE / 1 SKIP; proxy 5 OK / 4 RATE / 0 FAIL",
+    "picks": [],
+    "extra": [
+     "429 changed meaning today, do not read it as service degradation. Yesterday OVH direct 200 / proxy 429, BlockRun both 200; today OVH and BlockRun both exits 429, LLM7 reversed to direct 200 / proxy 429. Four sites changed form the same day, showing it counts the anonymous quota per exit IP; the same 429 cannot be compared across dates for stability.",
+     "VLM Run closed: yesterday was not dead, just jitter. Today proxy models 200/35 plus inference 200, script self-judged OK, no manual retest needed. Methodologically this moves from pending verification to confirmed: the 20s timeout is a probe parameter, not a service state."
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Composition",
+    "sub": "81 entries / 69 valid / 12 failed",
+    "picks": [],
+    "extra": [
+     "Free slots recovered, but still a single day. 12-10 -4, 12-11 +2, 12-12 +1, 12-13 ±0, 12-14 +2. By the 3-day rule we do not call the trend established; today we record only +2.",
+     "Watch pool 36 to 40, four complementary tool types. free-llm-atlas (19 providers probed daily 06:00 UTC, requires_card field); freellmwatch (local quota dashboard, bucketed by 00:00 UTC / Pacific / rolling 7 days / IP hourly bucket); promptspend (188 models, prices with source and timestamp); Freetoken-Router (family normalization + three-layer routing + error rate over speed + forced token for inbound listening)."
+    ]
+   },
+   {
+    "no": "04",
+    "title": "Insights today",
+    "sub": "INS-264~268, logged in the insight register",
+    "picks": [],
+    "extra": [
+     "Product / Operations",
+     "Operations",
+     "Data / Cost",
+     "Content / SEO",
+     "Growth / Coverage"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Criteria, debunking and expiry",
+    "sub": "What changed today is not the conclusion, but the reading",
+    "picks": [],
+    "extra": [
+     "Same 429, three meanings over three days. 12-12 BlockRun/LLM7 direct 200 / proxy 429; 12-13 OVH same; 12-14 OVH/BlockRun both 429, LLM7 reversed. Same code, different meaning: first ask whether it is per-exit-IP anonymous quota or global cooldown, before deciding whether to write service degradation.",
+     "Probe limits being insufficient is not a broken site. Requesty catalog ≥60s: first TLS certificate error (router.requesty.ai), 50s received only 1,036,035 bytes (half JSON), 100s to fully receive 1,206,443 bytes 200. Certificate errors should be retried, truncation should get a longer timeout; neither should be logged FAIL.",
+     "A terms page turning into a JS shell is a new risk. ModelScope modelscope.ai/docs/model-service/API-Inference/limits went from statically readable to a 5,033-byte shell (scripts after <title>). The terms still exist but static crawling cannot get them; such pages need a renderer or another path, or our evidence chain breaks.",
+     "Token is not necessarily a character (priced for the first time today). TabPFN's token is a compute unit, JigsawStack converts server time to token (1ms = 1 token), Xiong'an converts by model coefficient. Ask the unit before summing, keep the five types separate; the monthly total therefore stays unchanged (3.479 / 4.453 / 5.453 wan).",
+     "Three new 15-language signals. 1) Old domain toloka.yandex.com 000 plus new domain toloka.ai 403 = domain migration, not death. 2) Opinion Box direct 200 for the second day, so yesterday's 000 looks like a transient fault; the region-restricted label downgraded to exit-related. 3) Yimresearch lands on a Hugedomains parking page for the second day, officially judged abandoned, replaced by pantip.com (200).",
+     "Expiry list (as of 12-14). SiliconFlow Xing4.1-Preview 12-15 (last 1 day); Qiniu Conatus 12-31 (17 days left); Inception Mercury ends 12-28; Tencent TokenHub / OpenRouter Dots 12-31."
+    ]
+   }
+  ],
+  "picks_total": 6,
+  "bytes": 21552
+ },
+ "2026-12-15": {
+  "date": "2026-12-15",
+  "title": "Free API Free-Tier Daily, 2026-12-15",
+  "entry_count": 82,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Sorted by actual value / threshold",
+    "picks": [
+     {
+      "name": "ModelBest MiniCPM-V 4.7",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Newly listed today"
+       },
+       {
+        "cls": "free",
+        "text": "0 credits"
+       }
+      ],
+      "body": "MiniCPM-V-4.7-1B and -35B-A3B limited-time free, input and output use no credits; images/video sent as base64, 256K context, deep thinking, function calling, context cache; OpenAI compatible API (the China site also supports Anthropic format).",
+      "meta": "Threshold: the China site requires a mainland China phone number (email signup also needs a linked phone); the international site supports email / Google / GitHub, no phone. Expiry not disclosed; the official pricing page returned 403 (WAF) this round and could not be read, the allowance figure comes from two independent third parties, credibility medium."
+     },
+     {
+      "name": "Qiniu Conatus free model season",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "16 days left"
+       }
+      ],
+      "body": "Catalog 97 flat, free slots 4 flat (qiniu/conatus-free, z-ai/glm-4.5-air-free, nemotron-3-ultra-550b-a55b0-free, kimi-k3-free). Campaign page still status=active, endAt=2026-12-31T23:59:59+08:00.",
+      "meta": "After real-name, 100 wan tokens/day, raised to 1000 wan/day after a single 100 yuan top-up; resets daily at 00:00, no carryover."
+     },
+     {
+      "name": "BlockRun keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Inference 200 restored"
+       }
+      ],
+      "body": "Catalog 124 flat, direct inference back to 200 today; yesterday both exits were 429. Three flips 200 to 429 to 200 within 48 hours, the cleanest case for per-exit-IP quota 429.",
+      "meta": "When a single model peaks at 429, switch to other free models; do not stick to one id."
+     },
+     {
+      "name": "OpenRouter free pool",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "13 + 1 alias"
+       }
+      ],
+      "body": "Catalog 469 flat, 13 :free suffix entries flat (including the two latest aliases ~recursive/flint-latest:free, ~z-ai/glm-latest:free), 1 route alias openrouter/free, prompt=0 and completion=0 total 16 flat.",
+      "meta": "Free slots unchanged for 2 days; this stability itself is good, more reliable than daily churn."
+     },
+     {
+      "name": "OrcaRouter",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Catalog 219 / 6 free slots"
+       }
+      ],
+      "body": "Catalog 219 (+1), free slots 6 flat (deepseek-v4-flash-free, deepseek-v4.1-flash-free, tencent/hy3-free, tencent/hy4-preview-free (new), z-ai/glm-5.3-flash-free plus orcarouter/free alias).",
+      "meta": "Keyless access, but only these 6 free slots among the 219 catalog; free share remains the first selection metric."
+     },
+     {
+      "name": "SiliconFlow Xing4.1-Preview",
+      "tags": [
+       {
+        "cls": "dead",
+        "text": "Figure pending tomorrow's ruling"
+       }
+      ],
+      "body": "The official pricing page (519,480 bytes) still marks all three columns free today, the first first-party evidence this round that it remains free; but the claim that 12-15 is the last day and 20% pricing from 12-16 is single source from toukenai only.",
+      "meta": "If the official page still marks free tomorrow (12-16), the third-party 12-15 cutoff downgrades to a rumor. This is the correct use of single-source entries: keep a date that tomorrow can overturn."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health: direct 0 failures, proxy whole line down",
+    "sub": "Direct 6 OK / 2 RATE / 1 SKIP; proxy 9 FAIL (exit fault)",
+    "picks": [],
+    "extra": [
+     "Recording a gateway as failed before testing the exit is the most common mistake in this report. Today 9/9 gateways were 000 on the proxy side; writing that straight into the table would make readers think the free tiers collectively died. Correct order: hit an example.com probe first to judge the exit, then assess sites; when the exit is down, mark the whole batch EXIT_UNAVAILABLE, do not count it FAIL.",
+     "VLM Run not rechecked this round (not a failure). It is reachable only via proxy, and the proxy endpoint is down today; status stays valid (proxy required), recheck after the proxy recovers. Writing cannot-test as failed is a rule set yesterday, applied immediately today."
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Composition",
+    "sub": "82 entries / 70 valid / 12 failed",
+    "picks": [],
+    "extra": [
+     "Free slots down net for the first time this week: -2. 12-10 -4, 12-11 +2, 12-12 +1, 12-13 ±0, 12-14 +2, 12-15 -2. The recovery lasted one day, trend still not established; the drop comes from Infron 6 to 4 (two :free gone), while its catalog fell only 1 the same day, showing again catalog and free slots are two separate curves.",
+     "Watch pool 40 to 44, four complementary tool types. llm-free-tier-observed (verifies recovery at official reset times, distinguishes 429/overload, JA/EN bilingual, CC BY 4.0); FreeStack (WAF sites marked needs_review, not falsely verified, whole class of free-trial-only removed); FreeLLM-Hub (local multi-key quota + circuit breaker backoff + cost ledger); 9router-pro (red-flag sample: allowance resale productized + OpenCode fingerprint alignment)."
+    ]
+   },
+   {
+    "no": "04",
+    "title": "Insights today",
+    "sub": "INS-269~273, logged in the insight register",
+    "picks": [],
+    "extra": [
+     "Ops, required",
+     "Content / SEO",
+     "Product",
+     "Security / Supply chain",
+     "Cost / side income"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Criteria, debunking and expiry",
+    "sub": "What changed today is how to read codes",
+    "picks": [],
+    "extra": [
+     "000 is not a status, it means this connection did not establish. toloka.yandex.com (Russian old domain) first probe timed out at 20s, 0 bytes (000), followed by two 503s, showing the old domain still resolves and the origin actively 503s. Yesterday's write-up that 000 = no DNS resolution needs correction, but the conclusion that the domain migrated to toloka.ai holds. A single 000 is not evidence of failure.",
+     "apex and www must be tested separately. bountycore.com 503 today while www.bountycore.com 200. Recording only landing www 200 yesterday would have failed on the apex today. Rule: record the final URL, and on a 50x first retest under another hostname.",
+     "Not every 403 is anti-bot. ModelBest platform.modelbest.ai (including /console/docs/models, /pricing) is 403 on all paths, returning a noindex + CSP default-src none block page, a WAF visibility issue; the same-domain API side api.modelbest.cn/v1/models returns 401, confirming the endpoint exists. Per our rule we do not bypass anti-bot, mark needs-browser rather than failed.",
+     "Star counts are no longer reliable. Ebony-Vinyl/dsh-our-free-model 98,634 stars / 2,852 fork / 345MB / created 2026-09-24; the same day giienew/9router-pro (141 stars) productized allowance resale and claims OpenCode Free aligned plus in-place tool-call fingerprint normalization. Public metrics in this ecosystem can be mass-produced.",
+     "A third party not refreshing is also a signal. Today toukenai (66/12, in-page 12-15) and aitujian (168, in-page 12-15) refreshed; free-llm.com (92/486, in-page Dec 14) and freeinference.dev (399/50, in-page Updated 14 Dec) did not. In cross-checks we must state not refreshed, not treat it as no change.",
+     "Expiry list (as of 12-15). Qiniu Conatus 12-31 (16 days left, campaign page status=active); SiliconFlow Xing4.1-Preview single-source figure 12-15 last day pending tomorrow's ruling; Inception Mercury ends 12-28; Tencent TokenHub / OpenRouter Dots 12-31."
+    ]
+   }
+  ],
+  "picks_total": 6,
+  "bytes": 22031
+ },
+ "2026-12-16": {
+  "date": "2026-12-16",
+  "title": "Free API Free-Tier Daily, 2026-12-16",
+  "entry_count": 83,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Sorted by actual value / threshold, with days live",
+    "picks": [
+     {
+      "name": "Kingsoft Cloud Xingliu, 100 wan Tokens per model",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Newly listed today"
+       },
+       {
+        "cls": "free",
+        "text": "One-time"
+       }
+      ],
+      "body": "Free allowance granted automatically after enabling the model API service: 100 wan Tokens per text model and per vision-understanding model (no video/image generation). Aggregates GLM-5.x, DeepSeek-V4, Kimi-K3, MiniMax-M3, Qwen3.x, MiMo-V2.6 and others.",
+      "meta": "The biggest pitfall is not the allowance but the balance: the official states that once the account is in arrears, API calls are blocked even if other models still have free allowance. Also: validity period not disclosed (do not assume permanent), real-name requirement not stated on the official page, base URL only visible in the console after enabling."
+     },
+     {
+      "name": "Qiniu Conatus",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "15 days left"
+       }
+      ],
+      "body": "Catalog 97 and free slots 4 both flat; campaign page still status=active, endAt=2026-12-31T23:59:59+08:00. The only benefit this round that prints its deadline on the page.",
+      "meta": "After real-name, 100 wan tokens/day; a single top-up over 100 yuan raises it to 1 yi tokens/day; resets at 00:00 daily, no carryover."
+     },
+     {
+      "name": "BlockRun keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Inference 200 day 2"
+       }
+      ],
+      "body": "Catalog 123 (-1), direct inference 200 for the second straight day. Since 12-13 the 200 to 429 to 200 to 429 to 200 flips have occurred 4 times, all explained by exit-IP quota, unrelated to site stability.",
+      "meta": "In code, retry with another model rather than waiting 60s; capacity is split by model, not by account."
+     },
+     {
+      "name": "OpenRouter free pool",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "13 + 1 alias"
+       }
+      ],
+      "body": "Catalog 473 (+4), 13 :free suffix entries flat (including 2 ~latest aliases), zero-price 17 (+1). Catalog growing while free slots hold is the healthiest shape in this system.",
+      "meta": "Zero-price is not the same as free slot: of the 17 with prompt=0 and completion=0, 4 are not in the :free list; filtering by list vs by price gives different results, make this clear in tutorials."
+     },
+     {
+      "name": "Kilo public gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "469 (+5)"
+       }
+      ],
+      "body": "Catalog 469, :free 9, zero-price 19. Today it staged a fake death: 45s probe first try 503 (91 bytes), retest after 4s 200 (638,021 bytes).",
+      "meta": "Remember: a single 503 must not be judged dead either. All free models have mayTrainOnYourPrompts=true, do not send sensitive data."
+     },
+     {
+      "name": "Infron / Nous / Vercel / Inferbase",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Catalog growing"
+       }
+      ],
+      "body": "Infron 624 (+6) but free slots 4 to 3 (fish-audio's -free gone); Nous 413 (+1)/1; Vercel 542 (+3)/2; Inferbase 155 (+2).",
+      "meta": "The shared shape of these four is catalog up, free slots flat or down; additions are mostly paid models, not freebies."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health: direct 0 failures, proxy absent for the 2nd day",
+    "sub": "Direct 6 OK / 2 RATE / 1 SKIP; proxy endpoint-level failure (symptom changed, conclusion unchanged)",
+    "picks": [],
+    "extra": [
+     "The retest-000 rule was only half written yesterday. Today Kilo first probe 503 (a 91-byte error page, 30-byte class), 200 after 4s (638KB); like 000, one 50x is not enough to judge dead. The rule is now: first probe fails, immediately retest twice, any OK counts FLAP; FLAP is counted separately, not merged into FAIL.",
+     "VLM Run un-rechecked for the 2nd day, not a failure. It is reachable only via proxy, and the proxy endpoint has failed since 12-15; status stays valid (proxy required), marked pending retest after proxy recovery. This is our own rule: write cannot-test, do not write dead."
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Composition",
+    "sub": "83 entries / 71 valid / 12 failed",
+    "picks": [],
+    "extra": [
+     "Free slots down net for the 2nd straight day: -4 (yesterday -2). 12-10 -4, 12-11 +2, 12-12 +1, 12-13 ±0, 12-14 +2, 12-15 -2, 12-16 -4. Two days same direction barely qualifies by our own rule, but we still look at 2 days only, no conclusion. The drop is concentrated: Orca -3 (including a one-day-stand) + Infron -1.",
+     "Watch pool 46; the two additions today are both at the methodology layer. stillfree gives a quote-level verification template (each quota cites an official original sentence, recheck whether the sentence is still on the page); awesome-freellm-apis (6,793 stars / 1,085 fork) is a same-source distribution sample aggregator plus one-click GitHub script, same source as freellm.net; read the README only, do not run its one-click install."
+    ]
+   },
+   {
+    "no": "04",
+    "title": "Insights today",
+    "sub": "INS-274~278, logged in the insight register",
+    "picks": [],
+    "extra": [
+     "Operations",
+     "Product / Content",
+     "SEO / Growth",
+     "Security / Supply chain",
+     "Cost / side income"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Criteria, debunking and expiry",
+    "sub": "What changed today is how we count live",
+    "picks": [],
+    "extra": [
+     "A free slot live for 1 day should not be written as top pick. Orca tencent/hy4-preview-free was newly listed yesterday and gone today; same-batch deepseek-v4-flash-free, tencent/hy3-free also removed together, free slots 6 to 3. Rule: a free slot live ≤3 days is marked trial period; tutorial steps should state it may disappear anytime.",
+     "Expiry ruling: SiliconFlow Xing4.1-Preview free period ended. The official pricing page today marks ¥0.30 input / ¥1.20 output (about 20%), confirming the 12-15 single-source forecast; toukenai also updated live 66 to 63 (-3), daily claimable 12 to 11. A single source plus a date tomorrow can overturn is the most reusable writing this round.",
+     "A slow site is not a dead site: judge by byte count. Opinion Box timed out under -m 20 but had received 194,746 bytes, then an independent request 200 / 19.99s. Crawl results must record size_download, otherwise slow gets written as 000.",
+     "DNS attributes expire. PTT was logged 000 / IPv6 single stack for two days; today getent hosts returns both AAAA and IPv4 199.96.59.19, and IPv4 direct returns 503, so it is not a single-stack issue, the origin refuses. Reachability conclusions must be rerun together with DNS records.",
+     "Third-party refresh: 3 refreshed, 1 did not. toukenai 63/11 (in-page 12-16), aitujian 168 flat (in-page 12-16), freeinference.dev refreshed to Updated 15 Dec 2026; free-llm.com still at Dec 14. Not refreshed does not mean no change.",
+     "Expiry list (as of 12-16). Qiniu Conatus 12-31 (15 days left, status=active); Inception Mercury ends 12-28; Tencent TokenHub / OpenRouter Dots 12-31; Tianyi AI open platform Xing4.1 coupon closed 12-15 23:59 (token-fbi formally moved to retired today, multiple sources agree)."
+    ]
+   }
+  ],
+  "picks_total": 6,
+  "bytes": 21381
+ },
+ "2026-12-17": {
+  "date": "2026-12-17",
+  "title": "Free API Free-Tier Daily, 2026-12-17",
+  "entry_count": 84,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Sorted by actual value / threshold, with days live",
+    "picks": [
+     {
+      "name": "Bilibili Index-Translate translation API",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Newly listed today"
+       },
+       {
+        "cls": "free",
+        "text": "Keyless"
+       }
+      ],
+      "body": "Official repo Apache-2.0, 2,321 stars; README states a Free Online API: no signup, no key, no card, OpenAI compatible, default Index-Translate-35B-A3B (also 2B/9B), covers 150 languages, supports image translation and the Responses API.",
+      "meta": "Tested: /v1/models 200 (11.5KB), chat 200 returning “Hello, world.” Limits, free period, and data policy are all not disclosed by the official; shared public service, do not send sensitive source text or private images."
+     },
+     {
+      "name": "Qiniu Conatus",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "14 days left"
+       }
+      ],
+      "body": "Catalog 97 and free slots 4 both flat; campaign page still status=active, endAt=2026-12-31T23:59:59+08:00, still the only benefit printing its deadline on the page.",
+      "meta": "After real-name, 100 wan tokens/day, resets daily at 00:00, no carryover; the official has not said whether it will extend after expiry, do not reshape long-term architecture for it."
+     },
+     {
+      "name": "BlockRun keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Inference 200 day 3"
+       }
+      ],
+      "body": "Catalog 123 flat, direct inference 200 for the third straight day. The past week's 200 to 429 to 200 flips are all explained by exit-IP quota, unrelated to whether the site is stable.",
+      "meta": "Retry with another model in code rather than waiting idle; capacity is split by model, not account."
+     },
+     {
+      "name": "Kilo public gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": ":free 10 (+1)"
+       }
+      ],
+      "body": "Catalog 469 flat, 10 :free suffix entries (+1), zero-price 21 (+2), first probe today already 200 (636KB). New free slots include scaledown/toolcall, recursive/flint and others.",
+      "meta": "Free models default mayTrainOnYourPrompts=true, do not send sensitive data; the zero-price 21 and :free 10 counts still do not match."
+     },
+     {
+      "name": "OpenRouter free pool",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "13 + 1 alias"
+       }
+      ],
+      "body": "Catalog 472 (-1), 13 :free flat (including 2 ~ aliases), zero-price 17 flat. Free slots stable for days, the most predictable part of this system.",
+      "meta": "On Requesty the zero-price side still has the same 4 models, 3 of whose interface fields say usable for training; the two sources corroborate each other."
+     },
+     {
+      "name": "Orca / Nous / Vercel / Inferbase",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Free slots flat"
+       }
+      ],
+      "body": "Orca 216 / 3 flat; Nous 412 (-1)/1; Vercel 546 (+4)/2; Inferbase 155 flat. Catalog ups and downs did not touch the free slots.",
+      "meta": "Shared shape is still catalog moving, free slots holding; additions are mostly paid models, the free share stays at existing stock."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health: direct 0 failures, proxy absent for the 3rd day",
+    "sub": "Direct 5 OK / 2 RATE / 1 FLAP / 1 SKIP; proxy still endpoint-level failure",
+    "picks": [],
+    "extra": [
+     "FLAP saved the day for the second time today. free-ai first probe 503, retest after 5s per rule 200, after another 8s still 200 (2,071 bytes); jitter not offline, FLAP counted separately, not merged into FAIL. The retest rule is empirically confirmed for the 2nd straight day and fixed into the daily flow.",
+     "VLM Run un-rechecked for the 3rd day, still not a failure. It is reachable only via proxy, and the proxy endpoint has failed 3 days running; status stays valid (proxy required), marked pending retest after proxy recovery. Write cannot-test, do not write dead."
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Composition",
+    "sub": "84 entries / 72 valid / 12 failed",
+    "picks": [],
+    "extra": [
+     "Free slots renamed without a volume change: today's most important monitoring lesson. Infron catalog 624 to 611 (-13), but the 3 :free count did not drop; only the ids all changed to new names (qwen3.8-27b:free, qwen4-35b-a3b-uncensored:free, deepseek-v4.1-flash-1017:free). Added a ROTATE event type: count and id-set diff tracked on two tracks, to avoid mistaking a rename for a removal.",
+     "Watch pool 48; the two additions today are both at the source/commercialization layer. lifejx/free-llm-api-list (8-hourly check, 14/101 available, usable for cross-check); Radarbg (leave email for a 100-call trial key, x402 billing, USDC supported). Email required is not keyless, kept as a commercialization sample only."
+    ]
+   },
+   {
+    "no": "04",
+    "title": "Insights today",
+    "sub": "INS-279~283, logged in the insight register",
+    "picks": [],
+    "extra": [
+     "Product / Content",
+     "SEO / Growth",
+     "Security / Supply chain",
+     "Ops / Data",
+     "Cost"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Criteria, debunking and expiry",
+    "sub": "What changed today is how to tell rename from removal",
+    "picks": [],
+    "extra": [
+     "The 91-byte 503 is a uniform edge error page. PTT and Moppy both 91-byte 503 today; same size across sites means a front/edge uniform response; attribute by byte count first, then source vs edge.",
+     "Anti-bot 403 can also carry a full large page. Dealabs / mydealz 403s have 346KB / 350KB of body respectively; large bytes do not mean allowed, the status code takes priority; such sites are marked alive only, anti-bot not bypassed.",
+     "SiliconFlow Xing4.1 paid pricing stable for the 2nd straight day. Pricing page still ¥0.30 input / ¥1.20 output today, the free-period ruling closes; toukenai live 63 to 62 (-1), daily claimable 11 flat.",
+     "Third-party refresh: 4 refreshed, 1 still stale. token-fbi refreshed to 12-17 (items 57, watchlist 70), toukenai verified 12-17, aitujian 168 items marked 12-17, freeinference refreshed Updated 17 Dec (425 models / 50 providers); free-llm.com still at Dec 14 (3rd day).",
+     "Expiry list (as of 12-17). Qiniu Conatus 12-31 (14 days left, active); Inception Mercury ends 12-28; Tencent TokenHub / OpenRouter Dots 12-31; Tianyi Xing4.1 coupon closed and SiliconFlow Xing4.1 free period ended, neither counts against free allowance anymore."
+    ]
+   }
+  ],
+  "picks_total": 6,
+  "bytes": 20015
+ },
+ "2026-12-18": {
+  "date": "2026-12-18",
+  "title": "Free API Free-Tier Daily, 2026-12-18",
+  "entry_count": 84,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Sorted by actual value / threshold, with days live",
+    "picks": [
+     {
+      "name": "Bilibili Index-Translate translation API",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Retest 200 next day"
+       },
+       {
+        "cls": "free",
+        "text": "Keyless"
+       }
+      ],
+      "body": "Second day live: /v1/models 200 (11.5KB, same size as indexing day), chat 200 (0.94s) returns the correct translation “The weather is nice today.”, fingerprint vllm-0.23.0-tp2.",
+      "meta": "Limits, free period, and data policy still not disclosed by the official; keep using the shared public service as non-production, non-sensitive, do not promise permanence just because one day is 200."
+     },
+     {
+      "name": "Qiniu Conatus",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "13 days left"
+       }
+      ],
+      "body": "Catalog 97 and free slots 4 both flat; campaign page still status=active, endAt=2026-12-31T23:59:59+08:00.",
+      "meta": "100 wan tokens/day, resets at 00:00, no carryover; the official has not said whether it extends after expiry, do not tie long-term architecture to it."
+     },
+     {
+      "name": "BlockRun keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Inference 200 day 4"
+       }
+      ],
+      "body": "Catalog 124 (+1), direct inference 200 for the 4th straight day, the steadiest keyless gateway this week.",
+      "meta": "Keep retry-with-another-model in code; capacity is split by model, not account."
+     },
+     {
+      "name": "LLM7 keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Inference 200 restored"
+       }
+      ],
+      "body": "Catalog 90 (-2), inference flips back from yesterday's 429 to 200. The exit-IP quota 429 flip pattern is confirmed again: the host stayed alive.",
+      "meta": "Anonymous 50 wan tokens/day; Bearer unused is allowed only for free models."
+     },
+     {
+      "name": "Kilo public gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "471 (+2)"
+       }
+      ],
+      "body": "First probe 503, two retests both 200 (631KB); :free 10, zero-price 21 both flat; catalog net +2.",
+      "meta": "Free models default mayTrainOnYourPrompts=true, do not send sensitive data; free slot ids did not rotate again today."
+     },
+     {
+      "name": "OpenRouter / Orca / Nous / Vercel / Inferbase",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "All free slots flat"
+       }
+      ],
+      "body": "OpenRouter 472 / 13 / 17 flat; Orca 216 / 3 flat; Nous 415 (+3)/1; Vercel 549 (+3)/2; Inferbase 155.",
+      "meta": "Catalog +18 in one day, free slots unchanged; additions are still paid models, the free share stays at stock."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health: direct 0 real failures, proxy absent for the 4th day",
+    "sub": "Health script 6 OK / 1 RATE / 1 FLAP / 1 SKIP; 3 more catalogs FLAP",
+    "picks": [],
+    "extra": [
+     "FLAP had a big one-day test today. Four first-probe failures (Kilo 503, infron/inferbase 000, Vercel 503), retested after 10s all 200, 0 false kills. 000 and 50x handled the same way; FLAP counted separately, not merged into FAIL; next, fix automatic retest into the probe script.",
+     "VLM Run un-rechecked for the 4th day, still not a failure. Reachable only via proxy, proxy endpoint failed 4 days running; status stays valid (proxy required), marked pending retest after proxy recovery. Write cannot-test."
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Composition",
+    "sub": "84 entries / 72 valid / 12 failed (same distribution as yesterday)",
+    "picks": [],
+    "extra": [
+     "Catalog up, free slots not up: the two curves keep diverging. Catalog net +18 in one day (large catalogs all rebounded), free slots net change 0. Judge free-benefit value only by the free-slot curve; catalog size is ecosystem reference only, it does not mean more free volume.",
+     "Watch pool 48; a disappearance signal appeared today. watch-48's GitHub repo 404 on day 4 after creation (site still up); logged and the entry kept. Newcomer APIClaw is a flat-rate paid gateway, 50 no-card trial but needs a registered key; kept as a paid sample, not a data source."
+    ]
+   },
+   {
+    "no": "04",
+    "title": "Insights today",
+    "sub": "INS-284~288, logged in the insight register",
+    "picks": [],
+    "extra": [
+     "Ops / Data",
+     "Product / Content",
+     "Security / Supply chain",
+     "SEO / Growth",
+     "Cost / side income"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Criteria, debunking and expiry",
+    "sub": "Today's keywords are disappearance and heartbeat",
+    "picks": [],
+    "extra": [
+     "The 91-byte 503 edge page keeps spreading. PTT 3rd day, Moppy 2nd day, BountyCore today both apex and www 503 (4th day), all 91 bytes; same size across sites: check byte count before attributing.",
+     "Third-party heartbeat: 5 refreshed, 1 lagging. toukenai verified 12-18 (live 62, daily type 12 +1), aitujian marked 12-18 (169 +1), free-llm refreshed Dec 18 after 3 days stale, freeinference 426 +1/50, ai-freebie-radar synced 12-18; token-fbi still at 12-17 (1 day lag, count unchanged).",
+     "SiliconFlow Xing4.1 paid pricing stable for the 3rd straight day. Pricing page 301 redirects to www, still ¥0.30 / ¥1.20; the free-period ruling keeps closing; keyless /v1/models still 401.",
+     "watch-48 repo 404: a short-lived 0-star sample. Deleted or made private after 4 days; site radarbg.com still resolves; do not install or trust by default, watch-pool entry kept with the 404 date noted.",
+     "Expiry list (as of 12-18). Qiniu Conatus 12-31 (13 days left, active); Inception Mercury ends 12-28; Tencent TokenHub / OpenRouter Dots 12-31; SiliconFlow Xing4.1 free period ended, not against free allowance; EZMoney no DNS, 7th day running."
+    ]
+   }
+  ],
+  "picks_total": 6,
+  "bytes": 19162
+ },
+ "2026-12-19": {
+  "date": "2026-12-19",
+  "title": "Free API Free-Tier Daily, 2026-12-19",
+  "entry_count": 84,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Sorted by actual value / threshold, with days live",
+    "picks": [
+     {
+      "name": "Bilibili Index-Translate",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Day 3 200"
+       },
+       {
+        "cls": "free",
+        "text": "Keyless"
+       }
+      ],
+      "body": "/v1/models 200 (11.5KB same size, 10 models: Translate 2B/9B/35B, Nailong, Homura, Echo voice tiers); correct model id inference 200, fingerprint updated to vllm-0.30.0 (indexing day 0.23.0).",
+      "meta": "Limits, free period, data policy still not disclosed; keep using as non-production, non-sensitive; a wrong model name returns 400, rely on the /v1/models ids when integrating."
+     },
+     {
+      "name": "Qiniu Conatus",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "12 days left"
+       }
+      ],
+      "body": "Catalog 97 and free slots 4 both flat; campaign page status=active, endAt=2026-12-31T23:59:59+08:00.",
+      "meta": "100 wan tokens/day, resets at 00:00, no carryover; the official has not said whether it extends, do not tie long-term architecture to it."
+     },
+     {
+      "name": "BlockRun keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Inference 200 day 5"
+       }
+      ],
+      "body": "Catalog 124 flat, direct inference 200 for the 5th straight day, still the steadiest keyless gateway.",
+      "meta": "Keep retry-with-another-model in code; capacity is split by model, not account."
+     },
+     {
+      "name": "Infron new free slot",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Uncensored label"
+       }
+      ],
+      "body": "Catalog 622 (+17), free slots 3 to 4: new z-ai/glm-5.3-flash-abliterated:free, the original 3 ids unchanged.",
+      "meta": "abliterated means refusal alignment was removed; both output content and compliance risk are higher; on the product side, collapse by default and label clearly, do not recommend as a regular freebie."
+     },
+     {
+      "name": "OpenRouter free pool",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "479 / 14 / 18"
+       }
+      ],
+      "body": "Catalog 479 (+7), :free 13 to 14, zero-price 17 to 18: new google/gemma-4-26b-a4b-it:free.",
+      "meta": "The small Gemma suits light tasks; Kilo's matching catalog today 477 (+6), :free 10 flat."
+     },
+     {
+      "name": "Orca / Nous / Vercel / Requesty / Inferbase",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Free slots flat"
+       }
+      ],
+      "body": "Orca 216 / 3 flat; Nous 421 (+6)/1; Vercel 553 (+4)/2; Requesty 831 (+3)/zero-price 4 (3 training flags unchanged); Inferbase 154 (-1).",
+      "meta": "Catalog broadly up, free slots basically flat; additions are mainly paid models, the free share rests on stock."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health: direct 0 real failures, proxy absent for the 5th day",
+    "sub": "Health script 6 OK / 1 RATE / 1 FLAP / 1 SKIP",
+    "picks": [],
+    "extra": [
+     "Both FLAPs were saved by retest, 0 false kills. Kilo and free-ai first probes were both 91-byte 503 edge pages, retested after 10s both 200; FLAP counted separately, not merged into FAIL; automatic retest continues per discipline.",
+     "freeserp keyless search tested usable. Found via a clue embedded in the free-ai response: freeserp.ai/api.php?index=web&q=... returns 200, 10 results, about 4.2s, plus sites/news indexes; can replace paid SERP for channel discovery, zero cash spend."
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Composition",
+    "sub": "84 entries / 72 valid / 12 failed (same distribution as yesterday)",
+    "picks": [],
+    "extra": [
+     "Catalog up strongly, free slots follow slightly. Catalog net +35 in one day, free slots net +2, first same direction after days of divergence; but one addition carries an uncensored label and one is a small model, so judge the freebie by free-slot ids and labels.",
+     "Watch pool 48 to 50. watch-49 family-bucket (0-star Chinese quota list, lead only), watch-50 awesome-free-llm-apis (251 stars CC0, registration-layer candidate pool); watch-48 repo 404 on day 2, entry kept."
+    ]
+   },
+   {
+    "no": "04",
+    "title": "Insights today",
+    "sub": "INS-289~293, logged in the insight register",
+    "picks": [],
+    "extra": [
+     "Ops / Data",
+     "Product / Content",
+     "Security / Supply chain",
+     "SEO / Growth",
+     "Cost / side income"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Criteria, debunking and expiry",
+    "sub": "Today's keywords are semantic splitting and heartbeat contraction",
+    "picks": [],
+    "extra": [
+     "The 91-byte 503 edge page still spreads. PTT day 4, BountyCore day 5, Opinion Box newly added today (yesterday 200), Russian toloka same; Moppy, Yimresearch 000 today; same size across sites: check byte count before attributing.",
+     "Third-party heartbeat: 4 refreshed, 2 lagging. token-fbi caught up to 12-19 (watchlist 70 to 71), toukenai 64 (+2)/daily 13 (+1), aitujian 170 (+1); freeinference stale at 12-15 (4 days lag) with 413 models (-13), ai-freebie-radar stale at 12-18; free-llm.com 403 anti-bot today.",
+     "Record the status disagreement, do not change the ruling. family-bucket says iFlytek X2.6 10 yi allowance live 12-19, conflicting with our 11-14 failed; without account resources do not register or change status, recheck when resource is ready.",
+     "Expiry list (as of 12-19). Qiniu Conatus 12-31 (12 days left, active); Inception Mercury ends 12-28 (9 days left); Tencent TokenHub / OpenRouter Dots 12-31; SiliconFlow Xing4.1 paid price ¥0.30/¥1.20 4th day running; EZMoney no DNS day 8."
+    ]
+   }
+  ],
+  "picks_total": 6,
+  "bytes": 19120
+ },
+ "2026-12-20": {
+  "date": "2026-12-20",
+  "title": "Free API Free-Tier Daily, 2026-12-20",
+  "entry_count": 84,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Zero growth in free slots, prefer the stable existing pool",
+    "picks": [
+     {
+      "name": "Bilibili Index-Translate",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Day 4 200"
+       },
+       {
+        "cls": "free",
+        "text": "Keyless"
+       }
+      ],
+      "body": "/v1/models 200 (11.5KB same size, 11 models: Translate 2B/9B/35B, Nailong, Homura, Echo voice tiers); Index-2B inference 200 (817B), fingerprint vllm-0.30.0-a283ecfa same as yesterday.",
+      "meta": "The 10 count written yesterday was a counting error; the same size proves the content is unchanged, corrected to 11 today; limits, free period, data policy still not disclosed, keep non-production, non-sensitive."
+     },
+     {
+      "name": "Qiniu Conatus",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "11 days left"
+       }
+      ],
+      "body": "Catalog 97 and free slots 4 both flat; campaign page status=active, endAt=2026-12-31T23:59:59+08:00.",
+      "meta": "100 wan tokens/day, resets at 00:00, no carryover; the official has not said whether it extends, do not tie long-term architecture to it."
+     },
+     {
+      "name": "BlockRun keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Inference 200 day 6"
+       }
+      ],
+      "body": "Catalog 124 flat, direct inference 200 for the 6th straight day, still the steadiest keyless gateway.",
+      "meta": "Keep retry-with-another-model in code; capacity is split by model, not account."
+     },
+     {
+      "name": "ducklocal (new watch-51)",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "duck.ai local gateway"
+       }
+      ],
+      "body": "2-star MIT new repo; wraps DuckDuckGo AI Chat (duck.ai) anonymous free chat into an OpenAI/Anthropic dual-compatible endpoint; single dep parse5, 43 tests, bound to 127.0.0.1, solves the anti-abuse challenge in-process in about 10-30ms.",
+      "meta": "Not an independent upstream, not entered as a data source; README explicitly does not rotate accounts or bypass limits, daily budget resets at UTC midnight; engineering reference and fact sample only."
+     },
+     {
+      "name": "OpenRouter free pool",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "479 / 14 / 18 flat"
+       }
+      ],
+      "body": "Catalog 479, :free 14, zero-price 18 all flat; yesterday's added gemma-4-26b stays stable.",
+      "meta": "Kilo matching catalog today 474 (-3), :free 10 flat; free-slot id set has no diff."
+     },
+     {
+      "name": "Orca / Nous / Infron / Requesty / Inferbase",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Free slots flat"
+       }
+      ],
+      "body": "Orca 216 / 3 flat; Infron 622 / :free 4 (including abliterated uncensored slot); Nous 421 / 1; Requesty 831 / zero-price 4 (3 training flags unchanged); Inferbase 154.",
+      "meta": "A day with zero free-slot growth; the free share keeps resting on stock."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health: direct 0 real failures, proxy absent for the 6th day",
+    "sub": "Health script 6 OK / 1 RATE / 1 FLAP / 1 SKIP",
+    "picks": [],
+    "extra": [
+     "Two edge-page recoveries, FLAP discipline verified. Arabic BountyCore 503/91B today 200 after five days (271KB); Portuguese Opinion Box 503 yesterday, 200 today (217KB). The 91-byte uniform error page is recorded as a transient edge fault; retest plus same-size comparison, do not call dead, do not delete entry.",
+     "free-ai connected only on the third probe today. models first probe 503, retest after 10s still 503, second retest after another 8s 200 (2,071 bytes single-model is normal shape), inference 200 throughout; still counted FLAP, not merged into FAIL."
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Composition",
+    "sub": "84 entries / 72 valid / 12 failed (same distribution as yesterday)",
+    "picks": [],
+    "extra": [
+     "Ecosystem contraction signals matter more than growth. freeinference model count 426 to 413 to 394 (cumulative -32), providers 52 flat; Kilo 474 (-3), Vercel 549 (-4); zero free-slot growth; the freebie page will add an ecosystem contraction note, steering to long-term stable pools first.",
+     "Watch pool 50 to 51. watch-51 ducklocal (duck.ai local dual-compatible gateway, in-process anti-challenge); DSmodel empty repo (0 stars, no license, size 0) red-flagged and excluded; watch-48 repo 404 on day 3, entry kept."
+    ]
+   },
+   {
+    "no": "04",
+    "title": "Insights today",
+    "sub": "INS-294~298, logged in the insight register",
+    "picks": [],
+    "extra": [
+     "Ops / Data",
+     "Security / Automation",
+     "Product / Content",
+     "SEO / Growth",
+     "Cost / side income"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Criteria, debunking and expiry",
+    "sub": "Today's keywords are contraction and recovery",
+    "picks": [],
+    "extra": [
+     "Third-party heartbeat: all refreshed, counts diverge. token-fbi 12-20 (57/28/71 flat); toukenai 64 (13/6/45 flat); aitujian 170 (26/144 flat); free-llm.com recovered 200; freeinference 394 (-19); ai-freebie-radar 131 (+7) pending dual-source verification.",
+     "Still-anomalous minor-language samples. PTT 503/91B day 5; Moppy 403; Russian toloka 000; Yimresearch 503/98B; EZMoney no DNS day 9; 200 tier: smzdm, Comologia, Bhashini, Pantip, couponim.",
+     "Record the status disagreement, do not change the ruling. family-bucket says iFlytek X2.6 10 yi allowance live, conflicting with our 11-14 failed; without account resources do not register or change status, recheck when ready.",
+     "Expiry list (as of 12-20). Qiniu Conatus 12-31 (11 days left, active); Inception Mercury ends 12-28 (8 days left); Tencent TokenHub / OpenRouter Dots 12-31; SiliconFlow Xing4.1 paid price ¥0.30/¥1.20 stable; EZMoney no DNS day 9."
+    ]
+   }
+  ],
+  "picks_total": 6,
+  "bytes": 19006
+ },
+ "2026-12-21": {
+  "date": "2026-12-21",
+  "title": "Free API Free-Tier Daily, 2026-12-21",
+  "entry_count": 84,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Zero growth in free slots, prefer the stable existing pool",
+    "picks": [
+     {
+      "name": "Qiniu Conatus",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "10 days left"
+       },
+       {
+        "cls": "free",
+        "text": "catalog +1"
+       }
+      ],
+      "body": "Catalog 98 (+1), free slots 4 flat (glm-4.5-air-free, nemotron-3-ultra-550b-a55b0-free, kimi-k3-free, conatus-free); campaign page status=active, endAt=2026-12-31T23:59:59+08:00. 10 days left, the tightest listed now.",
+      "meta": "100 wan tokens/day, resets at 00:00, no carryover; official has not said whether it extends. Use it within ten days, or do not migrate business in."
+     },
+     {
+      "name": "BlockRun keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Inference 200 day 7"
+       }
+      ],
+      "body": "Catalog 124 flat, direct inference 200 for the 7th straight day, currently the steadiest keyless gateway.",
+      "meta": "Same period OVH 33/200 day 5, LLM7 92 (+1)/200 day 4, Pollinations double 200; the three quota-type 429 sites have been flipping positive all week."
+     },
+     {
+      "name": "OpenRouter free pool",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "482 / 14 / 18"
+       }
+      ],
+      "body": "Catalog 482 (+3), :free 14, zero-price 18, all three flat, the only old site still growing its catalog steadily.",
+      "meta": "Kilo 473 (-1), :free 10 flat; the two :free sets have no diff today."
+     },
+     {
+      "name": "Vercel AI Gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "FLAP saved 549"
+       }
+      ],
+      "body": "First probe 503/91B, retest after 12s still 503/91B, third after a while 200 / 659,907B; actual catalog 549, free slots 2 both flat.",
+      "meta": "One of today's two reverse samples: the same shape (503 to 503 to 200) appeared on free-ai yesterday, Vercel today. The criterion cannot rely only on whether there is a 503."
+     },
+     {
+      "name": "Nous / Infron / Orca / Requesty / Inferbase",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Free slots flat"
+       }
+      ],
+      "body": "Nous 424 (+3), first probe returned only 51 entries (see fact-check below); Infron 620 (-2)/:free 4; Orca 216; Requesty 829 (-2)/top-level zero-price 4; Inferbase 154.",
+      "meta": "Of Requesty's 4 zero-price entries, 3 have data_used_for_training=true, only google/gemma-4-31b-it is false; do not put private data through it."
+     },
+     {
+      "name": "New watch: nejib1/Free-LLM (watch-52)",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "1,406-star benchmark"
+       },
+       {
+        "cls": "free",
+        "text": "JSON feed + Skill"
+       }
+      ],
+      "body": "83 free providers, 490+ free models, claims daily verification, MIT; already produces both a JSON feed and an Agent Skill, plus a single-endpoint failover router for Claude Code / Codex / Cursor.",
+      "meta": "This points at the open-source-data-source-plus-skill direction: the path works, the launch slot is taken. What can be copied is what exists; what cannot be copied is when it was verified and when it died."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health: one real FAIL, proxy still down on day 7",
+    "sub": "Direct 6 OK / 1 RATE / 1 FAIL / 1 SKIP",
+    "picks": [],
+    "extra": [
+     "free-ai judged fault pending observation, but status not changed today. First probe 503 (91B), retest after 12s 503, third after 10s 503, fourth after another 45s still 503, and the inference channel likewise 503. Four probes across about two minutes, sizes identical, the shape no longer looks like edge jitter. But per the do-not-call-dead discipline this round only records; if still 503 next round, downgrade will be discussed.",
+     "Vercel is the reverse ending of the same shape. 503 to 503 to 200, third got the full 659,907-byte catalog (549 entries, free slots 2). Today the FLAP criterion is nailed into two columns: single-channel 503 can be saved by retest; two channels same direction with repeated same-size points toward a real fault."
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Composition",
+    "sub": "84 entries / 72 valid / 12 failed (same distribution as yesterday)",
+    "picks": [],
+    "extra": [
+     "Catalog net +2 today, but free slots zero growth for the second straight day. Qiniu +1, Nous +3, OpenRouter +3 offset Kilo -1, Infron -2, Requesty -2; the four :free sets (Kilo 10, Infron 4, OpenRouter 14, Qiniu 4) all have no diff today. Catalog grows, free slots do not; this structural fact goes into the freebie page note.",
+     "Watch pool 51 to 53. watch-52 nejib1/Free-LLM (1,406 stars / 200 fork / MIT, JSON feed + Agent Skill + router); watch-53 yanstd888/awesome-free-ai (67 stars, built in 7 days, each entry gives limits + catch + source). Red-flag excluded Geyfon/live-free-llm-apis (0 stars, no license, 5KB, no description)."
+    ]
+   },
+   {
+    "no": "04",
+    "title": "Insights today",
+    "sub": "INS-299~303, logged in the insight register",
+    "picks": [],
+    "extra": [
+     "Methodology / Ops",
+     "Data / Engineering",
+     "Reliability",
+     "Product / open source (pending decision)",
+     "Cost / side income"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Criteria, debunking and expiry",
+    "sub": "Today's keyword is who is blocking me",
+    "picks": [],
+    "extra": [
+     "Fact-check: Nous's 51 entries are a false signal. First probe after 11s returned only 51 entries, response has no has_more / next pagination marker, byte count 56,766B; retest on 40s timeout got 424 entries / 615,843B. Booked as 51, today would invent 370 offline entries. Criterion: when entry count drops >20%, byte count must drop proportionally to count as a real drop.",
+     "Third-party heartbeat: all six sources caught up to 12-21 today. token-fbi 58 (+1)/retired 28/watchlist 71; ai-freebie-radar 134 (+3) (synced 09:30+08:00); toukenai, aitujian 170, free-llm.com page all 12-21; freeinference 391 (-3), providers 52, cumulative 426 to 391 = -35. Best sync state this week.",
+     "15 languages: four of the five 503s are same size. PTT 91B (day 6), couponim 98B (200 yesterday), Moppy 91B (403 yesterday), BountyCore 91B (recovered 200 yesterday), toloka 91B. Also 403: Slickdeals 5,186B, Ppomppu 571B, Dealabs 346,438B, mydealz 350,381B (the latter two large bytes mean page returned, judged 403 by WAF). 000: ezmoney no DNS day 10. 200 five: sm",
+     "Expiry list (as of 12-21). Qiniu Conatus 12-31 (10 days left, active); Inception Mercury ends 12-28 (7 days left); Tencent TokenHub / OpenRouter Dots 12-31; SiliconFlow Xing4.1 free period ended (paid ¥0.30 / ¥1.20 per M); Hetzner archived 12-08, Tianyi Xing4.1 coupon closed 12-15.",
+     "Record the status disagreement, do not change the ruling. Aggregator source says iFlytek X2.6 live, conflicting with our 11-14 failed; without account resources do not register or change status. Xiong'an 1 yi token, UCloud 25-yuan coupon, ModelBest MiniCPM-V still marked single source / not disclosed."
+    ]
+   }
+  ],
+  "picks_total": 6,
+  "bytes": 21220
+ },
+ "2026-12-22": {
+  "date": "2026-12-22",
+  "title": "Free API Free-Tier Daily, 2026-12-22",
+  "entry_count": 84,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Free slots restart growth, stock first",
+    "picks": [
+     {
+      "name": "Qiniu Conatus",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "9 days left"
+       },
+       {
+        "cls": "free",
+        "text": "4 free slots"
+       }
+      ],
+      "body": "Catalog 98 flat, free slots 4 flat (glm-4.5-air-free, nemotron-3-ultra-550b-a55b0-free, kimi-k3-free, conatus-free); campaign page 200 / 54,545B, status=active, endAt=2026-12-31. Only 9 days left, tightest listed.",
+      "meta": "100 wan tokens/day, resets at 00:00, no carryover; official has not said whether it extends. Within nine days either use it up or do not migrate new business in."
+     },
+     {
+      "name": "Bilibili Index-Translate",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "11 keyless models"
+       },
+       {
+        "cls": "hot",
+        "text": "9th retest"
+       }
+      ],
+      "body": "/v1/models 200 / 11,557B / 11 ids, fully identical to 12-20; inference POST 200 (773B, Index-Translate-2B returns Hello! It looks like normally); home page 200 / 292,683B. No key, no registration, 150-language translation only.",
+      "meta": "Limits / free period / data policy still three undisclosed items, so usable as a tool, not as infrastructure. Both speech and text families present (S2TT / S2ST 2B, 9B each)."
+     },
+     {
+      "name": "OpenRouter free pool",
+      "tags": [
+       {
+        "cls": "free",
+        "text": ":free 15 (+1)"
+       },
+       {
+        "cls": "free",
+        "text": "Zero-price 19"
+       }
+      ],
+      "body": "Catalog 489 (+7), :free 15 (+1), zero-price 19 (+1), three up together. The added free slot is particle-ai/particle-1:free.",
+      "meta": "Same day z-ai/glm-5.3:free, ~z-ai/glm-latest:free, google/gemma-4-26b-a4b-it:free already in the 14 base, none dropped today."
+     },
+     {
+      "name": "Kilo public gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "481 (+8)"
+       },
+       {
+        "cls": "warn",
+        "text": "but almost all OR mirrors"
+       }
+      ],
+      "body": "Catalog 481 (+8), :free 11 (+1), script zero-price measure 21 (+1), first probe 200, 644,847B / 0.88s.",
+      "meta": "But today its floor is measured: of 12 free slots, 11 overlap with OpenRouter (Jaccard 0.688), today's added :free is the same particle-ai/particle-1:free as OR. Fine as a backup endpoint, but as an independent supply it is carried away together with the upstream."
+     },
+     {
+      "name": "OVH / LLM7 / Pollinations",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Three positive flips"
+       }
+      ],
+      "body": "OVH 33, inference first probe 500, retest after 8s 200 (284B pong) = FLAP, usable for the 6th straight day; LLM7 92 flat, inference 200 day 5; Pollinations double 200.",
+      "meta": "These three are quota-type 429 sites, flipping positive all week. OVH taught another lesson today: 5xx must also be retested, a 500 can last one second just like a 429."
+     },
+     {
+      "name": "Nous / Requesty / Vercel / Orca / Infron",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Catalog broadly up"
+       }
+      ],
+      "body": "Nous 429 (+5)/:free 1 (upstage/solar-mini-4-5:free); Requesty 840 (+11)/top-level zero-price 4; Vercel 566 (+17)/free slots 2; Orca 217 (+1)/free slots 2; Infron 591 (-29)/:free 4.",
+      "meta": "Infron's -29 was retested over 45s: both times 591, bytes both 1,000,630B, a real contraction not truncation. Of Requesty's 4 zero-price entries, 3 still data_used_for_training=true."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health",
+    "sub": "6 OK / 1 RATE / 1 FAIL / 1 SKIP, 0 real failures",
+    "picks": [
+     {
+      "name": "free-ai",
+      "tags": [
+       {
+        "cls": "dead",
+        "text": "Anomalous day 2"
+       },
+       {
+        "cls": "warn",
+        "text": "downgrade candidate"
+       }
+      ],
+      "body": "First probe models 200 but returned only 1 model, then second, third, fourth all 403, body is Cloudflare Just a moment challenge page (5,244 / 5,246 / 5,245 bytes, nearly same size three times); inference channel 503. Backup fronts api.free-ai.cc, free-ai.cc/api/v1 both 403.",
+      "meta": "Yesterday was four 503 Envoy pages, today a CF challenge page; two blocking methods in two days, meaning the side is upgrading protection, not that the site is down. Per discipline status not changed, but listed as downgrade candidate: bare curl no longer reachable, needs a browser-state recheck (next round)."
+     },
+     {
+      "name": "OpenCode",
+      "tags": [
+       {
+        "cls": "warn",
+        "text": "Inference 429 day 30"
+       }
+      ],
+      "body": "Catalog 146 (+2), still growing; inference 429 for the 30th straight day.",
+      "meta": "A month of 429 can no longer be explained by quota occupied; more likely the anonymous layer has a long-term cap on public exits. Catalog readable, models visible, but do not count on actual calls."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "03",
+    "title": "Composition",
+    "sub": "84 entries unchanged, structure stable",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights today",
+    "sub": "INS-304~308, logged in the insight register",
+    "picks": [],
+    "extra": [
+     "Methodology / Ops",
+     "Data / Supply chain",
+     "Product / Growth (pending decision)",
+     "Marketing / Monetization",
+     "Meta-rules / Sources"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Criteria, debunking and expiry",
+    "sub": "Today's keyword is reading the body",
+    "picks": [],
+    "extra": [
+     "Self fact-check: yesterday's title was wrong. Pulled the 91B / 98B bodies and read: upstream connect error or disconnect/reset before headers. + reset reason: connection timeout (91B) / remote connection failure (98B). Three same-day counter-evidences: Hebrew couponim 98B/503 to 200 / 533,684B; Arabic BountyCore 91B/503 to same-minute retest 2",
+     "Magnitude correction: category head is 15,661 stars, not 1,406. mnfst/awesome-free-llm-apis (15,661 stars / 2,013 fork / CC0 / README 35KB / built 2026-03-21 / still pushing 12-22), positioned Permanent Free LLM APIs (API Keys). The three things it explicitly does not do, keyless gateways, timeliness verification, offline history, are exactly our only differentiable narrow mouth.",
+     "Third-party heartbeat: two sources rested today. token-fbi not updated (still 12-21 / items 58 / retired 28 / watchlist 71); ai-freebie-radar not updated (still 12-21T09:30 / data 134); toukenai, aitujian (170 items) page marked 12-22; freeinference 392 (+1)/52 providers, cumulative 426 to 392 = -34; free-llm.com size 689,627 to 521,41",
+     "15 languages: two of yesterday's five 503s are alive. couponim 533,684B / 200, BountyCore 270,837B / 200; PTT 91B day 7, toloka 91B still up (both Envoy pages). Five 403: Slickdeals 5,183 / Moppy 199 (91B/503 yesterday to 403 today, shape changed) / Ppomppu 571 / Dealabs 346,434 / mydealz 350,373. 000: ezmoney no DNS day",
+     "Expiry list (as of 12-22). Qiniu Conatus 12-31 (9 days left, active); Inception Mercury ends 12-28 (6 days left); Tencent TokenHub / OpenRouter Dots 3 Note 12-31; SiliconFlow Xing4.1 free period ended (paid ¥0.30 / ¥1.20 per M); Hetzner archived 12-08, Tianyi Xing4.1 coupon closed 12-15."
+    ]
+   }
+  ],
+  "picks_total": 8,
+  "bytes": 21118
+ },
+ "2026-12-23": {
+  "date": "2026-12-23",
+  "title": "Free API Free-Tier Daily, 2026-12-23",
+  "entry_count": 93,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Only two pushed, both were reached or killed by our own hands",
+    "picks": [
+     {
+      "name": "Vaaya free tier",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Best today"
+       },
+       {
+        "cls": "free",
+        "text": "8 zero-price models"
+       }
+      ],
+      "body": "GET https://vaaya.ai/api/llm/v1/models returns 200 / 63,285B / 347 models, of which 8 are fully zero-priced (prompt / completion / request all 0). Inference without key returns 401, body directly says where to claim the free key; the channel is real, but a key is required.",
+      "meta": "Its unique value is not the language model: one key covers whisper-large-v3-turbo (transcription 30 min/day), kokoro-82m (TTS 5,000 chars/day), qwen3-embedding-8b (embedding). Few comparable free tiers give TTS + STT + Embedding together; Groq only gives Whisper, Gemini gives no TTS. For RAG or voice pipelines this one key replaces three vendors. Caveat: the official line how long the free tier lasts depends on how long we can afford it, a qualified permanent, do not write it into SLA."
+     },
+     {
+      "name": "GrexLabs keyless gateway",
+      "tags": [
+       {
+        "cls": "warn",
+        "text": "Down today"
+       },
+       {
+        "cls": "free",
+        "text": "zero key, zero registration"
+       }
+      ],
+      "body": "21 :free + auto:free, no key, no registration, no card, OpenAI compatible, also supports Anthropic Messages and Gemini format. Catalog 304 items / 30+ providers. Third-party 12-19 test had auto:free return 200.",
+      "meta": "But our 12-23 test all down: /models and /chat/completions both 429 + 17-byte error code 1027. Only with full browser headers got the 808-byte full error body, Cloudflare text: The site owner has exceeded their Workers free tier daily request limit. Resets at UTC midnight. Conclusion: whether it works that day is luck, not a production dependency. Its unlimited requests is marketing wording, not a contract."
+     },
+     {
+      "name": "China Telecom Xingchen TeleChat3-438B",
+      "tags": [
+       {
+        "cls": "warn",
+        "text": "single source, pending verification"
+       },
+       {
+        "cls": "free",
+        "text": "1 yi token"
+       }
+      ],
+      "body": "After real-name verification on Tianyi AI Open Platform, claim 1 yi Token, valid 3 months, 1 request/s cap, about 200 yuan at official input price. When claiming, choose free trial, not pay-as-you-go.",
+      "meta": "Highest face value among today's entries: 1 yi / 3 months ≈ 111 wan tokens/day average. But 1 req/s means batch processing only, no interaction. This entry currently has a single Chinese source; we could not locate the official claim entry, marked unconfirmed, do not treat as verified."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health",
+    "sub": "12-site catalog + 10 key gateways + 5 zero-key inferences",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "03",
+    "title": "Composition",
+    "sub": "93 entries, the 9 new ones all carry credibility grading",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights today",
+    "sub": "INS-309~313, all five can land directly on free.viviai.com",
+    "picks": [
+     {
+      "name": "INS-309. Treat upstream dependency depth as a formal field",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Product"
+       }
+      ],
+      "body": "Today's hardest finding is structural: GrexLabs itself runs on Cloudflare Workers free quota. This means free gateways have generations: first hand (self-built compute), second hand (forwarding others' free tiers), third hand (forwarding others' forwarding, itself living on free quota). Third hand is cheapest and dies first.",
+      "meta": "Landing: add data-source fields upstream_depth (1/2/3) + self_hosted_on_free_tier (true/false). On the site flag third-hand + self-on-free-quota entries in red. This dimension no competitor does, and only continuous probing can judge it; it is exactly our moat."
+     },
+     {
+      "name": "INS-310. Error-code semantic change is itself data",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Product + SEO"
+       }
+      ],
+      "body": "OpenCode went from 429 to 400 FreeUsageLimitError; this one change carries more information than its 146-model catalog. 429 says slow down, 400 plus subscription guidance says this business is stopped. The same company changing error type on the same endpoint publicly announces a strategy shift.",
+      "meta": "Landing: turn each gateway's error-code history into a timeline page (/zh-cn/errors/opencode/), recording every error-type change and date. Such pages have almost no search competition and naturally carry long tails; opencode FreeUsageLimitError is a concrete question people search."
+     },
+     {
+      "name": "INS-311. Free quota generational decay must be quantified, not just up/down",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Growth + content"
+       }
+      ],
+      "body": "Today's sample is typical: Hanzo free tier nominal 50 requests/day unchanged, but zero-price models collapsed from several to 1; Plugsky advertises 500 requests/day, after 11-02 registrations actually give only 100; Pollinations old endpoint collapsed from multiple models to 1. Three methods, one thing: quota unchanged, usable surface shrank.",
+      "meta": "Landing: define effective quota = min(advertised quota, actual issued quota, zero-price model count x per-model quota). Show advertised / actual / zero-price-model count three numbers at once, not one. This is the design most likely to be screenshot and shared."
+     },
+     {
+      "name": "INS-312. Chinese aggregators are crowded, but all do lists, not judgments",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Competition"
+       }
+      ],
+      "body": "Met three peers today: aigazz.com/zh/free-tokens (each entry verified 12-22), jidan.si/deals/free-api (FAQ and base URL tutorial), token.pencilai.top (token freebie hunters, finest test records, even anonymous 20 requests/10 seconds written). Common short board: give current values, no judgment.",
+      "meta": "Landing: our difference is not being more complete, but giving conclusion + evidence + offline history. Same entry, they write rate limit 30 RPM, we write 30 RPM (advertised) / actual 100 requests/day / unchanged 3 days running / upstream second-hand forwarding / medium offline risk. Do not compare entry count, compare decidability."
+     },
+     {
+      "name": "INS-313. Cost view: this track's input-output is worsening",
+      "tags": [
+       {
+        "cls": "warn",
+        "text": "Cost"
+       }
+      ],
+      "body": "Of today's 9 new entries, 7 are single source, 4 of which (Plugsky / Hanzo / AxForge / Inferaft) could not even locate the endpoint. To verify for real each costs: temp email ≈ 0, but AxForge needs card check (virtual card cost), Vaaya needs a GitHub account aged 90 days (time cost, buying accounts ≈ tens of yuan and violates ToS), Telecom Xingchen needs real-name (irreversible).",
+      "meta": "Accounting: one head free tier (20 wan tokens/day x 30 days = 600 wan tokens) at GPT-OSS grade price is worth about tens of yuan; the account/card/time to verify it is a one-off tens to over a hundred yuan and not reusable. Conclusion: verify only entries with quota ≥ 100 wan token/month or covering scarce capability (TTS/STT/Embedding/EU residency); the rest stay in the watch pool, no verification cost. Of today's 9, only Vaaya (scarce capability), Telecom Xingchen (1 yi token), AxForge (EU residency) meet the threshold."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "05",
+    "title": "Criteria, debunking and expiry",
+    "sub": "Three things today: read the error body, spot marketing unlimited, work out the expiry date",
+    "picks": [],
+    "extra": []
+   }
+  ],
+  "picks_total": 8,
+  "bytes": 24466
+ },
+ "2026-12-24": {
+  "date": "2026-12-24",
+  "title": "Free API Free-Tier Daily, 2026-12-24",
+  "entry_count": 99,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Standard changed today: stability first, size second",
+    "picks": [
+     {
+      "name": "Z.ai GLM Flash series (vision included)",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Best today"
+       },
+       {
+        "cls": "free",
+        "text": "vendor self-hosted"
+       }
+      ],
+      "body": "Free slots are GLM-4.7-Flash, GLM-4.5-Flash, GLM-4.6V-Flash (vision), other GLM paid. Base https://api.z.ai/api/paas/v4, OpenAI compatible. Our 12-24 no-key probe /models returns 401 / 109B; service alive, auth required.",
+      "meta": "Why it ranks first today: the costliest lesson from yesterday's gateway batch is that gateways forwarding others' free quota do not live long either. Z.ai is a vendor self-hosted endpoint, not forwarding; third-party 100% available for 7 straight days, this stability is first tier in this library. It also gives a vision Flash free slot, a tier scarce in the free market (most free vision channels are either limited-use or OCR-only). Caveat: domestic vendor, data export and retention terms need the full ToS read; free tier usually used for product improvement."
+     },
+     {
+      "name": "LLMTR aggregator gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "14 zero-price slots"
+       },
+       {
+        "cls": "warn",
+        "text": "quota unverified"
+       }
+      ],
+      "body": "GET https://llmtr.com/v1/models returns 200 / 375,717B / 441 models, pricing field complete, of which 14 have prompt and completion all 0: nvidia/nemotron-3-ultra-550b-a55b, openai/gpt-oss-safeguard-20b, thinkingmachines/inkling-2-mini-free, nvidia/nemotron-3.5-super-vl-free, liquid/lfm3-1.7b-free, evren/gemma-4-31b, evren/qwen3.8-flash-next, evren/glm-5.3-fp8, etc.",
+      "meta": "The real reason to pick it is not free quota but metadata: response carries supported_operations / supported_endpoints / architecture / context_length / per_request_limits / reasoning / top_provider, among the most complete seen in this library. A catalog of ids can only be read; one with these fields can be consumed programmatically; that is what we need. Note: zero price does not mean unlimited calls. Whether registration is needed, daily/monthly caps, whether zero price is long-term, all unverified."
+     },
+     {
+      "name": "Inola probability-scoring API",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "non-generative"
+       },
+       {
+        "cls": "warn",
+        "text": "quota pending verification"
+       }
+      ],
+      "body": "It does not generate text. Ask a question on a text, returns a structured result with type labels + probability score, suited to classification, routing decisions, prompt-injection detection. Official says about 25,000 docs/month, data processed in EU, no card. Our probe inola.ai 200 / 77,469B, api.inola.ai/v1/models no key returns 401 / 132B; service alive.",
+      "meta": "Why it is worth more than another chat API: a general LLM doing injection detection outputs a natural-language verdict with no threshold to set, and must be fed back for another judgment; Inola directly gives a probability score, which can hit a threshold in the pipeline. This is the clearest division of labor between dedicated small model and general large model. Cost: not OpenAI-compatible, SDK cannot be swapped directly."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health",
+    "sub": "26-site catalog + 8 zero-key inferences (vs 12-23)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "03",
+    "title": "Composition",
+    "sub": "99 entries, 10 pending verification, 16 failed",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights today",
+    "sub": "INS-314~318, all five can land directly on free.viviai.com",
+    "picks": [
+     {
+      "name": "INS-314. Verifiability must be a standalone field, alongside quota",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Product"
+       }
+      ],
+      "body": "Today's lesson can be productized directly: whether a channel is worth looking at, first ask whether it can be independently verified, not how big the quota is. Of today's 8 new entries, 2 domains NXDOMAIN, 2 duplicates in library; all pass a looks-official eyeball but fail the basic first tier.",
+      "meta": "Landing: add a verifiability field, four tiers: L1 calculable (public endpoint with pricing, free slot derivable) to L2 semi-verifiable (catalog public but no pricing, naming suffix only) to L3 official claim only (endpoint needs key, quota all self-reported) to L4 unverifiable (domain does not resolve / no independent third party / quota anomalously 2-3 orders above peers). Sort L1-L4 on site, L4 collapsed by default and red-flagged."
+     },
+     {
+      "name": "INS-315. Make domain resolution the step 0 of every verification",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Engineering"
+       }
+      ],
+      "body": "Today's most cost-effective verification was one command: getent hosts inferaft.ai || echo NXDOMAIN. Near-zero cost, but directly ruled out 2 entries written in yesterday. Yesterday I first checked quota, ToS, upstream; the order was wrong.",
+      "meta": "Landing: add a DNS gate at the very front of the collection pipeline. Note a single 000 is not dead; AetherComputee 12-23 was 000, 12-24 recovered 200; a dead ruling requires domain-layer NXDOMAIN. This distinction goes into CONTRIBUTING."
+     },
+     {
+      "name": "INS-316. Overturning your own high-quality record with a low-quality source is the costliest error",
+      "tags": [
+       {
+        "cls": "warn",
+        "text": "Process"
+       }
+      ],
+      "body": "On 12-09 I verified AetherComputee's real quota from the official ToS text (50M/month + 5M/day manual claim window). On 12-23 I saw 500 wan/day in a forum post, and without checking the library wrote anomalous unreasonable quota, suspected marketing funnel, domain unreachable. Same object, a high-confidence record overwritten by a low-confidence one.",
+      "meta": "Landing: new hard process constraint; before entry, run triple dedup (fuzzy name match / domain compare / upstream_endpoint compare), hit means update old entry, not add new. Add a top-level dedup_log field recording every merge, avoiding silent loss. Added today, the 2 deleted entries are all recorded."
+     },
+     {
+      "name": "INS-317. Chinese admission currency is real-name, overseas is account age",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Growth"
+       }
+      ],
+      "body": "Today a structural difference is clear: overseas free thresholds are becoming account seniority; Vaaya needs GitHub aged 90 days, OrcaRouter needs an established GitHub account, xKiro needs linked Telegram verification upgrade. China's threshold is uniformly real-name; Telecom Xingchen, SiliconFlow 16-yuan voucher, Xiong'an 1 yi token, Huawei Cloud CodeDao, no exception. Common point both sides: email is no longer a threshold.",
+      "meta": "Landing: between phone_required and credit_card_required the data source misses a tier: identity/GitHub seniority. Add an identity_gate field (none / github_age / real_name / telegram_verify). On site make a free is not free table: larger quota, more identity handed over. No competitor writes this observation."
+     },
+     {
+      "name": "INS-318. Dead-end pages are worth more than good-route pages, but only cover 16 entries",
+      "tags": [
+       {
+        "cls": "warn",
+        "text": "Growth + SEO"
+       }
+      ],
+      "body": "Today 3 new dead ends (Hetzner ended 12-08, Hyperbolic, Arli AI), and aligned Inception / GitHub Models / Cerebras wording. In one 12-22 report alone, 6 once-evergreen entries disappeared or were re-judged within half a year; old lists hold value for about 3 months.",
+      "meta": "Landing: now /{lang}/dead-ends/ covers only the 16 status=failed entries, while 40+ verified dead ends scattered in project notes are not structured in. On search intent, questions like is XXX free quota still there, did XXX charge, carry much stronger conversion intent than free API list; the latter is occupied by dozens of sites, the former almost no one does. I think this is the thing to add most this week."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "05",
+    "title": "Criteria, self-correction, and expiry",
+    "sub": "Three things today: own three errors, set two criteria, watch one expiry date",
+    "picks": [],
+    "extra": []
+   }
+  ],
+  "picks_total": 8,
+  "bytes": 27459
+ },
+ "2026-12-25": {
+  "date": "2026-12-25",
+  "title": "Free API Free-Tier Daily, 2026-12-25",
+  "entry_count": 100,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Only one true addition today, but it fills the library's biggest blank",
+    "picks": [
+     {
+      "name": "NVIDIA NIM free endpoint",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "only true new addition"
+       },
+       {
+        "cls": "free",
+        "text": "no card required"
+       }
+      ],
+      "body": "Register to create an nvapi- Key, endpoint https://integrate.api.nvidia.com/v1, OpenAI compatible. Our test: GET /v1/models no key returns 200 / 3,597B / 33 models (anonymous catalog readable); POST /v1/chat/completions no key returns 401 / 19B Unauthorized access; service alive, auth required, no credit card.",
+      "meta": "Why it deserves its own slot: the eye-catching items among 33 are the non-conversation layer; nv-embedqa-mistral-7b-v2, llama-3.2-nv-embedqa-1b-v1, nemotron-3.5-embed-1b/8b, llama-3.2-nemoretriever-1b-vlm-embed-v1 (vision embedding), llama-3.1-nemotron-safety-guard-8b-v3 (content guardrail), nvclip, fastino/gliner2-pii (PII extraction). Among the library's 99 entries, the embedding + rerank + guardrail layer is nearly blank; most free gateways give only chat models. NVIDIA filled this alone. Quota wording disagrees: Token FBI says 43 free endpoints, no deadline; aiblogly says 10,000 requests/day; our anonymous test sees only 33. Take the tested 33 as baseline, the difference may be visible only after login. Removed from NIM: Mistral Large 4, Gemma 4 31B (free-llm.com 12-22)."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Two reversals: judged dead yesterday, actually alive",
+    "sub": "12-24's NXDOMAIN dead ruling was executed wrong, the mistake was testing only one suffix",
+    "picks": [
+     {
+      "name": "Inferaft (.com, not .ai)",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Reopened, working"
+       },
+       {
+        "cls": "hot",
+        "text": "quota sizable"
+       }
+      ],
+      "body": "Official home and /pricing both read: 1,000 wan tokens/day, only DeepSeek V4.1 Flash one model; cap 400 wan tokens in any 5-hour window; Google login, no credit card; campaign to 2027-01-08 UTC; first 25,000 workspaces, official writes subject to available capacity. inferaft.com/v1/models no key returns 401 / 82B proving alive; api.inferaft.com subdomain does not exist at all (000); this was also part of yesterday's misjudgment.",
+      "meta": "Risk pit: single model, 1000 wan tokens/day looks large, but only one leg, no backup model, cannot enter a critical path. Paid tiers readable on the same page (Lite $10 ≈ $36 usage / Max $50 ≈ $186 / Ultra $100 ≈ $373), showing the free tier is a subscription funnel entry, likely tightened after expiry. Verifiability L1."
+     },
+     {
+      "name": "Plugsky (.com, not .ai)",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Reopened, working"
+       },
+       {
+        "cls": "warn",
+        "text": "flat fee, not quota"
+       }
+      ],
+      "body": "Home 200 / 211,365B, title matches brand; GET https://api.plugsky.com/v1/models returns 200 / 66,515B / 47 entries, model names are self-developed aliases (plugsky-micro / plugsky-lite / plugsky-plus / plugsky-translate / plugsky-gpu-27b), response has no pricing field; L2.",
+      "meta": "One concept to split: it is a monthly flat fee (No per-token bills. No per-token overage), not a token quota system. So free tier here means the flat-fee trial threshold, not how many tokens you get per day. Reading it as a quota table gets it fully wrong. Also: 12-23 third-party record says advertised 500 requests/day, actual about 100 requests/day; advertised and actual differ, plan integration on actual."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "03",
+    "title": "Gateway health",
+    "sub": "17-site catalog + 26 GET + 8 zero-key inferences (vs 12-24)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "The redundancy illusion",
+    "sub": "Today's only true structural finding",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "05",
+    "title": "Insights today",
+    "sub": "INS-319~323, all five can land directly on free.viviai.com",
+    "picks": [
+     {
+      "name": "INS-319. Domain falsification must be a suffix-exhaustive function, not one getent",
+      "tags": [
+       {
+        "cls": "warn",
+        "text": "Process"
+       }
+      ],
+      "body": "Yesterday's rule was getent hosts inferaft.ai || echo NXDOMAIN. Today proves this rule itself has a bug: testing one suffix misjudges I misremembered the TLD as domain does not exist, one false kill of two live channels.",
+      "meta": "Landing: write a function dead_or_alive(name), loop ai/com/io/dev/app/co six suffixes; any hit returns HIT; hits also pull title to compare brand (kado.com resolves fine, but it is a cake shop). Dead only when all three hold: all suffixes NXDOMAIN + two straight days 000 + no independent third party. This function goes to pipeline step 0."
+     },
+     {
+      "name": "INS-320. 429 splits into three types, response is opposite",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Engineering"
+       }
+      ],
+      "body": "Same 429 return, today saw two opposite endings: OVH recovered 200 next day, GrexLabs still 1027 three days running. OpenCode oscillates between 400/429, body always the same FreeUsageLimitError.",
+      "meta": "Landing: cooldown type (no substantive body, recovers in minutes) to wait; quota-breached type (body carries quota code like 1027, does not recover past midnight) to switch source immediately; policy type (body is subscription pitch) to judge policy changed. Read the body, not the status code; this goes into the site's error-code explanation page, presented as the error semantic-change timeline (INS-310 landing form)."
+     },
+     {
+      "name": "INS-321. Free slots rotate, probe must not hardcode model id",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Engineering"
+       }
+      ],
+      "body": "This round's :free inference probe reused the x-ai/grok-4-fast:free recorded last round, returned 404 model does not exist. Looking only at the status code would conclude Kilo is down, but its catalog 200, 479 entries are fine, only that model was retired.",
+      "meta": "Landing: the probe must dynamically draw a :free sample from the current /models before inference, and no model id may be hardcoded in the script. Model offline and gateway fault have opposite handling: former delete from list, latter switch source or wait. This distinction deserves a dedicated last_model_rotation timestamp in the data source."
+     },
+     {
+      "name": "INS-322. Redundancy should be a computable number, not an entry count",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Product"
+       }
+      ],
+      "body": "32 keyless gateways look thick. But Kilo's 10 :free 100% fall within OpenRouter; these two share one free capacity. Pairwise intersecting each gateway's free list yields a real upstream topology map, and this number carries far more information than total entry count.",
+      "meta": "Landing: add a free_pool_signature field (sorted hash of the entry's current free model ids), make a redundancy page on site: group by signature, gateways in the same group merge as one, marked these N share the same upstream. B-side license sells this map; you have 30 free sources but only 7 independent capacities, this sentence beats any entry list."
+     },
+     {
+      "name": "INS-323. Dead-end page still covers only 16 entries, existing material already enough for 50+",
+      "tags": [
+       {
+        "cls": "warn",
+        "text": "Growth + SEO"
+       }
+      ],
+      "body": "This was listed yesterday as most to add this week, still untouched today. Today two more convicted-alive reversals appeared; these still-there pages have two writing forms: truly dead (Hetzner ended 12-08, Hyperbolic, Arli AI, BlockRun switched to x402) and falsely dead (Inferaft, Plugsky misjudged by our own hand).",
+      "meta": "Landing: split the dead-end page into two columns: really gone and once falsely rumored gone, actually still here. The latter is exclusive content: users searching is XXX free quota still there want this column most. It carries credibility itself, because the page writes who last misjudged it, when, and by what method. Turning correction into a content asset is the one thing this library's competitors cannot copy."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "picks_total": 8,
+  "bytes": 24709
+ }
+}

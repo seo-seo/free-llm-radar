@@ -1,0 +1,2216 @@
+{
+ "2026-11-20": {
+  "date": "2026-11-20",
+  "title": "Free AI API Daily Digest, 2026-11-20",
+  "entry_count": 58,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first",
+    "picks": [
+     {
+      "name": "Ramp Router managed gateway",
+      "tags": [
+       {
+        "cls": "new",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "No card, no phone"
+       }
+      ],
+      "body": "Endpoint https://api.router.com/v1, sign up and get a key; there is no anonymous channel (no-key tested 401). The routing layer is free with no markup until end of 2026; new accounts receive a one-time $26 in model credits.",
+      "meta": "Capabilities: OpenAI/Anthropic compatible, ordered fallback (1 to 15 models), per-key spend cap, ZDR; official multi-source, high credibility, low TOS; terms after 2027 are pending the vendor."
+     },
+     {
+      "name": "free-ai anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Uncensored, six endpoints"
+       }
+      ],
+      "body": "base https://api.keyaifreeapi.com/v1, api_key can be any string; today the six endpoints share one backend, inference returned 200 after retries with a long timeout.",
+      "meta": "Limits: 1 call/second, 2 concurrency, 10k calls or 1000 (10M) tokens per day, 32k context; the operator is opaque, no SLA, do not send sensitive data."
+     },
+     {
+      "name": "Qiniu Conatus Free",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "100M daily after real-name"
+       }
+      ],
+      "body": "After real-name verification, 100M free tokens per day (reset at midnight, no carryover), OpenAI compatible, covering DeepSeek, Kimi, Claude, Gemini and 50+ models.",
+      "meta": "Note: real-name verification required, the promo ends 11-30; the correct model path is /v1/models (a 404 at the root path is normal)."
+     },
+     {
+      "name": "IteraCompute promo",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "30M per month"
+       }
+      ],
+      "body": "Self-hosted Qwen3.8 27B, up to 3000 (30M) tokens per month per account, 160K TPM, no credit card required (email or Google login).",
+      "meta": "Note: ends at 00:00 PT on 11-24; register early to hold the quota if you want to use it long term; terms may move to paid after expiry."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "8 keyless hosts plus free-ai six endpoints all alive, no new failures",
+    "picks": [],
+    "extra": [
+     "Keyless / public gateways",
+     "Signup / key-based gateways"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data distribution",
+    "sub": "58 structured entries in total",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Cost view",
+     "Security view",
+     "SEO view",
+     "Rewards view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and retired entries",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Needs signup/real-name, tested after resources are available (not logged): Baichuan (¥80 about 1000 (10M) tokens / 3 months), Qianfan (17 models, 100 (1M) each / 3 months), AMD Token Lab, plus Enrai, CLōD, AnyAPI, Zro, OpenTyphoon, FreeInference and others; currently no residential/SMS resources, untested and not logged.",
+     "Expiry reminder: IteraCompute 11-24 (4 days left); Qiniu Conatus, SCNet 11-30 (10 days left); Tencent TokenHub until 12-31. 11 existing retirements, no new ones today. The Ollama cloud free plan ended 11-09 (self-hosted locally remains free).",
+     "Environment limits: api.openai.com times out on TCP443 from the current cloud exit, and datacenter proxies are also blocked, a residential proxy is needed; the OpenAI entry status is unchanged. Local session-reuse tools such as Mirage may violate the ToS, observed only as an automation route."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 18087
+ },
+ "2026-11-21": {
+  "date": "2026-11-21",
+  "title": "Free AI API Daily Digest, 2026-11-21",
+  "entry_count": 58,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first",
+    "picks": [
+     {
+      "name": "free-ai anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Uncensored, six endpoints"
+       }
+      ],
+      "body": "base https://api.keyaifreeapi.com/v1, api_key can be any string; today the six endpoints share one backend, curl tested 200.",
+      "meta": "Limits: 1 call/second, 2 concurrency, 10k calls or 1000 (10M) tokens per day, 32k context; the operator is opaque, no SLA, do not send sensitive data."
+     },
+     {
+      "name": "Ramp Router managed gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No card, no phone"
+       }
+      ],
+      "body": "Endpoint https://api.router.com/v1, sign up and get a key; the routing layer is free with no markup until end of 2026; new accounts receive a one-time $26 in model credits.",
+      "meta": "Capabilities: OpenAI/Anthropic compatible, ordered fallback, per-key spend cap, ZDR; official multi-source, low TOS. Remember to set the spend cap."
+     },
+     {
+      "name": "Qiniu Conatus Free",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "100M daily after real-name"
+       }
+      ],
+      "body": "After real-name verification, 100M free tokens per day (reset at midnight, no carryover), OpenAI compatible, covering DeepSeek, Kimi, Claude, Gemini and 50+ models.",
+      "meta": "Note: real-name verification required, the promo ends 11-30; the correct model path is /v1/models (a 404 at the root path is normal)."
+     },
+     {
+      "name": "IteraCompute promo",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "30M per month"
+       }
+      ],
+      "body": "Self-hosted Qwen3.8 27B, up to 3000 (30M) tokens per month per account, 160K TPM, no credit card required (email or Google login).",
+      "meta": "Note: ends at 00:00 PT on 11-24; register early to hold the quota if you want to use it long term; terms may move to paid after expiry."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "8 keyless hosts plus free-ai six endpoints all alive, no new failures",
+    "picks": [],
+    "extra": [
+     "Keyless / public gateways",
+     "Signup / key-based gateways"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data distribution",
+    "sub": "58 structured entries in total (same count as yesterday)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Ops view",
+     "Product view",
+     "Security view",
+     "SEO view",
+     "Cost view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and retired entries",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Watch / pending signup (not logged): ContextX upstream awaiting recovery; BazaarLink (inference 401, signup required), Baichuan, Qianfan, AMD Token Lab, Enrai, AnyAPI, Zro and others need real-name/phone/signup, no automatic action before resources are available.",
+     "Expiry reminder: IteraCompute 11-24 (3 days left); Qiniu Conatus, SCNet 11-30 (9 days left); Tencent TokenHub until 12-31. 11 existing retirements, no new ones today.",
+     "Environment limits: both direct and proxy to OpenAI return 000, a residential proxy is needed; the OpenAI entry status is unchanged. Local session-reuse tools may violate the ToS, observed only as an automation route."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17162
+ },
+ "2026-11-22": {
+  "date": "2026-11-22",
+  "title": "Free AI API Daily Digest, 2026-11-22",
+  "entry_count": 58,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first",
+    "picks": [
+     {
+      "name": "OVHcloud AI Endpoints",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key, new endpoint"
+       },
+       {
+        "cls": "hot",
+        "text": "Vendor stores no data"
+       }
+      ],
+      "body": "New base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1, anonymous, no Authorization sent; models (33 models) and gpt-oss-20b inference tested 200 today.",
+      "meta": "Limits: anonymous 2 requests/minute (by IP, by model, per vendor), 400 RPM authenticated; the public catalog catalog.endpoints.ai.ovh.net needs no key. The old entry is 301, be sure to use the new address."
+     },
+     {
+      "name": "free-ai anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Uncensored, eight endpoints"
+       }
+      ],
+      "body": "base https://api.keyaifreeapi.com/v1, api_key can be any string; the eight endpoints share one backend, all models and inference returned 200 today.",
+      "meta": "Limits: 1 call/second, 2 concurrency, 10k calls or 1000 (10M) tokens per day, 32k context; the operator is opaque, no SLA, do not send sensitive data."
+     },
+     {
+      "name": "Ramp Router managed gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No card, no phone"
+       }
+      ],
+      "body": "Endpoint https://api.router.com/v1, sign up and get a key; the routing layer is free with no markup until end of 2026; new accounts receive a one-time $26 in model credits.",
+      "meta": "Capabilities: OpenAI/Anthropic compatible, ordered fallback, per-key spend cap, ZDR; official multi-source, low TOS. Remember to set the spend cap."
+     },
+     {
+      "name": "IteraCompute promo",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "30M per month"
+       }
+      ],
+      "body": "Self-hosted Qwen3.8 27B, up to 3000 (30M) tokens per month per account, 160K TPM, no credit card required (email or Google login).",
+      "meta": "Note: ends at 00:00 PT on 11-24; register early to hold the quota if you want to use it long term; terms may move to paid after expiry."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "All alive, no new failures (checked via direct IPv4)",
+    "picks": [],
+    "extra": [
+     "Keyless / public gateways",
+     "Signup / key-based gateways"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data distribution",
+    "sub": "58 structured entries in total (same count as yesterday)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Ops view",
+     "Security view",
+     "Product view",
+     "SEO view",
+     "Cost view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and retired entries",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Watch / pending signup (not logged): ContextX upstream still times out, awaiting recovery; BazaarLink (inference 401, signup required), Baichuan, Qianfan, AMD Token Lab, Enrai, AnyAPI, Zro and others need real-name/phone/signup, no automatic action before resources are available.",
+     "Expiry reminder: IteraCompute 11-24 (2 days left); Qiniu Conatus, SCNet 11-30 (8 days left); Tencent TokenHub until 12-31. 11 existing retirements, no new ones today.",
+     "Environment limits: all current exits (default proxy, Webshare) geolocate to Beijing; Google/OpenAI are unreachable, a residential proxy is needed; related entry statuses are unchanged. Local session-reuse tools may violate the ToS, observed only as an automation route."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17637
+ },
+ "2026-11-23": {
+  "date": "2026-11-23",
+  "title": "Free AI API Daily Digest, 2026-11-23",
+  "entry_count": 59,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first",
+    "picks": [
+     {
+      "name": "VLM Run anonymous vision gateway",
+      "tags": [
+       {
+        "cls": "new",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "No key, alpha free"
+       }
+      ],
+      "body": "base https://gateway.vlm.run/openai, omit Authorization or send Bearer vlmrun; anonymous models (30 models) and inference under both auth methods tested 200 today.",
+      "meta": "Limits: anonymous 10/min, 30/hr, 100/day by client IP (shared NAT/proxy bucket); authenticated 240/min, 10000/hr. Includes dots.mocr, paddleocr, GLM-OCR, SAM3.1 and others; paid models return 403 without authorization."
+     },
+     {
+      "name": "OVHcloud AI Endpoints",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key, new endpoint"
+       },
+       {
+        "cls": "hot",
+        "text": "Vendor stores no data"
+       }
+      ],
+      "body": "New base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1, anonymous, no Authorization sent; models (33 models) and gpt-oss-20b inference tested 200 today.",
+      "meta": "Limits: anonymous 2 requests/minute (by IP, by model, per vendor), 400 RPM authenticated; the public catalog catalog.endpoints.ai.ovh.net needs no key."
+     },
+     {
+      "name": "free-ai anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Uncensored, eight endpoints"
+       }
+      ],
+      "body": "base https://api.keyaifreeapi.com/v1, api_key can be any string; the eight endpoints share one backend, all models and inference returned 200 today.",
+      "meta": "Limits: 1 call/second, 2 concurrency, 10k calls or 1000 (10M) tokens per day, 32k context; the operator is opaque, no SLA, do not send sensitive data."
+     },
+     {
+      "name": "IteraCompute promo",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "30M per month"
+       }
+      ],
+      "body": "Self-hosted Qwen3.8 27B, up to 3000 (30M) tokens per month per account, no credit card required (email or Google login).",
+      "meta": "Note: expires tomorrow; register early to hold the quota if you want to use it long term; whether a permanent free tier remains after expiry is unconfirmed, the operator is not disclosed and there is no SLA."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "All alive, no new failures (cross-checked direct IPv4 plus proxy)",
+    "picks": [],
+    "extra": [
+     "Keyless / public gateways",
+     "Signup / key-based gateways"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data distribution",
+    "sub": "59 structured entries in total (+1 vs yesterday)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Security view",
+     "Ops view",
+     "Growth / rewards view",
+     "Cost view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and retired entries",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Watch / pending signup (not logged): ContextX upstream still times out, awaiting recovery; BazaarLink (inference 401, signup required), Baichuan, Qianfan, AMD Token Lab, Enrai, AnyAPI, Zro and others need real-name/phone/signup, no automatic action before resources are available.",
+     "Expiry reminder: IteraCompute 11-24 (1 day left); Qiniu Conatus, SCNet 11-30 (7 days left); Tencent TokenHub until 12-31; Inception Mercury shuts down 12-28. 11 existing retirements, no new ones today.",
+     "Environment limits: the current exit geolocates to Beijing; Google/OpenAI direct is unreachable, VLM Run needs a proxy; related entry statuses are unchanged. Local session-reuse tools may violate the ToS, observed only as an automation route."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17901
+ },
+ "2026-11-24": {
+  "date": "2026-11-24",
+  "title": "Free AI API Daily Digest, 2026-11-24",
+  "entry_count": 59,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first",
+    "picks": [
+     {
+      "name": "VLM Run anonymous vision gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key, alpha free"
+       }
+      ],
+      "body": "base https://gateway.vlm.run/openai, omit Authorization or send Bearer vlmrun; over proxy models (30 models) and inference tested 200 today.",
+      "meta": "Limits: anonymous 10/min, 30/hr, 100/day by client IP. Includes dots.mocr, paddleocr, GLM-OCR, SAM3.1 and others; do not send sensitive ID or receipt OCR."
+     },
+     {
+      "name": "OVHcloud AI Endpoints",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Vendor stores no data"
+       }
+      ],
+      "body": "base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1, anonymous, no Authorization sent; models (33 models) and inference tested 200 today.",
+      "meta": "Limits: anonymous 2 requests/minute (by IP, by model, per vendor), 400 RPM authenticated; the public catalog catalog.endpoints.ai.ovh.net needs no key."
+     },
+     {
+      "name": "free-ai anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Uncensored, eight endpoints"
+       }
+      ],
+      "body": "base https://api.keyaifreeapi.com/v1, api_key can be any string; the eight endpoints share one backend, all models and inference returned 200 today.",
+      "meta": "Limits: 1 call/second, 2 concurrency, 10k calls or 1000 (10M) tokens per day; the operator is opaque, no SLA, do not send sensitive data."
+     },
+     {
+      "name": "LLM7 anonymous gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "dead",
+        "text": "Catalog mislabel clarified"
+       }
+      ],
+      "body": "base https://api.llm7.io/v1, anonymously fill unused or omit Authorization; models (91) and codestral inference tested 200 today.",
+      "meta": "Limits: per official TERMS, anonymous 500k tokens/day (rolling 24h), 10 RPM; a third-party catalog marked No Longer Free does not match testing, real calls are the reference."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "All listed alive, cross-checked over multiple exits (direct IPv4 plus proxy)",
+    "picks": [],
+    "extra": [
+     "Keyless / public gateways",
+     "Anomalous readings (none are outages, status unchanged)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data distribution",
+    "sub": "59 structured entries in total (count unchanged, 1 entry retired)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Security view",
+     "Ops view",
+     "Growth / rewards view",
+     "Cost view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and retired entries",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Newly retired today: the IteraCompute 30M/month free promo ended 2026-11-24 (fm-261104-039); only users who net topped up before the cutoff keep Auto, Qwen3.8-27B is retired. 12 entries retired in total.",
+     "Watch / pending signup (not logged): ContextX upstream still times out; BazaarLink, Baichuan, Qianfan, AMD Token Lab, Enrai and others need real-name/phone/signup, no automatic action before resources are available; GainWorkers/TaskFlow remain under watch.",
+     "Expiry reminder: Qiniu Conatus, SCNet 11-30 (6 days left); Inception Mercury shuts down 12-28; Tencent TokenHub until 12-31 (valid 1 year)."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17519
+ },
+ "2026-11-25": {
+  "date": "2026-11-25",
+  "title": "Free AI API Daily Digest, 2026-11-25",
+  "entry_count": 59,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first",
+    "picks": [
+     {
+      "name": "VLM Run anonymous vision gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key, alpha free"
+       }
+      ],
+      "body": "base https://gateway.vlm.run/openai, omit Authorization; over proxy models (30 models) and self-hosted model inference tested 200 today.",
+      "meta": "Limits: anonymous 10/min, 30/hr, 100/day by IP. Note only 20 self-hosted models (provider empty) are free; external provider models return 401 without billing; do not send sensitive OCR."
+     },
+     {
+      "name": "OVHcloud AI Endpoints",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Vendor stores no data"
+       }
+      ],
+      "body": "base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1, anonymous, no Authorization sent; models (33 models) 200 today, inference 200 after a cooldown.",
+      "meta": "Limits: anonymous only 2 requests/minute (by IP, by model, per vendor); consecutive requests easily hit 429 and recover after backoff cooldown; 400 RPM authenticated."
+     },
+     {
+      "name": "free-ai anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Uncensored, eight endpoints"
+       }
+      ],
+      "body": "base https://api.keyaifreeapi.com/v1, api_key can be any string; the eight endpoints share one backend, all models and inference returned 200 today.",
+      "meta": "Limits: 1 call/second, 2 concurrency, 10k calls or 1000 (10M) tokens per day; the operator is opaque, no SLA, do not send sensitive data."
+     },
+     {
+      "name": "LLM7 anonymous gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "dead",
+        "text": "Catalog 91 to 84"
+       }
+      ],
+      "body": "base https://api.llm7.io/v1, anonymously fill unused or omit Authorization; models (84) and codestral inference tested 200 today.",
+      "meta": "Limits: per official TERMS, anonymous 500k tokens/day (rolling 24h), 10 RPM; the catalog shrank but core coding models remain, status remains valid."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "All listed alive, cross-checked over multiple exits (direct IPv4 plus Webshare)",
+    "picks": [],
+    "extra": [
+     "Keyless / public gateways",
+     "Anomalous readings (none are outages, status unchanged)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data distribution",
+    "sub": "59 structured entries in total (count and categories unchanged)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Security view",
+     "Ops view",
+     "Growth / rewards view",
+     "Cost view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and retired entries",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "No new retirements today: total retired stays 12; IteraCompute retired yesterday, no-key still 401, new users have no free tier.",
+     "Watch / pending signup (not logged): ContextX upstream still times out; LibreClaude needs signup and is unmaintained, watch only; BazaarLink, Baichuan, Qianfan, AMD Token Lab, Enrai and others need real-name/phone/signup, no automatic action before resources are available; GainWorkers remains under watch.",
+     "Expiry reminder: Qiniu Conatus, SCNet 11-30 (5 days left); Inception Mercury shuts down 12-28; Tencent TokenHub until 12-31."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17548
+ },
+ "2026-11-26": {
+  "date": "2026-11-26",
+  "title": "Free AI API Daily Digest, 2026-11-26",
+  "entry_count": 59,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first",
+    "picks": [
+     {
+      "name": "VLM Run anonymous vision gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key, alpha free"
+       }
+      ],
+      "body": "base https://gateway.vlm.run/openai, omit Authorization; over proxy models (31 models) and self-hosted model inference tested 200 today.",
+      "meta": "Limits: anonymous 10/min, 30/hr, 100/day by IP. Only self-hosted models are free; external provider models return 401 without billing; do not send sensitive OCR."
+     },
+     {
+      "name": "OVHcloud AI Endpoints",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Vendor stores no data"
+       }
+      ],
+      "body": "base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1, anonymous, no Authorization sent; direct models (33 models) and inference 200 today.",
+      "meta": "Limits: anonymous only 2 requests/minute (by IP, by model, per vendor); consecutive requests easily hit 429 and recover after backoff cooldown; 400 RPM authenticated."
+     },
+     {
+      "name": "free-ai anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Uncensored, eight endpoints"
+       }
+      ],
+      "body": "base https://api.keyaifreeapi.com/v1, api_key can be any string; direct models and inference returned 200 today.",
+      "meta": "Limits: 1 call/second, 2 concurrency, 10k calls or 1000 (10M) tokens per day; the operator is opaque, no SLA, do not send sensitive data."
+     },
+     {
+      "name": "LLM7 anonymous gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "dead",
+        "text": "Catalog 84 to 85"
+       }
+      ],
+      "body": "base https://api.llm7.io/v1, anonymously fill unused or omit Authorization; models (85) and codestral inference tested 200 today.",
+      "meta": "Limits: per official TERMS, anonymous 500k tokens/day (rolling 24h), 10 RPM; the catalog grew slightly, core coding models are stable, status remains valid."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "All listed alive, cross-checked over two exits (direct IPv4 plus Webshare)",
+    "picks": [],
+    "extra": [
+     "Keyless / public gateways",
+     "Anomalous readings (none are outages, status unchanged)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data distribution",
+    "sub": "59 structured entries in total (count and categories unchanged)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Ops view",
+     "Security view",
+     "Growth / rewards view",
+     "Cost view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and retired entries",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "No new retirements today: total retired stays 12; IteraCompute no-key still 401, new users have no free tier.",
+     "Watch / pending signup (not logged): ContextX upstream still times out; LibreClaude needs signup and is unmaintained, watch only; BazaarLink, Baichuan, Qianfan, AMD Token Lab, Enrai and others need real-name/phone/signup, no automatic action before resources are available; Microtaches, GainWorkers remain under watch.",
+     "Expiry reminder: Qiniu Conatus, SCNet 11-30 (4 days left); Inception Mercury shuts down 12-28; Tencent TokenHub until 12-31."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17338
+ },
+ "2026-11-27": {
+  "date": "2026-11-27",
+  "title": "Free AI API Daily Digest, 2026-11-27",
+  "entry_count": 59,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first",
+    "picks": [
+     {
+      "name": "VLM Run anonymous vision gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key, alpha free"
+       }
+      ],
+      "body": "base https://gateway.vlm.run/openai, omit Authorization; over proxy models (31, flat) and manual inference of a self-hosted model tested 200 today.",
+      "meta": "Limits: anonymous 10/min, 30/hr, 100/day by IP. Only self-hosted models are free; external provider models 401. Batch probes occasionally hit 000 and recover manually; do not send sensitive OCR."
+     },
+     {
+      "name": "OVHcloud AI Endpoints",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Vendor stores no data"
+       }
+      ],
+      "body": "base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1, anonymous, no Authorization sent; direct models (33, flat) 200 today.",
+      "meta": "Limits: anonymous only 2 requests/minute (by IP, by model, per vendor); batches easily hit 429 and recover after backoff cooldown; 400 RPM authenticated."
+     },
+     {
+      "name": "free-ai anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Uncensored, eight endpoints"
+       }
+      ],
+      "body": "base https://api.keyaifreeapi.com/v1, api_key can be any string; direct models and inference returned 200 today.",
+      "meta": "Limits: 1 call/second, 2 concurrency, 10k calls or 1000 (10M) tokens per day; the operator is opaque, no SLA, do not send sensitive data."
+     },
+     {
+      "name": "LLM7 anonymous gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "dead",
+        "text": "Catalog 85 to 84"
+       }
+      ],
+      "body": "base https://api.llm7.io/v1, anonymously fill unused or omit Authorization; models (84) and codestral inference tested 200 today.",
+      "meta": "Limits: per official TERMS, anonymous 500k tokens/day (rolling 24h), 10 RPM; the catalog shrank slightly, core coding models are stable, status remains valid."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "All listed alive, cross-checked over two exits (direct IPv4 plus Webshare)",
+    "picks": [],
+    "extra": [
+     "Keyless / public gateways",
+     "Anomalous readings (none are outages, status unchanged)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data distribution",
+    "sub": "59 structured entries in total (count and categories unchanged)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Security / product view",
+     "Ops view",
+     "Security view",
+     "Growth / rewards view",
+     "Cost view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and retired entries",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "No new retirements today: total retired stays 12; IteraCompute no-key still 401, new users have no free tier.",
+     "Watch / pending signup (not logged): ContextX upstream still times out; LibreClaude needs signup and is unmaintained; BazaarLink, Baichuan, Qianfan, AMD Token Lab, Enrai, CLōD, Requesty, Synap and others need real-name/phone/signup, no automatic action before resources are available; Microtaches, MicroTask, QuickBuck remain under watch.",
+     "Expiry reminder: Qiniu Conatus, SCNet 11-30 (3 days left); OpenAI v1/prompts shuts down 11-30; Inception Mercury shuts down 12-28; Tencent TokenHub until 12-31."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17343
+ },
+ "2026-11-28": {
+  "date": "2026-11-28",
+  "title": "Free AI API Daily Digest, 2026-11-28",
+  "entry_count": 59,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first",
+    "picks": [
+     {
+      "name": "OVHcloud AI Endpoints",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Vendor stores no data"
+       }
+      ],
+      "body": "base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1, anonymous, no Authorization sent; direct models (33, flat) and inference both 200 today.",
+      "meta": "Limits: anonymous only 2 requests/minute (by IP, by model, per vendor); batches easily hit 429 and recover after backoff cooldown; 400 RPM authenticated."
+     },
+     {
+      "name": "VLM Run anonymous vision gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key, alpha free"
+       }
+      ],
+      "body": "base https://gateway.vlm.run/openai, omit Authorization; over proxy models (31, flat) and inference tested 200 today.",
+      "meta": "Limits: anonymous 10/min, 30/hr, 100/day by IP. Only self-hosted models are free; external provider models 401; yesterday's batch 000 glitch has recovered; do not send sensitive OCR."
+     },
+     {
+      "name": "LLM7 anonymous gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Catalog 84 to 85"
+       }
+      ],
+      "body": "base https://api.llm7.io/v1, anonymously fill unused or omit Authorization; models (85) and codestral inference tested 200 today.",
+      "meta": "Limits: per official TERMS, anonymous 500k tokens/day (rolling 24h), 10 RPM; core coding models are stable, status remains valid."
+     },
+     {
+      "name": "free-ai anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Uncensored, eight endpoints"
+       }
+      ],
+      "body": "base https://api.keyaifreeapi.com/v1, api_key can be any string; direct models and inference returned 200 today.",
+      "meta": "Limits: 1 call/second, 2 concurrency, 10k calls or 1000 (10M) tokens per day; the operator is opaque, no SLA, do not send sensitive data."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "All listed alive, cross-checked over two exits (direct IPv4 plus Webshare)",
+    "picks": [],
+    "extra": [
+     "Keyless / public gateways",
+     "Anomalous readings (none are outages, status unchanged)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data distribution",
+    "sub": "59 structured entries in total (count and categories unchanged)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product / ops view",
+     "Security / supply-chain view",
+     "Growth / rewards view",
+     "SEO / GEO view",
+     "Cost view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and retired entries",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "No new retirements today: total retired stays 12; IteraCompute no-key still 401, new users have no free tier.",
+     "Watch / pending signup (not logged): ContextX upstream still times out; LibreClaude needs signup and is unmaintained; Aion Labs, JoinGonka, LiveKit, Grokified, BazaarLink, Baichuan, Qianfan, CLōD, Requesty, Synap and others need real-name/phone/signup, no automatic action before resources are available; Microtaches, MicroTask, QuickBuck, Funngro remain under watch.",
+     "Expiry reminder: Qiniu Conatus, SCNet and OpenAI v1/prompts all 11-30 (2 days left); Inception Mercury shuts down 12-28; Tencent TokenHub until 12-31."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17296
+ },
+ "2026-11-29": {
+  "date": "2026-11-29",
+  "title": "Free AI API Daily Digest, 2026-11-29",
+  "entry_count": 59,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first",
+    "picks": [
+     {
+      "name": "OVHcloud AI Endpoints",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Vendor stores no data"
+       }
+      ],
+      "body": "base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1, anonymous, no Authorization sent; direct models (33, flat) and inference both 200 today.",
+      "meta": "Limits: anonymous only 2 requests/minute (by IP, by model, per vendor); batches easily hit 429 and recover after backoff cooldown; a batch 429 over proxy is an exit-side term, direct connection is the reference."
+     },
+     {
+      "name": "LLM7 anonymous gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Proxy check 200"
+       }
+      ],
+      "body": "base https://api.llm7.io/v1, anonymously fill unused or omit Authorization; models (85, flat) today, codestral inference 200; over the Webshare proxy a check returned 200 in 1.3s.",
+      "meta": "Limits: per official TERMS, anonymous 500k tokens/day (rolling 24h), 10 RPM; core coding models are stable, status remains valid."
+     },
+     {
+      "name": "BlockRun keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "123 models"
+       }
+      ],
+      "body": "base https://blockrun.ai/api/v1, the free subset needs no key; models (123, flat) and inference tested 200 today.",
+      "meta": "Limits: a 429 at peak on one model can switch to the other free models; paid flows use x402 plus USDC, do not connect to a paid model by mistake; free capacity is only fit for testing."
+     },
+     {
+      "name": "free-ai anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Uncensored, eight endpoints"
+       }
+      ],
+      "body": "base https://api.keyaifreeapi.com/v1, api_key can be any string; direct models and inference returned 200 today.",
+      "meta": "Limits: 1 call/second, 2 concurrency, 10k calls or 1000 (10M) tokens per day; the operator is opaque, no SLA, do not send sensitive data."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "Cross-checked over two exits (direct IPv4 plus Webshare)",
+    "picks": [],
+    "extra": [
+     "Listed and alive (catalog all 200)",
+     "Anomalous readings (none are outages, valid status unchanged)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data distribution",
+    "sub": "59 structured entries in total (count and categories unchanged)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology (INS-176 to 180)",
+    "picks": [],
+    "extra": [
+     "Product / reliability view",
+     "Growth / content view",
+     "SEO / GEO view",
+     "Security / supply-chain view",
+     "Cost / rewards view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and retired entries",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Key expiry tomorrow (11-30): OpenAI shuts down Agent Builder, Evals dashboard/API, v1/prompts (ChatKit retained), consistent across sources, 1 day left; flows relying on prompt objects/evals must migrate early to own code or Promptfoo.",
+     "Qiniu Conatus term conflict: promo rules page and model detail page both mark an end of 12-31, while the Double 11 marketing page and plaza cards still mark 11-30. Not judged a failure yet; tomorrow we test whether it still calls before deciding. The SCNet account still has no quota, stays suspended.",
+     "No new retirements today: total retired stays 12; IteraCompute no-key still 401, new users have no free tier.",
+     "Channels needing an account (not logged to the official source yet): Braintrust ($10/month recurring), Plugsky (permanent free alias, trial retires in month 11), Hyperbolic ($1, returning); existing ContextX, Aion Labs, JoinGonka, ZenMux, Requesty, Synap and others need real-name/phone/signup, no automatic action before resources are available.",
+     "Rewards local platform radar: Vietnam Small Jobs (flexible work), MFast (finance affiliate CPA); Mexico BountyCore (surveys plus microtasks, PayPal/SPEI); SproutGigs (formerly Picoworkers, global light tasks, crypto payout); Arabic region Premise (on-site tasks/surveys). New single-source platforms are watched first, no referral."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 18247
+ },
+ "2026-11-30": {
+  "date": "2026-11-30",
+  "title": "Free AI API Daily Digest, 2026-11-30",
+  "entry_count": 59,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first",
+    "picks": [
+     {
+      "name": "OVHcloud AI Endpoints",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Vendor stores no data"
+       }
+      ],
+      "body": "base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1, anonymous, no Authorization sent; direct models (33, flat) and inference both 200 today.",
+      "meta": "Limits: anonymous only 2 requests/minute (by IP, by model, per vendor); batches easily hit 429 and recover after backoff cooldown; a batch 429 over proxy is an exit-side term, direct connection is the reference."
+     },
+     {
+      "name": "LLM7 anonymous gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "87 models (+2)"
+       }
+      ],
+      "body": "base https://api.llm7.io/v1, anonymously fill unused or omit Authorization; models 85 to 87 today, codestral inference 200.",
+      "meta": "Limits: per official TERMS, anonymous 500k tokens/day (rolling 24h), 10 RPM; core coding models are stable, status remains valid."
+     },
+     {
+      "name": "BlockRun keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "123 models"
+       }
+      ],
+      "body": "base https://blockrun.ai/api/v1, the free subset needs no key; models (123, flat) and inference tested 200 today.",
+      "meta": "Limits: a 429 at peak on one model can switch to the other free models; paid flows use x402 plus USDC, do not connect to a paid model by mistake; free capacity is only fit for testing."
+     },
+     {
+      "name": "free-ai anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Uncensored, eight endpoints"
+       }
+      ],
+      "body": "base https://api.keyaifreeapi.com/v1, api_key can be any string; direct models and inference returned 200 today.",
+      "meta": "Limits: 1 call/second, 2 concurrency, 10k calls or 1000 (10M) tokens per day; the operator is opaque, no SLA, do not send sensitive data."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "Cross-checked over two exits (direct IPv4 plus Webshare)",
+    "picks": [],
+    "extra": [
+     "Listed and alive (catalog all 200)",
+     "Anomalous readings (none are outages, valid status unchanged)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data distribution",
+    "sub": "59 structured entries in total (count and categories unchanged)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology (INS-194 to 198)",
+    "picks": [],
+    "extra": [
+     "Product / reliability view",
+     "Growth / content view",
+     "SEO / GEO view",
+     "Security / supply-chain view",
+     "Cost / rewards view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and retired entries",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Expires today (11-30): OpenAI shuts down Agent Builder, Evals dashboard/API, v1/prompts (ChatKit, Agents SDK, Responses API retained), consistent across sources; flows relying on prompt objects/evals must migrate to own code or Promptfoo, hosted workflows cannot be exported after today.",
+     "Qiniu Conatus term conflict (watch point tonight 23:59): main rules page, marketing page, and an Alibaba Cloud third party mark 11-30 23:59; SSR origin, model platform page, and some plaza cards still mark 12-31. qiniu/conatus-free remains in the 92 catalog, available; without a valid key no inference verdict, tomorrow (12-1) retest the endpoint and catalog for a hard verdict. The SCNet account still has no quota, stays suspended.",
+     "No new retirements today: total retired stays 12; IteraCompute no-key still 401, new users have no free tier.",
+     "New vendors and channels needing signup (not logged to the official source yet): Inferen (official 1M tokens/month no card, not tested); EveryInfra/Fikra/CoralBricks are account-based single source; existing Braintrust, Plugsky, Hyperbolic, ContextX, ZenMux, Requesty, Synap and others need real-name/phone/signup, no automatic action before resources are available.",
+     "Rewards local platform radar: Korea app rewards (오베이/헤이폴), Indonesia (JAKPAT/MAGER, DANA payout), Russia-speaking region (МойОпрос, Telegram); on top of earlier Vietnam, Mexico, SproutGigs, Arabic region Premise. New single-source platforms are watched first, no referral."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 18417
+ },
+ "2026-12-01": {
+  "date": "2026-12-01",
+  "title": "Free AI API Daily Digest, 2026-12-01",
+  "entry_count": 59,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first",
+    "picks": [
+     {
+      "name": "VLM Run anonymous vision gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Inference 200 for 2 straight days"
+       }
+      ],
+      "body": "base https://gateway.vlm.run/openai, anonymous over proxy omitting Authorization; models (31, flat) and inference both 200 today (vllm backend).",
+      "meta": "Limits: anonymous 10/min, 30/hr, 100/day (by client IP); only 20 self-hosted models are free, external provider models 401. Strong vision/OCR; do not send sensitive OCR."
+     },
+     {
+      "name": "LLM7 anonymous gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "87 models"
+       }
+      ],
+      "body": "base https://api.llm7.io/v1, anonymously fill unused or omit Authorization; models (87, flat) today, codestral inference 200.",
+      "meta": "Limits: per official TERMS, anonymous 500k tokens/day (rolling 24h), 10 RPM; when a route alias does not work, switch to the real model id; core coding models are stable."
+     },
+     {
+      "name": "Pollinations keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Anonymous with referrer"
+       }
+      ],
+      "body": "base https://text.pollinations.ai/openai, a request with the referrer parameter returns anonymous 200 (user_tier=anonymous).",
+      "meta": "Limits: plain GET often hits a shared default key; add a referrer to get around it. Signs of anonymous tightening have appeared; keep it valid and keep watching, fit for low-frequency testing."
+     },
+     {
+      "name": "free-ai anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Uncensored, eight endpoints"
+       }
+      ],
+      "body": "base https://api.keyaifreeapi.com/v1, api_key can be any string; direct models and inference returned 200 today.",
+      "meta": "Limits: 1 call/second, 2 concurrency, 10k calls or 1000 (10M) tokens per day; the operator is opaque, no SLA, do not send sensitive data."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "Cross-checked over two exits (direct IPv4 plus Webshare)",
+    "picks": [],
+    "extra": [
+     "Listed and alive (catalog all 200)",
+     "Anomalous readings (none are outages, valid status unchanged)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data distribution",
+    "sub": "59 structured entries in total (count and categories unchanged)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology (INS-199 to 203)",
+    "picks": [],
+    "extra": [
+     "Product / reliability view",
+     "Growth / content view",
+     "SEO / GEO view",
+     "Security / supply-chain view",
+     "Cost / rewards view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and retired entries",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Qiniu Conatus reversed verdict (kept valid): official rules page, SSR origin, model plaza, and model detail page all agree the promo ends 2026-12-31 23:59 and is ongoing. A leftover 11.30 on the page is verified as an SVG path digit coincidence, not a date. Tested models 200 (92 to 93, +1), conatus-free still available, a fake key returns 401 Invalid API key (not a shutdown notice). 12-31 is the next watch point.",
+     "Grexlabs secondary aggregator (not logged): models 200 (304, 21 :free), real inference 503 and the error body lists known upstreams llm7/kepler/cfworker/blockrun/pollinations/vlmrun/freeai; simple requests get a local fake reply (route=local, prompt_tokens=0). One more data-recording layer, poor reliability, listed as a safety watch.",
+     "No new retirements today: total retired stays 12; IteraCompute no-key still 401, new users have no free tier. The SCNet account still has no quota, stays suspended.",
+     "New vendors and channels needing signup (not logged to the official source yet): Inferen (official 1M tokens/month no card, still single source with no third-party endorsement); EveryInfra/Fikra/CoralBricks are account-based single source; existing Braintrust, Plugsky, Hyperbolic, ContextX, ZenMux, Requesty, Synap and others need real-name/phone/signup, no automatic action before resources are available.",
+     "Rewards local platform radar: Japan points (マクロミル/Powl/moppy), Thailand (YouGov/AttaPoll/Toluna plus Pantip/Lemon8), Turkey (international surveys, PayPal discontinued); on top of earlier Korea, Indonesia, Russia-speaking, Vietnam, Mexico, SproutGigs, Arabic regions. New single-source platforms are watched first, no referral."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 19007
+ },
+ "2026-12-02": {
+  "date": "2026-12-02",
+  "title": "Free AI API Daily Digest, 2026-12-02",
+  "entry_count": 59,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first",
+    "picks": [
+     {
+      "name": "VLM Run anonymous vision gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "33 models (+2)"
+       }
+      ],
+      "body": "base https://gateway.vlm.run/openai, anonymous over proxy omitting Authorization; models 31 to 33 today, inference 200 (3rd straight day, vllm backend).",
+      "meta": "Limits: anonymous 10/min, 30/hr, 100/day (by client IP); only self-hosted models are free, external provider models 401. Strong vision/OCR; do not send sensitive OCR."
+     },
+     {
+      "name": "LLM7 anonymous gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "87 models"
+       }
+      ],
+      "body": "base https://api.llm7.io/v1, anonymously fill unused or omit Authorization; models (87, flat) today, codestral inference 200.",
+      "meta": "Limits: per official TERMS, anonymous 500k tokens/day (rolling 24h), 10 RPM; if a route alias does not work, switch to the real model id; core coding models are stable."
+     },
+     {
+      "name": "OVHcloud AI Endpoints",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Direct inference restored"
+       }
+      ],
+      "body": "base https://oai.endpoints.kepler.ai.cloud.ovh.net/v1, anonymous, no Authorization sent; direct models (33, flat) and inference both 200 today.",
+      "meta": "Limits: anonymous only 2 requests/minute (by IP, by model, per vendor); batches easily hit 429 and recover after backoff cooldown. The vendor stores no data; a proxy 429 is an exit-side term, direct connection is the reference."
+     },
+     {
+      "name": "Pollinations keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "Anonymous with referrer"
+       }
+      ],
+      "body": "base https://text.pollinations.ai/openai, a request with the referrer parameter returns anonymous 200 (user_tier=anonymous).",
+      "meta": "Limits: plain GET often hits a shared default key; add a referrer to get around it. Signs of anonymous tightening have appeared; keep it valid and keep watching, fit for low-frequency testing."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "Cross-checked over two exits (direct IPv4 plus Webshare)",
+    "picks": [],
+    "extra": [
+     "Listed and alive (catalog all 200)",
+     "Anomalous readings (none are outages, valid status unchanged)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data distribution",
+    "sub": "59 structured entries in total (count and categories unchanged)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology (INS-204 to 208)",
+    "picks": [],
+    "extra": [
+     "Product / reliability view",
+     "Growth / content view",
+     "SEO / GEO view",
+     "Security / supply-chain view",
+     "Cost / rewards view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and retired entries",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "free-ai entry convergence (kept valid): /v1/models narrowed from multiple models to a single free-ai model, inference still 200; related_apis exposes an SEO traffic ecosystem such as freeserp/freenews/semalt/indexjump. Marked entry convergence, usable, not a failure; still do not send sensitive data.",
+     "Qiniu Conatus (kept valid, 12-31 watch point): models 93 to 94 (+1), conatus-free still available (100 (1M) context); the rules page holds 2026-12-31 23:59, the page 11.30 is an SVG path coincidence. No real inference without a valid key.",
+     "Secondary aggregators / aggregators (not logged): pusula (plugin form, lists known upstreams), 9routerx (295 stars, self-hosted Go gateway, 394 providers), pascLLM (1 star, BYOK list); Kiosapi/MegaNova enter the watch pool as single source.",
+     "No new retirements today: total retired stays 12; IteraCompute no-key still 401, new users have no free tier. The SCNet account still has no quota, stays suspended.",
+     "Rewards local platform radar: India (UPI), Brazil (Pix), Japan, Thailand, Germany (PayPal), France (bank); Turkey PayPal is discontinued; on top of earlier Korea, Indonesia, Russia, Vietnam, Mexico, SproutGigs, Arabic regions. New single-source platforms are watched first, no referral."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 18377
+ },
+ "2026-12-03": {
+  "date": "2026-12-03",
+  "title": "Free AI API Daily Digest, 2026-12-03",
+  "entry_count": 60,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first",
+    "picks": [
+     {
+      "name": "OrcaRouter keyless free models (new today)",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Free with signup"
+       },
+       {
+        "cls": "free",
+        "text": "No credit card"
+       }
+      ],
+      "body": "base https://api.orcarouter.ai/v1, no-key GET /v1/models returns 200, 217 models, including deepseek-v4.1-flash-free, tencent/hy3-free, tencent/hy4-preview-free, z-ai/glm-5.3-flash-free; no-key inference 401, you must sign up for a key.",
+      "meta": "Limits: the official Hacker tier is permanently free (200+ models, 10 API keys, 0% token markup, no credit card); the vendor terms for V4.1 Flash Free are 1 token = 0 JPY (with rate limits). RPM/RPD/TPM for free models are not disclosed by the vendor; the Japan market is provided exclusively by FlashLabs (Tokyo)."
+     },
+     {
+      "name": "VLM Run anonymous vision gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "33 models, 4th straight day 200"
+       }
+      ],
+      "body": "base https://gateway.vlm.run/openai, anonymous over proxy omitting Authorization; models 33 flat today, inference 200 (4th straight day, vllm backend).",
+      "meta": "Limits: anonymous 10/min, 30/hr, 100/day (by client IP); only self-hosted models are free, external provider models 401. Strong vision/OCR; do not send sensitive OCR."
+     },
+     {
+      "name": "LLM7 anonymous gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "87 to 90 models"
+       }
+      ],
+      "body": "base https://api.llm7.io/v1, anonymously fill unused or omit Authorization; models 90 today (+3), codestral inference 200.",
+      "meta": "Limits: per official TERMS, anonymous 500k tokens/day (rolling 24h), 10 RPM; claude/grok-style ids in the catalog are mostly alias routes, the core still uses real open-source model ids."
+     },
+     {
+      "name": "Kilo public gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "465 models (+4)"
+       }
+      ],
+      "body": "base https://api.kilo.ai/api/gateway/models, the catalog is listed anonymously, including kilo-auto/free and *-free routes; both direct and proxy returned 200 today.",
+      "meta": "Limits: free route about 200 requests/hour/IP (third-party tested, not listed by the vendor); note the catalog is 627KB, a lightweight parser may count 0 in one pass, a parsing anomaly not an emptied catalog."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "Cross-checked over two exits (direct IPv4 plus Webshare)",
+    "picks": [],
+    "extra": [
+     "Listed and alive (direct 6 OK / proxy 7 OK)",
+     "Anomalous readings (none are outages, valid status unchanged)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data distribution",
+    "sub": "60 structured entries in total (+1 signup free tier)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology (INS-209 to 213)",
+    "picks": [],
+    "extra": [
+     "Product / reliability view",
+     "Security / supply-chain view",
+     "Security / anti-scam view",
+     "SEO / GEO view",
+     "Cost / rewards view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and retired entries",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "First logged (kept valid): OrcaRouter (Japan FlashLabs, Continuum AI inference gateway), Hacker tier permanently free, no credit card, zero token markup; free model rate quota and data training terms are not disclosed, use within official limits and do not send sensitive data.",
+     "Permanent exclusion (red flag): stellarator.site (incidere/vloop-free-openai-mcp), first call 200 but empty content (1-shot canary), from the second call it requires x402 USDC / Solana SOL top-up and binds the SPL token VLOOP; it is not a free channel, sending any data externally is forbidden.",
+     "Signup-layer watch (no signup): UnoRouter (306 models / 121 :free, no-key inference 401, 1:2 top-up monetization signals a high-risk relay), Token Harbor ($0 Free no card, 7-day rolling, prompts may be retained, official quota not disclosed, single source), ACLIDE (€20/month shared quota, vague terms).",
+     "Qiniu Conatus (kept valid, 12-31 watch point): models 94 flat, conatus-free still available (100 (1M) context, max_tokens 128000); the rules page holds 2026-12-31 23:59. No real inference without a valid key.",
+     "No new retirements today: total retired stays 12; IteraCompute no-key still 401, new users have no free tier, the SCNet account still has no quota, stays suspended.",
+     "Rewards local platform radar (four new regions today): Japan (モッピー/ハピタス/マクロミル), Korea (OK캐쉬백/패널나우/리멤버), Vietnam (Toluna VN/VinaResearch/TGM Panel), Thailand (PointDee to PromptPay); on top of earlier India/Brazil/Germany/France/Turkey/Indonesia/Russia/Mexico/Arabic regions. New single-source platforms are watched first, no referral."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 19749
+ },
+ "2026-12-04": {
+  "date": "2026-12-04",
+  "title": "Free AI API Daily Digest, 2026-12-04",
+  "entry_count": 65,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first, sorted by entry barrier",
+    "picks": [
+     {
+      "name": "Runcrate: use an established GitHub account to get free access",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "No credit card"
+       }
+      ],
+      "body": "base https://api.runcrate.ai/v1, no-key GET /v1/models returns 200, 116 models; 5 open-source models are free: DeepSeek-V4.1-Flash, GLM-5.3, GLM-5.3-Flash, gpt-oss-120B, Qwen3.8-Flash, each about 100 (1M) context.",
+      "meta": "Barrier: GitHub login (account must be 30 days old, too new and you wait) plus create a key; Google login requires verifying a card. Quota is counted weekly, reset every Monday; the exact token amount is not disclosed by the vendor (the panel shows the remainder). Quota is workspace level, shared across all keys and members; over limit it queues, no charge."
+     },
+     {
+      "name": "AxForge: EU operated directly, 300 (3M) / 30 days",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "Card check, no charge"
+       }
+      ],
+      "body": "base https://api.axforge.ai/v1, 4 models: qwen3.8-27b (262K), qwen3.8-flash-next (500K), glm-5.3-flash (500K), mimo-v2.6-flash (262K). Data center in Stockholm, Sweden, not a relay.",
+      "meta": "Barrier: after card verification (no charge), 300 (3M) serverless tokens per 30 days; prepaid cards are not accepted, and each card unlocks once in 12 months. Free tier 120 calls/minute/key, 1 concurrency, 429 queue at peak; the vendor marks it a launch offer, quota and price may be adjusted either way."
+     },
+     {
+      "name": "Gonka Broker: claim the monthly quota with a real phone number",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "No credit card"
+       }
+      ],
+      "body": "base https://proxy.gonkabroker.com/v1, no-key /v1/models returns 200, 4 models: zai-org/GLM-5.3-Flash (400K), MiniMaxAI/MiniMax-M2.7 (204.8K), DeepSeek V4 Flash, bge-m3; OpenAI and Anthropic protocols, can feed Claude Code / Cursor directly.",
+      "meta": "Barrier: email signup plus SMS phone verification (VoIP and landlines rejected, one quota per number); at least 100 (1M) tokens per calendar month, reset at month start, no carryover, unused cleared. The rate cap is lower when using only the free quota, and the vendor reserves the right to adjust the free tier per account. It is a DePIN network hosted gateway, nodes are overseas."
+     },
+     {
+      "name": "nabh.cloud / IBM watsonx: two small but steady backups",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "Small quota but claimed monthly"
+       }
+      ],
+      "body": "nabh.cloud: https://api.nabh.cloud/v1, an India-operated prepaid market (1 credit = INR 1), 50 credits on signup, another 50 on the 1st of each month, no card. The free tier can only call gpt-oss-20b, limited to 5 RPM / 500 RPD / 1 Key, and the vendor states it must not be used for training. IBM watsonx.ai Free Toolbox: free tier 300k tokens/month plus 20 CUH plus 100 document extractions; Granite 4.1, Llama 4, Mistral Large, gpt-oss-120b are callable, but via REST and not native OpenAI compatible (the LiteLLM watsonx provider can be used).",
+      "meta": "Note: the nabh quota is about $0.6/month, only fit for smoke tests; IBM requires an IBM Cloud signup and is limited to trial/prototype, move to Essentials for production."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "Cross-checked over two exits (direct IPv4 plus Webshare)",
+    "picks": [],
+    "extra": [
+     "Listed and alive (direct 7 OK / proxy 7 OK)",
+     "Rate limits and readings (hosts all alive)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Structure distribution",
+    "sub": "Dedup scope for 65 entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology (INS-214 to 218)",
+    "picks": [],
+    "extra": [
+     "Product / operations view",
+     "Growth view",
+     "SEO / GEO view",
+     "Security view",
+     "Cost / rewards view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and retired entries",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "First logged (5 entries, all signup free tier): Runcrate (GitHub 30 days old, weekly quota), AxForge (card verification, 3M/30 days, EU operated), Gonka Broker (phone verification, >=1M tokens/month), nabh.cloud (India UPI, ₹50/month, not for training), IBM watsonx Free Toolbox (300k tokens/month plus 20 CUH plus 100 documents).",
+     "Permanent exclusion (continuing the 12-03 verdict): stellarator.site (vloop-free-openai-mcp), first call 200 but empty content, from the second call it requires x402 USDC / Solana SOL top-up and binding the SPL token VLOOP, a crypto payment funnel; do not connect a wallet or send any data.",
+     "Supply-chain warning (do not deploy): cheaper-inference/OmniRoute, repo created 2026-02, 92,183 stars in 10 months, claims 394 providers / 1,539 models, but it is a self-hosted aggregation router that needs your own credentials for each provider, not a keyless endpoint. The star curve does not match the project size, listed watch-14; do not enter any provider credentials.",
+     "Watch not logged (single source / endpoint unreachable): Perch AI (catalog only 3 models, api.perch.ai and api.perchai.com both 000, watch-12), LLMTR Turkey gateway (free chat callable at zero balance, top-up adds 8% margin, api.llmtr.com 000 this run, watch-13).",
+     "Expiry terms (as of 12-04): Qiniu Conatus 2026-12-31 23:59; Inception Mercury shuts down 12-28; Tencent TokenHub until 12-31; OpenRouter Dots 3 Note free preview 12-31. None has reached the final confirmation window, status stays as is."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 21394
+ },
+ "2026-12-05": {
+  "date": "2026-12-05",
+  "title": "Free AI API Daily Digest, 2026-12-05",
+  "entry_count": 67,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first, decide after checking the payment barrier",
+    "picks": [
+     {
+      "name": "Infron: hold a $5 balance for 1000 calls per day",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "Balance threshold not consumed"
+       }
+      ],
+      "body": "base https://llm.onerouter.pro/v1 (OpenAI / Anthropic / OpenResponses protocols); no-key GET /v1/models 200, 580 models, of which 5 are :free: qwen/qwen3.8-27b:free, z-ai/glm-5.3:free, moonshotai/kimi-k3.1-pro:free, qwen/qwen4-35b-a3b-uncensored:free, fish-audio/s2.1-pro-free/text-to-audio.",
+      "meta": "Rules: :free models are billed at $0.00/token and requests never draw the balance; but the account balance must be >=$5 (anti-abuse only, not consumed). Standard free models share 1000 calls/day, reset at UTC midnight; the limited promo (qwen3.8-max-preview:free) needs a positive balance and 5 RPM. No-key inference 401, you must sign up and create a key."
+     },
+     {
+      "name": "Nous Portal: $0 plan, Stripe card check with zero charge",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "3 :free, 413 models"
+       }
+      ],
+      "body": "base https://inference-api.nousresearch.com/v1; no-key /v1/models 200, 413 models; the official Free area currently has 3: stepfun/step-3.7-flash:free, tencent/hy4-flash:free, upstage/solar-mini4:free (third-party catalogs also list LongCat 2.5 Free, Qwen4 Max).",
+      "meta": "Where the barrier is: the $0 plan includes only :free models and no monthly credit; claiming a key requires linking a payment method at the $0 checkout (charged 0). Anonymous direct inference returns 402 x402 (Solana, maxAmountRequired=0, payTo on-chain address). If you do not connect a wallet or send any data, you must use an account key. Per-model rate limits are not disclosed."
+     },
+     {
+      "name": "LLM7: it was not down yesterday, the model was removed",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Fixed"
+       },
+       {
+        "cls": "hot",
+        "text": "Anonymous still 200"
+       }
+      ],
+      "body": "The 92-model catalog no longer has codestral-latest; probing it returns 400 model_unavailable. After switching to gpt-oss:20b, anonymous inference on the same gateway returns 200. Bearer unused still works, but only for models still marked free: Qwen3.8-Flash, Inkling-Small, MiMo-V2.6-Flash all return 401 invalid_api_key with unused.",
+      "meta": "Action: the health check script switched the probe model to gpt-oss:20b, and notes in the comment that a model-level removal is not the same as a gateway failure, and probe models rotate with the catalog."
+     },
+     {
+      "name": "Kilo: a 630k-byte catalog that does not finish in 20 seconds",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Fixed"
+       },
+       {
+        "cls": "hot",
+        "text": "468 models"
+       }
+      ],
+      "body": "The catalog has grown to 633,418 bytes, full download takes 24.3 seconds. With the script's 20-second timeout only a 474KB half JSON is obtained, and a parse failure is logged as 0 models. After raising the Kilo timeout alone to 45 seconds, 468 parse reliably (467 yesterday, +1).",
+      "meta": "Action: the script overrides the timeout separately and adds a comment; model counts in the daily report always note the parsing scope, so a timeout is not written off as a gateway shrinkage."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "Cross-checked over two exits (direct IPv4 plus Webshare)",
+    "picks": [],
+    "extra": [
+     "Listed and alive (direct 5 OK / proxy 5 OK)",
+     "Rate limits and barriers (hosts all alive)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Structure distribution",
+    "sub": "Dedup scope for 67 entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology (INS-219 to 223)",
+    "picks": [],
+    "extra": [
+     "Product / reliability view",
+     "Compliance / security view",
+     "SEO / GEO view",
+     "Cost view",
+     "Growth / rewards view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and retired entries",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "First logged today (2 entries, both payment-form barrier type): Infron (balance >=$5 not consumed, 1000 calls/day UTC reset, 5 :free) and Nous Portal ($0 plan Stripe zero charge, 3 to 5 :free, anonymous 402 x402). Both endpoints and catalogs are tested; signup-level quota was not tested.",
+     "Terms change (affects existing recommendations): the OpenCode terms effective 2026-11-25 limit use to self-only, no profit for third parties, and prohibit reselling or relicensing accounts, API keys, credentials. External forwarding setups such as zen-proxy and DSH keyless plugins are clearly over the line; this site does self-use testing and information compilation only.",
+     "Watch pool +4 (14 to 18): OpenAI subscription API grant (mirror single source, official 404, watch-15), TokenRouter (no-card Free plan 1000 gateway requests/month, own provider key required, watch-16), AMD Radeon API (models 401 Login required, watch-17), Felo API (direct and proxy both timeout/reset, watch-18).",
+     "Permanent exclusion (continued): stellarator.site (x402 USDC/SOL top-up funnel). New case today: even when x402 maxAmountRequired is 0, a wallet handshake is still required; the Nous anonymous path is the same. Do not connect a wallet or send any data.",
+     "Expiry terms (as of 12-05): Qiniu Conatus 2026-12-31 23:59 (95 models, available); Inception Mercury shuts down 12-28; Tencent TokenHub until 12-31 (international site 100 (1M) tokens per model / 90 days); OpenRouter Dots 3 Note free preview 12-31."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 20843
+ },
+ "2026-12-06": {
+  "date": "2026-12-06",
+  "title": "Free AI API Daily Digest, 2026-12-06",
+  "entry_count": 70,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first, none of the three blocks you",
+    "picks": [
+     {
+      "name": "Requesty: 200 calls per day, 13 free models",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "No card, email only"
+       }
+      ],
+      "body": "base https://router.requesty.ai/v1 (OpenAI compatible; EU region router.eu.requesty.ai/v1, also supports Anthropic protocol). The official Free Models doc lists 13 free models: nemotron-3-ultra-550b, super-120b, nano-30b, nano-omni-reasoning, gemma-4-31b-it, mistral/leanstral-1-5, muse-glimmer-30b, ling-3.1-flash and others. Tested no-key GET /v1/models 200, 799 models.",
+      "meta": "Rules: new organizations 200 calls/day, 20 RPM (paid 1000/60), counted across all free models, reset daily. Free models carry no token fee; paid traffic is billed at provider price plus a 5% service fee. Three pitfalls: the catalog page showing only 4 zero-price models is not the official 13-model list (follow the docs); 200 calls are easy to burn through during debugging; no-key inference 401, you must create a key."
+     },
+     {
+      "name": "Inferbase: $0 permanent, 5000 calls per month",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "No card, 402 limits"
+       }
+      ],
+      "body": "base https://api.inferbase.ai/v1 (Bearer inf_...). Official pricing page: $0, no expiry, no card, 5000 calls/month, 100 hosted inferences per day plus $0.50 usage, hosted 10 RPM (60 RPM per key), per request up to 8192 input / 1024 output tokens. Tested no-key models 200, 155 models, inference 401.",
+      "meta": "Rules: covers only chat / embedding / rerank priced at <=$2.00/1M output; over the limit it returns 402 with the cap noted, reset on the 1st of each month at 00:00 UTC. Premium models and image/voice/video need credits from $10. BYOK uses your own provider key and only consumes monthly request count, no markup."
+     },
+     {
+      "name": "Vercel AI Gateway: $5 per month, 6 zero-price models",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "Hobby account enough"
+       }
+      ],
+      "body": "base https://ai-gateway.vercel.sh/v1; the official docs state GET /v1/models needs no auth; tested 200, 531 models. Six zero-price models: nvidia/nemotron-3.5-lightning-free, recursive/flint-v1.1, reflection/beam-contributor, scaledown/toolcall, stealth/glyph-cluster, stealth/tinsel-alpha.",
+      "meta": "Rules: $5/month credit per team, counted from the first request; only the Free Tier subset models, lower per-model rate limits, 429 over limit. Once you buy credit you move to the paid tier and the $5 monthly grant is permanently lost. Do not top up if you want to stay free long term; no-key inference 401 Missing Authorization header."
+     },
+     {
+      "name": "Two real changes: Kilo shrank, Nous list down to 1",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Verified"
+       },
+       {
+        "cls": "hot",
+        "text": "Not a false positive"
+       }
+      ],
+      "body": "Kilo 468 to 460 (-8): full download of 624,958 bytes done in 1.1 seconds (CDN cached, 24.3 seconds yesterday), 460 parsed; timeout truncation ruled out, this is a real removal. Nous 413 to 404, free list 3 to 1: only upstage/solar-mini-4-5:free remains (solar-mini4 renamed and upgraded); stepfun/step-3.7-flash:free and tencent/hy4-flash:free are removed.",
+      "meta": "Meaning: the free list is a revolving door. The 3 :free entries logged yesterday are down to 1 today, and the Infron limited promo slot qwen3.8-max-preview:free was also pulled. This round the source added a recheck section for existing entries, and the daily report lists list changes separately."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "Cross-checked over two exits (direct IPv4 plus Webshare)",
+    "picks": [],
+    "extra": [
+     "Listed and alive (direct 5 OK / proxy 5 OK)",
+     "Rate limits and barriers (hosts all alive)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Structure distribution",
+    "sub": "Dedup scope for 70 entries (independent pool 42)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology (INS-224 to 228)",
+    "picks": [],
+    "extra": [
+     "Product / reliability view",
+     "Compliance / security view",
+     "SEO / GEO view",
+     "Cost view",
+     "Growth / rewards view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Pending verification and expiry reminders",
+    "sub": "Review queue and expiry reminders",
+    "picks": [],
+    "extra": [
+     "First logged today (3 entries, all no card): Requesty (200/day, 20 RPM, 13 free models), Inferbase (5000/month plus 100 hosted/day plus $0.50/day), Vercel AI Gateway ($5/month, 6 zero-price models). All three models 200 and inference 401 tested; post-signup quota was not tested.",
+     "Only 2 days left to expiry: the Hetzner Inference API vendor states the experiment ends 2026-12-08 (anonymous models 401 unauthorized, Hetzner account key required; Qwen3.6-35B-A3B-FP8 / Qwen3.8-27B, 4M input tokens/min). Signing up for it now is not recommended.",
+     "List changes (verified today): Kilo 468 to 460 (full 625KB recheck, real shrinkage); Nous 413 to 404, free 3 to 1 (solar-mini4 renamed solar-mini-4-5, stepfun and tencent hy4-flash removed); the Infron limited promo slot qwen3.8-max-preview:free was pulled.",
+     "Watch pool 18 unchanged: OpenAI subscription API grant still single source (official 404, watch-15); TokenRouter free is 1000 gateway requests/month, BYOK required; AMD Radeon needs login; Felo unreachable from the mainland. New on GitHub: aifast-com/free-llm-api-tiers (dataset), alphacode (built-in free AI but endpoint not disclosed), recorded as leads only, not logged.",
+     "Permanent exclusion (continued): stellarator.site (x402 crypto payment funnel). Rule unchanged: even when x402 maxAmountRequired is 0 a wallet handshake is required, decline all.",
+     "Expiry terms (as of 12-06): Hetzner 12-08; Inception Mercury shuts down 12-28; Qiniu Conatus 2026-12-31 23:59 (95 models, available, 25 days left); Tencent TokenHub 12-31; OpenRouter Dots 3 Note free preview 12-31."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 21533
+ },
+ "2026-12-07": {
+  "date": "2026-12-07",
+  "title": "Free AI API Daily Digest, 2026-12-07",
+  "entry_count": 72,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first, only what official pages anchor",
+    "picks": [
+     {
+      "name": "Meituan LongCat: open with a phone number, two protocols",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "No card, daily tokens"
+       }
+      ],
+      "body": "OpenAI compatible https://api.longcat.chat/openai/v1, Anthropic compatible https://api.longcat.chat/anthropic/v1, one key works for both protocols. Models LongCat-2.0 / 2.5, 1M context, max output 128K (2.5 up to 256K). Sign up with a mainland China phone number; outside the mainland you can switch to email. Free use does not force real-name verification.",
+      "meta": "Quota terms need care: the official changelog writes 2.0-Preview initial quota 5,000,000 Tokens/day, refreshable with valid feedback (cap 1.2 (120M)/day); the Meituan tech blog writes the promo grants 10M tokens on verified signup and another 5M to older users, but the official FAQ gives no unified number. Third-party tested accounts default to 500k/day and can be raised to 5M/day on request; Flash-Lite is temporarily off quota (single source). Follow your account Usage Info page; this entry's credibility is marked medium."
+     },
+     {
+      "name": "Aion Labs: the $0 tier is real, but only 20k tokens per day",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "Card verified, no charge"
+       }
+      ],
+      "body": "base https://api.aionlabs.ai/v1, GET /v1/models needs no auth (tested 200). The official Rate Limits page details the Free tier unusually finely: 15 RPM, 20,000 TPM, 20,000 tokens/day; models aion-2.0, aion-3.0, aion-3.5 and others, 128K context.",
+      "meta": "Where the barrier is: you must activate with a Stripe card check on the Billing page (the vendor writes never charged, one card activates one free account); without a card check the API returns 403 permission_error. 20k tokens/day is about 600k/month, worth only $0.6 to 1.8/month by price; it is not worth giving up a card, and it ranks after no-card channels."
+     },
+     {
+      "name": "One more entry off the Infron free list",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Existing list change"
+       },
+       {
+        "cls": "hot",
+        "text": "5 to 4"
+       }
+      ],
+      "body": "models 580 to 575 (-5), :free down from 5 to 4: qwen/qwen3.8-27b:free is removed. Still listed: z-ai/glm-5.3:free, moonshotai/kimi-k3.1-pro:free, qwen/qwen4-35b-a3b-uncensored:free, fish-audio/s2.1-pro-free/text-to-audio. No-key inference still 401; the balance >=$5 and 1000 calls/day terms are unchanged.",
+      "meta": "Comparison: OrcaRouter 215 to 216, 6 free unchanged; Nous 404 flat, free still only 1; Qiniu 95 flat, conatus-free still available. All three lists are shrinking or frozen."
+     },
+     {
+      "name": "Hetzner: ends tomorrow, do not register for it",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Expiry reminder"
+       },
+       {
+        "cls": "hot",
+        "text": "12-08"
+       }
+      ],
+      "body": "The vendor states the experiment ends 2026-12-08; anonymous /v1/models tested 401 unauthorized. A Hetzner account is needed to claim a key on the experiments page (Qwen3.6-35B-A3B-FP8 / Qwen3.8-27B, 4M input tokens/min, 10 requests/min, vendor says content is not stored).",
+      "meta": "Action: only 1 day left, signing up now gets you little; treat it as an entry that disappears from the calendar tomorrow. Other expiries: Inception 12-28, Qiniu, Tencent TokenHub, OpenRouter Dots 3 Note 12-31."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "Cross-checked over two exits (direct IPv4 plus Webshare)",
+    "picks": [],
+    "extra": [
+     "Listed and alive (direct 6 OK / proxy 6 OK)",
+     "Rate limits and barriers (hosts all alive)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Structure distribution",
+    "sub": "Dedup scope for 72 entries (independent pool 44)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology (INS-229 to 233)",
+    "picks": [],
+    "extra": [
+     "Product / reliability view",
+     "Compliance / security view",
+     "SEO / GEO view",
+     "Cost view",
+     "Growth / rewards view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Debunked entries and expiry reminders",
+    "sub": "Debunked entries and expiry reminders",
+    "picks": [],
+    "extra": [
+     "First logged today (2 entries, official page plus tested endpoint): Meituan LongCat (two protocols, phone number, daily token quota; official numbers are not unified, marked not disclosed, follow the account page) and Aion Labs ($0 tier 15 RPM / 20k TPM / 20k tokens per day, card-check activation, models no-auth 200).",
+     "Debunk 1 | Hyperbolic: the catalog site writes phone verification is enough, gives $1, 60 RPM; the official FAQ/changelog states Free Tier personal accounts cannot call inference (403 inference_requires_pro), you must top up >=$5 once to Pro, and the phone-verification $1 is usable only after upgrading. Anonymous models 401. Not logged, signup not recommended.",
+     "Debunk 2 | Aion's no-card claim is wrong: the official Rate Limits page states Stripe card check activation is required (never charged, one card one free account), 403 without it. When logging, credit_card_required was changed to yes, and the note records the catalog's incorrect claim.",
+     "Debunk 3 | Freelane permanently excluded: the README installs via irm https://aimitlab.tech/go | iex, and after decoding the script contains Invoke-HiddenCommand (server pushes a command at runtime); /v1/models returns fictional ids such as claude-fable-5.2, claude-opus-5.5, and real inference always returns an API error. Criteria: piped execution plus fake catalog plus no real inference.",
+     "Only 1 day left to expiry: Hetzner Inference API ends 2026-12-08 (anonymous 401, account key required; signing up now is not recommended). Others: Inception Mercury 12-28; Qiniu Conatus 12-31 23:59 (95 models, available); Tencent TokenHub 12-31; OpenRouter Dots 3 Note 12-31.",
+     "Watch pool 18 unchanged: OpenAI subscription API grant still single source (official 404, watch-15); TokenRouter free is gateway request count, BYOK required; AMD Radeon needs login; Felo unreachable from the mainland. New aggregation sources ClawLabsAI/free-ai-models (308 stars, daily live list) and awesome-freellm-apis (6,522 stars), cross-reference only, not logged."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 22419
+ },
+ "2026-12-08": {
+  "date": "2026-12-08",
+  "title": "Free AI API Daily Digest, 2026-12-08",
+  "entry_count": 73,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Bottom line first, only what official pages anchor",
+    "picks": [
+     {
+      "name": "Experiential Labs: $0, 100 (1M) tokens per day, but you must get a key first",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "YC backed, virtual key required"
+       }
+      ],
+      "body": "base https://api.experientiallabs.ai/v1; the vendor says it supports OpenAI, Anthropic, and Gemini protocols at once, with built-in routing, failover, spend controls, and zero data retention (the last from Pro). The pricing page states the Free tier clearly: 100 (1M) tokens/day, 10 RPM, 250K TPM, shared GPT-6 Luna, DeepSeek V4.1 Flash, Clef (older accounts also have Jev), marked No credits. The same page notes new accounts get 60 RPM / 1M TPM for other non-core models; do not mix the two tiers.",
+      "meta": "Where the barrier is: unlike other free tiers, its catalog is not anonymous; no-key GET /v1/models tested 401 invalid_key, you must sign up for a virtual key first. Card-check terms are uncertain: the official page only says No credits, a third party (aiblogly 12-04) says Free models need a $1 card check (temporary hold or counted to balance), single source, so this entry marks credit_card_required as not disclosed, credibility medium. The quota works out to about $9/month, the largest among no-card candidates."
+     },
+     {
+      "name": "Hetzner: last day today, and there is no later option",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Expires today"
+       },
+       {
+        "cls": "free",
+        "text": "Archived"
+       }
+      ],
+      "body": "The official experiment page reads in the original: This Experiment will end on 8 December 2026; the same day a commercial token-billed product went live (GLM-5.3 / GLM 5.3 Flash / Kolibri 1 / BGE-M3). The 12-01 official blog announced the move to paid. There is no transition or trial between the free experiment and the paid product; you can only run a token trial capped at €1.",
+      "meta": "What not to do: do not sign up for the last free day. It asks for full billing details, some accounts also need a card check, and you only get a one-off trial. Treat it as an archived entry from today; alternatives are your existing Qiniu Conatus (valid until 12-31) and the 6 free OrcaRouter models."
+     },
+     {
+      "name": "Infron free list rebounds back to 6",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Existing list change"
+       },
+       {
+        "cls": "hot",
+        "text": "4 to 6"
+       }
+      ],
+      "body": "models 575 to 584 (+9), :free back from 4 to 6: qwen/qwen3.8-27b:free is back, and deepseek/deepseek-v4.1-flash-1017:free is new; the rest remain glm-5.3:free, kimi-k3.1-pro:free, qwen4-35b-a3b-uncensored:free, and fish-audio TTS. No-key inference still 401; the balance >=$5 anti-abuse threshold and the 1000 calls/day terms are unchanged.",
+      "meta": "Comparison: this is the first free-list increase this week. Earlier OrcaRouter 216 to 217 was flat, Nous 404 to 410 but free still only 1, Qiniu 95 flat. This shows the free list is a revolving door: removal is not permanent, and a return is the signal to watch."
+     },
+     {
+      "name": "LLM7 returns 429 on both exits, VLM Run is slow not down",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Health check"
+       },
+       {
+        "cls": "hot",
+        "text": "Two false positives"
+       }
+      ],
+      "body": "LLM7 (92 models) returns 429 on both direct and proxy today; the earlier direct 200 / proxy 429 exit difference is gone. Treat it as a shared-IP quota case, the host is not down. VLM Run over proxy: models 33 to 36, inference 200 but took 26.46s, past the script 20s timeout it is judged TIMEOUT. Manual retest qwen/qwen3.5-0.8b works; qwen/qwen3.5-4b is removed (404, and the error body lists current models).",
+      "meta": "Method: a timeout is not a failure. Any entry the script marks TIMEOUT must be retested once separately with the latency recorded, otherwise slow is written off as dead every day. Conversely, a 429 must be split into exit difference and quota exhausted: the former is solved by switching exits, the latter is not."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "Cross-checked over two exits (direct IPv4 plus Webshare)",
+    "picks": [],
+    "extra": [
+     "Listed and alive (direct 5 OK / proxy 6 OK)",
+     "Rate limits and barriers (hosts all alive)"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Structure distribution",
+    "sub": "Dedup scope for 73 entries (independent pool 45)",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Insights and suggestions for today",
+    "sub": "Based on Prompt Methodology (INS-234 to 238, plus backlogged INS-229 to 233 from 12-07)",
+    "picks": [],
+    "extra": [
+     "Product / reliability view",
+     "Compliance / security view",
+     "SEO / GEO view",
+     "Cost view",
+     "Growth / rewards view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Debunked entries and expiry reminders",
+    "sub": "Debunked entries and expiry reminders",
+    "picks": [],
+    "extra": [
+     "First logged today (1 entry, official pricing page plus tested endpoint): Experiential Labs Free (api.experientiallabs.ai/v1, $0 tier 100 (1M) tokens/day, 10 RPM / 250K TPM, three-protocol compatible, zero data retention from Pro; catalog not anonymous, no-key 401 invalid_key; the $1 card check is a third-party single source, marked not disclosed).",
+     "Expiry 1 | Hetzner free experiment ends today: the official experiment page states an end of 12-08, since 12-01 it is token-billed with no free trial; anonymous models 401, docs/cloud/inference 404. Archived, do not sign up for it (billing details required, some accounts need a card check).",
+     "Debunk | Freelane endpoint self-destructed: aimitlab.tech returns 443 Connection refused today, while the repo still gets pushes and stars grew from 48 to 76. The 12-07 conclusion of remote script plus fictional model names plus no real inference stands, adding evidence of a short-lived domain; star growth is unrelated to credibility.",
+     "Watch pool 18 to 23 (5 new, none logged): BazaarLink (relay, Free 6 models plus auto:free, no credit 10 RPM / 60 weighted units/day, site total 20 RPM, plus IP guard; anonymous models 200/225 models, anonymous inference 401); smusmunrik/free-ai-model-connector (closed-source exe); ScaleDown (401 needs x-api-key, compression-only, single source); Fortytwo (domain TLS unreachable, single",
+     "No new breakthrough in automatic claiming, but barriers are harder: BazaarLink states an account limit plus IP guard as two tracks, and Pollinations turns on human verification for browser requests (403) while server-side curl is unrestricted. One account plus one exit IP is already the designed cap; together with the free-to-paid move with no transition, the direction in 2026 is tightening, not opening. No investment in account farms or SMS verification.",
+     "Other expiries: SiliconFlow Xing4.1-Preview limited free until 12-15 (single source); Inception Mercury 12-28; Qiniu Conatus 12-31 23:59 (95 models, available); Tencent TokenHub 12-31 (100 (1M) tokens per model, 1 year); OpenRouter Dots 3 Note 12-31."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 23494
+ }
+}

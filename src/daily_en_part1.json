@@ -1,0 +1,1925 @@
+{
+ "2026-11-01": {
+  "date": "2026-11-01",
+  "title": "Free Quota Daily - 2026-11-01",
+  "entry_count": 28,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first, sorted by value",
+    "picks": [
+     {
+      "name": "OpenAI subscriber monthly API credit",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Biggest this week"
+       }
+      ],
+      "body": "Pro matches top-up up to the 100/200/500 tiers; Business standard seat $20, advanced seat $100, workspace cap $500.",
+      "meta": "Eligibility: subscription active for at least 7 days, claim manually, current period quota does not roll over; Plus / free / Enterprise plans are excluded."
+     },
+     {
+      "name": "GroqCloud free tier",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No credit card"
+       }
+      ],
+      "body": "30 RPM, 200K TPD per model; the vendor does not train on or retain data, fast, suitable for high-frequency online calls.",
+      "meta": "Fit: real-time overseas tasks, daily calls with privacy sensitivity."
+     },
+     {
+      "name": "Cloudflare Workers AI",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Refreshes daily"
+       }
+      ],
+      "body": "10K Neurons per day; small models yield about 98 x 10K output token/day (980K), refreshed daily by usage.",
+      "meta": "Fit: high-volume daily tasks that can use small models."
+     },
+     {
+      "name": "Zhipu GLM Batch API",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Free"
+       }
+      ],
+      "body": "200 in-flight concurrency; the Batch API is free with no concurrency cap, highest offline bulk throughput.",
+      "meta": "Fit: overnight batch runs, bulk processing without real-time needs."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Keyless gateway live test",
+    "sub": "curl probe, HTTP 200",
+    "picks": [],
+    "extra": [
+     "OpenCode Inference",
+     "Kilo AI public gateway"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "28 entries today",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Growth view",
+     "Security view",
+     "SEO view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Unconfirmed: SenseNova Token Plan first month free (1500 calls per 5 hours) currently has a single aggregator source; the next run will re-check against an official SenseNova announcement, and it is not formally recommended until confirmed.",
+     "Expired: GitHub Models was retired on 2026-07-30 and no longer offers an API; the Cerebras no-card free tier has also ended, and a card is now required to claim $5, valid 30 days."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 15871
+ },
+ "2026-11-02": {
+  "date": "2026-11-02",
+  "title": "Free Quota Daily - 2026-11-02",
+  "entry_count": 30,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first, sorted by value",
+    "picks": [
+     {
+      "name": "iFlytek Spark Spark-X2.6 free quota",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       }
+      ],
+      "body": "iFlytek Xingchen MaaS model marketplace: zero-barrier claim of 10 billion token; 293B-A30B MoE, 1M context, domestic compute, strong coding and agent capability.",
+      "meta": "Eligibility: valid only 31 days from claim; the claim dialog has a pre-checked option at the bottom, review each item; no credit card."
+     },
+     {
+      "name": "GroqCloud free tier",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No credit card"
+       }
+      ],
+      "body": "30 RPM, 200K TPD per model; the vendor does not train on or retain data, fast, suitable for high-frequency online calls.",
+      "meta": "Fit: real-time overseas tasks, daily calls with privacy sensitivity."
+     },
+     {
+      "name": "Cloudflare Workers AI",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Refreshes daily"
+       }
+      ],
+      "body": "10K Neurons per day; small models yield about 98 x 10K output token/day (980K), refreshed daily by usage.",
+      "meta": "Fit: high-volume daily tasks that can use small models."
+     },
+     {
+      "name": "SenseNova free public beta",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Now verified"
+       }
+      ],
+      "body": "Free tier at 0 yuan/month, 1500 calls per model per 5 hours, includes 6.8 Flash Lite and U1 Fast native multimodal, up to 20 projects.",
+      "meta": "Verified: confirmed by three sources, official news, FAQ, and the token-plan page; paid tiers are not live yet, policy follows the live page."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Keyless gateway live test",
+    "sub": "2 consecutive days HTTP 200, free list unchanged",
+    "picks": [],
+    "extra": [
+     "OpenCode Inference",
+     "Kilo AI public gateway"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "30 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Growth view",
+     "Security view",
+     "SEO view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Now verified: the SenseNova free public beta is confirmed by three sources, official news, FAQ, and the token-plan page, and moves from unconfirmed to valid; the current unconfirmed queue is clear.",
+     "Expired: GitHub Models was retired on 2026-07-30 and no longer offers an API; the Cerebras no-card free tier has also ended, and a card is now required to claim $5, valid 30 days."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 15969
+ },
+ "2026-11-03": {
+  "date": "2026-11-03",
+  "title": "Free Quota Daily - 2026-11-03",
+  "entry_count": 35,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first, sorted by value",
+    "picks": [
+     {
+      "name": "Thinking Machines Inkling free",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       }
+      ],
+      "body": "Open-weight multimodal MoE, 975B total params / 41B activated, 1M context, 262K output, text/image/audio, built for inference, coding, and agents.",
+      "meta": "Eligibility: via the anonymous Kilo gateway, mayTrain=true; the series also has the lightweight Inkling Small (276B/12B)."
+     },
+     {
+      "name": "Pulse Alpha Free multimodal inference",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       }
+      ],
+      "body": "Closed stealth inference model, text + image input, tool calling, 1M context, 131K output, inference levels low/high/max.",
+      "meta": "Eligibility: session-limited via the OpenCode gateway; closed-source data policy follows the gateway, handle sensitive data with care."
+     },
+     {
+      "name": "Xiaomi MiMo signup credit",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "With real-name verification"
+       }
+      ],
+      "body": "New users who register and complete real-name verification get ¥10 credit, deductible against API calls, with credit used first; the referral gift gives both sides ¥10 for the first 30 invites.",
+      "meta": "Eligibility: real-name required, credit valid 40 days; referral rewards are limited to accounts registered in mainland China."
+     },
+     {
+      "name": "GroqCloud free tier",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No credit card"
+       }
+      ],
+      "body": "30 RPM, 200K TPD per model; the vendor does not train on or retain data, fast, a steady pick for privacy-sensitive online calls.",
+      "meta": "Fit: real-time overseas tasks, daily calls that should not be logged."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Keyless gateway live test",
+    "sub": "3 consecutive days HTTP 200, free list expanded today",
+    "picks": [],
+    "extra": [
+     "OpenCode Inference",
+     "Kilo AI public gateway"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "35 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Growth view",
+     "Security view",
+     "SEO view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Today's changes: gateway free models were tested against official endpoints and expanded; OpenCode added Pulse Alpha (9), Kilo added the Inkling pair and Gemma 4 and removed Ling (17); no unconfirmed items right now, all free models are mayTrain.",
+     "Expired: GitHub Models was retired on 2026-07-30 and no longer offers an API; the Cerebras no-card free tier has also ended, and a card is now required to claim $5, valid 30 days."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 16467
+ },
+ "2026-11-04": {
+  "date": "2026-11-04",
+  "title": "Free Quota Daily - 2026-11-04",
+  "entry_count": 39,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first, sorted by value",
+    "picks": [
+     {
+      "name": "Inception Mercury signup 100M token",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       }
+      ],
+      "body": "Each new API key gets 100M token; diffusion-style parallel generation, fast, currently Mercury 3, with configurable data retention and compliance controls.",
+      "meta": "Eligibility: no credit card, one-time grant; OpenAI compatible, suitable for baseline benchmarks first."
+     },
+     {
+      "name": "Dahl Inference signup 100M token",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       }
+      ],
+      "body": "Signup grants 100M token (must be manually allocated from the account pool to a key); models include MiniMax, DeepSeek, GLM, Qwen, routed over a decentralized GPU network.",
+      "meta": "Eligibility: one-time, terms allow termination at any time; verify with a small amount before scaling."
+     },
+     {
+      "name": "Crouton Alpha multimodal inference",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       }
+      ],
+      "body": "Closed stealth model, text/image/video/PDF input, tool calling, 1M context, 6 inference levels, free on both gateways.",
+      "meta": "Eligibility: mayTrain=true, closed-source identity unclear, handle sensitive data with care."
+     },
+     {
+      "name": "GroqCloud free tier",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No credit card"
+       }
+      ],
+      "body": "30 RPM, 200K TPD per model; the vendor does not train on or retain data, fast, a steady pick for privacy-sensitive online calls.",
+      "meta": "Fit: real-time overseas tasks, daily calls that should not be logged."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Keyless gateway live test",
+    "sub": "4 consecutive days HTTP 200, adds and removals, Crouton launched on both gateways",
+    "picks": [],
+    "extra": [
+     "OpenCode Inference",
+     "Kilo AI public gateway"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "39 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Growth view",
+     "Security view",
+     "SEO view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Today's changes: Kilo removed the Inkling pair and Gemma 4 that were added yesterday (a one-day free tour, marked expired); Crouton Alpha went live on both gateways; the IteraCompute free claim is single-source, medium confidence, pending official site verification; all free models are mayTrain.",
+     "Expired (4): GitHub Models retired 2026-07-30; Inkling, Inkling Small, Gemma 4 were removed by Kilo on 2026-11-04; the Cerebras no-card tier has ended, and a card is now required to claim $5, valid 30 days."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 16724
+ },
+ "2026-11-05": {
+  "date": "2026-11-05",
+  "title": "Free Quota Daily - 2026-11-05",
+  "entry_count": 40,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first, sorted by value",
+    "picks": [
+     {
+      "name": "Qiniu Conatus 100M token daily",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       }
+      ],
+      "body": "After real-name verification, 100M token daily (top-up over 100 yuan raises the quota to 10 x 100M), 1M context, 128K output, text/image, OpenAI compatible, suitable for high-quota stress testing.",
+      "meta": "Eligibility: real-name required, resets daily at 0:00 with no carryover, ends when the campaign closes on 11-30; the underlying merged model is not disclosed, so no strict benchmark is run."
+     },
+     {
+      "name": "Inception Mercury signup 100M token",
+      "tags": [],
+      "body": "Each new key gets 100M token; diffusion-style parallel generation, currently Mercury 3, configurable data retention and compliance controls, OpenAI compatible.",
+      "meta": "Eligibility: no credit card, one-time grant, suitable for baseline benchmarks and non-sensitive tasks first."
+     },
+     {
+      "name": "GroqCloud free tier",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No credit card"
+       }
+      ],
+      "body": "30 RPM, 200K TPD per model; the vendor does not train on or retain data, fast, a steady pick for privacy-sensitive online calls.",
+      "meta": "Fit: real-time overseas tasks, daily calls that should not be logged."
+     },
+     {
+      "name": "SiliconFlow free model pool",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Free forever"
+       }
+      ],
+      "body": "Free-forever small model pool, 1000 RPM, 40K TPM per model, a reliable option for domestic high-frequency tasks; free and paid models are selected separately.",
+      "meta": "Fit: bulk, high-frequency online calls and script tasks that are non-sensitive."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Keyless gateway live test",
+    "sub": "5 consecutive days HTTP 200, free list unchanged, stabilizing",
+    "picks": [],
+    "extra": [
+     "OpenCode Inference",
+     "Kilo AI public gateway"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "40 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Growth view",
+     "Cost view",
+     "SEO view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Today's changes: no change on either gateway's free list (OpenCode 80/10, Kilo 379/11, all mayTrain); Qiniu Conatus added (three-source verified, high confidence); the IteraCompute free claim remains single-source, medium confidence, pending official site verification; in-product free access (Hunyuan Hy4 until 11-15) is not counted in the API data source.",
+     "Expired (4): GitHub Models retired 2026-07-30; Inkling, Inkling Small, Gemma 4 were removed by Kilo on 2026-11-04; the Cerebras no-card tier has ended, and a card is now required to claim $5, valid 30 days."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 16775
+ },
+ "2026-11-06": {
+  "date": "2026-11-06",
+  "title": "Free Quota Daily - 2026-11-06",
+  "entry_count": 42,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first, sorted by value and timeliness",
+    "picks": [
+     {
+      "name": "SCNet Supercomputing Internet new-user 1000 x 10K token (10M)",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       }
+      ],
+      "body": "National supercomputing platform MaaS; newly registered users get 1000 x 10K token (10M) free (GLM-5.3-Flash, valid 30 days), OpenAI compatible, supports Qwen/DeepSeek/GLM and other models.",
+      "meta": "Eligibility: one-time, closes 11-10, no ongoing quota for existing users; register and claim within the next two days."
+     },
+     {
+      "name": "China Mobile Cloud MoMA new-user trial pack",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       }
+      ],
+      "body": "China Mobile MoMA platform; per aggregator sources, new registrations get 9000 x 10K token (90M) (separate quota for each of 9 models), access to 300+ models, OpenAI compatible.",
+      "meta": "Eligibility: the quota claim is single-source, follow the official console, and verify the actual credited amount after claiming."
+     },
+     {
+      "name": "Qiniu Conatus 100M token daily",
+      "tags": [],
+      "body": "After real-name verification, 100M token daily (top-up over 100 yuan raises the quota to 10 x 100M), 1M context, 128K output, OpenAI compatible, suitable for high-quota stress testing.",
+      "meta": "Eligibility: resets daily with no carryover, stops when the campaign ends, underlying merged model not disclosed."
+     },
+     {
+      "name": "GroqCloud free tier",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No credit card"
+       }
+      ],
+      "body": "30 RPM, 200K TPD per model; the vendor does not train on or retain data, fast, a steady pick for privacy-sensitive online calls.",
+      "meta": "Fit: real-time overseas tasks, daily calls that should not be logged."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Keyless gateway live test",
+    "sub": "6 consecutive days HTTP 200, free list unchanged for 2 days",
+    "picks": [],
+    "extra": [
+     "OpenCode Inference",
+     "Kilo AI public gateway"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "42 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Growth view",
+     "Security view",
+     "SEO view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Unconfirmed: the MoMA 9000 x 10K quota has a single aggregator source, and the official page is JS-rendered without direct confirmation; Ant Ling Studio's daily 50 x 10K (500K) and the Ling-3.2-flash limited free offer (until 11-19) come from different single sources, both pending a second source, so they are not listed yet; both gateway free lists are unchanged for 2 days.",
+     "Expired (4): GitHub Models retired 2026-07-30; Inkling, Inkling Small, Gemma 4 were removed by Kilo on 2026-11-04; the Cerebras no-card tier has ended, and a card is now required to claim $5, valid 30 days."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 16923
+ },
+ "2026-11-07": {
+  "date": "2026-11-07",
+  "title": "Free Quota Daily - 2026-11-07",
+  "entry_count": 45,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first, three new models plus steady zero-retention picks",
+    "picks": [
+     {
+      "name": "Inkling 2 Small Free multimodal inference",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       }
+      ],
+      "body": "Thinking Machines second-generation Inkling Small (closed), text + image input, 1M context, 131K output, 6 inference levels (none to max), tool calling supported.",
+      "meta": "Note: the first-generation Inkling Small has expired; this is the second generation; limited-time free, data policy not disclosed."
+     },
+     {
+      "name": "Iceman Free closed inference",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       }
+      ],
+      "body": "Stealth closed model, officially marked limited-time free, text-only, 262K context, 131K output, tool calling and inference supported, suitable for trying new inference models.",
+      "meta": "Note: closed source, data policy not disclosed, may be taken down at any time, do not send sensitive data."
+     },
+     {
+      "name": "Liquid LFM-3 1.7B Free",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       }
+      ],
+      "body": "LiquidAI compact 1.7B model, 256K context, post-trained for agents, tool calling, and structured output, reasons before answering, free via the Kilo gateway.",
+      "meta": "Note: mayTrain=true (prompts and outputs may be retained), route private data through zero-retention tiers."
+     },
+     {
+      "name": "GroqCloud free tier",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No credit card"
+       }
+      ],
+      "body": "30 RPM, 200K TPD per model; the vendor does not train on or retain data, fast, a steady pick for privacy-sensitive online calls.",
+      "meta": "Fit: real-time overseas tasks, daily calls that should not be logged."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Keyless gateway live test",
+    "sub": "7 consecutive days HTTP 200, adds and removals today",
+    "picks": [],
+    "extra": [
+     "OpenCode Inference",
+     "Kilo AI public gateway"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "45 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Growth view",
+     "Security view",
+     "SEO view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Unconfirmed: the MoMA 9000 x 10K quota and Ant Ling's daily 50 x 10K / limited free offer (until 11-19) remain single-source; official pages are JS-rendered without confirmation, so they stay unconfirmed and are not listed. External aggregator sites (iGetoken stuck at 11-04, Tools321 stuck at 11-05) have no new cloud vendor offers today; all increments come from first-hand gateway testing.",
+     "Expired (5): Pulse Alpha was removed from OpenCode today and has no entry on Kilo either (launched 11-03, live 4 days); GitHub Models retired 2026-07-30; Inkling, Inkling Small, Gemma 4 were removed by Kilo on 11-04; the Cerebras no-card tier has ended, and a card is now required to claim $5, valid 30 days."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17463
+ },
+ "2026-11-08": {
+  "date": "2026-11-08",
+  "title": "Free Quota Daily - 2026-11-08",
+  "entry_count": 46,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first, official big-vendor offers plus steady free tiers",
+    "picks": [
+     {
+      "name": "Volcano Engine Ark collaboration reward program",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "Officially confirmed"
+       }
+      ],
+      "body": "Official ByteDance Volcano Engine platform, collaboration reward program phase 2: free daily claim, up to 500 x 10K token per model, reset daily; a standard free quota (50 x 10K per model) is also available; OpenAI compatible, no card required.",
+      "meta": "Eligibility: registration requires phone real-name verification and an API Key; the data retention policy is not disclosed officially, review the terms before sending sensitive data."
+     },
+     {
+      "name": "GroqCloud free tier",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No credit card"
+       }
+      ],
+      "body": "30 RPM, 200K TPD per model; the vendor does not train on or retain data, fast, a steady pick for privacy-sensitive online calls.",
+      "meta": "Fit: real-time overseas tasks, daily calls that should not be logged."
+     },
+     {
+      "name": "SiliconFlow free model pool",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Free forever"
+       }
+      ],
+      "body": "Free-forever small models, 1000 RPM, 40K TPM per model, direct domestic connection, OpenAI compatible, suitable for bulk high-frequency daily tasks.",
+      "meta": "Fit: batch scripts, high-concurrency small-model calls, a stable long-term option."
+     },
+     {
+      "name": "Qiniu Conatus 100M token daily",
+      "tags": [],
+      "body": "After real-name verification, 100M token daily (top-up over 100 yuan raises the quota to 10 x 100M), 1M context, 128K output, OpenAI compatible, suitable for high-quota stress testing.",
+      "meta": "Eligibility: resets daily with no carryover, stops when the campaign ends, underlying merged model not disclosed."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Keyless gateway live test",
+    "sub": "8 consecutive days HTTP 200, free list unchanged today",
+    "picks": [],
+    "extra": [
+     "OpenCode Inference",
+     "Kilo AI public gateway"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "46 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Growth view",
+     "Security view",
+     "SEO view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Unconfirmed (not listed yet): MonkeyCode (official site fetch failed today), Baichuan 1000 x 10K signup gift, InternLM / Duan Yan, Verdent, Unisound, ModelScope; specific quotas appear only on aggregator sites and are not directly confirmed on official homepages, so they stay unconfirmed pending a second source or official console. Personal relay stations (public-good directories) are excluded for operator and stability risks.",
+     "Expired (5): Pulse Alpha (taken down 11-07, live 4 days); GitHub Models retired 2026-07-30; Inkling, Inkling Small, Gemma 4 were removed by Kilo on 11-04; the Cerebras no-card tier has ended, and a card is now required to claim $5, valid 30 days."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17534
+ },
+ "2026-11-09": {
+  "date": "2026-11-09",
+  "title": "Free Quota Daily - 2026-11-09",
+  "entry_count": 47,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first, official new platform plus newly listed free models",
+    "picks": [
+     {
+      "name": "Tencent Cloud TokenHub model platform",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "Officially confirmed"
+       }
+      ],
+      "body": "Official Tencent Cloud platform integrating Hunyuan and third-party models; zero-barrier for new users, a free trial pack of 100 x 10K token per model (Hy4, Kimi, MiniMax, MiMo, DeepSeek, GLM and others can be claimed separately).",
+      "meta": "Eligibility: registration requires phone real-name verification, no card binding; aggregator sites say it is valid 1 year with claims closing 12-31, follow the console."
+     },
+     {
+      "name": "LongCat 2.5 Free (Meituan)",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Listed today"
+       }
+      ],
+      "body": "Meituan multimodal inference model for long-horizon coding and agent tasks and visual understanding, 1M context, 256K output, tool and inference switching supported, free via OpenCode.",
+      "meta": "Note: closed source, data retention terms not disclosed, review the terms before sending sensitive data; just listed today, stability is still being observed."
+     },
+     {
+      "name": "Volcano Engine Ark collaboration reward",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Free daily"
+       }
+      ],
+      "body": "Official ByteDance, collaboration reward program phase 2: free daily claim, up to 500 x 10K token per model, reset daily; a standard free 50 x 10K per model is also available for long-term daily claiming.",
+      "meta": "Fit: users who need a steady large daily quota and are willing to claim in the console each day."
+     },
+     {
+      "name": "GroqCloud free tier",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No credit card"
+       }
+      ],
+      "body": "30 RPM, 200K TPD per model; no training on or retention of data, fast, a steady pick for privacy-sensitive online calls.",
+      "meta": "Fit: real-time overseas tasks, daily calls that should not be logged."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Keyless gateway live test",
+    "sub": "9 consecutive days HTTP 200, adds and removals today",
+    "picks": [],
+    "extra": [
+     "OpenCode Inference",
+     "Kilo AI public gateway"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "47 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Growth view",
+     "Security view",
+     "Cost view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Unconfirmed (not listed yet): MonkeyCode (official site still failing to fetch), Verdent (homepage does not directly state the free claim), BazaarLink, Baichuan, InternLM, ModelScope, Unisound; specific quotas appear only on aggregator sites and are not confirmed on official homepages, so they stay unconfirmed; personal relay stations are excluded for operator and stability risks.",
+     "Expired (5): Pulse Alpha (live 4 days); GitHub Models retired 2026-07-30; Inkling, Inkling Small, Gemma 4 were removed on 11-04; the Cerebras no-card tier has ended, and a card is now required to claim $5, valid 30 days."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17072
+ },
+ "2026-11-10": {
+  "date": "2026-11-10",
+  "title": "Free Quota Daily - 2026-11-10",
+  "entry_count": 47,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first, newly listed free models",
+    "picks": [
+     {
+      "name": "MiniMax M3.1 Flash Free",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "Open source"
+       }
+      ],
+      "body": "Frontier multimodal coding model, text/image/video input, 1M context, 512K output, adjustable thinking depth (5 levels), tool calling plus inference, free via OpenCode.",
+      "meta": "Highlight: open_weights=true, self-hostable; the free route exists only on OpenCode; video input is rare among free models."
+     },
+     {
+      "name": "Inkling 2 Small (new on Kilo)",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Cross-gateway today"
+       }
+      ],
+      "body": "Thinking Machines second-generation multimodal inference, text + image, 1M context, 131K output, 6 inference levels; it was on OpenCode earlier and is listed on Kilo today, so both gateways now offer it.",
+      "meta": "Note: the Kilo route is mayTrain=true, prefer OpenCode for sensitive data and check the terms."
+     },
+     {
+      "name": "Tencent Cloud TokenHub",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Officially confirmed"
+       }
+      ],
+      "body": "Official Tencent platform, a free trial pack of 100 x 10K token per model for new users (Hy4, Kimi, MiniMax, MiMo, DeepSeek, GLM and others can be claimed separately), no card binding.",
+      "meta": "Eligibility: phone real-name verification; aggregator sites say it is valid 1 year with claims closing 12-31, follow the console."
+     },
+     {
+      "name": "GroqCloud free tier",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No credit card"
+       }
+      ],
+      "body": "30 RPM, 200K TPD per model; no training on or retention of data, fast, a steady pick for privacy-sensitive online calls.",
+      "meta": "Fit: real-time overseas tasks, daily calls that should not be logged."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Keyless gateway live test",
+    "sub": "10 consecutive days HTTP 200, count unchanged, internal replacement",
+    "picks": [],
+    "extra": [
+     "OpenCode Inference",
+     "Kilo AI public gateway"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "47 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Growth view",
+     "Security view",
+     "Cost view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Unconfirmed (not listed yet): AMD/Fireworks developer quota (not confirmed on the official homepage, AMD link dead), ZCode, the SCNet Double 11 co-creation plan (the 10 x 100M token claim is not directly shown on the official homepage), MonkeyCode, Verdent, BazaarLink, etc., remain unconfirmed.",
+     "Expired (6): Crouton Alpha (removed from both gateways today, live 6 days); Pulse Alpha (live 4 days); Inkling, Inkling Small, Gemma 4 (removed 11-04); GitHub Models retired 2026-07-30; the Cerebras no-card tier ended and requires a card."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 16814
+ },
+ "2026-11-11": {
+  "date": "2026-11-11",
+  "title": "Free Quota Daily - 2026-11-11",
+  "entry_count": 48,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first",
+    "picks": [
+     {
+      "name": "Baidu ERNIE 5.5 Flash Preview",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       }
+      ],
+      "body": "Latest base model in the ERNIE family, broad gains in coding, agents, knowledge work, and deep research; 280B params, text-only, 1M context, 921K output, free via Kilo.",
+      "meta": "Note: free only on Kilo, mayTrain=true; the preview build's terms may change, prefer non-sensitive tasks."
+     },
+     {
+      "name": "MiniMax M3.1 Flash Free",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Open source"
+       }
+      ],
+      "body": "Frontier multimodal coding model, text/image/video input, 1M context, 512K output, open source and self-hostable, free via OpenCode.",
+      "meta": "Fit: multimodal tasks that need video understanding and want to keep the self-hosting option."
+     },
+     {
+      "name": "Tencent Cloud TokenHub",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Officially confirmed"
+       }
+      ],
+      "body": "Official Tencent platform, a free trial pack of 100 x 10K token per model for new users, multiple models claimable separately, no card binding.",
+      "meta": "Eligibility: phone real-name verification; follow the console."
+     },
+     {
+      "name": "GroqCloud free tier",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No credit card"
+       }
+      ],
+      "body": "30 RPM, 200K TPD per model; no training on or retention of data, fast, a steady pick for privacy-sensitive online calls.",
+      "meta": "Fit: real-time tasks that should not be logged."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Keyless gateway live test",
+    "sub": "11 consecutive days HTTP 200",
+    "picks": [],
+    "extra": [
+     "OpenCode Inference",
+     "Kilo AI public gateway"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "48 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Growth view",
+     "Security view",
+     "Cost view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Unconfirmed (not listed yet): Tencent EdgeOne Makers (the project is officially confirmed, but the 50 x 10K token claim is not confirmed on the homepage and the detail page is dead), AMD/Fireworks, ZCode, the SCNet co-creation plan, Tianyi Cloud, Loomy, iFlytek Xingchen, etc., remain unconfirmed.",
+     "Expired (6): Crouton Alpha, Pulse Alpha, Inkling, Inkling Small, Gemma 4, GitHub Models; the Cerebras no-card tier ended and requires a card."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 15886
+ },
+ "2026-11-12": {
+  "date": "2026-11-12",
+  "title": "Free Quota Daily - 2026-11-12",
+  "entry_count": 50,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first",
+    "picks": [
+     {
+      "name": "OVHcloud AI Endpoints",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Now verified"
+       }
+      ],
+      "body": "Major European provider OVH's official model catalog states all models can be tried free; the anonymous tier needs no signup or API Key, covering about 8 open-source models such as Qwen3.8, Mistral-Small, Llama-3.3.",
+      "meta": "Note: the anonymous tier is about 2 calls/minute, with higher quota after signup; follow the official docs for exact limits, do not send sensitive data."
+     },
+     {
+      "name": "Tencent EdgeOne Makers",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Now verified"
+       }
+      ],
+      "body": "The official Makers platform confirms a free model quota; the AI gateway ai-gateway.edgeone.link has DeepSeek, MiniMax, Hunyuan built in, no card binding, no self-supplied Key needed inside the platform.",
+      "meta": "Note: the quota figure is not listed directly on the official page (aggregator sites say 50 x 10K, while the homepage says up to 1M for the launch event); follow the console."
+     },
+     {
+      "name": "Baidu ERNIE 5.5 Flash Preview",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "280B"
+       }
+      ],
+      "body": "Latest base model in the ERNIE family, 280B params, text-only, 1M context, 921K output, free via Kilo, good value for non-sensitive heavy offline tasks.",
+      "meta": "Eligibility: mayTrain=true, preview terms may change."
+     },
+     {
+      "name": "GroqCloud free tier",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No credit card"
+       }
+      ],
+      "body": "30 RPM, 200K TPD per model; no training on or retention of data, fast, a steady pick for privacy-sensitive online calls.",
+      "meta": "Fit: real-time tasks that should not be logged."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Keyless gateway live test",
+    "sub": "12 consecutive days HTTP 200",
+    "picks": [],
+    "extra": [
+     "OpenCode Inference",
+     "Kilo AI public gateway"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "50 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Growth view",
+     "Security view",
+     "Cost view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Unconfirmed (not listed yet): AMD AI developer program (the China site confirms the project exists, but the quota is JS-rendered and unconfirmed, main site 502), LG EXAONE (platform is real, free claim unconfirmed), Verdent, BazaarLink, Agnes, MonkeyCode, ZCode, the SCNet co-creation plan, Tianyi Cloud, TeleAgent, etc.; mostly single-source aggregator entries, remain unconfirmed.",
+     "Expired (6): Crouton Alpha, Pulse Alpha, Inkling, Inkling Small, Gemma 4, GitHub Models; the Cerebras no-card tier ended and requires a card."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 16405
+ },
+ "2026-11-13": {
+  "date": "2026-11-13",
+  "title": "Free Quota Daily - 2026-11-13",
+  "entry_count": 52,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first",
+    "picks": [
+     {
+      "name": "BlockRun keyless gateway",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       }
+      ],
+      "body": "Keyless, no wallet; /models lists 120 models; the free subset can be called directly (tested nemotron-3.5-lightning returns 200 free), OpenAI compatible.",
+      "meta": "Note: free capacity is shared and often 429 at peak; paid models return 402 and use x402 (Base chain USDC pay-per-call), do not connect to paid models by mistake."
+     },
+     {
+      "name": "Ant Ling",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       }
+      ],
+      "body": "Official Ant; Ling-3.2-flash is a native multimodal model with 1M context, OpenAI/Anthropic dual compatible; 50 x 10K token free per day, issued before 02:00.",
+      "meta": "Eligibility: creating a Token requires binding an Alipay account (real-name barrier), daily quota does not carry over, this is not a keyless channel."
+     },
+     {
+      "name": "OVHcloud AI Endpoints",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Fully anonymous"
+       }
+      ],
+      "body": "Real API endpoint oai.endpoints.kepler.ai.cloud.ovh.net, no authentication needed; gpt-oss-120b, Qwen3.8, Llama-3.3-70B, Mistral all tested available.",
+      "meta": "Note: the anonymous tier is about 2 calls/minute, suitable for low-frequency manual use and testing, do not send sensitive data."
+     },
+     {
+      "name": "Baidu ERNIE 5.5 Flash (free on Kilo)",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "280B"
+       }
+      ],
+      "body": "Latest base model in the ERNIE family, free via the Kilo gateway, good value for non-sensitive Chinese tasks, works without signup.",
+      "meta": "Eligibility: mayTrain=true, do not send sensitive data."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Keyless gateway live test",
+    "sub": "13 consecutive days HTTP 200, free list unchanged",
+    "picks": [],
+    "extra": [
+     "OpenCode Inference",
+     "Kilo AI public gateway"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "52 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Growth view",
+     "Security view",
+     "Cost view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Unconfirmed (not listed yet): new candidates llm7.io, FreeInference, AnyAPI, Inferbase, Zro all require signup (some need phone or email verification); free claims mostly come from single aggregator sources; they stay unconfirmed until a second official check and signup verification are done, and are not listed blindly.",
+     "Expired (6): GitHub Models, Pulse Alpha, Crouton Alpha, first-gen Inkling, Gemma 4, etc.; the Cerebras no-card tier has ended and requires a card. Zhipu testing found new users are forced through phone plus slider verification, and the note has been corrected."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 16538
+ },
+ "2026-11-14": {
+  "date": "2026-11-14",
+  "title": "Free Quota Daily - 2026-11-14",
+  "entry_count": 54,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first",
+    "picks": [
+     {
+      "name": "Pollinations classic keyless text",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "New today"
+       }
+      ],
+      "body": "No signup, no key; GET text.pollinations.ai/{URL-encoded question} directly, tested 200 returns results; anonymous model openai-fast (GPT-OSS 20B Reasoning, hosted on OVH).",
+      "meta": "Note: rate limit is very strict, only 1 call per 45 seconds, over limit returns 402; the OpenAI-compatible endpoint has gone paid and the new gen endpoint requires auth; only for very low-frequency testing or demos, not for production."
+     },
+     {
+      "name": "Qiniu Conatus Free",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "100M daily after real-name"
+       }
+      ],
+      "body": "Real-name verified users get 100M token free daily (reset at 0:00, no same-day carryover); model ID qiniu/conatus-free, OpenAI compatible, covers 50+ models including DeepSeek, Kimi, Claude, Gemini.",
+      "meta": "Note: real-name required, campaign ends 11-30; new users also get a 600 x 10K token first-time trial gift."
+     },
+     {
+      "name": "OVHcloud AI Endpoints",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Fully anonymous"
+       }
+      ],
+      "body": "Real API endpoint oai.endpoints.kepler.ai.cloud.ovh.net, no authentication needed; gpt-oss-120b, Qwen3.8, Llama-3.3-70B, Mistral all tested available.",
+      "meta": "Note: the anonymous tier is about 2 calls/minute, suitable for low-frequency manual use and testing, do not send sensitive data."
+     },
+     {
+      "name": "Zhipu AutoClaw Double 11",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Last day tomorrow"
+       }
+      ],
+      "body": "Log in to claim between 11/9 to 11/15; domestic version 5000 x 10K token, overseas version 100M, one claim per account, auto-credited, no card or subscription.",
+      "meta": "Note: quota clears at the deadline; tomorrow 11-15 is the last day, log in inside the desktop Agent to claim."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "17 unique gateways all alive, no new expiries",
+    "picks": [],
+    "extra": [
+     "Keyless / public gateways",
+     "Key-required gateways"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "54 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Security view",
+     "Growth view",
+     "Cost view",
+     "Monetization view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Hard barrier, not listed: NVIDIA build.nvidia.com (forced phone verification, about 40 RPM, no daily token cap), Alibaba Cloud International dashscope-intl (100 x 10K token per model / 90 days, real-name required), ModelScope (2000 requests/day, real-name required). No SMS-receiving or real-name resources are available to test, so unverified entries are not listed per the rules.",
+     "Removed today: Nous Portal (inference-api.nousresearch.com, OAuth subscription, not free), Chutes (llm.chutes.ai, all 19 models paid, no zero-priced route).",
+     "Existing expiries (11): no new expiries today; historical expired entries such as GitHub Models, the Mistral free tier, SenseNova, Tencent, iFlytek keep their status, dead links are not retained."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17608
+ },
+ "2026-11-15": {
+  "date": "2026-11-15",
+  "title": "Free Quota Daily - 2026-11-15",
+  "entry_count": 54,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first",
+    "picks": [
+     {
+      "name": "Qiniu Conatus Free",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "100M daily after real-name"
+       }
+      ],
+      "body": "Real-name verified users get 100M token free daily (reset at 0:00, no same-day carryover); model ID qiniu/conatus-free, OpenAI compatible, covers 50+ models including DeepSeek, Kimi, Claude, Gemini.",
+      "meta": "Note: real-name required, campaign ends 11-30; new users also get a 600 x 10K token first-time trial gift."
+     },
+     {
+      "name": "OVHcloud AI Endpoints",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Fully anonymous"
+       }
+      ],
+      "body": "Real API endpoint oai.endpoints.kepler.ai.cloud.ovh.net, no authentication needed; gpt-oss-120b, Qwen3.8, Llama-3.3-70B, Mistral all tested available.",
+      "meta": "Note: the anonymous tier is about 2 calls/minute, suitable for low-frequency manual use and testing, do not send sensitive data."
+     },
+     {
+      "name": "Pollinations classic keyless text",
+      "tags": [],
+      "body": "No signup; GET text.pollinations.ai/{URL-encoded question} directly, tested 200; anonymous model openai-fast (GPT-OSS 20B Reasoning, hosted on OVH).",
+      "meta": "Note: only 1 call per 45 seconds, over limit returns 402, only for very low-frequency testing or demos, not for production."
+     },
+     {
+      "name": "Zhipu AutoClaw Double 11",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "Last day today"
+       }
+      ],
+      "body": "Log in to claim between 11/9 to 11/15; domestic version 5000 x 10K token, overseas version 100M, one claim per account, auto-credited, no card or subscription.",
+      "meta": "Note: today 11-15 is the last day, log in inside the desktop Agent to claim; quota clears at the deadline."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "17 unique gateways all alive, no new expiries",
+    "picks": [],
+    "extra": [
+     "Keyless / public gateways",
+     "Key-required gateways"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "54 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Security view",
+     "Growth view",
+     "Cost view",
+     "Monetization view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Requires signup, testing pending resources: CLōD (100 req/day, no card), AnyAPI (10 x 10K token/day), Zro (zero retention, deepseek-v4.1-flash), OpenTyphoon (Thai 200 RPM), LG K-EXAONE 2.5 (750B, free with no end date), FreeInference (Harvard, email signup). The takeover channel times out and no residential or SMS-receiving resources are available; signup is incomplete, so untested entries are not listed.",
+     "Hard-barrier historical candidates: NVIDIA build.nvidia.com (forced phone), Alibaba Cloud International dashscope-intl, ModelScope (all real-name required); they can only be tested once resources are available.",
+     "Existing expiries (11): no new expiries today; historical expired entries such as GitHub Models, the Mistral free tier, SenseNova, Tencent, iFlytek keep their status, dead links are not retained."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17703
+ },
+ "2026-11-16": {
+  "date": "2026-11-16",
+  "title": "Free Quota Daily - 2026-11-16",
+  "entry_count": 55,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first",
+    "picks": [
+     {
+      "name": "free-ai anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "New today, no key"
+       },
+       {
+        "cls": "hot",
+        "text": "No review"
+       }
+      ],
+      "body": "OpenAI compatible base https://api.keyaifreeapi.com/v1, api_key takes any string; model free-ai about 9B, fine-tuned for fewer refusals, three frontends share one backend.",
+      "meta": "Limit: 1 call/second, 2 concurrency, 10K calls or 1000 x 10K token per day (reset at UTC 0:00), 32k context; operator is opaque, no SLA, do not send sensitive data."
+     },
+     {
+      "name": "Qiniu Conatus Free",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "100M daily after real-name"
+       }
+      ],
+      "body": "100M token free daily after real-name verification (reset at 0:00, no carryover), qiniu/conatus-free, OpenAI compatible, covers 50+ models including DeepSeek, Kimi, Claude, Gemini.",
+      "meta": "Note: real-name required, campaign ends 11-30; new users also get a 600 x 10K token first-time trial."
+     },
+     {
+      "name": "OVHcloud AI Endpoints",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Fully anonymous"
+       }
+      ],
+      "body": "Real endpoint oai.endpoints.kepler.ai.cloud.ovh.net, no authentication needed; gpt-oss-120b, Qwen3.8, Llama-3.3-70B, Mistral tested available.",
+      "meta": "Note: the anonymous tier is about 2 calls/minute, suitable for low-frequency manual use and testing, do not send sensitive data."
+     },
+     {
+      "name": "Pollinations classic keyless",
+      "tags": [],
+      "body": "GET text.pollinations.ai/{URL-encoded question} directly, tested 200; anonymous model openai-fast (GPT-OSS 20B).",
+      "meta": "Note: only 1 call per 45 seconds, over limit 402, only for smoke tests or demos, not for production."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "17 unique gateways all alive, no new expiries",
+    "picks": [],
+    "extra": [
+     "Keyless / public gateways",
+     "Key-required gateways"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "55 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Security view",
+     "Growth view",
+     "Cost view",
+     "Monetization view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Requires signup, testing pending resources: CLōD, AnyAPI, Zro, OpenTyphoon, LG K-EXAONE, FreeInference, BazaarLink (Taiwan, signup key required). No residential or SMS-receiving resources available, takeover channel times out, untested entries are not listed.",
+     "EdgeOne reclassified: external calls require a key (signup on Makers, auto-injected by platform deployments); new users get a limited-time 50 x 10K token; the entry remains valid but is classified as a signup free tier.",
+     "Expiry reminder: the IteraCompute free promotion ends 11-24; Qiniu Conatus and SCNet client campaigns close 11-30; Tencent TokenHub free trial runs until 12-31. 11 existing expiries, no new ones today."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17483
+ },
+ "2026-11-17": {
+  "date": "2026-11-17",
+  "title": "Free Quota Daily - 2026-11-17",
+  "entry_count": 55,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first",
+    "picks": [
+     {
+      "name": "free-ai anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "No review"
+       }
+      ],
+      "body": "OpenAI compatible base https://api.keyaifreeapi.com/v1, api_key takes any string; three frontends share one backend, health still 200 today.",
+      "meta": "Limit: 1 call/second, 2 concurrency, 10K calls or 1000 x 10K token per day, 32k context; operator is opaque, no SLA, do not send sensitive data."
+     },
+     {
+      "name": "Qiniu Conatus Free",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "100M daily after real-name"
+       }
+      ],
+      "body": "100M token free daily after real-name verification (reset at 0:00, no carryover), OpenAI compatible, covers 50+ models including DeepSeek, Kimi, Claude, Gemini.",
+      "meta": "Note: real-name required, campaign ends 11-30; new users also get a 600 x 10K token first-time trial."
+     },
+     {
+      "name": "IteraCompute promotion",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "30M per month"
+       }
+      ],
+      "body": "Self-hosted Qwen3.8 27B, up to 3000 x 10K token per account per month, 160K TPM, no credit card (email or Google login).",
+      "meta": "Note: ends at 0:00 Pacific time on 11-24; register early to hold quota if long-term use is planned, terms may go paid after expiry."
+     },
+     {
+      "name": "OVHcloud AI Endpoints",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "Fully anonymous"
+       }
+      ],
+      "body": "Real endpoint oai.endpoints.kepler.ai.cloud.ovh.net, no authentication needed; gpt-oss-120b, Qwen3.8, Llama-3.3-70B, Mistral tested available.",
+      "meta": "Note: the anonymous tier is about 2 calls/minute, suitable for low-frequency manual use and testing, do not send sensitive data."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "17 unique gateways all alive, no new expiries",
+    "picks": [],
+    "extra": [
+     "Keyless / public gateways",
+     "Key-required gateways"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "55 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Security view",
+     "Growth view",
+     "Cost view",
+     "Monetization view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Mirage disproved: a local 127.0.0.1 session-reuse tool, not a public gateway; the author self-describes it as gray-area, only 2 stars, code stopped updating at the end of August; not listed, not recommended to run.",
+     "Requires signup, testing pending resources: CLōD, AnyAPI, Zro, OpenTyphoon, LG K-EXAONE, FreeInference, BazaarLink, dreamprompting. No residential or SMS-receiving resources available, untested entries are not listed.",
+     "Expiry reminder: IteraCompute 11-24 (7 days left); Qiniu Conatus, SCNet 11-30; Tencent TokenHub until 12-31. 11 existing expiries, no new ones today."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17199
+ },
+ "2026-11-18": {
+  "date": "2026-11-18",
+  "title": "Free Quota Daily - 2026-11-18",
+  "entry_count": 56,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first",
+    "picks": [
+     {
+      "name": "JarvisClaw anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "new",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "No key"
+       }
+      ],
+      "body": "base https://api.jarvisclaw.ai/v1; the free tier only accepts auto/free requests without the Authorization header; call with raw HTTP, the OpenAI SDK forces a key and gets 401.",
+      "meta": "Limit: per-IP rate limit, exact RPM not disclosed officially; auto/free routes to shared-pool open-source models (tested hit nemotron-3.5-bolt), third-party 30-day uptime 100%, do not send sensitive data."
+     },
+     {
+      "name": "free-ai anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "No review"
+       }
+      ],
+      "body": "base https://api.keyaifreeapi.com/v1, api_key takes any string; tested today, the English/Japanese/Spanish/Persian four frontends share one backend, inference 200.",
+      "meta": "Limit: 1 call/second, 2 concurrency, 10K calls or 1000 x 10K token per day, 32k context; operator is opaque, no SLA, do not send sensitive data."
+     },
+     {
+      "name": "Qiniu Conatus Free",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "100M daily after real-name"
+       }
+      ],
+      "body": "100M token free daily after real-name verification (reset at 0:00, no carryover), OpenAI compatible, covers 50+ models including DeepSeek, Kimi, Claude, Gemini.",
+      "meta": "Note: real-name required, campaign ends 11-30; new users also get a 600 x 10K token first-time trial."
+     },
+     {
+      "name": "IteraCompute promotion",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "30M per month"
+       }
+      ],
+      "body": "Self-hosted Qwen3.8 27B, up to 3000 x 10K token per account per month, 160K TPM, no credit card (email or Google login).",
+      "meta": "Note: ends at 0:00 Pacific time on 11-24; register early to hold quota if long-term use is planned, terms may go paid after expiry."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "17 unique gateways all alive, no new expiries",
+    "picks": [],
+    "extra": [
+     "Keyless / public gateways",
+     "Key-required gateways"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "56 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Product view",
+     "Security view",
+     "Growth view",
+     "Cost view",
+     "Monetization view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Requires signup, testing pending resources: Enrai, CLōD, AnyAPI, Zro, OpenTyphoon, LG K-EXAONE, FreeInference, BazaarLink, dreamprompting. No residential or SMS-receiving resources available, untested entries are not listed.",
+     "Expiry reminder: IteraCompute 11-24 (6 days left); Qiniu Conatus, SCNet 11-30; Tencent TokenHub until 12-31. 11 existing expiries, no new ones today.",
+     "Local tools not listed: Mirage, Token-Free Gateway and similar tools read the local browser session and may violate the ToS leading to bans; kept only as automation-route observation."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17409
+ },
+ "2026-11-19": {
+  "date": "2026-11-19",
+  "title": "Free Quota Daily - 2026-11-19",
+  "entry_count": 57,
+  "sections": [
+   {
+    "no": "01",
+    "title": "Top picks today",
+    "sub": "Conclusion first",
+    "picks": [
+     {
+      "name": "LLM7 anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "new",
+        "text": "New today"
+       },
+       {
+        "cls": "free",
+        "text": "No card, no phone"
+       }
+      ],
+      "body": "base https://api.llm7.io/v1, api_key takes the literal unused; use model=fast or default to route to free open-source models (tested mistral-Nemo).",
+      "meta": "Limit: anonymous 30 RPM; gpt-oss:20b, gemma-3-27b are anonymous; paid flagship models return 401 anonymously and need an email token, do not send sensitive data."
+     },
+     {
+      "name": "free-ai anonymous keyless gateway",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "No key"
+       },
+       {
+        "cls": "hot",
+        "text": "No review, six frontends"
+       }
+      ],
+      "body": "base https://api.keyaifreeapi.com/v1, api_key any string; tested today, six frontends share one backend, inference 200.",
+      "meta": "Limit: 1 call/second, 2 concurrency, 10K calls or 1000 x 10K token per day, 32k context; operator is opaque, no SLA, do not send sensitive data."
+     },
+     {
+      "name": "Qiniu Conatus Free",
+      "tags": [
+       {
+        "cls": "free",
+        "text": "100M daily after real-name"
+       }
+      ],
+      "body": "100M token free daily after real-name verification (reset at 0:00, no carryover), OpenAI compatible, covers 50+ models including DeepSeek, Kimi, Claude, Gemini.",
+      "meta": "Note: real-name required, campaign ends 11-30; the correct model path is /v1/models (a 404 on the root path is normal)."
+     },
+     {
+      "name": "IteraCompute promotion",
+      "tags": [
+       {
+        "cls": "hot",
+        "text": "30M per month"
+       }
+      ],
+      "body": "Self-hosted Qwen3.8 27B, up to 3000 x 10K token per account per month, 160K TPM, no credit card (email or Google login).",
+      "meta": "Note: ends at 0:00 Pacific time on 11-24; register early to hold quota if long-term use is planned, terms may go paid after expiry."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "no": "02",
+    "title": "Gateway health check",
+    "sub": "17 unique gateways all alive, no new expiries",
+    "picks": [],
+    "extra": [
+     "Keyless / public gateways",
+     "Key-required gateways"
+    ]
+   },
+   {
+    "no": "03",
+    "title": "Data breakdown",
+    "sub": "57 cumulative entries",
+    "picks": [],
+    "extra": []
+   },
+   {
+    "no": "04",
+    "title": "Ideas and suggestions today",
+    "sub": "Based on Prompt Methodology",
+    "picks": [],
+    "extra": [
+     "Operations view",
+     "Product view",
+     "Growth view",
+     "Security view",
+     "Cost view"
+    ]
+   },
+   {
+    "no": "05",
+    "title": "Unconfirmed and expired",
+    "sub": "Review queue and retired items",
+    "picks": [],
+    "extra": [
+     "Requires signup, testing pending resources: Enrai, CLōD, AnyAPI, Zro, OpenTyphoon, LG K-EXAONE, FreeInference, BazaarLink, dreamprompting. No residential or SMS-receiving resources available, untested entries are not listed.",
+     "Expiry reminder: IteraCompute 11-24 (5 days left); Qiniu Conatus, SCNet 11-30; Tencent TokenHub until 12-31. 11 existing expiries, no new ones today.",
+     "Web chat / local tools not listed: LibreClaude, AIFreeForever have no standalone API; local session-reuse tools such as Mirage may violate the ToS leading to bans, kept only as automation-route observation."
+    ]
+   }
+  ],
+  "picks_total": 4,
+  "bytes": 17426
+ }
+}

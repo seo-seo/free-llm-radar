@@ -42,10 +42,17 @@ def _tokens(block):
 
 
 _root = _re.search(r":root\{([^}]*)\}", _css).group(1)
-_light = _css.split("prefers-color-scheme:light")[1]
-_light = _light[_light.index("{"):_light.index("}")]
-DARK = _tokens(_root)
-LIGHT = _tokens(_root + _light)
+# 2026-12-27 起：:root 为浅色（Apple 光面优先），深色在 prefers-color-scheme:dark 块里覆盖
+if "prefers-color-scheme:dark" in _css:
+    _dark = _css.split("prefers-color-scheme:dark")[1]
+    _dark = _dark[_dark.index("{"):_dark.index("}")]
+    LIGHT = _tokens(_root)
+    DARK = _tokens(_root + _dark)
+else:
+    _light = _css.split("prefers-color-scheme:light")[1]
+    _light = _light[_light.index("{"):_light.index("}")]
+    DARK = _tokens(_root)
+    LIGHT = _tokens(_root + _light)
 DARK_PAL, LIGHT_PAL = DARK, LIGHT
 PAIRS = [("fg", "bg"), ("fg2", "bg"), ("fg3", "bg"), ("fg", "bg2"), ("fg2", "bg2"),
          ("fg2", "bg3"), ("fg", "bg3"), ("ac", "bg"), ("ac", "bg2"), ("ac", "bg3"),

@@ -14,6 +14,14 @@ PROJ = os.path.dirname(ROOT)
 DATA = os.path.join(PROJ, "免费模型福利数据源.json")
 OVERLAP_FILE = os.path.join(ROOT, "data", "overlap.json")
 DAILY = os.path.join(HERE, "daily_index.json")
+
+# 日报正文英文锚稿：src/daily_en_part{1,2,3}.json（55 天全量），zh-cn/zh-tw 保留中文原文
+DAILY_EN = {}
+for _i in (1, 2, 3):
+    _p = os.path.join(HERE, "..", "src", f"daily_en_part{_i}.json")
+    if os.path.exists(_p):
+        with open(_p, encoding="utf-8") as _f:
+            DAILY_EN.update(json.load(_f))
 DIST = os.path.join(ROOT, "dist")
 BASE = "https://free.viviai.com"
 
@@ -108,153 +116,7 @@ def h2(text):
         return f'<h2><span class="secno">{m.group(1)}</span> {esc(_SECNO.sub("", text).strip())}</h2>'
     return f"<h2>{esc(text)}</h2>"
 
-CSS = """/* Hallmark · macrostructure: Ledger · tone: austere · anchor hue: 40 · surface: tinted · nav: N2 · footer: Ft1 · hero: Colophon · posture: restrained · shape: data ledger, hairlines over cards */
-/* Hallmark · gate 67 · provider acronyms (LLMTR and the like) are institution names, kept in caps but wrapped in <abbr> at render time, so the caps are a name and not a tracked label. Not waived: the gate is Floor; the markup is the fix. */
-:root{
---f-body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans Thai","Noto Sans Devanagari",sans-serif;
---f-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
---s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:20px;--s6:24px;--s8:32px;--s10:40px;--s12:48px;--s16:64px;--s20:80px;
---bg:#0b1220;--bg2:#111a2b;--bg3:#18233a;--fg:#e8eef7;--fg2:#a9b8cb;--fg3:#8698ad;
---line:#1f2c40;--line2:#2f3f58;--ac:#e0ad52;--ac2:#f0c983;--ok:#63e0a2;--no:#ff9a8a;--wa:#e8bd6d;--ln:#93bde0
-}
-@media (prefers-color-scheme:light){:root{--bg:#f6f9fc;--bg2:#eef3f9;--bg3:#e3eaf3;--fg:#0d253d;--fg2:#3b4e65;--fg3:#54687e;
---line:#e3e8ee;--line2:#c3cfdd;--ac:#855611;--ac2:#6b4510;--ok:#0f6b45;--no:#a3241a;--wa:#7a4a00;--ln:#0b4f82}}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{overflow-x:clip}
-body{background:var(--bg);color:var(--fg);font:15.5px/1.62 var(--f-body);-webkit-font-smoothing:antialiased;font-weight:400}
-a{color:var(--ln);text-decoration:none}
-a:hover{text-decoration:underline;text-underline-offset:3px}
-:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
-a:active,summary:active,.langs a:active{opacity:.7}
-.wrap{max-width:1080px;margin:0 auto;padding:0 var(--s6) var(--s20)}
-header.top{border-bottom:1px solid var(--line);padding:var(--s4) 0 var(--s3);margin-bottom:var(--s12)}
-.bar{display:flex;flex-wrap:wrap;gap:var(--s4);align-items:baseline;justify-content:space-between}
-.brand{font-size:17.5px;font-weight:420;color:var(--fg);letter-spacing:-.012em}
-.brand a{color:var(--fg)}
-.tagline{font-size:12.5px;color:var(--fg3);max-width:42ch;text-align:right}
-.spark{display:flex;gap:2px;align-items:flex-end;height:44px;margin:var(--s4) 0 var(--s2)}
-.sparkbar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%}
-.sparkbar i{display:block;background:var(--fg3);opacity:.55;min-height:2px}
-.sparkcap{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s4);font-size:12.5px;color:var(--fg3);margin:0 0 var(--s3)}
-.sparkcap span+span{padding-left:var(--s4);border-left:1px solid var(--line2)}
-nav.main{display:flex;flex-wrap:wrap;gap:var(--s5);font-size:13.5px}
-nav.main a{color:var(--fg2);border-bottom:1px solid transparent;padding-bottom:var(--s1)}
-nav.main a:hover{color:var(--fg);border-bottom-color:var(--line2);text-decoration:none}
-h1{font-size:clamp(31px,4.6vw,51px);line-height:1.06;font-weight:300;letter-spacing:-.028em;margin-bottom:var(--s4);text-wrap:balance;max-width:26ch}
-.lede{color:var(--fg2);font-size:17px;line-height:1.55;font-weight:380;max-width:60ch;margin-bottom:var(--s8)}
-h2{font-size:20px;font-weight:420;margin:var(--s10) 0 var(--s3);letter-spacing:-.015em;text-wrap:balance}
-h3{font-size:16px;font-weight:520;margin:var(--s6) 0 var(--s2);letter-spacing:-.008em;text-wrap:balance}
-p{color:var(--fg2);margin-bottom:var(--s3);max-width:70ch}
-strong,b{color:var(--fg);font-weight:560}
-.secno{display:block;font-size:12px;font-weight:600;color:var(--fg3);font-variant-numeric:tabular-nums;margin-bottom:var(--s1);letter-spacing:0}
-.count{display:inline-block;margin-left:var(--s3);font-variant-numeric:tabular-nums;color:var(--fg3);font-size:15px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(164px,1fr));gap:0;margin:var(--s6) 0 var(--s8);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
-.card{padding:var(--s4) var(--s5) var(--s4) 0;border:0;border-radius:0;background:none}
-.card + .card{border-left:1px solid var(--line);padding-left:var(--s5)}
-.card .k{font-size:12.5px;letter-spacing:0;text-transform:none;color:var(--fg3);font-weight:500;margin-bottom:var(--s1)}
-.card .v{font-size:29px;font-weight:340;line-height:1.1;color:var(--fg);font-variant-numeric:tabular-nums;letter-spacing:-.022em}
-.card .v.date{font-size:20px;font-weight:340;letter-spacing:-.012em}
-.card .v small{font-size:13px;font-weight:600;color:var(--fg2);margin-left:var(--s1)}
-.card .n{display:block;font-size:13px;color:var(--fg3);margin:0 0 var(--s3)}
-.note-x{font-size:12.5px;color:var(--fg3);margin-top:var(--s2);max-width:30ch}
-table{width:100%;border-collapse:collapse;margin:var(--s5) 0 var(--s6);font-size:13px}
-th,td{text-align:left;padding:var(--s2) var(--s3);border-bottom:1px solid var(--line);vertical-align:middle}
-
-td{font-size:13px;line-height:1.45}
-td .tag{border:0;padding:0;background:none;font-size:12.5px;font-weight:600;margin:0}
-th{font-size:12.5px;letter-spacing:0;text-transform:none;font-weight:500;color:var(--fg3);background:none;border-bottom:1px solid var(--line2);white-space:nowrap}
-td{color:var(--fg2);font-variant-numeric:tabular-nums}
-td b{color:var(--fg)}
-td.nm a{color:var(--fg);font-weight:500}
-td.nm a:hover{color:var(--ac2)}
-tbody tr:hover{background:var(--bg2)}
-.scroll{overflow-x:auto}
-.tag{display:inline-block;font-size:11.5px;font-weight:600;padding:1px var(--s2);border-radius:3px;margin:0 var(--s1) 0 0;border:1px solid;letter-spacing:0}
-.t-ok{color:var(--ok);border-color:currentColor}
-.t-no{color:var(--no);border-color:currentColor}
-.t-mid{color:var(--fg2);border-color:currentColor}
-.t-wa{color:var(--wa);border-color:currentColor}
-.t-nu{color:var(--fg3);border-color:var(--line2)}
-details{margin:0;border-top:1px solid var(--line);padding:0}
-details summary{cursor:pointer;font-size:14px;line-height:1.5;padding:var(--s3) 0 var(--s3) 0;list-style:none;display:flex;gap:var(--s3);align-items:baseline}
-details summary::-webkit-details-marker{display:none}
-details summary::before{content:"+";color:var(--fg3);font-variant-numeric:tabular-nums;font-weight:600}
-details[open] summary::before{content:"−"}
-details p{font-size:13.5px;line-height:1.6;padding-bottom:var(--s3);max-width:70ch}
-ul,ol{margin:0 0 var(--s5) 0;padding-left:var(--s5)}
-li{color:var(--fg2);margin-bottom:var(--s2)}
-.item{border:0;border-top:1px solid var(--line);border-radius:0;padding:var(--s4) 0;margin:0;background:none}
-.item h3{margin:0 0 var(--s1);font-size:16px}
-.item .meta{font-size:13px;color:var(--fg3);font-variant-numeric:tabular-nums}
-.note{background:none;border:1px solid var(--line);border-radius:0;padding:var(--s4) var(--s5);margin:var(--s5) 0;font-size:14.5px;color:var(--fg2);position:relative}
-.note::before{content:"";position:absolute;left:-1px;top:-1px;width:6px;height:6px;background:var(--ac)}
-.note.warn::before{background:var(--no)}
-.note.ok::before{background:var(--ok)}
-.note p:last-child{margin-bottom:0}
-.cnt{color:var(--fg3);font-variant-numeric:tabular-nums;font-weight:500;font-size:13px;margin:0 0 var(--s3)}
-.corr{position:relative;padding-left:var(--s5)}
-.corr::before{content:"";position:absolute;left:0;top:22px;width:6px;height:6px;background:var(--corr,var(--ac))}
-.corr .tag{margin-top:0}
-.corr h3{margin-bottom:var(--s2)}
-.itemh{font-size:17px;font-weight:420;margin:0 0 var(--s1);letter-spacing:-.012em}
-.meta{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);font-size:13px;color:var(--fg3);font-variant-numeric:tabular-nums}
-.meta span+span{padding-left:var(--s3);border-left:1px solid var(--line)}
-.qa{margin:var(--s4) 0 var(--s6);max-width:74ch}
-.qa dt{font-weight:520;color:var(--fg);padding-top:var(--s4);border-top:1px solid var(--line);font-size:15px}
-.qa dt:first-child{border-top:0;padding-top:0}
-.qa dd{color:var(--fg2);padding:var(--s2) 0 var(--s4);margin:0;font-size:14.5px;line-height:1.62}
-.metric{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);align-items:baseline;font-size:14px;margin:0 0 var(--s2);color:var(--fg2)}
-.metric span+span{padding-left:var(--s4);border-left:1px solid var(--line2)}
-.metalist{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);font-size:12.5px;color:var(--fg3)}
-.metalist span+span{position:relative;padding-left:var(--s5)}
-.metalist span+span::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:1px;background:var(--line2)}
-code{font-family:var(--f-mono);font-size:.88em;background:var(--bg3);border:1px solid var(--line);border-radius:3px;padding:1px var(--s1);color:var(--ac2)}
-pre{background:var(--bg2);border:1px solid var(--line);border-radius:0;padding:var(--s4);overflow-x:auto;font-size:12.5px;margin:var(--s4) 0}
-pre code{background:none;border:none;padding:0;color:var(--fg2)}
-.langs{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s3);margin:var(--s6) 0 0;align-items:baseline}
-.langs a{font-size:12.5px;color:var(--fg2);padding:0}
-.langs a.on{color:var(--fg);font-weight:650;text-decoration:underline;text-underline-offset:3px}
-.langs a:hover{color:var(--fg)}
-
-footer{border-top:1px solid var(--line);margin-top:var(--s16);padding-top:var(--s6);font-size:13px;color:var(--fg3)}
-footer p{font-size:13px;color:var(--fg3);max-width:74ch}
-.pager{display:flex;justify-content:space-between;gap:var(--s4);margin:var(--s8) 0 0;font-size:14px}
-.rtl{direction:rtl;text-align:right}
-.rtl .langs{direction:rtl}
-.rtl .card + .card{border-left:0;border-right:1px solid var(--line);padding-left:0;padding-right:var(--s5)}
-.rtl .metric span+span{border-left:0;border-right:1px solid var(--line2);padding-left:0;padding-right:var(--s4)}
-@media (min-width:721px){table.nw td:nth-child(n+2):nth-child(-n+8){white-space:nowrap}}
-table{width:100%}
-table td{vertical-align:top}
-table td:first-child,table th:first-child{min-width:150px}
-table td:last-child{min-width:120px}
-table .wide{white-space:normal!important;min-width:280px}
-@media (max-width:640px){
-body{font-size:15px;line-height:1.58}
-.wrap{padding:0 var(--s4) var(--s16)}
-h1{font-size:26px;line-height:1.2}
-.lede{font-size:15px;margin-bottom:var(--s6)}
-h2{margin-top:var(--s8)}
-.cards{grid-template-columns:1fr;margin-bottom:var(--s8)}
-.card{padding:var(--s2) 0}
-.card + .card{border-left:0;border-top:1px solid var(--line);padding-left:0}
-.card .v{font-size:21px}
-.card .v.date{font-size:18px}
-nav.main{gap:0 var(--s4);font-size:13px;margin-top:var(--s2)!important;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-nav.main::-webkit-scrollbar{display:none}
-nav.main a{white-space:nowrap}
-.brand{font-size:17px}
-header.top{margin-bottom:var(--s6);padding:var(--s3) 0 var(--s2)}
-table{font-size:12.5px;min-width:620px}
-bdi{white-space:nowrap}
-th,td{padding:var(--s2)}
-td{font-size:12.5px}
-.spark{height:34px}
-.pager{margin-top:var(--s6)}
-footer{margin-top:var(--s12)}
-}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-"""
+CSS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "theme.css"), encoding="utf-8").read()
 
 
 # ---------- 布局 ----------
@@ -289,7 +151,23 @@ def footer_meta(lang):
             + tail)
 
 
-def page(lang, path_after_lang, title, desc, body, jsonld=None, rtl=False):
+CAT_KEY = {
+    "/": "site_tagline", "/models/": "nav_models", "/daily/": "nav_daily",
+    "/overlap/": "nav_overlap", "/dead-ends/": "nav_dead", "/stale-claims/": "nav_stale",
+    "/methodology/": "nav_method",
+}
+
+
+def section_cat(lang, path_after_lang):
+    for pre, key in CAT_KEY.items():
+        if path_after_lang == pre or (pre != "/" and path_after_lang.startswith(pre)):
+            return t(lang, key)
+    if path_after_lang.startswith("/models/"):
+        return t(lang, "nav_models")
+    return t(lang, "site_name")
+
+
+def page(lang, path_after_lang, title, desc, body, jsonld=None, rtl=False, bare=False):
     d = t(lang, "site_name")
     # description 兜底：过短时补站点描述，保证各语种都够长
     desc = (desc or "").strip()
@@ -302,7 +180,26 @@ def page(lang, path_after_lang, title, desc, body, jsonld=None, rtl=False):
         for obj in (jsonld if isinstance(jsonld, list) else [jsonld]):
             ld += '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + "</script>\n"
     dirattr = ' dir="rtl"' if rtl else ""
-    return f"""<!DOCTYPE html>
+    nav = "".join([
+        f'<a href="/{lang}/">{esc(t(lang,"nav_home"))}</a>',
+        f'<a href="/{lang}/models/">{esc(t(lang,"nav_models"))}</a>',
+        f'<a href="/{lang}/daily/">{esc(t(lang,"nav_daily"))}</a>',
+        f'<a href="/{lang}/overlap/">{esc(t(lang,"nav_overlap"))}</a>',
+        f'<a href="/{lang}/dead-ends/">{esc(t(lang,"nav_dead"))}</a>',
+        f'<a href="/{lang}/stale-claims/">{esc(t(lang,"nav_stale"))}</a>',
+        f'<a href="/methodology/">{esc(t(lang,"nav_method"))}</a>',
+    ])
+    _cta = "" if (path_after_lang.startswith("/models") or path_after_lang.startswith("/licensing")) else (
+        f'<a class="btn sm" href="/{lang}/models/">{esc(t(lang,"nav_models"))}</a>')
+    subnav = "" if path_after_lang == "/" else (
+        '<div class="subnav"><div class="wrap">'
+        f'<span class="cat">{esc(section_cat(lang, path_after_lang))}</span>'
+        f'{_cta}'
+        '</div></div>')
+    main = body if bare else (
+        '<main><div class="wrap"><section style="padding-top:var(--s8)">'
+        + body + "</section></div></main>")
+    html_out = f"""<!DOCTYPE html>
 <html lang="{dict((s,h) for s,_,h,_ in LANGS)[lang]}"{dirattr}>
 <head>
 <meta charset="utf-8">
@@ -312,6 +209,8 @@ def page(lang, path_after_lang, title, desc, body, jsonld=None, rtl=False):
 <link rel="canonical" href="{canon}">
 {hreflang_block(path_after_lang)}
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
@@ -319,29 +218,20 @@ def page(lang, path_after_lang, title, desc, body, jsonld=None, rtl=False):
 <style>{CSS}</style>
 {ld}</head>
 <body class="{'rtl' if rtl else ''}">
-<div class="wrap">
-<header class="top">
-  <div class="bar">
-    <div class="brand"><a href="/{lang}/">{esc(d)}</a></div>
-  </div>
-  <nav class="main" style="margin-top:12px">
-    <a href="/{lang}/">{esc(t(lang,'nav_home'))}</a>
-    <a href="/{lang}/models/">{esc(t(lang,'nav_models'))}</a>
-    <a href="/{lang}/daily/">{esc(t(lang,'nav_daily'))}</a>
-    <a href="/{lang}/overlap/">{esc(t(lang,'nav_overlap'))}</a>
-    <a href="/{lang}/dead-ends/">{esc(t(lang,'nav_dead'))}</a>
-    <a href="/{lang}/stale-claims/">{esc(t(lang,'nav_stale'))}</a>
-    <a href="/methodology/">{esc(t(lang,'nav_method'))}</a>
-  </nav>
-</header>
-{body}
-<footer>
+<header class="gnav"><div class="wrap">
+  <a class="brand" href="/{lang}/">{esc(d)}</a>
+  <nav>{nav}</nav>
+</div></header>
+{subnav}
+{main}
+<footer><div class="wrap">
 {footer_meta(lang)}
-</footer>
-</div>
+{lang_switch(lang, path_after_lang)}
+</div></footer>
 </body>
 </html>
 """
+    return abbr_caps(html_out)
 
 
 def write(relpath, content):
@@ -495,6 +385,60 @@ def yn(lang, b):
 
 # ---------- 视图 ----------
 
+
+_SKIP_TAGS = {"style", "script", "code", "pre", "abbr", "textarea", "title", "kbd", "samp"}
+_CAPS_TOK = re.compile(r"(?<![A-Za-z0-9_&])([A-Z][A-Z0-9]{1,5})(?![A-Za-z0-9_;])")
+
+
+def abbr_caps(html):
+    """非拉丁文本里的全大写缩写包 <abbr>：既保住缩写的真名，也不让它冒充 uppercase 标签（gate 67）。"""
+    from html.parser import HTMLParser
+
+    class _W(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=False)
+            self.buf = []
+            self.depth = 0
+
+        def handle_starttag(self, tag, attrs):
+            self.buf.append(self.get_starttag_text())
+            if tag in _SKIP_TAGS:
+                self.depth += 1
+
+        def handle_startendtag(self, tag, attrs):
+            self.buf.append(self.get_starttag_text())
+
+        def handle_endtag(self, tag):
+            self.buf.append(f"</{tag}>")
+            if tag in _SKIP_TAGS:
+                self.depth = max(0, self.depth - 1)
+
+        def handle_data(self, data):
+            if self.depth == 0 and re.search(r"[^\x00-\x7f]", data):
+                data = _CAPS_TOK.sub(r"<abbr>\1</abbr>", data)
+            self.buf.append(data)
+
+        def handle_entityref(self, name):
+            self.buf.append(f"&{name};")
+
+        def handle_charref(self, name):
+            self.buf.append(f"&#{name};")
+
+        def handle_comment(self, data):
+            self.buf.append(f"<!--{data}-->")
+
+        def handle_decl(self, decl):
+            self.buf.append(f"<!{decl}>")
+
+        def handle_pi(self, data):
+            self.buf.append(f"<?{data}>")
+
+    w = _W()
+    w.feed(html)
+    w.close()
+    return "".join(w.buf)
+
+
 def view_home(lang, raw, daily, entries, rtl):
     live = [e for e in entries if e["status_key"] == "st_active"]
     days = daily["days"]
@@ -538,33 +482,54 @@ def view_home(lang, raw, daily, entries, rtl):
         ],
     }
 
+    # 画廊卡片：在架条目里取前 4 条，Apple 式大留白卡片
+    cards = []
+    for e in live[:4]:
+        days_live = e["live_days"]
+        meta_bits = [esc(t(lang, e["type_key"])), esc(t(lang, e["mode_key"]))]
+        cards.append(f"""<a class="gcard" href="/{lang}/models/{e['id']}/">
+<div class="rule">{esc(t(lang,'lbl_last_verified'))} {esc(e.get('last_verified') or '')}</div>
+<h3>{nm(e['short'])}</h3>
+<p>{' &middot; '.join(meta_bits)}</p>
+</a>""")
+
     body = f"""
+<section class="hero"><div class="wrap">
+<p class="eyebrow">{esc(t(lang,'lbl_last_verified'))} {esc(latest['date'])} &middot; {len(live)} {esc(t(lang,'lbl_instock'))}</p>
 <h1>{esc(t(lang,'h_home'))}</h1>
 <p class="lede">{esc(t(lang,'site_desc'))}</p>
-
-<div class="cards">
-  <div class="card"><div class="k">{esc(t(lang,'lbl_total'))}</div><div class="v"><bdi>{len(entries)}</bdi></div><div class="n"><bdi>{len(live)}</bdi> {esc(t(lang,'lbl_instock'))}</div></div>
-  <div class="card"><div class="k">{esc(t(lang,'lbl_days'))}</div><div class="v"><bdi>{n_days}</bdi></div><div class="n"><span dir="ltr"><bdi>{esc(days[0]['date'])}</bdi> - <bdi>{esc(latest['date'])}</bdi></span></div></div>
-  <div class="card"><div class="k">{esc(t(lang,'lbl_last_verified'))}</div><div class="v date"><bdi>{esc(latest['date'])}</bdi></div><div class="n">{esc(t(lang,'daily_entries'))}: {latest['entry_count']}</div></div>
+<div class="cta-row">
+<a class="btn" href="/{lang}/models/">{esc(t(lang,'nav_models'))}</a>
+<a class="btn ghost" href="/{lang}/daily/{latest['date']}/">{esc(t(lang,'nav_daily'))}</a>
 </div>
+</div></section>
 
+<section class="alt"><div class="wrap">
+<div class="stats">
+  <div class="stat"><div class="k">{esc(t(lang,'lbl_total'))}</div><div class="v"><bdi>{len(entries)}</bdi></div><div class="n"><bdi>{len(live)}</bdi> {esc(t(lang,'lbl_instock'))}</div></div>
+  <div class="stat"><div class="k">{esc(t(lang,'lbl_days'))}</div><div class="v"><bdi>{n_days}</bdi></div><div class="n"><span dir="ltr"><bdi>{esc(days[0]['date'])}</bdi> - <bdi>{esc(latest['date'])}</bdi></span></div></div>
+  <div class="stat"><div class="k">{esc(t(lang,'lbl_last_verified'))}</div><div class="v date"><bdi>{esc(latest['date'])}</bdi></div><div class="n">{esc(t(lang,'daily_entries'))}: {latest['entry_count']}</div></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
 <h2>{esc(t(lang,'h_models'))}</h2>
-<p class="n">{esc(t(lang,'since_note'))}</p>
-<div class="scroll"><table class="nw">
-<thead><tr><th>{esc(t(lang,'lbl_provider'))}</th><th>{esc(t(lang,'lbl_type'))}</th><th>{esc(t(lang,'lbl_quota'))}</th><th>{esc(t(lang,'lbl_in_stock_days'))}</th><th>{esc(t(lang,'lbl_last_verified'))}</th></tr></thead>
-<tbody>{''.join(rows)}</tbody></table></div>
-<p><a href="/{lang}/models/">{esc(t(lang,'nav_models'))}</a></p>
+<div class="gallery">{''.join(cards)}</div>
+<p style="margin-top:var(--s5)"><a class="link" href="/{lang}/models/">{esc(t(lang,'nav_models'))}</a></p>
+</div></section>
 
+<section class="alt"><div class="wrap">
 <h2>{esc(t(lang,'h_daily'))}</h2>
-{chart}
-<p><a href="/{lang}/daily/">{esc(t(lang,'nav_daily'))}</a> <a class="sub" href="/{lang}/daily/{latest['date']}/">{esc(latest['date'])}</a></p>
-
-<h2>{esc(t(lang,'h_dead'))}</h2>
-<p>{esc(t(lang,'dead_intro'))}</p>
+<div class="panel sig"><div class="scroll">{chart}</div></div>
+<p><a class="link" href="/{lang}/daily/">{esc(t(lang,'nav_daily'))}</a></p>
+<h2 style="margin-top:var(--s7)">{esc(t(lang,'h_dead'))}</h2>
 <p class="metric"><span><b>{dead_n}</b> {esc(t(lang,'dead_stat_gone'))}</span><span><b>{flip_n}</b> {esc(t(lang,'dead_stat_revived'))}</span></p>
-<p><a href="/{lang}/dead-ends/">{esc(t(lang,'nav_dead'))}</a></p>
+<p><a class="link" href="/{lang}/dead-ends/">{esc(t(lang,'nav_dead'))}</a></p>
+</div></section>
+
+<section><div class="wrap">
 {faq_html}
-{lang_switch(lang, "/")}
+</div></section>
 """
     ld = {
         "@context": "https://schema.org",
@@ -580,7 +545,7 @@ def view_home(lang, raw, daily, entries, rtl):
     }
     if faq_ld:
         ld = {"@context": "https://schema.org", "@graph": [ld, faq_ld]}
-    return page(lang, "/", f"{t(lang,'site_tagline')} · {t(lang,'site_name')}", t(lang, "site_desc"), body, ld, rtl)
+    return page(lang, "/", f"{t(lang,'site_tagline')} · {t(lang,'site_name')}", t(lang, "site_desc"), body, ld, rtl, bare=True)
 
 
 def view_models(lang, entries, rtl):
@@ -664,14 +629,13 @@ def view_entry(lang, e, rtl):
 
     body = f"""
 <p style="font-size:13.5px"><a href="/{lang}/models/">← {esc(t(lang,'nav_models'))}</a></p>
-<h1>{esc(e['short'])}</h1>
-<p class="lede">{esc(e['name'])}</p>
-<p><a href="{esc(e.get('url') or '#')}" rel="nofollow noopener">{esc(e.get('url') or '')}</a></p>
+<h1>{esc(e['name'])}</h1>
+<p class="lede" dir="ltr"><a href="{esc(e.get('url') or '#')}" rel="nofollow noopener">{esc(e.get('url') or '')}</a></p>
 <div class="scroll"><table class="nw"><tbody>{rows}</tbody></table></div>
-<h3>{esc(t(lang,'lbl_notes'))}</h3>
-<pre><code>{notes or esc(t(lang,'unknown'))}</code></pre>
+<h2>{esc(t(lang,'lbl_notes'))}</h2>
+<div class="notes">{notes or esc(t(lang,'unknown'))}</div>
 <p style="font-size:12.5px;color:var(--fg3)">{esc(t(lang,'translated_note'))}</p>
-<h3>{esc(t(lang,'lbl_sources'))}</h3>
+<h2>{esc(t(lang,'lbl_sources'))}</h2>
 <ul>{src_html}</ul>
 {lang_switch(lang, f"/models/{e['id']}/")}
 """
@@ -691,7 +655,8 @@ def view_daily_index(lang, daily, rtl):
     days = list(reversed(daily["days"]))
     items = []
     for d in days:
-        top = d["sections"][0]["picks"][0]["name"] if d["sections"] and d["sections"][0]["picks"] else ""
+        _src = d if lang in ("zh-cn", "zh-tw") else DAILY_EN.get(d["date"], d)
+        top = _src["sections"][0]["picks"][0]["name"] if _src["sections"] and _src["sections"][0]["picks"] else ""
         items.append(f"""<div class="item"><h2 class="itemh"><a href="/{lang}/daily/{d['date']}/">{esc(d['date'])}</a></h2>
 <div class="meta"><span>{esc(t(lang,'daily_entries'))} <b>{d['entry_count'] or '0'}</b></span>{('<span>' + esc(top) + '</span>') if top else ''}</div></div>""")
     body = f"""
@@ -703,7 +668,22 @@ def view_daily_index(lang, daily, rtl):
     return page(lang, "/daily/", f"{t(lang,'h_daily')} · {t(lang,'site_name')}", t(lang, "daily_index_title"), body, None, rtl)
 
 
+def _daily_text(lang, day):
+    """zh-cn/zh-tw 用中文原文；其余语种用英文锚稿，缺失时回退中文并靠 note 说明。"""
+    if lang in ("zh-cn", "zh-tw"):
+        return day, None
+    en = DAILY_EN.get(day["date"])
+    return (en, "en") if en else (day, None)
+
+
 def view_daily_day(lang, day, prev_d, next_d, rtl):
+    src, src_kind = _daily_text(lang, day)
+    day_src = dict(day)
+    if src is not day:
+        day_src = dict(day)
+        for k in ("sections",):
+            day_src[k] = src.get(k, day[k])
+    day = day_src
     secs = []
     for s in day["sections"]:
         if not s["title"]:
@@ -729,8 +709,8 @@ def view_daily_day(lang, day, prev_d, next_d, rtl):
     body = f"""
 <p style="font-size:13.5px"><a href="/{lang}/daily/">← {esc(t(lang,'nav_daily'))}</a></p>
 <h1>{esc(day['date'])}</h1>
-<p class="lede">{esc(t(lang,'daily_entries'))}: <b>{day['entry_count'] or '—'}</b> · {esc(t(lang,'date_label'))} {esc(day['date'])}</p>
-<div class="note">{esc(t(lang,'zh_source_note'))}</div>
+<p class="lede">{esc(t(lang,'daily_entries'))}: <b>{day['entry_count'] or '—'}</b></p>
+{('<div class="note">' + esc(t(lang,'zh_source_note')) + '</div>') if lang in ("zh-cn","zh-tw") else ('' if lang == "en" else '<div class="note">' + esc(t(lang,'english_only')) + '</div>')}
 {''.join(secs)}
 {''.join(pager)}
 {lang_switch(lang, f"/daily/{day['date']}/")}
@@ -1007,17 +987,9 @@ def view_method():
 </ul>
 <p style="margin-top:24px"><a href="/en/">← Free LLM Radar</a></p>
 """
-    return f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Method · Free LLM Radar</title>
-<meta name="description" content="How free.viviai.com verifies free LLM API quotas: probe first, read the body, two sources, count the days.">
-<link rel="canonical" href="{BASE}/methodology/">
-{hreflang_block("/methodology/")}
-<style>{CSS}</style></head>
-<body><div class="wrap"><header class="top"><div class="bar"><div class="brand"><a href="/en/" style="color:inherit">Free LLM Radar</a> <span>·</span> which quotas are still live</div></div></header>
-{body}
-<footer>{footer_meta("en")}</footer></div></body></html>
-"""
+    return page("en", "/methodology/", f"Method · {t('en','site_name')}",
+                "How free.viviai.com verifies free LLM API quotas: probe first, read the body, two sources, count the days.",
+                body)
 
 
 def view_licensing():
@@ -1061,25 +1033,14 @@ def view_licensing():
 <h2>Attribution</h2>
 <p>For any use of the recent snapshot: <code>Source: Free LLM Radar, free.viviai.com (verified YYYY-MM-DD)</code></p>
 
-<h2>中文说明</h2>
-<p>分层授权：<b>代码 MIT</b>；<b>近 7 天快照 CC BY 4.0</b>（可商用，需署名）；<b>全量历史时间序列与 API 需单独书面授权</b>。免费额度表的单次快照会在一周内失效，真正有商业价值的是「变化记录」与「在架天数分布」，因此仅历史层收费。本站不分发任何 API Key。</p>
-
 <h2>Contact</h2>
 <p>Licence enquiries: the contact address on <a href="https://viviai.com">viviai.com</a>.</p>
 
 <p style="margin-top:24px"><a href="/en/">← Free LLM Radar</a> · <a href="/methodology/">Method</a></p>
 """
-    return f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Licensing · Free LLM Radar</title>
-<meta name="description" content="Layered licence for free.viviai.com: code MIT, recent snapshots CC BY 4.0, full history and API by written licence.">
-<link rel="canonical" href="{BASE}/licensing/">
-{hreflang_block("/licensing/")}
-<style>{CSS}</style></head>
-<body><div class="wrap"><header class="top"><div class="bar"><div class="brand"><a href="/en/" style="color:inherit">Free LLM Radar</a> <span>·</span> licensing</div></div></header>
-{body}
-<footer>{footer_meta("en")}</footer></div></body></html>
-"""
+    return page("en", "/licensing/", f"Licensing · {t('en','site_name')}",
+                "Layered licence for free.viviai.com: code MIT, recent snapshots CC BY 4.0, full history and API by written licence.",
+                body)
 
 
 # ---------- 输出 ----------
