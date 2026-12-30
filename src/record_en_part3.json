@@ -250,5 +250,82 @@
   "credibility": "High",
   "supply_chain": "official gateway, model from Recursive",
   "notes": "[12-26 self-test] POST without key -> 200. The same family's recursive/flint-v1.1 (without :free) is a paid tier; the old entry's Flint 40B Free is no longer in the callable lists of opencode and kilo, judged model_retired and replaced by 1.1."
+ },
+ "fm-261227-112": {
+  "name": "Kilo free pool addition: openrouter/free (routes into the OpenRouter free pool, tested 200)",
+  "region": "Global",
+  "credibility": "Medium",
+  "supply_chain": "Kilo gateway -> OpenRouter free model pool -> upstream provider, two levels of forwarding; model identity only visible in the response model field",
+  "notes": "[12-27 self-test] POST model=openrouter/free -> 200 (961 B, 2.0 s); the response model field fell back to nvidia/nemotron-3.5-super-vl:free, so it picks an upstream by availability instead of pinning one model. Same-day control: liquid/lfm-3-1.7b:free -> 503 upstream connect error (200 on 12-26), upstream flapping. Kilo no longer publishes limits, and any Authorization header has been rejected since 12-18."
+ },
+ "fm-261228-113": {
+  "name": "flm community keyless gateway (single auto model, live quota ledger in the response)",
+  "region": "Global",
+  "credibility": "Low",
+  "supply_chain": "community relay run by an individual, no company entity; underlying model not disclosed, upstream provider unverifiable; no sign of dependency poisoning",
+  "notes": "2026-12-28 local test: GET /v1/models -> 200/373 B with one model, auto; POST /v1/chat/completions (model=auto, max_tokens=8) -> 200/500 B/2.9 s, returned the two letters OK. The response carries a rate_limit block: scope=ip, 60/min, 20,000/day, 10,000,000 tokens/day, with remaining and reset_seconds. day.remaining was 19,994 at test time, so other users had already spent 6 calls that day and the service is active. Context window and model identity are not published; model is always auto."
+ },
+ "fm-261228-114": {
+  "name": "Vaaya free LLM API (key in exchange for a GitHub account older than 90 days, 200k tokens/day)",
+  "region": "Global",
+  "credibility": "Medium",
+  "supply_chain": "small independent platform, open-weight models, no supply-chain anomaly seen",
+  "notes": "Official terms: 200,000 tokens/day and 30 requests/min; models GPT-OSS 120B, GPT-OSS 20B, DeepSeek V4.1 Flash, Gemma 4 26B (image input); the same key also covers speech synthesis, transcription and embeddings; quota resets at IST midnight (18:30 UTC). Gate: each key must be bound to a GitHub account registered more than 90 days ago. The vendor says the free tier lasts as long as it can afford it, which makes it a revocable promise."
+ },
+ "fm-261228-115": {
+  "name": "Kenari free tier (9 :free models, 50 requests/day, kn- key required)",
+  "region": "Global",
+  "credibility": "Medium",
+  "supply_chain": "independent aggregator, open-weight models, nothing unusual seen",
+  "notes": "Third-party test: accounts with no top-up get 50 requests/day and 5 requests/min across 9 :free models (nemotron-3-5-lightning:free with 1M context, glm-4-7-flash:free and others); no credit card. Anonymous calls return 401 missing authorization, so an email or Google signup is needed to get a kn- key. Our 2026-12-28 probe of api.kenari.dev/v1/models returned 404 KenariRoutingException/1003 (the host resolves, the route does not), so the endpoint is still unpinned."
+ },
+ "fm-261228-116": {
+  "name": "Nutrient AI Gateway, $5 of free usage per month (includes OCR and document AI models)",
+  "region": "Global",
+  "credibility": "Medium",
+  "supply_chain": "commercial document-AI vendor running its own gateway, not a reseller",
+  "notes": "Official terms: $5 of usage per month, no card required, shared across all Nutrient APIs; models nutrient-s / nutrient-m / nutrient-l / nutrient-embedding. Our 2026-12-28 GET /ai/v1/models without a key returned 401 invalid_api_key, so the endpoint exists and needs auth. The vendor does not publish how many tokens $5 buys, so this is a dollar allowance, not a request allowance."
+ },
+ "fm-261228-117": {
+  "name": "Sakura AI Engine base-model free plan (3,000 chats a month)",
+  "region": "Japan",
+  "credibility": "High",
+  "supply_chain": "cloud vendor running its own inference service, first-party documentation",
+  "notes": "Official manual for the free plan: chat completions 3,000 per month, embeddings 10,000 per month, audio transcriptions 50 per month, audio speech 50 per month; the vendor states plainly that a 429 can still appear below the free cap and to retry after a few minutes. Auth uses an AccountToken in the form of a UUID plus a secret, shown once only."
+ },
+ "fm-261229-118": {
+  "name": "Public AI Inference Utility ($2 starting credit, 100 RPM, sovereign open models)",
+  "region": "Global (Swiss and Singapore sovereign-model hosting: SEA-LION, Apertus, Bielik)",
+  "credibility": "Medium-high: our own catalogue test 200/1,695 B with nine priced models, matching an independent third-party test on 12-23",
+  "supply_chain": "operated by entities around the Swiss Public AI initiative; models come from AI Singapore (SEA-LION), Swiss AI (Apertus) and speakleash (Bielik); upstream provider and hosting chain are not disclosed publicly",
+  "notes": "2026-12-29 local test: GET /v1/models -> 200/1,695 B, nine models, every one carrying a pricing field ($0.10 to $0.82 per 1M input). $2 one-off starting credit, metered billing, no permanently zero-priced model, so this is an advance rather than a free tier. 100 RPM per key. A third-party test on 12-23 saw the same nine ids and the same $2 credit."
+ },
+ "fm-261229-119": {
+  "name": "Nebius AI Builder Program ($25 Token Factory credit plus $25 Tavily credit, 90 days)",
+  "region": "Global (European cloud vendor Nebius; email verification required, disposable domains blocked)",
+  "credibility": "Medium-high: official program page and terms, a Korean third-party write-up matching line by line, and our own 401 probe",
+  "supply_chain": "Nebius runs Token Factory itself (European GPU cloud), Tavily is a partner search API; credit is issued as promo codes",
+  "notes": "Official terms: after signup and email verification you get $25 of Token Factory inference plus $25 of Tavily partner credit, expiring in 90 days, non-refundable and non-transferable; one account per email, disposable domains blocked, company and education addresses preferred, personal addresses may go to manual review. Our 2026-12-29 probe: api.studio.nebius.ai/v1/models -> 401/64 B and api.tokenfactory.nebius.com/v1/models -> 401/64 B (endpoint exists, needs a key)."
+ },
+ "fm-261229-120": {
+  "name": "AgentRouter (daily check-in for $25 of coding credit, $50 per referral)",
+  "region": "Global (unreachable from our mainland China egress, suspected regional refusal)",
+  "credibility": "Low: single third-party directory listing, our egress cannot reach it so nothing could be rechecked",
+  "supply_chain": "operator and upstream provider not disclosed; being unreachable also means its catalogue and response structure could not be audited",
+  "notes": "A third-party directory noted on 12-18: $25 of coding credit per daily check-in, $50 per referral, no card. Our 2026-12-29 probe: agentrouter.ai and api.agentrouter.ai/v1/models both 503/98 B with the body upstream connect error and remote connection failure. That is not the 4.06 s / 91 B link timeout: our side connected and the far side dropped it, which looks like an IP or region refusal. The domain resolves but the API is unreachable, so both the credit and its durability are unverified."
+ },
+ "fm-261229-121": {
+  "name": "Jina AI, 10M tokens for a new key (shared across Reader, Embeddings, Reranker and Classifier)",
+  "region": "Global (unreachable from our egress, not tested)",
+  "credibility": "Low: one third-party directory only, our egress cannot reach it, and this is not a site outage",
+  "supply_chain": "Jina runs its own models and infrastructure (self-built embeddings and reranker), not a reseller, so supply-chain risk is low",
+  "notes": "A third-party directory noted on 11-23: each new API key gets 10M tokens, one-off, shared across Reader, Embeddings, Reranker and Classifier. Our three 2026-12-29 GETs of api.jina.ai/v1/models all returned 503/91 B/4.05 s, the same signature as our failures against OpenAI and Gemini, so we judge our own egress unreachable rather than a site fault; the credit is untested."
+ },
+ "fm-261229-122": {
+  "name": "OpenAI API credit bundled with a ChatGPT subscription (monthly, claimable into an API org)",
+  "region": "Global (OpenAI first-party, requires an existing paid ChatGPT subscription)",
+  "credibility": "High: the table in OpenAI's own help centre, consistent across the English, Japanese, Portuguese and Simplified Chinese versions",
+  "supply_chain": "OpenAI's own API; the credit is a subscription entitlement rather than a third-party giveaway, so there is no reseller risk",
+  "notes": "Official help-centre table: the Pro $100 tier gets $100 of API credit per month, the $200 tier $200, the $500 tier $500; Business Standard gets $20 per paid seat and Premium $100 per seat, capped at $500 per workspace per month. Conditions: billing at least 7 days old, API org linked to the same email; unused credit expires at the end of the billing cycle; it does not raise ChatGPT or Codex usage and does not enter a personal credit balance. The first cycle is prorated by remaining days. Our 2026-12-29 probe of api.openai.com/v1/models was 503/91 B/4.08 s, egress unreachable, so no live call was made."
  }
 }

@@ -565,3 +565,9 @@ for _m in ("pages_en", "pages_zh", "pages_ja_ko", "pages_es_fr",
     for _l, _kv in _mod.PAGES.items():
         T.setdefault(_l, {}).update(_kv)
 del _m
+
+# ---------- 代价与判定页用词（2026-12-30） ----------
+from i18n_cost import COST_T as _COST  # noqa: E402
+for _l, _kv in _COST.items():
+    T.setdefault(_l, {}).update(_kv)
+del _l, _kv

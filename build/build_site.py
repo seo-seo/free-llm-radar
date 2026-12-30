@@ -56,7 +56,8 @@ TYPE_MAP = {"免密网关": "ty_keyless", "注册免费层": "ty_register",
             "福利活动": "ty_promo", "聚合项目": "ty_aggregator"}
 MODE_MAP = {"速率受限": "fm_rate_limited", "一次": "fm_onetime",
             "限时": "fm_limited_time", "永久": "fm_permanent"}
-STATUS_MAP = {"有效": "st_active", "失效": "st_retired", "波动": "st_flapping"}
+STATUS_MAP = {"有效": "st_active", "失效": "st_retired", "波动": "st_flapping",
+              "待核实": "st_unverified"}
 TOS_MAP = {"低": "tos_low", "中": "tos_mid", "高": "tos_high"}
 
 
@@ -155,6 +156,7 @@ CAT_KEY = {
     "/": "site_tagline", "/models/": "nav_models", "/daily/": "nav_daily",
     "/overlap/": "nav_overlap", "/dead-ends/": "nav_dead", "/stale-claims/": "nav_stale",
     "/methodology/": "nav_method",
+    "/payoff/": "nav_payoff",
 }
 
 
@@ -187,6 +189,7 @@ def page(lang, path_after_lang, title, desc, body, jsonld=None, rtl=False, bare=
         f'<a href="/{lang}/overlap/">{esc(t(lang,"nav_overlap"))}</a>',
         f'<a href="/{lang}/dead-ends/">{esc(t(lang,"nav_dead"))}</a>',
         f'<a href="/{lang}/stale-claims/">{esc(t(lang,"nav_stale"))}</a>',
+        f'<a href="/{lang}/payoff/">{esc(t(lang,"nav_payoff"))}</a>',
         f'<a href="/methodology/">{esc(t(lang,"nav_method"))}</a>',
     ])
     _cta = "" if (path_after_lang.startswith("/models") or path_after_lang.startswith("/licensing")) else (
@@ -316,6 +319,7 @@ def load():
         e["short"] = short_name(e["name"])
         e["type_key"] = norm_type(e.get("type"))
         e["mode_key"] = norm_mode(e.get("free_mode"))
+        e["cost_key"] = e.get("cost_profile") or "open"
         e["status_key"] = norm_status(e.get("status"))
         e["tos_key"] = norm_tos((e.get("tos_risk") or {}).get("level"))
         e["key_b"] = norm_bool(e.get("key_required"))
@@ -381,6 +385,57 @@ def lv(v, lang):
 
 def yn(lang, b):
     return {"yes": t(lang, "yes"), "no": t(lang, "no")}.get(b, t(lang, "unknown"))
+
+
+
+_CJK_RUN = re.compile(r"[\u3000-\u303f\u4e00-\u9fff\uff00-\uffef]+")
+
+
+def zh_clean(s):
+    """非中文页用的字段清洗：摘掉中文与全角标点，保留数字、型号、ASCII。
+
+    数据里的 upstream_endpoint 与限额常带中文注释（"200000（token/日）"、
+    "未定位（app.kenari.dev 为应用域）"）。直接铺到外语页就是夹中文，
+    整句删掉又会让读者以为没有数。只留能跨语言读的那部分。
+    """
+    s = _CJK_RUN.sub(" ", str(s or ""))
+    s = re.sub(r"\s+", " ", s).strip(" ,;:·—-/()[]")
+    return s
+
+
+def field(lang, s, dash="—"):
+    """zh 语种原样，其它语种清洗后回退到破折号。"""
+    if lang in ("zh-cn", "zh-tw"):
+        return str(s or dash)
+    return zh_clean(s) or dash
+
+
+def tv_or(lang, key, zh_val, alt_val):
+    """有译文用译文；没有时中文页给中文原稿，外语页给已本地化的替代值。"""
+    v = (T.get(lang) or {}).get(key) or (T.get("en") or {}).get(key)
+    if v:
+        return v
+    return (zh_val or alt_val) if lang in ("zh-cn", "zh-tw") else (alt_val or "")
+
+
+def cost_text(lang, e):
+    """领取代价：档位标签 + 只在有文档出处时挂金额。
+
+    金额为空就只显示档位，不猜数字——「$5 额度」和「冻结 $30」是两件事，
+    混成一个数字会让读者以为免费层都一样便宜。
+    """
+    k = e.get("cost_key") or "open"
+    n = None
+    if k == "freeze":
+        n = e.get("cost_freeze_usd")
+    elif k == "subscription":
+        n = e.get("cost_subscription_usd")
+    elif k == "prepay":
+        n = e.get("cost_prepay_usd")
+    label = t(lang, "cp_" + k)
+    if n:
+        return f"{label} · USD {n}"
+    return label
 
 
 # ---------- 视图 ----------
@@ -609,17 +664,18 @@ def view_entry(lang, e, rtl):
         row(t(lang, "lbl_type"), esc(t(lang, e["type_key"]))),
         row(t(lang, "lbl_status"), f'<span class="tag {"t-ok" if e["status_key"]=="st_active" else "t-no"}">{esc(t(lang,e["status_key"]))}</span>'),
         row(t(lang, "lbl_quota"), esc(t(lang, e["mode_key"]))),
-        row(t(lang, "lbl_rpm"), esc(lv(lim.get("RPM"), lang))),
-        row(t(lang, "lbl_rpd"), esc(lv(lim.get("RPD"), lang))),
-        row(t(lang, "lbl_tpm"), esc(lv(lim.get("TPM"), lang))),
-        row(t(lang, "lbl_concurrent"), esc(lv(lim.get("concurrent"), lang))),
+        row(t(lang, "lbl_cost"), f'<b>{esc(cost_text(lang, e))}</b>'),
+        row(t(lang, "lbl_rpm"), esc(field(lang, lv(lim.get("RPM"), lang)))),
+        row(t(lang, "lbl_rpd"), esc(field(lang, lv(lim.get("RPD"), lang)))),
+        row(t(lang, "lbl_tpm"), esc(field(lang, lv(lim.get("TPM"), lang)))),
+        row(t(lang, "lbl_concurrent"), esc(field(lang, lv(lim.get("concurrent"), lang)))),
         row(t(lang, "lbl_key"), esc(t(lang, e["key_b"]))),
         row(t(lang, "lbl_card"), esc(t(lang, e["card_b"]))),
         row(t(lang, "lbl_phone"), esc(t(lang, e["phone_b"]))),
         row(t(lang, "lbl_training"), esc(t(lang, e["train_b"]))),
         row(t(lang, "lbl_tos"), esc(t(lang, e["tos_key"]))),
-        row(t(lang, "lbl_region"), esc(e.get("region") or t(lang, "unknown"))),
-        row(t(lang, "lbl_endpoint"), f'<code>{esc(e.get("upstream_endpoint") or "—")}</code>'),
+        row(t(lang, "lbl_region"), esc(field(lang, e.get("region"), t(lang, "unknown")))),
+        row(t(lang, "lbl_endpoint"), f'<code>{esc(field(lang, e.get("upstream_endpoint")))}</code>'),
         row(t(lang, "lbl_first_found"), esc(e.get("first_found") or "—")),
         row(t(lang, "lbl_in_stock_days"), (str(e["live_days"]) + f' <span style="font-size:12px;color:var(--fg3)">({esc(t(lang,"since_note"))})</span>') if e["live_days"] is not None else "—"),
         row(t(lang, "lbl_last_verified"), esc(e.get("last_verified") or "—")),
@@ -627,11 +683,24 @@ def view_entry(lang, e, rtl):
         row(t(lang, "lbl_chain"), esc(e.get("supply_chain") or "—")),
     ])
 
+    install = ""
+    if (e.get("install_publisher") or "").strip():
+        inst_rows = "".join([
+            row(t(lang, "install_pub"), esc(e.get("install_publisher") or "—")),
+            row(t(lang, "install_dl"), esc(e.get("install_download") or "—")),
+            row(t(lang, "install_hook"), esc(e.get("install_hooks") or "—")),
+        ])
+        install = (f"<h2>{esc(t(lang,'install_h'))}</h2>"
+                   f'<div class="scroll"><table class="nw"><tbody>{inst_rows}</tbody></table></div>'
+                   + (f'<p class="notes"><b>{esc(t(lang,"install_warn"))}</b> '
+                      f'{esc(e.get("install_caution"))}</p>' if e.get("install_caution") else ""))
+
     body = f"""
 <p style="font-size:13.5px"><a href="/{lang}/models/">← {esc(t(lang,'nav_models'))}</a></p>
 <h1>{esc(e['name'])}</h1>
 <p class="lede" dir="ltr"><a href="{esc(e.get('url') or '#')}" rel="nofollow noopener">{esc(e.get('url') or '')}</a></p>
 <div class="scroll"><table class="nw"><tbody>{rows}</tbody></table></div>
+{install}
 <h2>{esc(t(lang,'lbl_notes'))}</h2>
 <div class="notes">{notes or esc(t(lang,'unknown'))}</div>
 <p style="font-size:12.5px;color:var(--fg3)">{esc(t(lang,'translated_note'))}</p>
@@ -739,7 +808,13 @@ def _corr_card(lang, c, accent, rtl=False, idx=0):
         return f'<tr><th style="width:20%">{esc(label)}</th><td{d}>{esc(val)}</td></tr>'
 
     def fld(name):
-        return tv(lang, "cr%d_%s" % (idx, name), c.get(name, ""))
+        # 没有译文时：中文页给原稿；外语页摘掉中文，只留可跨语言读的部分，
+        # 摘空了就明确说「原文为中文，见条目页」，不铺一段中文进外语页。
+        raw = c.get(name, "")
+        v = tv_or(lang, "cr%d_%s" % (idx, name), raw, "")
+        if not v:
+            v = t(lang, "corr_zh_only")
+        return v
 
     rows = (row(t(lang, "corr_wrong"), fld("wrong"))
             + row(t(lang, "corr_right"), fld("right"))
@@ -752,8 +827,9 @@ def _corr_card(lang, c, accent, rtl=False, idx=0):
     tid, _, tname = c.get("target", "").partition(" / ")
     if not tname:
         tid, tname = "", tid
+    head = tname if lang in ("zh-cn", "zh-tw") else (zh_clean(tname) or t(lang, "corr_zh_only"))
     return (f'<div class="item corr" style="--corr:{accent}">'
-            f'<h3>{esc(tname or tid)}</h3>{badge}'
+            f'<h3>{esc(head)}</h3>{badge}'
             f'<table style="margin:10px 0 0"><tbody>{rows}</tbody></table>'
             f'<p class="meta" style="margin:8px 0 0"><code>{esc(tid)}</code> · {esc(c.get("date", ""))}</p></div>')
 
@@ -772,7 +848,7 @@ def view_dead(lang, raw, entries, rtl):
             continue
         trs = "".join(
             f'<tr><td class="nm"><a href="/{lang}/models/{e["id"]}/">{nm(e["short"])}</a></td><td>{esc(t(lang,e["type_key"]))}</td>'
-            f'<td{dnote}>{esc(tv(lang, "dn_" + e["id"], e.get("death_note") or ""))}</td>'
+            f'<td{dnote}>{esc(tv_or(lang, "dn_" + e["id"], e.get("death_note") or "", t(lang,"dc_"+ (e.get("death_cause") or "other"))))}</td>'
             f'<td style="white-space:nowrap;font-size:13px">{esc(e.get("last_verified") or "—")}</td></tr>'
             for e in rows)
         groups.append(
@@ -872,6 +948,15 @@ def view_stale(lang, rtl):
                 t(lang, "stale_desc"), body, ld, rtl)
 
 
+
+def load_platform():
+    p = os.path.join(ROOT, "data", "platform_alive.json")
+    if os.path.isfile(p):
+        with open(p, encoding="utf-8") as f:
+            return json.load(f)
+    return {"platforms": [], "state_counts": {}}
+
+
 def load_overlap():
     if not os.path.isfile(OVERLAP_FILE):
         return None
@@ -953,6 +1038,73 @@ def view_overlap(lang, ov, rtl):
           "variableMeasured": ["free model id intersection", "Jaccard overlap"]}
     return page(lang, "/overlap/", f"{t(lang,'h_overlap')} · {t(lang,'site_name')}",
                 t(lang, "ov_intro"), body, ld, rtl)
+
+
+def view_payoff(lang, entries, plat, rtl):
+    """判定页：额度与代价并列，再加一张平台存活表。
+
+    定位很直：进来先看「能 / 要 key / 要实名 / 要冻结 / 已失效」，再决定要不要继续往下读。
+    不写推荐语，不给排序偏好，只把判据和最后核对日期摊在桌上。
+    """
+    trs = "".join(
+        f'<tr><td><a href="/{lang}/models/{e["id"]}/">{esc(e["short"])}</a></td>'
+        f'<td>{esc(t(lang, e["status_key"]))}</td>'
+        f'<td>{esc(cost_text(lang, e))}</td>'
+        f'<td>{esc(e.get("last_verified") or "—")}</td></tr>'
+        for e in entries)
+
+    plats = plat.get("platforms") or []
+    prs = "".join(
+        f'<tr><td><a href="{esc(p.get("url"))}" rel="nofollow noopener">{esc(p.get("name"))}</a></td>'
+        f'<td>{esc(p.get("region") or "—")}</td>'
+        f'<td>{esc(t(lang, "plat_" + (p.get("state") or "unknown")))}</td>'
+        f'<td>{esc(p.get("checked_at") or "—")}</td></tr>'
+        for p in plats)
+
+    n_all = len(entries)
+    n_live = sum(1 for e in entries if e["status_key"] == "st_active")
+    n_unv = sum(1 for e in entries if e["status_key"] == "st_unverified")
+    n_dead = sum(1 for e in entries if e["status_key"] == "st_retired")
+    n_plat_live = sum(1 for p in plats if p.get("state") == "reachable")
+    n_plat_closed = sum(1 for p in plats if p.get("state") == "closed")
+
+    stats = ('<p class="metalist">'
+             f'<span>{esc(t(lang,"lbl_total"))} <b>{n_all}</b></span>'
+             f'<span>{esc(t(lang,"st_active"))} <b>{n_live}</b></span>'
+             f'<span>{esc(t(lang,"st_unverified"))} <b>{n_unv}</b></span>'
+             f'<span>{esc(t(lang,"st_retired"))} <b>{n_dead}</b></span>'
+             "</p>")
+
+    body = f"""
+<h1>{esc(t(lang,'h_payoff'))}</h1>
+<p class="lede">{esc(t(lang,'payoff_lede'))}</p>
+{stats}
+<div class="scroll"><table class="nw"><thead><tr>
+<th>{esc(t(lang,'th_name'))}</th><th>{esc(t(lang,'th_verdict'))}</th>
+<th>{esc(t(lang,'th_cost'))}</th><th>{esc(t(lang,'th_checked'))}</th>
+</tr></thead><tbody>{trs}</tbody></table></div>
+
+<h2>{esc(t(lang,'payoff_h_plat'))}</h2>
+<p class="metalist"><span>{esc(t(lang,'plat_live'))} <b>{n_plat_live}</b></span>
+<span>{esc(t(lang,'plat_closed'))} <b>{n_plat_closed}</b></span>
+<span>{esc(t(lang,'lbl_total'))} <b>{len(plats)}</b></span></p>
+<div class="scroll"><table class="nw"><thead><tr>
+<th>{esc(t(lang,'th_name'))}</th><th>{esc(t(lang,'lbl_region'))}</th>
+<th>{esc(t(lang,'th_verdict'))}</th><th>{esc(t(lang,'th_checked'))}</th>
+</tr></thead><tbody>{prs}</tbody></table></div>
+<p class="notes">{esc(t(lang,'plat_note'))}</p>
+{lang_switch(lang, "/payoff/")}
+"""
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": t(lang, "h_payoff"),
+        "description": t(lang, "payoff_lede"),
+        "dateModified": TODAY,
+        "isPartOf": {"@type": "WebSite", "name": t(lang, "site_name"), "url": f"{BASE}/{lang}/"},
+    }
+    return page(lang, "/payoff/", f"{t(lang,'nav_payoff')} · {t(lang,'site_name')}",
+                t(lang, "payoff_lede"), body, ld, rtl)
 
 
 def view_method():
@@ -1048,6 +1200,7 @@ def view_licensing():
 def build():
     raw, daily, entries = load()
     ov_data = load_overlap()
+    PLAT = load_platform()
     if os.path.isdir(DIST):
         shutil.rmtree(DIST)
     os.makedirs(DIST, exist_ok=True)
@@ -1074,8 +1227,10 @@ def build():
         write(f"{slug}/dead-ends/index.html", view_dead(slug, raw, entries, rtl))
         write(f"{slug}/overlap/index.html", view_overlap(slug, ov_data, rtl))
         write(f"{slug}/stale-claims/index.html", view_stale(slug, rtl))
+        write(f"{slug}/payoff/index.html", view_payoff(slug, entries, PLAT, rtl))
         urls += [f"/{slug}/", f"/{slug}/models/", f"/{slug}/daily/",
-                 f"/{slug}/dead-ends/", f"/{slug}/overlap/", f"/{slug}/stale-claims/"]
+                 f"/{slug}/dead-ends/", f"/{slug}/overlap/", f"/{slug}/stale-claims/",
+                 f"/{slug}/payoff/"]
         for e in entries:
             write(f"{slug}/models/{e['id']}/index.html", view_entry(slug, e, rtl))
             urls.append(f"/{slug}/models/{e['id']}/")
@@ -1131,6 +1286,7 @@ Sitemap: {BASE}/sitemap.xml
     llms += ["", f"- [All entries]({BASE}/en/models/): every tracked entry with days live",
              f"- [Daily archive]({BASE}/en/daily/): one page per verified day",
              f"- [Dead ends]({BASE}/en/dead-ends/): what we tried and what failed",
+             f"- [What it costs]({BASE}/en/payoff/): cost to claim next to the quota, plus task-platform liveness", "",
              f"- [Method]({BASE}/methodology/): how each figure is verified", "",
              "## Notes", "",
              "- Quota figures are published values, not measured throughput.",
