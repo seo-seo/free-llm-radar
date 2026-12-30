@@ -327,5 +327,19 @@
   "credibility": "High: the table in OpenAI's own help centre, consistent across the English, Japanese, Portuguese and Simplified Chinese versions",
   "supply_chain": "OpenAI's own API; the credit is a subscription entitlement rather than a third-party giveaway, so there is no reseller risk",
   "notes": "Official help-centre table: the Pro $100 tier gets $100 of API credit per month, the $200 tier $200, the $500 tier $500; Business Standard gets $20 per paid seat and Premium $100 per seat, capped at $500 per workspace per month. Conditions: billing at least 7 days old, API org linked to the same email; unused credit expires at the end of the billing cycle; it does not raise ChatGPT or Codex usage and does not enter a personal credit balance. The first cycle is prorated by remaining days. Our 2026-12-29 probe of api.openai.com/v1/models was 503/91 B/4.08 s, egress unreachable, so no live call was made."
+ },
+ "fm-261230-123": {
+  "name": "ScaleDown constrained-decoding API (four task models, free through December)",
+  "region": "Global (vendor says self-serve; no card needed)",
+  "credibility": "Medium-high: the vendor's own home and pricing pages read today, our own probe of /v1/models returning 401 (endpoint live, key required), and an independent recheck on 2026-12-28",
+  "supply_chain": "ScaleDown runs its own constrained-decoding models; this is not a reseller or gateway",
+  "notes": "Four task models behind one REST API: compress, summarize, extract, classify. 1M context. Pricing page: 50M free tokens to start, then $0.05 per 1M; no card required. The docs still say \"self-serve, and free for December\" and the pricing page adds \"Unlimited Free Usage for December\"; neither page announces an extension, so whether billing resumes after 31 December must be read off the live page. No rate limits published. These are task models only: a harness pointed at https://api.scaledown.ai/v1 cannot use them as a general coding model."
+ },
+ "fm-261230-124": {
+  "name": "Munito AI free tier (1M tokens a day on DeepSeek V4.1 Flash)",
+  "region": "Global (Baseten-hosted inference; phone number required to sign up)",
+  "credibility": "Medium: endpoint verified by our own probe returning 200 with a model list; the quota figures come from a single third-party directory",
+  "supply_chain": "Inference is hosted on Baseten (API paths start with /inference/v1) behind a front-end site operated separately",
+  "notes": "Our probe of https://api.munito.ai/inference/v1/models returned 200 and a JSON model list (lightonocr-3-4b, deepseek-v4.1-flash-1017 and others), the same shape Baseten uses. A third-party directory (checked 2026-12-28) states 1M tokens a day on DeepSeek-V4.1-Flash-1214, 2.5 RPM, 2,000 output tokens per minute, resetting at 00:00 UTC, with a phone number required. No official pricing page with those numbers was read this round, so the daily request cap is left blank and the status stays unverified."
  }
 }

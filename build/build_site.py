@@ -403,6 +403,20 @@ def zh_clean(s):
     return s
 
 
+def sname(lang, e):
+    """短名按语种取：中文页原稿，外语页优先英文锚稿、其次摘掉中文、最后退回 id。
+
+    2026-12-30 夜加：新入库条目只有中文名，外语页标题直接铺中文会夹 CJK，
+    门禁 4c 会 FAIL，而这类条目每轮还会再来。
+    """
+    if lang in ("zh-cn", "zh-tw"):
+        return e.get("short") or ""
+    en = (REC_EN.get(e.get("id")) or {}).get("name")
+    if en:
+        return short_name(en) or en
+    return zh_clean(e.get("short")) or zh_clean(e.get("name")) or e.get("id", "")
+
+
 def field(lang, s, dash="—"):
     """zh 语种原样，其它语种清洗后回退到破折号。"""
     if lang in ("zh-cn", "zh-tw"):
@@ -503,7 +517,7 @@ def view_home(lang, raw, daily, entries, rtl):
     rows = []
     for e in live[:7]:
         rows.append(f"""<tr>
-<td class="nm"><a href="/{lang}/models/{e['id']}/">{nm(e['short'])}</a></td>
+<td class="nm"><a href="/{lang}/models/{e['id']}/">{nm(sname(lang, e))}</a></td>
 <td>{esc(t(lang,e['type_key']))}</td>
 <td>{esc(t(lang,e['mode_key']))}</td>
 <td><bdi>{e['live_days'] if e['live_days'] is not None else '—'}</bdi></td>
@@ -544,7 +558,7 @@ def view_home(lang, raw, daily, entries, rtl):
         meta_bits = [esc(t(lang, e["type_key"])), esc(t(lang, e["mode_key"]))]
         cards.append(f"""<a class="gcard" href="/{lang}/models/{e['id']}/">
 <div class="rule">{esc(t(lang,'lbl_last_verified'))} {esc(e.get('last_verified') or '')}</div>
-<h3>{nm(e['short'])}</h3>
+<h3>{nm(sname(lang, e))}</h3>
 <p>{' &middot; '.join(meta_bits)}</p>
 </a>""")
 
@@ -611,7 +625,7 @@ def view_models(lang, entries, rtl):
         cls = "t-ok" if e["status_key"] == "st_active" else "t-no"
         v = e.get("verifiability") or "—"
         rows.append(f"""<tr>
-<td class="nm"><a href="/{lang}/models/{e['id']}/">{nm(e['short'])}</a></td>
+<td class="nm"><a href="/{lang}/models/{e['id']}/">{nm(sname(lang, e))}</a></td>
 <td>{esc(t(lang,e['type_key']))}</td>
 <td>{esc(t(lang,e['mode_key']))}</td>
 <td><span class="tag {cls}">{esc(t(lang,e['status_key']))}</span></td>
@@ -626,7 +640,7 @@ def view_models(lang, entries, rtl):
     for k in ("L1", "L2", "L3", "L4"):
         g = groups[k]
         names = "、 ".join(
-            f'<a href="/{lang}/models/{e["id"]}/">{nm(e["short"])}</a>' for e in g[:12])
+            f'<a href="/{lang}/models/{e["id"]}/">{nm(sname(lang, e))}</a>' for e in g[:12])
         more = f" … +{len(g)-12}" if len(g) > 12 else ""
         fold += (f'<details><summary><b>{esc(t(lang,"vfy_"+k))}</b>'
                  f' <span class="tag {VCLS[k]}">{len(g)}</span></summary>'
@@ -711,13 +725,13 @@ def view_entry(lang, e, rtl):
     ld = {
         "@context": "https://schema.org",
         "@type": "TechArticle",
-        "headline": e["short"],
+        "headline": sname(lang, e),
         "about": e["name"],
         "dateModified": e.get("last_verified") or TODAY,
         "datePublished": e.get("first_found") or TODAY,
         "isPartOf": {"@type": "Dataset", "name": t(lang, "site_name"), "url": f"{BASE}/{lang}/"},
     }
-    return page(lang, f"/models/{e['id']}/", f"{e['short']} · {t(lang,'site_name')}", e["name"][:180], body, ld, rtl)
+    return page(lang, f"/models/{e['id']}/", f"{sname(lang, e)} · {t(lang,'site_name')}", sname(lang, e)[:180], body, ld, rtl)
 
 
 def view_daily_index(lang, daily, rtl):
@@ -847,7 +861,7 @@ def view_dead(lang, raw, entries, rtl):
         if not rows:
             continue
         trs = "".join(
-            f'<tr><td class="nm"><a href="/{lang}/models/{e["id"]}/">{nm(e["short"])}</a></td><td>{esc(t(lang,e["type_key"]))}</td>'
+            f'<tr><td class="nm"><a href="/{lang}/models/{e["id"]}/">{nm(sname(lang, e))}</a></td><td>{esc(t(lang,e["type_key"]))}</td>'
             f'<td{dnote}>{esc(tv_or(lang, "dn_" + e["id"], e.get("death_note") or "", t(lang,"dc_"+ (e.get("death_cause") or "other"))))}</td>'
             f'<td style="white-space:nowrap;font-size:13px">{esc(e.get("last_verified") or "—")}</td></tr>'
             for e in rows)
@@ -1047,7 +1061,7 @@ def view_payoff(lang, entries, plat, rtl):
     不写推荐语，不给排序偏好，只把判据和最后核对日期摊在桌上。
     """
     trs = "".join(
-        f'<tr><td><a href="/{lang}/models/{e["id"]}/">{esc(e["short"])}</a></td>'
+        f'<tr><td><a href="/{lang}/models/{e["id"]}/">{esc(sname(lang, e))}</a></td>'
         f'<td>{esc(t(lang, e["status_key"]))}</td>'
         f'<td>{esc(cost_text(lang, e))}</td>'
         f'<td>{esc(e.get("last_verified") or "—")}</td></tr>'
@@ -1075,10 +1089,38 @@ def view_payoff(lang, entries, plat, rtl):
              f'<span>{esc(t(lang,"st_retired"))} <b>{n_dead}</b></span>'
              "</p>")
 
+    # 截止日：只有写得出日期的条目才有行；其余条目的「没有日期」由下方一句话交代。
+    dl_rows = sorted([e for e in entries if e.get("deadline")],
+                     key=lambda x: (x.get("deadline"), x["id"]))
+    n_dl = len(dl_rows)
+    n_conf = sum(1 for e in dl_rows if e.get("deadline_kind") == "confirmed")
+    n_est = sum(1 for e in dl_rows if e.get("deadline_kind") == "estimated")
+    zh_lang = lang.startswith("zh")
+
+    def _dl_row(e):
+        basis = t(lang, "dl_" + (e.get("deadline_kind") or "estimated"))
+        note = e.get("deadline_note") or ""
+        tail = f'<br><span class="muted">{esc(note)}</span>' if (zh_lang and note) else ""
+        return (f'<tr><td><a href="/{lang}/models/{e["id"]}/">{esc(sname(lang, e))}</a></td>'
+                f'<td>{esc(e.get("deadline"))}</td>'
+                f'<td>{esc(basis)}{tail}</td></tr>')
+
+    dlrs = "".join(_dl_row(e) for e in dl_rows)
+    dl_note = t(lang, "payoff_deadline_note").format(
+        n_all=n_all, n_dl=n_dl, n_conf=n_conf, n_est=n_est, n_none=n_all - n_dl)
+    dl_block = ""
+    if dl_rows:
+        dl_block = (f"<h2>{esc(t(lang,'payoff_h_deadline'))}</h2>"
+                    f'<div class="scroll"><table class="nw"><thead><tr>'
+                    f"<th>{esc(t(lang,'th_name'))}</th><th>{esc(t(lang,'th_deadline'))}</th>"
+                    f"<th>{esc(t(lang,'th_deadline_kind'))}</th></tr></thead><tbody>{dlrs}</tbody></table></div>"
+                    f'<p class="notes">{esc(dl_note)}</p>')
+
     body = f"""
 <h1>{esc(t(lang,'h_payoff'))}</h1>
 <p class="lede">{esc(t(lang,'payoff_lede'))}</p>
 {stats}
+{dl_block}
 <div class="scroll"><table class="nw"><thead><tr>
 <th>{esc(t(lang,'th_name'))}</th><th>{esc(t(lang,'th_verdict'))}</th>
 <th>{esc(t(lang,'th_cost'))}</th><th>{esc(t(lang,'th_checked'))}</th>
@@ -1297,7 +1339,7 @@ Sitemap: {BASE}/sitemap.xml
     # llms-full.txt
     full = ["# Free LLM Radar · full listing", "", f"Generated {TODAY}", ""]
     for e in entries:
-        full += [f"## {e['short']}",
+        full += [f"## {sname('en', e)}",
                  f"- id: {e['id']}",
                  f"- type: {e['type']}",
                  f"- status: {e['status']}",

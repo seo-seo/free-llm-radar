@@ -8,6 +8,13 @@
 
 COST_T = {
 "en": {
+ "payoff_h_deadline":"How many even say when it ends",
+ "th_deadline":"Ends",
+ "th_deadline_kind":"Basis",
+ "dl_confirmed":"Stated by the vendor",
+ "dl_estimated":"Inferred from the calendar",
+ "payoff_deadline_note":"Of {n_all} records, only {n_dl} carry an end date: {n_conf} stated by the vendor, {n_est} inferred. The other {n_none} never say how long 「free」 lasts. That silence is a property of this whole dataset, not a gap in the research.",
+
  "corr_zh_only":"Recorded in Chinese only; the entry page carries the original.",
  "st_unverified":"Unverified",
  "nav_payoff":"What it costs",
@@ -31,6 +38,13 @@ COST_T = {
  "plat_note":"A reachable host does not prove a platform still takes people. Read its own notice page.",
 },
 "zh-cn": {
+ "payoff_h_deadline":"写了截止日的有几条",
+ "th_deadline":"截止",
+ "th_deadline_kind":"依据",
+ "dl_confirmed":"官方写明",
+ "dl_estimated":"按自然月推定",
+ "payoff_deadline_note":"全表 {n_all} 条，只有 {n_dl} 条写得出截止日：官方写明 {n_conf} 条、按自然月推定 {n_est} 条。其余 {n_none} 条官方从未给日期——「免费不说多久」本身就是这批数据的共性，不是我们没查到。",
+
  "corr_zh_only":"仅存中文原稿，条目页有原文。",
  "st_unverified":"待核实",
  "nav_payoff":"真实代价",
@@ -54,6 +68,13 @@ COST_T = {
  "plat_note":"域名可达不等于平台还在收人，要看它自己的公告页。",
 },
 "zh-tw": {
+ "payoff_h_deadline":"寫了截止日的有幾條",
+ "th_deadline":"截止",
+ "th_deadline_kind":"依據",
+ "dl_confirmed":"官方寫明",
+ "dl_estimated":"按自然月推定",
+ "payoff_deadline_note":"全表 {n_all} 條，只有 {n_dl} 條寫得出截止日：官方寫明 {n_conf} 條、按自然月推定 {n_est} 條。其餘 {n_none} 條官方從未給日期——「免費不說多久」本身就是這批資料的共性。",
+
  "corr_zh_only":"僅存中文原稿，條目頁有原文。",
  "st_unverified":"待核實",
  "nav_payoff":"真實代價",
@@ -77,6 +98,13 @@ COST_T = {
  "plat_note":"網域可達不等於平台還在收人，要看它自己的公告頁。",
 },
 "ja": {
+ "payoff_h_deadline":"終了日が書かれている件数",
+ "th_deadline":"終了",
+ "th_deadline_kind":"根拠",
+ "dl_confirmed":"提供元が明記",
+ "dl_estimated":"暦月から推定",
+ "payoff_deadline_note":"全 {n_all} 件のうち終了日があるのは {n_dl} 件だけ。提供元の明記が {n_conf} 件、暦月からの推定が {n_est} 件。残り {n_none} 件は期間を一切書いていない。この無言はデータ全体の性質で、調査漏れではない。",
+
  "corr_zh_only":"原文は中国語のみ。記録ページに原文あり。",
  "st_unverified":"未検証",
  "nav_payoff":"実質コスト",
@@ -100,6 +128,13 @@ COST_T = {
  "plat_note":"ホストに届いても人が受け取れるとは限らない。案内ページを確認すること。",
 },
 "ko": {
+ "payoff_h_deadline":"종료일이 적힌 항목 수",
+ "th_deadline":"종료",
+ "th_deadline_kind":"근거",
+ "dl_confirmed":"제공자가 명시",
+ "dl_estimated":"월 단위 추정",
+ "payoff_deadline_note":"전체 {n_all}건 중 종료일이 있는 항목은 {n_dl}건뿐입니다. 제공자 명시 {n_conf}건, 월 단위 추정 {n_est}건. 나머지 {n_none}건은 기간을 전혀 밝히지 않았습니다. 이 침묵이 데이터 전체의 성격입니다.",
+
  "corr_zh_only":"원문은 중국어만 있습니다. 항목 페이지에 원문이 있습니다.",
  "st_unverified":"미검증",
  "nav_payoff":"실제 비용",
@@ -123,6 +158,13 @@ COST_T = {
  "plat_note":"호스트가 열려 있어도 사람을 받는다는 뜻은 아니다. 공지 페이지를 보라.",
 },
 "es": {
+ "payoff_h_deadline":"Cuántas dicen cuándo termina",
+ "th_deadline":"Termina",
+ "th_deadline_kind":"Base",
+ "dl_confirmed":"Lo dice el proveedor",
+ "dl_estimated":"Deducido del mes natural",
+ "payoff_deadline_note":"De {n_all} registros, solo {n_dl} traen fecha de fin: {n_conf} declaradas por el proveedor y {n_est} deducidas. Los otros {n_none} nunca dicen cuánto dura lo «gratis». Ese silencio es una propiedad del conjunto.",
+
  "corr_zh_only":"Registrado solo en chino; la página del registro tiene el original.",
  "st_unverified":"Sin verificar",
  "nav_payoff":"Lo que cuesta",
@@ -146,6 +188,13 @@ COST_T = {
  "plat_note":"Que el dominio responda no prueba que la plataforma acepte gente. Lee su aviso.",
 },
 "fr": {
+ "payoff_h_deadline":"Combien indiquent une date de fin",
+ "th_deadline":"Fin",
+ "th_deadline_kind":"Base",
+ "dl_confirmed":"Indiqué par l'éditeur",
+ "dl_estimated":"Déduit du mois calendaire",
+ "payoff_deadline_note":"Sur {n_all} entrées, seules {n_dl} portent une date de fin : {n_conf} annoncées par l'éditeur, {n_est} déduites. Les {n_none} autres ne disent jamais combien de temps dure le « gratuit ». Ce silence est une propriété de l'ensemble.",
+
  "corr_zh_only":"Consigné uniquement en chinois ; la page de la fiche contient l'original.",
  "st_unverified":"Non vérifié",
  "nav_payoff":"Le vrai coût",
@@ -169,6 +218,13 @@ COST_T = {
  "plat_note":"Un domaine qui répond ne prouve pas que la plateforme recrute encore. Lisez son avis.",
 },
 "de": {
+ "payoff_h_deadline":"Wie viele nennen ein Enddatum",
+ "th_deadline":"Endet",
+ "th_deadline_kind":"Grundlage",
+ "dl_confirmed":"Vom Anbieter genannt",
+ "dl_estimated":"Aus dem Kalendermonat abgeleitet",
+ "payoff_deadline_note":"Von {n_all} Einträgen tragen nur {n_dl} ein Enddatum: {n_conf} vom Anbieter genannt, {n_est} abgeleitet. Die übrigen {n_none} nennen nie eine Dauer. Dieses Schweigen ist eine Eigenschaft des Datensatzes.",
+
  "corr_zh_only":"Nur auf Chinesisch festgehalten; die Eintragsseite enthält das Original.",
  "st_unverified":"Ungeprüft",
  "nav_payoff":"Was es kostet",
@@ -192,6 +248,13 @@ COST_T = {
  "plat_note":"Eine antwortende Domain beweist nicht, dass die Plattform noch Leute annimmt. Lies den Hinweis dort.",
 },
 "pt": {
+ "payoff_h_deadline":"Quantos dizem quando acaba",
+ "th_deadline":"Termina",
+ "th_deadline_kind":"Base",
+ "dl_confirmed":"Informado pelo fornecedor",
+ "dl_estimated":"Deduzido do mês civil",
+ "payoff_deadline_note":"De {n_all} registros, só {n_dl} trazem data de término: {n_conf} informadas pelo fornecedor, {n_est} deduzidas. Os outros {n_none} nunca dizem quanto dura o «grátis». Esse silêncio é uma característica do conjunto.",
+
  "corr_zh_only":"Registrado apenas em chinês; a página do registro traz o original.",
  "st_unverified":"Não verificado",
  "nav_payoff":"O custo real",
@@ -215,6 +278,13 @@ COST_T = {
  "plat_note":"Um domínio que responde não prova que a plataforma ainda aceita gente. Leia o aviso dela.",
 },
 "ru": {
+ "payoff_h_deadline":"У скольких указана дата окончания",
+ "th_deadline":"Окончание",
+ "th_deadline_kind":"Основание",
+ "dl_confirmed":"Указано провайдером",
+ "dl_estimated":"Расчёт по календарному месяцу",
+ "payoff_deadline_note":"Из {n_all} записей дата окончания есть только у {n_dl}: {n_conf} указаны провайдером, {n_est} рассчитаны. Остальные {n_none} вообще не называют срок. Это молчание — свойство всего набора.",
+
  "corr_zh_only":"Записано только по-китайски; оригинал на странице записи.",
  "st_unverified":"Не проверено",
  "nav_payoff":"Реальная цена",
@@ -238,6 +308,13 @@ COST_T = {
  "plat_note":"Отвечающий домен не доказывает, что площадка ещё берёт людей. Смотрите её объявление.",
 },
 "ar": {
+ "payoff_h_deadline":"كم منها يذكر تاريخ الانتهاء",
+ "th_deadline":"ينتهي",
+ "th_deadline_kind":"الأساس",
+ "dl_confirmed":"مذكور من المزوّد",
+ "dl_estimated":"مستنتج من الشهر الميلادي",
+ "payoff_deadline_note":"من أصل {n_all} سجلاً، {n_dl} فقط تحمل تاريخ انتهاء: {n_conf} مذكورة من المزوّد و{n_est} مستنتجة. أما الباقي ({n_none}) فلا يذكر مدة. هذا الصمت سمة للمجموعة كلها.",
+
  "corr_zh_only":"مسجّل بالصينية فقط، والأصل في صفحة السجل.",
  "st_unverified":"غير مُتحقق",
  "nav_payoff":"التكلفة الحقيقية",
@@ -261,6 +338,13 @@ COST_T = {
  "plat_note":"وصول النطاق لا يثبت أن المنصة ما زالت تقبل أشخاصاً. اقرأ إعلانها.",
 },
 "he": {
+ "payoff_h_deadline":"בכמה רשום תאריך סיום",
+ "th_deadline":"מסתיים",
+ "th_deadline_kind":"בסיס",
+ "dl_confirmed":"נאמר על ידי הספק",
+ "dl_estimated":"נגזר מהחודש הקלנדרי",
+ "payoff_deadline_note":"מתוך {n_all} רשומות, רק ל-{n_dl} יש תאריך סיום: {n_conf} נאמרו על ידי הספק ו-{n_est} נגזרו. השאר ({n_none}) לא מציינים משך כלל. השתיקה הזו היא תכונה של כל המערך.",
+
  "corr_zh_only":"נכתב בסינית בלבד; המקור בעמוד הרשומה.",
  "st_unverified":"לא אומת",
  "nav_payoff":"העלות האמיתית",
@@ -284,6 +368,13 @@ COST_T = {
  "plat_note":"דומיין שעונה אינו מוכיח שהפלטפורמה עוד מקבלת אנשים. קרא את ההודעה שלה.",
 },
 "hi": {
+ "payoff_h_deadline":"कितनों में अंतिम तिथि लिखी है",
+ "th_deadline":"समाप्ति",
+ "th_deadline_kind":"आधार",
+ "dl_confirmed":"प्रदाता ने लिखा",
+ "dl_estimated":"कैलेंडर माह से अनुमान",
+ "payoff_deadline_note":"{n_all} में से केवल {n_dl} प्रविष्टियों में अंतिम तिथि है: {n_conf} प्रदाता द्वारा बताई, {n_est} अनुमानित। बाकी {n_none} कभी अवधि नहीं बतातीं। यह चुप्पी पूरे डेटासेट की विशेषता है।",
+
  "corr_zh_only":"केवल चीनी में दर्ज; मूल पाठ प्रविष्टि पृष्ठ पर है।",
  "st_unverified":"असत्यापित",
  "nav_payoff":"असली लागत",
@@ -307,6 +398,13 @@ COST_T = {
  "plat_note":"डोमेन का जवाब देना यह सिद्ध नहीं करता कि प्लेटफ़ॉर्म लोगों को ले रहा है। उसकी सूचना पढ़ें।",
 },
 "th": {
+ "payoff_h_deadline":"มีกี่รายการที่ระบุวันสิ้นสุด",
+ "th_deadline":"สิ้นสุด",
+ "th_deadline_kind":"ที่มา",
+ "dl_confirmed":"ผู้ให้บริการระบุ",
+ "dl_estimated":"ประมาณจากเดือนตามปฏิทิน",
+ "payoff_deadline_note":"จาก {n_all} รายการ มีเพียง {n_dl} รายการที่ระบุวันสิ้นสุด: {n_conf} ระบุโดยผู้ให้บริการ และ {n_est} ประมาณขึ้นมา ที่เหลืออีก {n_none} รายการไม่เคยบอกระยะเวลา ความเงียบนี้คือลักษณะของชุดข้อมูลทั้งชุด",
+
  "corr_zh_only":"บันทึกเป็นภาษาจีนเท่านั้น ต้นฉบับอยู่ในหน้าข้อมูล",
  "st_unverified":"ยังไม่ยืนยัน",
  "nav_payoff":"ต้นทุนจริง",
@@ -330,6 +428,13 @@ COST_T = {
  "plat_note":"โดเมนตอบไม่ใช่หลักฐานว่ายังรับคน ต้องดูประกาศของมันเอง",
 },
 "vi": {
+ "payoff_h_deadline":"Bao nhiêu mục có ghi ngày kết thúc",
+ "th_deadline":"Kết thúc",
+ "th_deadline_kind":"Căn cứ",
+ "dl_confirmed":"Nhà cung cấp ghi rõ",
+ "dl_estimated":"Suy ra từ tháng dương lịch",
+ "payoff_deadline_note":"Trong {n_all} mục, chỉ {n_dl} mục có ngày kết thúc: {n_conf} do nhà cung cấp ghi rõ, {n_est} suy ra. {n_none} mục còn lại không hề nêu thời hạn. Sự im lặng này là đặc điểm của cả bộ dữ liệu.",
+
  "corr_zh_only":"Chỉ ghi bằng tiếng Trung; bản gốc ở trang mục.",
  "st_unverified":"Chưa xác minh",
  "nav_payoff":"Chi phí thật",
@@ -353,6 +458,13 @@ COST_T = {
  "plat_note":"Tên miền trả lời không chứng minh nền tảng còn nhận người. Hãy đọc thông báo của nó.",
 },
 "id": {
+ "payoff_h_deadline":"Berapa yang mencantumkan tanggal berakhir",
+ "th_deadline":"Berakhir",
+ "th_deadline_kind":"Dasar",
+ "dl_confirmed":"Dinyatakan penyedia",
+ "dl_estimated":"Diperkirakan dari bulan kalender",
+ "payoff_deadline_note":"Dari {n_all} entri, hanya {n_dl} yang memuat tanggal berakhir: {n_conf} dinyatakan penyedia, {n_est} diperkirakan. {n_none} sisanya tidak pernah menyebut durasi. Kebisuan ini ciri seluruh kumpulan data.",
+
  "corr_zh_only":"Hanya dicatat dalam bahasa Mandarin; aslinya ada di halaman entri.",
  "st_unverified":"Belum diverifikasi",
  "nav_payoff":"Biaya sebenarnya",
@@ -376,6 +488,13 @@ COST_T = {
  "plat_note":"Domain yang menjawab tidak membuktikan platform masih menerima orang. Baca pemberitahuannya.",
 },
 "tl": {
+ "payoff_h_deadline":"Ilan ang may petsa ng pagtatapos",
+ "th_deadline":"Nagtatapos",
+ "th_deadline_kind":"Batayan",
+ "dl_confirmed":"Sinabi ng provider",
+ "dl_estimated":"Hinala mula sa kalendaryong buwan",
+ "payoff_deadline_note":"Sa {n_all} entry, {n_dl} lang ang may petsa ng pagtatapos: {n_conf} sinabi ng provider, {n_est} hinala. Ang {n_none} ay hindi kailanman nagsasabi ng tagal. Ang pananahimik na ito ay katangian ng buong dataset.",
+
  "corr_zh_only":"Nakatala lamang sa Intsik; nasa pahina ng entry ang orihinal.",
  "st_unverified":"Hindi beripikado",
  "nav_payoff":"Tunay na halaga",
