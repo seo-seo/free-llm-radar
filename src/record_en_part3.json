@@ -341,5 +341,19 @@
   "credibility": "Medium: endpoint verified by our own probe returning 200 with a model list; the quota figures come from a single third-party directory",
   "supply_chain": "Inference is hosted on Baseten (API paths start with /inference/v1) behind a front-end site operated separately",
   "notes": "Our probe of https://api.munito.ai/inference/v1/models returned 200 and a JSON model list (lightonocr-3-4b, deepseek-v4.1-flash-1017 and others), the same shape Baseten uses. A third-party directory (checked 2026-12-28) states 1M tokens a day on DeepSeek-V4.1-Flash-1214, 2.5 RPM, 2,000 output tokens per minute, resetting at 00:00 UTC, with a phone number required. No official pricing page with those numbers was read this round, so the daily request cap is left blank and the status stays unverified."
+ },
+ "fm-261231-125": {
+  "name": "Sybil (Manifold Labs): every open-weight model free until 2027-01-01 09:00 PT",
+  "region": "Global (sign up with an email or a Google account; no card)",
+  "credibility": "High: the official billing doc states the end date in plain text, the pricing page repeats it, and a third-party promo page confirms the same 17:00 UTC cut-off",
+  "supply_chain": "Manifold Labs runs the gateway itself and routes to open-weight models; not a reseller",
+  "notes": "Official wording, read 2026-12-31: \"Inference is free until January 1, 2027. Requests need an API key, but no credits are charged and no plan allowance is used.\" The pricing page adds that usage is free until 9:00 AM Pacific Time that day and that afterwards \"there is no free plan\"; paid plans start at $20 a month or are billed per token. Requests that are not paid for may be stored while the promotion runs, per the same doc. Rate limits and a daily cap are not published. After the cut-off the endpoint stays up but bills, so a demo built on it does not fail loudly, it starts costing money."
+ },
+ "fm-261231-126": {
+  "name": "Openference free models: DeepSeek V4.1 Flash free through 2027-01-31 (Qwen4 free ends 2026-12-31)",
+  "region": "Global (no regional restriction published)",
+  "credibility": "Medium-high: the official free-models page lists each model's last free day and the error codes; a third-party scanner on 2026-12-24 reported the same terms",
+  "supply_chain": "Openference runs its own OpenAI-compatible gateway over DeepSeek and Qwen open weights",
+  "notes": "Two models are free right now on the official page: DeepSeek-V4.1-Flash-1214-Free (1M context, vision, tool calling, last free day 31 January 2027) and Qwen4-35B-A3B-Uncensored-Free (512K, last free day 31 December 2026). Streaming must be on, or the request returns 400 with streaming_required. An account without a plan needs at least $1 of credit on file and gets 402 free_model_requires_credits below that; free calls never draw the balance down. The account shares a 30 RPM counter with paid traffic, an in-flight cap returns 429, and a spent daily allowance returns 429 daily_usage_exceeded with resets_at. The same page lists the models that already expired, which is more disclosure than most gateways give."
  }
 }
