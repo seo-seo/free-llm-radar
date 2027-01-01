@@ -355,5 +355,33 @@
   "credibility": "Medium-high: the official free-models page lists each model's last free day and the error codes; a third-party scanner on 2026-12-24 reported the same terms",
   "supply_chain": "Openference runs its own OpenAI-compatible gateway over DeepSeek and Qwen open weights",
   "notes": "Two models are free right now on the official page: DeepSeek-V4.1-Flash-1214-Free (1M context, vision, tool calling, last free day 31 January 2027) and Qwen4-35B-A3B-Uncensored-Free (512K, last free day 31 December 2026). Streaming must be on, or the request returns 400 with streaming_required. An account without a plan needs at least $1 of credit on file and gets 402 free_model_requires_credits below that; free calls never draw the balance down. The account shares a 30 RPM counter with paid traffic, an in-flight cap returns 429, and a spent daily allowance returns 429 daily_usage_exceeded with resets_at. The same page lists the models that already expired, which is more disclosure than most gateways give."
+ },
+ "fm-270101-127": {
+  "name": "System Duo (vLLM Semantic Router) free key: 10 billion tokens a day, no account, no card",
+  "region": "Global (no signup, no card; 18+ only)",
+  "credibility": "High: official rate-limit docs plus four independent third-party write-ups, including a hands-on Chinese video. One community thread doubted that a chat model exists at all; our own probe of /v1/models on 2027-01-01 returned 14 models including vllm-sr/auto, so that doubt is settled.",
+  "supply_chain": "Official project in the vLLM Semantic Router ecosystem, advertising AMD Instinct capacity behind it; not a personal reseller, but keys are handed out with no identity check at all",
+  "notes": "Generate a key on the keys page - no account, no card, shown once. Chat endpoint https://app.vllm-sr.ai/v1, model vllm-sr/auto, which routes between Qwen4 35B A3B and Muse Glimmer 1.5 30B. Per key: 10 billion tokens and 2 million requests a day, 720 requests and 30 million tokens a minute, 16 concurrent, roughly 1M context, images and tool calling supported; the daily allowance resets at 00:00 UTC. The same key also drives a decision endpoint (MOBIUS-1 Flash / MOBIUS-1) with 648 million tokens a day. The terms are blunt: research and evaluation only, no commercial use, and requests and replies are recorded and may be used to train models - do not send anything private. No end date is published and the limits can change without notice."
+ },
+ "fm-270101-128": {
+  "name": "Xiaohongshu Dots dots3-note-prev free preview (512K, multimodal)",
+  "region": "Mainland China (a mainland phone number is required)",
+  "credibility": "Medium-high: the official API docs carry a verbatim quote of the base URL, the api-key header and the rate limits, plus the official model page and independent Chinese walkthroughs; no end date is published",
+  "supply_chain": "Xiaohongshu Dots Studio runs the gateway itself and open-sources the weights as dots-studio/dots3-note-prev on Hugging Face and GitHub under Apache 2.0",
+  "notes": "Model dots3-note-prev: 280B total parameters with 16B active, 512K context (input plus maximum output must fit in 524,288 tokens), accepts text, image, video and audio, supports tool calling, streaming and deep thinking. Base URL https://note3-prev-api.askdiandian.com with an api-key header, speaking both OpenAI Chat Completions and Anthropic Messages. Limits are 60 requests and 1.5 million tokens a minute per key, with no published total or daily cap. The listed $0.14 input and $0.28 output per million tokens is the price that applies once billing resumes, not a charge today; the docs say notice will be given on the official site and API page before charging starts. Our probe of /v1/models returned 404 route-not-found because the docs never publish a models path - that is not evidence the service is gone."
+ },
+ "fm-270101-129": {
+  "name": "Tencent WorkBuddy: three Flash models free in the client (DeepSeek and GLM until 2027-01-14)",
+  "region": "Mainland China (workbuddy.cn); the international build at workbuddy.ai keeps a separate list",
+  "credibility": "High: Tencent's announcement was relayed the same day by IT Home, Phoenix and Chinaz with identical dates, and a fourth source compares the domestic and international lists",
+  "supply_chain": "A Tencent product using DeepSeek, Zhipu and Hunyuan weights under licence; not a reseller",
+  "notes": "Announced 2026-12-31: on the domestic build DeepSeek-V4.1-Flash and GLM-5.3-Flash are free for two weeks until 2027-01-14, while Hy4.1 flash runs until 2027-01-31. Personal and enterprise-flagship editions are fully open from day one and the enterprise-exclusive edition follows. Daily free allowance is granted between 2026-12-31 and 2027-01-14, with subscribers getting a bigger share, and all three carry a limited-time-free badge in the client's model list. This is free use inside the client - no API key is issued, so it cannot feed an automated pipeline, and the daily allowance figures are not published. Accounts, credits and free lists are completely separate between the domestic and international builds."
+ },
+ "fm-270101-130": {
+  "name": "Onysoft AI Gateway: 38 models free with the :onysoft suffix (extended to 2027-01-10)",
+  "region": "Global (Turkish vendor; bills in lira at the central bank rate, VAT included)",
+  "credibility": "Medium-high: the official pricing page states the 38 models, the end date and the default per-key limits verbatim, and the official campaign post announces the extension; only one independent third party has covered it",
+  "supply_chain": "Onysoft runs its own gateway in front of upstream model vendors; a Turkish legal entity, so Turkish law and cross-border payment rules apply",
+  "notes": "The pricing page, read on 2027-01-01, says: 38 models whose ID ends in :onysoft are free until 10 January 2027. Call them by appending the suffix to the model ID, for example deepseek/deepseek-v3.2:onysoft, and nothing is deducted from the prepaid balance. The free set includes DeepSeek V3.2, Kimi K2.5, GLM-5, GLM-4.7 Flash, Qwen3 235B, Qwen3 Coder 480B, Mistral Large 3, Devstral 2, MiniMax M2.5 and gpt-oss-120b. Defaults are 60 requests a minute and 10,000 a day per key. Two further batches stay free: 13 :tr models restricted to Turkiye with a verified account, and 11 :free models, both with daily request limits. There is no subscription, setup fee or commitment - but this is a prepaid product, so do not top up just to 'claim something free'."
  }
 }

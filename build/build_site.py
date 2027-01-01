@@ -1101,8 +1101,33 @@ def view_payoff(lang, entries, plat, rtl):
         basis = t(lang, "dl_" + (e.get("deadline_kind") or "estimated"))
         note = e.get("deadline_note") or ""
         tail = f'<br><span class="muted">{esc(note)}</span>' if (zh_lang and note) else ""
+        # 距今剩余天数 + 「关的是门还是服务」（到期四型的页面投影）
+        try:
+            _d = (date.fromisoformat(e.get("deadline")) - date.today()).days
+        except Exception:
+            _d = None
+        if _d is None:
+            cd = "&mdash;"
+        elif _d < 0:
+            cd = ("已过 %d 天" % -_d) if zh_lang else ("%d days ago" % -_d)
+        elif _d <= 7:
+            cd = f'<span class="countdown" data-days="{_d}">%d</span>' % _d
+        else:
+            cd = str(_d)
+        if e.get("claim_closed_at"):
+            door = "领取已关闭 · 存量仍有效" if zh_lang else "Claim closed, existing quota stays valid"
+        elif e.get("status") in ("失效", "已失效") and e.get("death_cause") == "monetized":
+            door = "改计费（服务还在）" if zh_lang else "Repriced, service still running"
+        elif e.get("status") == "即将失效":
+            door = "硬断供在即（到期不报错）" if zh_lang else "Hard cutoff pending, no error at expiry"
+        elif e.get("status") in ("失效", "已失效"):
+            door = "服务关停" if zh_lang else "Service shut down"
+        else:
+            door = "仍在发放" if zh_lang else "Still open"
         return (f'<tr><td><a href="/{lang}/models/{e["id"]}/">{esc(sname(lang, e))}</a></td>'
                 f'<td>{esc(e.get("deadline"))}</td>'
+                f'<td>{cd}</td>'
+                f'<td>{esc(door)}</td>'
                 f'<td>{esc(basis)}{tail}</td></tr>')
 
     dlrs = "".join(_dl_row(e) for e in dl_rows)
@@ -1113,6 +1138,8 @@ def view_payoff(lang, entries, plat, rtl):
         dl_block = (f"<h2>{esc(t(lang,'payoff_h_deadline'))}</h2>"
                     f'<div class="scroll"><table class="nw"><thead><tr>'
                     f"<th>{esc(t(lang,'th_name'))}</th><th>{esc(t(lang,'th_deadline'))}</th>"
+                    f"<th>{'剩余天数' if zh_lang else 'Days left'}</th>"
+                    f"<th>{'关的是门还是服务' if zh_lang else 'Door closed vs service down'}</th>"
                     f"<th>{esc(t(lang,'th_deadline_kind'))}</th></tr></thead><tbody>{dlrs}</tbody></table></div>"
                     f'<p class="notes">{esc(dl_note)}</p>')
 

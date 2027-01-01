@@ -205,3 +205,13 @@ table{min-width:620px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 @media (prefers-reduced-transparency:reduce){.subnav{background:var(--bg2);backdrop-filter:none}}
+
+/* 到期倒计时徽标（01-01）：D-7 内高亮，D-1 转红 */
+.countdown{display:inline-block;min-width:1.6em;padding:1px 6px;border-radius:6px;
+  font-variant-numeric:tabular-nums;font-weight:600;
+  background:rgba(192,57,43,.10);color:#a33225;border:1px solid rgba(192,57,43,.35)}
+.countdown[data-days="1"],.countdown[data-days="0"]{background:#a33225;color:#fff;border-color:#a33225}
+@media (prefers-color-scheme:dark){
+  .countdown{background:rgba(255,138,120,.14);color:#ffb3a7;border-color:rgba(255,138,120,.45)}
+  .countdown[data-days="1"],.countdown[data-days="0"]{background:#ffb3a7;color:#2a1512;border-color:#ffb3a7}
+}
