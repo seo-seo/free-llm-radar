@@ -571,3 +571,9 @@ from i18n_cost import COST_T as _COST  # noqa: E402
 for _l, _kv in _COST.items():
     T.setdefault(_l, {}).update(_kv)
 del _l, _kv
+
+# ---------- 重置日历页 + 到期性质（2027-01-02） ----------
+from i18n_calendar import CAL as _CAL  # noqa: E402
+for _l, _kv in _CAL.items():
+    T.setdefault(_l, {}).update(_kv)
+del _l, _kv

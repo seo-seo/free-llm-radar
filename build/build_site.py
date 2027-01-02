@@ -156,7 +156,7 @@ CAT_KEY = {
     "/": "site_tagline", "/models/": "nav_models", "/daily/": "nav_daily",
     "/overlap/": "nav_overlap", "/dead-ends/": "nav_dead", "/stale-claims/": "nav_stale",
     "/methodology/": "nav_method",
-    "/payoff/": "nav_payoff",
+    "/payoff/": "nav_payoff", "/calendar/": "nav_calendar",
 }
 
 
@@ -189,6 +189,7 @@ def page(lang, path_after_lang, title, desc, body, jsonld=None, rtl=False, bare=
         f'<a href="/{lang}/overlap/">{esc(t(lang,"nav_overlap"))}</a>',
         f'<a href="/{lang}/dead-ends/">{esc(t(lang,"nav_dead"))}</a>',
         f'<a href="/{lang}/stale-claims/">{esc(t(lang,"nav_stale"))}</a>',
+        f'<a href="/{lang}/calendar/">{esc(t(lang,"nav_calendar"))}</a>',
         f'<a href="/{lang}/payoff/">{esc(t(lang,"nav_payoff"))}</a>',
         f'<a href="/methodology/">{esc(t(lang,"nav_method"))}</a>',
     ])
@@ -695,7 +696,31 @@ def view_entry(lang, e, rtl):
         row(t(lang, "lbl_last_verified"), esc(e.get("last_verified") or "—")),
         row(t(lang, "lbl_cred"), esc(e.get("credibility") or "—")),
         row(t(lang, "lbl_chain"), esc(e.get("supply_chain") or "—")),
+        row(t(lang, "lbl_expiry_kind"), esc(t(lang, "ek_" + (e.get("expiry_kind") or "none")))),
     ])
+
+    # D-3 起的到期横幅：条目页也要有倒计时，不能只有判定页有（01-02 补）
+    banner = ""
+    _dl = e.get("deadline")
+    if _dl:
+        try:
+            _n = (date.fromisoformat(_dl) - date.today()).days
+        except ValueError:
+            _n = None
+        if _n is not None:
+            if _n < 0:
+                txt = t(lang, "cd_passed", n=-_n)
+                cls = "cd-banner is-over"
+            elif _n <= 3:
+                txt = t(lang, "cd_left", n=_n)
+                cls = "cd-banner"
+            else:
+                txt = ""
+                cls = ""
+            if txt:
+                banner = (f'<p class="{cls}"><b>{esc(_dl)}</b> · {esc(txt)}'
+                          + (f' · {esc(e.get("deadline_note") or "")}' if (e.get("deadline_note") and lang.startswith("zh")) else "")
+                          + "</p>")
 
     install = ""
     if (e.get("install_publisher") or "").strip():
@@ -712,6 +737,7 @@ def view_entry(lang, e, rtl):
     body = f"""
 <p style="font-size:13.5px"><a href="/{lang}/models/">← {esc(t(lang,'nav_models'))}</a></p>
 <h1>{esc(e['name'])}</h1>
+{banner}
 <p class="lede" dir="ltr"><a href="{esc(e.get('url') or '#')}" rel="nofollow noopener">{esc(e.get('url') or '')}</a></p>
 <div class="scroll"><table class="nw"><tbody>{rows}</tbody></table></div>
 {install}
@@ -1266,6 +1292,130 @@ def view_licensing():
 
 # ---------- 输出 ----------
 
+
+SCOPE_EN = {"IP": "IP", "客户端": "client", "账号": "account", "key": "key", "全局": "global",
+            "未公开": "not published", "": "not published"}
+
+
+def scope_label(lang, sc):
+    if str(lang).startswith("zh"):
+        return sc or "未公开"
+    return SCOPE_EN.get(sc or "", "not published")
+
+
+QR_EN = {"小时": "hourly", "UTC 日": "daily (UTC)", "日": "daily", "滚动窗口": "rolling window",
+         "周": "weekly", "月": "monthly", "永不": "no reset", "未公开": "not published", "": "not published"}
+
+
+def quota_brief(e, lang):
+    """日历页的额度列只放数字与单位：limits.notes 是中文长句，直接搬会触发 gate 4c。"""
+    lim = e.get("limits") or {}
+    parts = []
+    for k, unit in (("RPM", "RPM"), ("RPD", "RPD"), ("TPM", "TPM"), ("concurrent", "concurrent")):
+        v = str(lim.get(k) or "").strip()
+        if not v or v in ("未公开", "-"):
+            continue
+        if len(v) > 24:
+            continue                      # 长句（中文说明/整段口径）会把这一列撑爆，右三列被裁
+        if not str(lang).startswith("zh") and any("\u4e00" <= ch <= "\u9fff" for ch in v):
+            continue                      # 中文长句不进非中文页
+        vv = v.replace(",", "").replace("，", "")
+        parts.append(f"{v} {unit}" if vv.isdigit() else v)   # 已带单位的不再补
+    return " · ".join(parts) or "—"
+
+
+def ep_host(u):
+    """日历页端点列只显示主机名：整条 URL 带注释会把表格撑宽，右侧三列直接被裁掉。"""
+    import urllib.parse as up
+    u = str(u or "").split("（")[0].split(" (")[0].strip()
+    if any("\u4e00" <= ch <= "\u9fff" for ch in u):
+        return "—"                    # 值是中文说明而不是地址
+    if not u.startswith("http"):
+        return u or "—"
+    try:
+        return up.urlparse(u).netloc or u
+    except Exception:
+        return u
+
+
+def reset_label(lang, qr):
+    """quota_reset 是中文枚举；非中文页必须给英文，否则 gate 4c（非中文页禁 CJK）会挂。"""
+    if str(lang).startswith("zh"):
+        return qr or "未公开"
+    return QR_EN.get(qr or "", "not published")
+
+
+def view_calendar(lang, entries, rtl):
+    """重置日历：按额度回血的周期分组。
+
+    为什么单开一页：免费额度的坑不在大小，在「哪天去用」。每月 1 日发的券、
+    每秒滚动的窗口、UTC 零点重置的日额度，三者都叫免费额度，用错那天就是 0。
+    分组只认 quota_reset 字段，没写就进「未公开」，不按常识补。
+    """
+    GROUPS = [
+        ("cal_group_hour", {"小时"}),
+        ("cal_group_day", {"日", "UTC 日"}),
+        ("cal_group_rolling", {"滚动窗口"}),
+        ("cal_group_week", {"周"}),
+        ("cal_group_month", {"月"}),
+        ("cal_group_never", {"永不", ""}),
+    ]
+    L = ' dir="ltr" style="text-align:left"' if rtl else ""
+    used = set()
+    blocks = []
+    counts = {}
+    for key, vals in GROUPS:
+        rows = []
+        for e in entries:
+            qr = (e.get("quota_reset") or "")
+            if qr not in vals or e["id"] in used:
+                continue
+            used.add(e["id"])
+            rows.append(
+                f'<tr><td><a href="/{lang}/models/{e["id"]}/">{esc(sname(lang, e))}</a></td>'
+                f'<td>{esc(quota_brief(e, lang))}</td>'
+                f'<td>{esc(reset_label(lang, qr))}</td>'
+                f'<td>{esc(scope_label(lang, e.get("quota_scope")))}</td>'
+                f'<td{L}><code>{esc(ep_host(e.get("upstream_endpoint")))}</code></td></tr>')
+        counts[key] = len(rows)
+        if not rows:
+            if key == "cal_group_week":
+                blocks.append(f"<h2>{esc(t(lang, 'cal_group_week'))} <span class=\"tag t-mid\">0</span></h2>"
+                              f'<p class="notes">{esc(t(lang, "cal_week_empty"))}</p>')
+            continue
+        extra = (f'<p class="notes">{esc(t(lang, "cal_month_hint"))}</p>'
+                 if key == "cal_group_month" else "")
+        blocks.append(
+            f"<h2>{esc(t(lang, key))} <span class=\"tag t-mid\">{len(rows)}</span></h2>"
+            f'<div class="scroll"><table class="nw"><thead><tr>'
+            f"<th>{esc(t(lang,'cal_th_name'))}</th><th>{esc(t(lang,'cal_th_quota'))}</th>"
+            f"<th>{esc(t(lang,'cal_th_reset'))}</th><th>{esc(t(lang,'cal_th_scope'))}</th>"
+            f"<th>{esc(t(lang,'cal_th_endpoint'))}</th></tr></thead><tbody>"
+            + "".join(rows) + "</tbody></table></div>" + extra)
+
+    rest = [e for e in entries if e["id"] not in used]
+    stats = ('<p class="metalist">'
+             + "".join(f"<span>{esc(t(lang,k))} <b>{v}</b></span>"
+                       for k, v in counts.items() if v)
+             + f'<span>{esc(t(lang,"cal_group_unknown"))} <b>{len(rest)}</b></span></p>')
+    body = f"""
+<h1>{esc(t(lang,'h_calendar'))}</h1>
+<p class="lede">{esc(t(lang,'cal_lede'))}</p>
+{stats}
+{''.join(blocks)}
+<h2>{esc(t(lang,'cal_group_unknown'))} <span class="tag t-mid">{len(rest)}</span></h2>
+<p class="notes">{esc(t(lang,'cal_note'))}</p>
+<p style="font-size:12.5px;color:var(--fg3)">{'、'.join(esc(sname(lang,e)) for e in rest[:24])}{' … +%d' % (len(rest)-24) if len(rest)>24 else ''}</p>
+{lang_switch(lang, "/calendar/")}
+"""
+    ld = {"@context": "https://schema.org", "@type": "WebPage",
+          "name": t(lang, "h_calendar"), "description": t(lang, "cal_lede"),
+          "dateModified": TODAY,
+          "isPartOf": {"@type": "WebSite", "name": t(lang, "site_name"), "url": f"{BASE}/{lang}/"}}
+    return page(lang, "/calendar/", f"{t(lang,'h_calendar')} · {t(lang,'site_name')}",
+                t(lang, "cal_lede"), body, ld, rtl)
+
+
 def build():
     raw, daily, entries = load()
     ov_data = load_overlap()
@@ -1297,9 +1447,10 @@ def build():
         write(f"{slug}/overlap/index.html", view_overlap(slug, ov_data, rtl))
         write(f"{slug}/stale-claims/index.html", view_stale(slug, rtl))
         write(f"{slug}/payoff/index.html", view_payoff(slug, entries, PLAT, rtl))
+        write(f"{slug}/calendar/index.html", view_calendar(slug, entries, rtl))
         urls += [f"/{slug}/", f"/{slug}/models/", f"/{slug}/daily/",
                  f"/{slug}/dead-ends/", f"/{slug}/overlap/", f"/{slug}/stale-claims/",
-                 f"/{slug}/payoff/"]
+                 f"/{slug}/payoff/", f"/{slug}/calendar/"]
         for e in entries:
             write(f"{slug}/models/{e['id']}/index.html", view_entry(slug, e, rtl))
             urls.append(f"/{slug}/models/{e['id']}/")
@@ -1355,7 +1506,8 @@ Sitemap: {BASE}/sitemap.xml
     llms += ["", f"- [All entries]({BASE}/en/models/): every tracked entry with days live",
              f"- [Daily archive]({BASE}/en/daily/): one page per verified day",
              f"- [Dead ends]({BASE}/en/dead-ends/): what we tried and what failed",
-             f"- [What it costs]({BASE}/en/payoff/): cost to claim next to the quota, plus task-platform liveness", "",
+             f"- [What it costs]({BASE}/en/payoff/): cost to claim next to the quota, plus task-platform liveness",
+             f"- [Reset calendar]({BASE}/en/calendar/): which allowance comes back hourly, daily, weekly or monthly", "",
              f"- [Method]({BASE}/methodology/): how each figure is verified", "",
              "## Notes", "",
              "- Quota figures are published values, not measured throughput.",

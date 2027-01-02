@@ -215,3 +215,15 @@ table{min-width:620px}
   .countdown{background:rgba(255,138,120,.14);color:#ffb3a7;border-color:rgba(255,138,120,.45)}
   .countdown[data-days="1"],.countdown[data-days="0"]{background:#ffb3a7;color:#2a1512;border-color:#ffb3a7}
 }
+
+/* 条目页到期横幅（2027-01-02）：D-3 起出现，过期转深色告警 */
+.cd-banner{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;
+  margin:14px 0 0;padding:11px 14px;border-radius:12px;
+  background:rgba(192,57,43,.08);border:1px solid rgba(192,57,43,.28);
+  color:#8f2b1f;font-size:13.5px}
+.cd-banner b{font-variant-numeric:tabular-nums}
+.cd-banner.is-over{background:rgba(192,57,43,.14);border-color:rgba(192,57,43,.45)}
+@media (prefers-color-scheme:dark){
+  .cd-banner{background:rgba(255,138,120,.12);border-color:rgba(255,138,120,.38);color:#ffc2b8}
+  .cd-banner.is-over{background:rgba(255,138,120,.2);border-color:rgba(255,138,120,.55)}
+}
